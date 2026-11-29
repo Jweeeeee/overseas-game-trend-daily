@@ -1,0 +1,243 @@
+{
+  "id": "2026-11-29-morning",
+  "type": "早报",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29 09:08 CST",
+  "window": "2026-11-28 09:00 - 2026-11-29 09:00（重点隔夜欧美）",
+  "highlights": [
+    "Supercell 完成对《Merge Mansion》开发商 Metacore 的全资收购；Meta、Google 同期推出游戏开发 AI 工具",
+    "隔夜韩美科技股反弹：KOSPI 重回 4900、纳指 +2.31%、费半 +4.69%，Anthropic 反弹近 11%",
+    "黄金收 3668.50 美元/盎司周涨约 4.4%；特朗普中期选举后加倍推行关税"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏（欧美休闲手游）",
+      "items": [
+        {
+          "title": "Supercell 完成全资收购《Merge Mansion》开发商 Metacore",
+          "summary": "腾讯关联的芬兰厂商 Supercell 于 10 月 19 日完成对 Metacore 的全资收购，Merge Mansion 团队正式并入；此前 Supercell 已累计投资约 1.8 亿欧元（约 13.5 亿元人民币），5 月首次披露意向、8 月 31 日签约。交易 10 月完成、11 月 29 日经媒体披露，团队保持较高业务自主权。（单源·媒体转述）",
+          "sources": [
+            {
+              "name": "GMT EIGHT",
+              "url": "https://gmt8press.com/flash/detail/1565760",
+              "date": "2026-11-29",
+              "note": "原文核实，报道的交易完成日为10月19日"
+            }
+          ]
+        },
+        {
+          "title": "Zynga 推出定格黏土动画手游《Clay Jam》",
+          "summary": "Zynga 上线由 Fat Pebble 开发的定格黏土（claymation）风格休闲手游 Clay Jam，延续其在休闲品类对差异化美术与买量素材的偏好。（单源待核）",
+          "sources": [
+            {
+              "name": "True News Psba Tribune",
+              "url": "https://news.psba.org/zynga-launches-clay-jam-00316436/",
+              "date": "2026-11-28",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "新游汇总：《怪物猎人 Rise》登陆 Netflix、Digimon Alysion、Field Day 等",
+          "summary": "11 月 28 日一批新游集中上线：Monster Hunter Rise 进入 Netflix Games，Digimon Alysion、Field Day 等同步登场，涵盖 IP 改编与休闲/解谜方向。",
+          "sources": [
+            {
+              "name": "MastersInGaming",
+              "url": "https://mastersingaming.com/2026/11/28/new-release-roundup-monster-hunter-rise-netflix-digimon-alysion-field-day-and-more/",
+              "date": "2026-11-28",
+              "note": "新游汇总"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Google 发布 AI 世界模型 Genie 4：实时生成可交互虚拟世界",
+          "summary": "Alphabet 发布新一代 AI 世界模型 Genie 4，可按文字指令实时生成更逼真的交互式虚拟环境，并允许用户在探索中动态修改场景；市场重燃对 AI 改变游戏开发模式的关注（年初类似演示曾致多家游戏公司股价重挫）。这是关卡/场景生成环节的底层工具动向。（媒体转述待核，未见官方一手发布页）",
+          "sources": [
+            {
+              "name": "GMT EIGHT（引智通财经）",
+              "url": "https://gmteight.com/flash/detail/1577923",
+              "date": "2026-11-29",
+              "note": "媒体转述，称周二发布，待官方核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Meta 在 Connect 推出 Horizon Create / Horizon Studio",
+          "summary": "Meta 在 Meta Connect 大会推出 Horizon Create 与 Horizon Studio，主打 agentic creation（智能体辅助创作）帮用户搭建游戏。消息带动 Meta 股价盘中最高涨 4.5%（2025 年 9 月来最高），Roblox -4.1%、Unity -6.9%、AppLovin -2.2%。属游戏创建/开发工具链动向。（媒体转述待核）",
+          "sources": [
+            {
+              "name": "GMT EIGHT",
+              "url": "https://gmteight.com/flash/detail/1530503",
+              "date": "2026-11-29",
+              "note": "媒体转述，待官方发布页核实"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI（模型 / 产品 / 工作流 / 监管）",
+      "items": [
+        {
+          "title": "Anthropic 推出 Claude Apps：把生成的 artifact 变成桌面应用",
+          "summary": "Claude Desktop 新增 Claude Apps，可把 Claude 生成的 artifact 直接安装为 Mac/Windows 桌面应用，带独立窗口、图标、通知，并可选访问文件、程序与快捷键——AI 产出物从网页 demo 走向本地可执行工具。（周报聚合·待官方核实）",
+          "sources": [
+            {
+              "name": "AI Week in Review (Patrick McGuinness)",
+              "url": "https://patmcguinness.substack.com/p/ai-week-in-review-261128",
+              "date": "2026-11-28",
+              "note": "周报聚合，待官方核实"
+            }
+          ]
+        },
+        {
+          "title": "Google Cloud 上线开源模型蒸馏微调",
+          "summary": "Google Cloud 开始提供针对开源模型的蒸馏微调（用更强教师模型的答案训练小模型）。此前 OpenAI、Anthropic 一直在反制未经授权的蒸馏，路透本周亦有相关报道。（聚合单源待核）",
+          "sources": [
+            {
+              "name": "ToolSift.ai",
+              "url": "https://toolsift.ai/llm-news/2026-11-28/",
+              "date": "2026-11-28",
+              "note": "聚合单源待核"
+            }
+          ]
+        },
+        {
+          "title": "Cognition 发布 SWE-2.1 编码模型，Z.ai GLM-5.4 开放 Coding Plan 用户",
+          "summary": "周报披露：Cognition 发布 SWE-2.1（用 Kimi K3 做 RL 训练），Terminal-Bench 4.1 达 50.0、SWE-2 为 24.2，SWE-2.1 Cyber 正推向 Devin Security；Z.ai 的 GLM-5.4 旗舰（1M 上下文）向 GLM Coding Plan 用户开放。（周报聚合，具体分值待官方白皮书核实）",
+          "sources": [
+            {
+              "name": "AI 24 Updates 周报",
+              "url": "https://ai24updates.com/updates/weekly-2026-11-28",
+              "date": "2026-11-28",
+              "note": "周报聚合，指标待官方核实"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件（轻量）",
+      "items": [
+        {
+          "title": "【AI&科技线】隔夜韩美科技股反弹：费半 +4.69%，Anthropic 反弹近 11%",
+          "summary": "上周五（11-27）韩国 KOSPI 收 4915.68（+4.34%）、KOSDAQ +8.13%，外资净买入 KOSPI 1.13 万亿韩元（约三个月来首次破万亿）；美股 Thanksgiving 半日盘，纳指收 24129.50（+2.31%）、标普 +1.60%、道指 +1.18%，费城半导体 +4.69%，美光 +7.60% 至 646.95 美元，Anthropic 反弹 +10.98% 至 91.88 美元。本周焦点：黄仁勋 12-01 众院闭门会/12-03 参院听证、美国 12-04 就业数据。",
+          "image": "https://wimg.sedaily.com/news/cms/2026/11/29/news-p.v1.20261128.34bdcff8064f4e5f84b7f10c81143979_P1.jpg",
+          "imageCredit": "Seoul Economic Daily",
+          "sources": [
+            {
+              "name": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/market/2026/11/29/korean-us-stocks-rebound-after-volatile-week",
+              "date": "2026-11-29",
+              "note": "原文核实，AI译自韩文，引述以韩文报道为准"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】中国下一代 AI 模型进度因美方管制放缓；美有效关税率料升至 13.9%",
+          "summary": "Seoul Economic Daily AI PRISM 两则：中国下一代 AI 模型因美国出口管制而延迟；美国有效关税率预计升至 13.9%，相当于每户家庭每年多付约 900 美元。（AI 生成分析栏目，结论待交叉核实）",
+          "sources": [
+            {
+              "name": "Seoul Economic Daily · AI PRISM",
+              "url": "https://en.sedaily.com/economy/2026/11/29/chinas-next-gen-ai-models-hit-delays-as-us-curbs-bite",
+              "date": "2026-11-29",
+              "note": "AI生成栏目，待交叉核实"
+            },
+            {
+              "name": "Seoul Economic Daily · AI PRISM",
+              "url": "https://en.sedaily.com/society/2026/11/29/us-effective-tariff-rate-to-hit-139-percent-costing",
+              "date": "2026-11-29",
+              "note": "AI生成栏目，待交叉核实"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】黄金收 3668.50 美元周涨约 4.4%；布伦特 90.84、WTI 83.08",
+          "summary": "截至 11-28 收盘（安曼时间 23:00，数据经 Yahoo Finance）：现货黄金 3668.50 美元/盎司（+0.47%），白银 43.70（+1.29%）；布伦特 90.84 美元/桶（+1.64%），WTI 83.08（+3.63%）。对比基准：相对 11-27 收盘的单日变动；周度口径 ShareTrader 报黄金周涨 4.4%、布伦特周跌约 1.9%（对比上周 11-22 收盘）。口径为现货/参考价，非期货结算价；周末无场内交易。",
+          "image": "https://royanews.com/wp-content/uploads/2026/11/prices-20261128-2300.jpg",
+          "imageCredit": "Roya News",
+          "sources": [
+            {
+              "name": "Roya News",
+              "url": "https://en.royanews.com/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%BA%D9%84%D9%82-%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7%D9%8B-0-47-%D8%A5%D9%84%D9%89-3668-50-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-2/",
+              "date": "2026-11-28",
+              "note": "原文核实，数据来自Yahoo Finance"
+            },
+            {
+              "name": "ShareTrader",
+              "url": "https://sharetrader.com.au/news/2026-11-28-a-fourth-week-of-cheaper-oil-under-the-iran-blockade-the-week-in-commodities",
+              "date": "2026-11-28",
+              "note": "周度口径"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "特朗普中期选举后加倍推行关税与科技巨头议程",
+          "summary": "AP 报道：在民主党拿下众院与参院多数、选民明确反感相关议题的背景下，特朗普反而加倍推动关税和对科技亿万富翁的政策，被称作历史上罕见的对中期选举结果「反向回应」。（标题级+摘要，正文受 Cloudflare 限制）",
+          "sources": [
+            {
+              "name": "AP News",
+              "url": "https://apnews.com/article/trump-huang-nvidia-midterms-tariffs-unpopular-billionaires-89678e61440def22506dff48bcdee301",
+              "date": "2026-11-28",
+              "note": "标题级，正文抓取受限"
+            }
+          ]
+        },
+        {
+          "title": "伊朗战事持续：沙特联军再拦截弹道导弹，土沙巴重申集体防御",
+          "summary": "CBS 直播报道：沙特主导、打击伊朗支持的胡塞武装的联军称周六再次拦截多枚弹道导弹；Anadolu 晨报称土耳其、沙特、巴基斯坦在联合声明中重申集体防御承诺，并谴责针对沙特平民与民用设施的胡塞袭击。",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+              "date": "2026-11-28",
+              "note": "直播更新"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-28-2026/4141123",
+              "date": "2026-11-28",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "乌克兰提出黑海停火条件等待俄方回应；欧洲峰会筹备和平策略",
+          "summary": "乌外长瑟比加称已向伙伴提交潜在黑海停火条款、等待俄罗斯回应；欧洲领导人与泽连斯基举行峰会筹备对俄和平策略，紧迫性因特朗普与万斯同泽连斯基的公开争执而上升。",
+          "sources": [
+            {
+              "name": "Xinhua",
+              "url": "https://english.news.cn/20261128/29f387bb6551413896cc510fc3c37310/c.html",
+              "date": "2026-11-28",
+              "note": "原文摘要"
+            },
+            {
+              "name": "Council on Foreign Relations",
+              "url": "https://link.cfr.org/public/38832970",
+              "date": "2026-11-28",
+              "note": "原文摘要"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-11-29 09:08 CST",
+    "scope": "覆盖窗口 2026-11-28 09:00 - 2026-11-29 09:00，重点隔夜欧美；检索通道 exa/advanced_search(timeRange=day) + web_fetch 原文核实；本轮未用 research 与 x_search（避免 verified 词典垃圾/直连不可达）。",
+    "gaps": "【AI×游戏开发】窗口内 Genie 4 / Meta Horizon 均为 GMT EIGHT 媒体转述，未见官方一手发布页，标媒体转述待核；Claude Apps / SWE-2.1 / Google Cloud 蒸馏为周报聚合待核；Supercell 收购交易实际完成于 10-19、11-29 才经媒体披露；Zynga Clay Jam、Meta/Google 游戏工具均单源；黄金油价为周末参考价（对比 11-27 收盘 + 周度对比 11-22），非期货结算价；AP 正文、MarkTechPost、Sedaily 部分 AI PRISM 栏目为标题级/AI生成待交叉核实；四主题均有可信落点无空主题。"
+  }
+}
