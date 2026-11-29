@@ -1,0 +1,269 @@
+{
+  "id": "2026-11-29-evening",
+  "type": "晚报",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29 18:10 CST",
+  "window": "2026-11-29 09:00 - 18:00",
+  "highlights": [
+    "周日无A股交易、金油无场内成交：A股用11-27周五复盘+11-30前瞻，金油取周收盘口径，均标明对比基准。",
+    "游戏：Nexon新游3天登顶Google Play收入榜；AI×游戏开发工具集中释放（Sloyd开源Roblox流水线、Unsloth本地AI建3D场景）。",
+    "时政：美军阿曼湾再瘫痪一艘突破对伊封锁商船，美对14经济体加征新关税，俄无人机袭击乌克兰致至少10死。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业·游戏",
+      "items": [
+        {
+          "title": "Nexon《Temppal: Overgeared》上线3天登顶Google Play收入榜",
+          "summary": "Nexon 11-29宣布，11-26上线的MMORPG《Temppal: Overgeared》3天内登顶Google Play收入榜。基于KakaoPage累计14亿浏览量的IP，同步在韩/台/港/澳发行，主打装备成长「Overgeared」与武器改造。12-01将办首场开发者沟通直播「Overtalk」。属韩系重度MMO买量打法，与欧美休闲赛道不同，作竞品动向参考。",
+          "sources": [
+            {
+              "name": "Aju Press",
+              "url": "https://www.ajupress.com/view/20261129112070396",
+              "date": "2026-11-29 15:16",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "腾讯关联公司Supercell全资收购Merge Mansion开发商Metacore（单源待核）",
+          "summary": "GMT EIGHT 11-29披露，Supercell已于10-19完成对芬兰休闲游戏开发商Metacore（《Merge Mansion》开发商）的全资收购，11-29经媒体披露。合成类（Merge）赛道是欧美休闲手游核心品类之一，头部厂商并购整合信号值得跟踪。单源转述，交易时点与条款未见官方一手稿，标待核。",
+          "sources": [
+            {
+              "name": "GMT EIGHT",
+              "url": "https://gmt8press.com/flash/detail/1565760",
+              "date": "2026-11-29",
+              "note": "单源转述待核"
+            }
+          ]
+        },
+        {
+          "title": "Crunchyroll Games《The Eminence in Shadow: Master of Garden》登陆手游",
+          "summary": "Crunchyroll Games于11-29推出动漫IP改编手游《The Eminence in Shadow: Master of Garden》。IP改编+动画联动仍是欧美/全球手游稳定获客路径，续作与粉丝向转化效率高。单源，未见官方商店页交叉核实。",
+          "sources": [
+            {
+              "name": "Enduins",
+              "url": "https://www.enduins.com/news/crunchyroll-games-launches-the-eminence-in-shadow-master-of-garden-on-mobile",
+              "date": "2026-11-29",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Sloyd开源Roblox Studio Team：一段描述生成可玩原型",
+          "summary": "AI 3D模型厂商Sloyd开源AI智能体工具包「Roblox Studio Team」：从一段游戏描述出发，自动生成设计文档、3D道具、商店皮肤、天空盒与Luau游戏代码，直达首次可玩测试。内部Candy Climb案例用11次生成任务、245积分（约3.27美元）产出10个网格。开源的是智能体流水线本身，模型仍走Sloyd付费API。适合game jam与小团队快速验证多点子；真正「设计游戏」仍靠人。RenderU 11-27原文核实。",
+          "sources": [
+            {
+              "name": "RenderU",
+              "url": "https://renderu.com/en/news/post/28971",
+              "date": "2026-11-27",
+              "note": "原文核实"
+            },
+            {
+              "name": "Sloyd开源仓库",
+              "url": "https://github.com/Sloydai/roblox-studio-team",
+              "date": "2026-11-27",
+              "note": "一手代码页"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Unsloth本地AI直连Blender/Unity/Unreal：MCP建3D场景",
+          "summary": "Unsloth在桌面聊天客户端加入一键MCP集成，让本地运行的语言模型直接在Blender（端口9876）、Unity（8080）、Unreal（8000）、Godot、Figma、Roblox Studio中创建/修改场景与游戏资产。演示用开源26.4B循环Transformer「Inkling 2 Mini」（量化后16GB内存可跑），低多边形岛屿场景7次工具调用完成、Godot自玩Pong需25次。本地执行使专有资产不出本机、无按量推理费，但读写集成可在宿主应用内执行脚本，需审查插件与生成代码。NextGenTip 11-29原文核实。",
+          "image": "https://nextgentip.com/assets/covers/unsloth-local-ai-3d-scenes-blender-unity.jpg",
+          "imageCredit": "NextGenTip",
+          "sources": [
+            {
+              "name": "NextGenTip",
+              "url": "https://nextgentip.com/guides/unsloth-local-ai-3d-scenes-blender-unity",
+              "date": "2026-11-29",
+              "note": "原文核实"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Sber发布GigaChat 4：708B参数MIT开源、100万token上下文",
+          "summary": "俄罗斯Sber发布GigaChat 4模型家族：7080亿参数模型采用MIT许可，另有370亿参数非商用个人版，均支持约104.8万token上下文窗口。MIT许可对商用友好，是开源超大模型阵营的新增供给。俄系模型在国内可直接取用性有限，作模型生态动向记录；聚合源，参数与许可条款建议以官方模型卡为准。",
+          "sources": [
+            {
+              "name": "AI.info",
+              "url": "https://ai.info/daily/2026-11-29",
+              "date": "2026-11-29",
+              "note": "聚合源"
+            },
+            {
+              "name": "HuggingFace模型卡",
+              "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+              "date": "2026-11-29",
+              "note": "模型卡待核"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI发布GPT-6.2 Astra与Sol：前沿/性价比双线（聚合待核）",
+          "summary": "AIBriefs 11-29简报称OpenAI推出GPT-6.2 Astra（面向高难项目的前沿模型）与GPT-6.2 Sol（更便宜更快、面向日常），两者以更少输出token换取更好结果，Astra为其首个对外发布、达到某外部安全标准的模型。聚合源单条，未见OpenAI官方发布页交叉核实，标待核，不作为确定发布结论。",
+          "sources": [
+            {
+              "name": "AIBriefs",
+              "url": "https://aibriefs.news/briefing/2026-11-29",
+              "date": "2026-11-29",
+              "note": "聚合源待核"
+            }
+          ]
+        },
+        {
+          "title": "LlamaIndex开源OCRia-nano-1：810万参数、CPU可跑的OCR模型",
+          "summary": "LlamaIndex发布OCRia-nano-1，810万参数开放权重OCR模型，可在LiteParse内于CPU运行，负责读文本、重建表格、恢复版面，ParseBench-2得分59.2、约426毫秒/页。超小体积+CPU可用，适合本地文档摄取流水线（如资料库OCR前置）。TolsAI 11-28聚合源，指标以官方发布为准。",
+          "sources": [
+            {
+              "name": "TolsAI",
+              "url": "https://www.tolsai.com/daily/daily-2026-11-29",
+              "date": "2026-11-28",
+              "note": "聚合源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "📊",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】禁运的英伟达Blackwell芯片现身上海数据中心（引彭博）",
+          "summary": "The Decoder 11-29引彭博报道，受出口管制禁运的英伟达Blackwell芯片出现在一个与「Alice Huang」关联的上海数据中心。若属实，涉及高端算力绕道与管制执行漏洞，是中美AI算力博弈的敏感信号。媒体转述、引彭博，未见官方回应，标待核。",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
+              "date": "2026-11-29",
+              "note": "原文核实（引彭博，待官方回应）"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】Gemini 4 传12-01起API价格翻倍（聚合待核）",
+          "summary": "DeAI引Google AI Studio更新页称，Gemini 4将自12-01起上调API价格、幅度约翻倍。若落地，将直接影响依赖其API的AI应用成本结构。聚合转述，具体档位与是否分模型未见一手定价页逐条核实，标待核，以官方计费页为准。",
+          "sources": [
+            {
+              "name": "DeAI引Google AI Studio",
+              "url": "https://aistudio.google.com/docs/whats-new-gemini-4-argon",
+              "date": "2026-11-29",
+              "note": "聚合转述待核"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】上周黄金周涨约4.4%、油价连续第四周下跌（周收盘口径）",
+          "summary": "ShareTrader 11-28商品周报：黄金收3668.50美元/盎司、周涨约4.4%（对比11-22当周收盘）；布伦特收90.84美元/桶、周跌约1.9%；WTI约83.08美元。油价在伊朗封锁背景下仍录得连续第四周走低。今日周日无场内成交，均为上周收盘口径、非当日实时价；不同来源现货/CFD/期货口径有差异，不硬统一。",
+          "image": "https://www.sharetrader.com.au/_next/image?url=%2Fnews%2Fimages%2F2026-11-28-a-fourth-week-of-cheaper-oil-under-the-iran-blockade-the-week-in-commodities%2Ftanker-16x9.webp&w=3840&q=75",
+          "imageCredit": "ShareTrader",
+          "sources": [
+            {
+              "name": "ShareTrader",
+              "url": "https://sharetrader.com.au/news/2026-11-28-a-fourth-week-of-cheaper-oil-under-the-iran-blockade-the-week-in-commodities",
+              "date": "2026-11-28",
+              "note": "原文核实，周收盘口径"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】11-27周五复盘：沪指+3.73%重回3600、科创50+15.07%，成交2万亿；11-30前瞻",
+          "summary": "休市日复盘（锚11-27周五收盘）：沪指3606.49（+3.73%）、深成指10814.02（+7.24%）、创业板指2443.96（+11.61%）、科创50 1346.25（+15.07%）。两市成交19997.94亿元、较前日放量6824亿（+51.8%），主力净流入1076.72亿元，半导体链领涨（半导体设备+17.6%）、涨停417只跌停0、封板率90.9%。催化为盘中发布的国常会「发挥国家队稳市作用、提供充足流动性」。11-30（周一）前瞻三看：2万亿成交能否维持、涨停梯队晋级率、增量政策落地节奏；防高位技术性回吐。westock CLI本轮安装因SHA256清单校验失败被拒（疑似源被篡改，未绕过），点位与资金为媒体复盘口径、非交易所原始值。",
+          "image": "https://nbd-luyan-1252627319.file.myqcloud.com/nbd_thirdparty_post/QdNsSeiC1H%E6%88%AA%E5%B1%8F2026-11-27%2016.41.08.png",
+          "imageCredit": "每日经济新闻",
+          "sources": [
+            {
+              "name": "階上财经·收盘日报",
+              "url": "https://finance.upstairs.cn/daily/2026%E5%B9%B411%E6%9C%8827%E6%97%A5%E6%94%B6%E8%AF%84",
+              "date": "2026-11-27",
+              "note": "原文核实，指数/资金/板块数据"
+            },
+            {
+              "name": "金十数据·成交额",
+              "url": "https://flash.jin10.com/detail/20261127150127930800",
+              "date": "2026-11-27",
+              "note": "原文核实"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "美军在阿曼湾再瘫痪一艘试图突破对伊港口封锁的商船",
+          "summary": "美军11-29称，在阿曼湾瘫痪又一艘试图突破其对伊朗港口海上封锁的商船。同日伊朗称霍尔木兹海峡一艘油轮触雷起火；伊朗指科威特无人机袭击是嫁祸欧洲的「假旗」，欧盟委员会主席冯德莱恩呼吁加大对伊施压。封锁—反封锁持续，霍尔木兹航运风险与油价联动需盯。AP通稿（Winnipeg Free Press转载）+ Anadolu晨报。",
+          "sources": [
+            {
+              "name": "AP（Winnipeg Free Press转载）",
+              "url": "https://www.winnipegfreepress.com/world/2026/11/29/ap-news-in-brief-at-1204-a-m-est-516",
+              "date": "2026-11-29 00:04 EST",
+              "note": "原文核实"
+            },
+            {
+              "name": "Anadolu晨报",
+              "url": "https://aa.com.tr/en/world/morning-briefing-nov-29-2026/4141754",
+              "date": "2026-11-29 08:32",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "美国对14个经济体（含中国）提出新关税，未超贸易协议上限",
+          "summary": "美国11-25提出对14个经济体（含中国）追加关税，理由为应对「过剩工业产能」，距特朗普—习近平深圳会晤仅一周。USTR称新关税不超既有贸易协议上限。The Star 11-29、Reuters 11-25/26交叉，具体国别税率与生效时点以USTR文本为准。",
+          "sources": [
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/us-proposes-new-tariffs-on-china-a-week-after-trump-xi-summit",
+              "date": "2026-11-29 11:30 MYT",
+              "note": "原文核实"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/3fec1b0a85a0/world/china/us-proposes-new-tariffs-14-trading-partners-fight-excess-factory-capacity-2026-11-25/",
+              "date": "2026-11-25",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "俄无人机袭击乌克兰致至少10名平民死亡",
+          "summary": "乌克兰官员称，俄军11-28无人机袭击全乌多地，造成至少10名平民死亡；北部切尔尼戈夫州Nizhyn一处企业遭袭，7死7伤。CFR当日简报亦覆盖美乌关于对俄战争谈判结果。数据来自乌方通报、战时尚无独立核实，标单方口径。",
+          "sources": [
+            {
+              "name": "Globe TV",
+              "url": "https://globetv.app/news/world-news-24-hours-november-29-2026",
+              "date": "2026-11-29",
+              "note": "原文核实（引乌方）"
+            },
+            {
+              "name": "CFR每日简报",
+              "url": "https://link.cfr.org/public/38968122",
+              "date": "2026-11-29",
+              "note": "原文核实"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-11-29 18:10 CST",
+    "scope": "窗口 2026-11-29 09:00–18:00（周日）；advanced_search(exa, timeRange=day) 四主题分批 + web_fetch 原文核实；未用 research（避免 verified 词典垃圾）。",
+    "gaps": "今日周日A股休市、金油无场内成交：A股用11-27周五复盘+11-30前瞻、金油取上周收盘口径，均标明基准；westock CLI安装因SHA256清单校验失败被拒（疑似源篡改，未绕过），金融数据降级为媒体复盘口径非交易所原始值。Supercell收购Metacore/Zynga Clay Jam/Crunchyroll新游/GPT-6.2/Gemini4涨价/GigaChat4为单源或聚合转述待核；【AI×游戏开发】本窗口Sloyd/Unsloth为原文核实工具工作流，Meta Horizon Create/Studio为媒体转述未纳入。四主题均有可信落点无空白。"
+  }
+}
