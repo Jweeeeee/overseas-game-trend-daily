@@ -410,5 +410,77 @@
   "kongregate:/en/games/SolidBuild/night-lake": {
     "title": "夜之湖",
     "desc": ""
+  },
+  "crazygames:bloxdhop-io": {
+    "title": "布洛克斯.io",
+    "desc": ""
+  },
+  "newgrounds:1064508": {
+    "title": "狂热",
+    "desc": ""
+  },
+  "newgrounds:1064774": {
+    "title": "便便游戏 - 试玩版2",
+    "desc": ""
+  },
+  "crazygames:bloxity-io": {
+    "title": "方块城.io",
+    "desc": ""
+  },
+  "crazygames:blombo-io": {
+    "title": "布隆博.io",
+    "desc": ""
+  },
+  "crazygames:meeland-io": {
+    "title": "米地.io",
+    "desc": ""
+  },
+  "crazygames:miniblox": {
+    "title": "迷你方块",
+    "desc": ""
+  },
+  "crazygames:rob-a-garden": {
+    "title": "掠夺花园",
+    "desc": ""
+  },
+  "crazygames:raftcraft": {
+    "title": "筏艇工艺",
+    "desc": ""
+  },
+  "crazygames:destroy-stickman-city": {
+    "title": "摧毁火柴人城市",
+    "desc": ""
+  },
+  "crazygames:duck-playground-3d-jeb": {
+    "title": "鸭子乐园 3D",
+    "desc": ""
+  },
+  "crazygames:world-craft-dream-island": {
+    "title": "世界工艺：梦幻岛",
+    "desc": ""
+  },
+  "crazygames:evowarsio": {
+    "title": "进化战争.io",
+    "desc": ""
+  },
+  "crazygames:turnfight-com-uap": {
+    "title": "回合大战",
+    "desc": ""
+  },
+  "crazygames:sandbox-city---cars-zombies-ragdolls": {
+    "title": "沙盒城市：汽车、僵尸与布娃娃",
+    "desc": ""
+  },
+  "crazygames:obby-gym-simulator-escape": {
+    "title": "障碍跑：健身房模拟器逃脱",
+    "desc": ""
+  },
+  "crazygames:pixel-warfare": {
+    "title": "像素战争",
+    "desc": ""
+  },
+  "crazygames:crazy-zoo-monkey": {
+    "title": "疯狂动物园：猴子",
+    "desc": ""
   }
 }
