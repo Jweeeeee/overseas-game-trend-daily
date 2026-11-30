@@ -482,5 +482,81 @@
   "crazygames:crazy-zoo-monkey": {
     "title": "疯狂动物园：猴子",
     "desc": ""
+  },
+  "crazygames:fantasy-online-2": {
+    "title": "幻想在线2",
+    "desc": ""
+  },
+  "crazygames:bot-machines": {
+    "title": "突击机器人",
+    "desc": ""
+  },
+  "crazygames:fleece-factory": {
+    "title": "羊毛工厂",
+    "desc": ""
+  },
+  "crazygames:hidden-objects-island-secrets": {
+    "title": "隐藏物品：岛屿秘踪",
+    "desc": ""
+  },
+  "crazygames:clean-the-supermarket": {
+    "title": "打扫超市",
+    "desc": ""
+  },
+  "crazygames:babel-tower": {
+    "title": "巴别塔",
+    "desc": ""
+  },
+  "crazygames:tile-away-story": {
+    "title": "轻点消除物语",
+    "desc": ""
+  },
+  "crazygames:elemental-merge": {
+    "title": "元素合成",
+    "desc": ""
+  },
+  "crazygames:real-survival-not-fake": {
+    "title": "真实生存：并非虚假",
+    "desc": ""
+  },
+  "crazygames:ninja-hands": {
+    "title": "忍者之手",
+    "desc": ""
+  },
+  "crazygames:dirty-planet-drv": {
+    "title": "脏污星球",
+    "desc": ""
+  },
+  "crazygames:mouse-vs-stick": {
+    "title": "老鼠大战木棍",
+    "desc": ""
+  },
+  "crazygames:obby-car-crash-sandbox": {
+    "title": "障碍跑：撞车沙盒",
+    "desc": ""
+  },
+  "crazygames:ice-cream-inc-xkw": {
+    "title": "冰淇淋公司",
+    "desc": ""
+  },
+  "crazygames:revolution-idle-x-demo": {
+    "title": "放置革命X",
+    "desc": ""
+  },
+  "crazygames:dino-realms-ets": {
+    "title": "恐龙领域",
+    "desc": ""
+  },
+  "crazygames:last-play-ragdoll-sandbox-kqb": {
+    "title": "最后一玩：布娃娃沙盒",
+    "desc": ""
+  },
+  "crazygames:lamplighter-merge-magic": {
+    "title": "点灯人：合成与魔法",
+    "desc": ""
+  },
+  "crazygames:steam-city": {
+    "title": "蒸汽城市",
+    "desc": ""
   }
 }
