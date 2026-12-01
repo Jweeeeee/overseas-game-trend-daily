@@ -1,0 +1,257 @@
+{
+  "id": "2026-12-01-morning",
+  "type": "早报",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01 09:05 CST",
+  "window": "2026-11-30 09:00 - 2026-12-01 09:00",
+  "highlights": [
+    "腾讯发布 Hy3D 3.6：面向专业流程的 3D 资产生成，高多边形几何 + PBR 贴图，已上腾讯云 TokenHub",
+    "Anthropic 将下一代模型预训练推迟至少六周至 1 月，Amodei 呼吁立法为前沿 AI 设「速度限制」",
+    "Google 12-01 起 Gemini 4 Argon/Carbon API 价格翻倍（输入 $2→$4、输出 $10→$20 每百万 token）",
+    "英伟达在以色列推进 20 万+ GPU 的 AI 工厂建设；金价 11 月跌超 5%、Fed 12 月加息概率 >99%"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏（欧美休闲手游向）",
+      "items": [
+        {
+          "title": "Gravity 推出 AI 驱动的《Ragnarok》数字棋盘游戏",
+          "summary": "Gravity 继《Ragnarok Monster Marble》后再次披露 AI 化布局：提供 Ragnarok IP，由 Rosewood Studio 负责开发与运营，推出 AI 驱动的数字棋盘游戏。延续「IP 授权 + 外部工作室 + AI 玩法」的轻量组合打法，值得休闲品类关注。",
+          "sources": [
+            {
+              "name": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/business/2026/12/01/gravity-to-launch-ai-powered-ragnarok-board-game",
+              "date": "2026-12-01 05:00 CST",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】腾讯 Hy3D 3.6：专业级 3D 资产生成，高多边形 + PBR 贴图",
+          "summary": "腾讯 12-01 发布 Hy3D 3.6：原生 3D 生成模型，用 VAE + 扩散 Transformer 从参考图生成几何与贴图，重点改善高多边形表面质量、结构清晰度与面部细节，支持皮肤/织物/金属/木材/皮革 PBR 贴图。盲测中在几何、纹理、可用性上显著优于同类。已上腾讯云 TokenHub API，并集成进腾讯 Design Miora、游戏专业资产平台 LAP 与影视平台 WorkRally；Hy3D 系列社区下载量已超 653 万。对角色/道具/关卡美术管线的实用价值明显。",
+          "image": "https://cdn.pokde.net/wp-content/uploads/2026/11/30202309/tencent-hy3d-3-6-3d-asset-generation-featured-860x452.jpg",
+          "imageCredit": "Tencent / Pokde.Net",
+          "sources": [
+            {
+              "name": "Pokde.Net（原文核实，引腾讯云官方）",
+              "url": "https://pokde.net/system/software/ai/tencent-hy3d-3-6-ai-model",
+              "date": "2026-12-01 01:56",
+              "note": "一手功能描述与上线渠道；厂商原页 tencentcloud.com/products/ai3d"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Make It 3D：本地 Blender 插件，单图转带纹理 PBR 道具",
+          "summary": "GameDev.net 报道一款名为 Make It 3D 的 Blender 插件，可用单张图在本地生成带纹理的 PBR 道具，社区称其组合 FLUX.2 klein 做图像编辑、TRELLIS.2 做网格生成，无需 ComfyUI 搭建或云积分。对小团队从 blockout 到成美术的流程有帮助。来源为社区讨论与媒体转述，标「待核」。",
+          "sources": [
+            {
+              "name": "GameDev.net News",
+              "url": "https://gamedev.net/news",
+              "date": "2026-12-01",
+              "note": "社区/媒体转述，未见官方发布页，待核"
+            }
+          ]
+        },
+        {
+          "title": "COLOPL 问答动作 RPG《ウィズジェネレーション》12-01 日本上线",
+          "summary": "COLOPL 旗下 STAR STUDIOS 制作的问答动作 RPG《クイズアクションRPG ウィズジェネレーション》于 12-01 正式在日本上线，配套新预告与 Amazon 礼品卡活动。日系中重度休闲混合玩法的代表上新。",
+          "sources": [
+            {
+              "name": "COLOPL 官方新闻稿",
+              "url": "https://colopl.co.jp/news/pressrelease/2026103001.php",
+              "date": "2026-10-30 公告 / 12-01 上线",
+              "note": "厂商官方公告"
+            }
+          ]
+        },
+        {
+          "title": "《Monster Hunter Outlanders》12-04 开启 Freya/Stylia + 钢龙活动",
+          "summary": "Pokde.Net 12-01 报道，卡普空手游《Monster Hunter Outlanders》将于 12-04 开启新角色 Freya 与 Stylia 及钢龙（Nergigante）主题活动。IP 手游持续以版本活动维持活跃，属常规运营节奏。",
+          "image": "https://cdn.pokde.net/wp-content/uploads/2026/12/01020445/mhofreyastyliacover-330x220.jpg",
+          "imageCredit": "Pokde.Net",
+          "sources": [
+            {
+              "name": "Pokde.Net",
+              "url": "https://pokde.net/gaming/mobile/ios/monster-hunter-outlanders-freya-stylia",
+              "date": "2026-12-01",
+              "note": "原文标题级"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI · 模型 / 产品 / 工作流",
+      "items": [
+        {
+          "title": "Anthropic 推迟下一代模型预训练至少六周至 1 月，Amodei 呼吁立法放缓前沿",
+          "summary": "Anthropic CEO Dario Amodei 在长文中宣布把下一代模型预训练从 11 月推迟到 1 月（至少六周），称是为了争取时间改进模型权重安全与对齐质量，并非因具体安全事件；同时把 100 多名前沿 RL/预训练/推理员工转去对齐、安全、监控与保障工作。文中重申立法主张：对达能力阈值的模型设强制阻断、风险评估与政府/第三方测试，并提出 60–90 天「速度限制」以防完整递归自我改进（RSI）。TechCrunch 指出其游说立场与文章表态存在张力（引用泄露草案与 SB 1047 立场），CNBC、Al Jazeera 同题交叉。",
+          "sources": [
+            {
+              "name": "TechCrunch（原文核实）",
+              "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+              "date": "2026-11-30 07:59 PST",
+              "note": "一手原文；含 Amodei 原文链接与批评方观点"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+              "date": "2026-11-30 10:32 EST",
+              "note": "同题交叉"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology",
+              "date": "2026-11-30",
+              "note": "同题交叉"
+            }
+          ]
+        },
+        {
+          "title": "Google 12-01 起 Gemini 4 Argon/Carbon API 价格翻倍",
+          "summary": "Google 自 12-01 起把 Gemini 4 Argon 与 Carbon 的 API 价格翻倍：输入由 $2→$4、输出由 $10→$20（每百万 token），缓存价同步翻倍；Argon 把思考 token 按输出计价（$20/M），Neon 相对便宜约 25%，Hydrogen 价格不变。Google 官方定价页与 TechTimes、DeAI 多源交叉。对重度调用 Gemini 的工作流成本影响直接。",
+          "sources": [
+            {
+              "name": "Google AI Studio 定价页（官方）",
+              "url": "https://aistudio.google.com/docs/pricing",
+              "date": "2026-12-01 生效",
+              "note": "一手定价"
+            },
+            {
+              "name": "TechTimes",
+              "url": "https://www.techtimes.com/articles/331799/20261130/google-gemini-api-price-increase-tuesday-puts-gemini-4-argon-carbons-4-20-neon-costs-25-less.htm",
+              "date": "2026-11-30 01:54 EST",
+              "note": "原文核实"
+            },
+            {
+              "name": "DeAI",
+              "url": "https://www.deai.org/news/gemini-4-api-price-doubling",
+              "date": "2026-11-29",
+              "note": "四源交叉"
+            }
+          ]
+        },
+        {
+          "title": "AI 编码工具赛道整合：印度 Lovable/Replit 对标产品 Rocket 关停",
+          "summary": "TechCrunch 11-29 报道，印度的 Lovable/Replit 竞品 Rocket 宣布关停。AI 应用生成赛道在资本与成本压力下进入整合期，是观察 AI 编码工具商业可持续性的一个样本。标题级。",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+              "date": "2026-11-29",
+              "note": "标题级"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经 · 大事件（三子模块）",
+      "items": [
+        {
+          "title": "【AI&科技线】英伟达在以色列推进 20 万+ GPU 的 AI 工厂建设",
+          "summary": "英伟达 11-30 宣布与本地及全球伙伴在以色列推进「大规模 AI 基础设施 buildout」，计划到 2030 年部署超过 20 万颗 GPU 及配套网络与软件，未披露投资金额。Reuters、新华社、CNA 多源交叉，原文核实。同日财新报道美国 AI 芯片管制正扰乱东南亚数据中心热潮，设备交付与融资受阻——算力扩张与出口管制双线并行。",
+          "sources": [
+            {
+              "name": "Reuters / Al Arabiya",
+              "url": "https://english.alarabiya.net/amp/business/2026/12/01/nvidia-says-more-than-200000-gpus-to-be-deployed-at-ai-sites-in-israel-by-2030",
+              "date": "2026-12-01 01:11 GST",
+              "note": "原文核实"
+            },
+            {
+              "name": "新华社",
+              "url": "https://english.news.cn/20261201/bdba9d14ebb547eb9da21222bd0e0d1f/c.html",
+              "date": "2026-12-01 05:48",
+              "note": "同题交叉"
+            },
+            {
+              "name": "财新全球",
+              "url": "https://www.caixinglobal.com/2026-12-01/in-depth-us-ai-chip-controls-disrupt-southeast-asias-data-center-boom-102510239.html",
+              "date": "2026-12-01 04:35 GMT+8",
+              "note": "原文核实，芯片管制影响东南亚"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】金价 11 月跌逾 5%、Fed 12 月加息概率 >99%；布伦特约 91.66 美元",
+          "summary": "截至 12-01 隔夜：金价微涨但仍料录得逾 5% 的月度跌幅——强美元与 Fed 12 月加息预期（CME 类期货定价 12-08/09 会议加息 25bp 概率由一周前 89% 升至 >99%，1 月再加息概率 60–63%）压制，市场等待美国就业报告；黄金在 3700 美元附近遇阻。布伦特原油约 91.66 美元，Traders 定价 12 月加息为headwind，OPEC+ 推迟产量讨论至明年，市场关注全球供应过剩。以上为现货/CFD/期货参考口径，非交易所结算价；CNBC/MarketWatch 正文抓取 truncated，仅取标题级要点。对比基准：上一交易日收盘（11-30）与 11 月整月。",
+          "sources": [
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/investing/future/brn00?countrycode=uk",
+              "date": "2026-12-01",
+              "note": "标题级"
+            },
+            {
+              "name": "PrimeXBT",
+              "url": "https://primexbt.com/news/gold-rejected-at-3700-as-fed-hike-odds-top-99",
+              "date": "2026-12-01",
+              "note": "标题级；加息概率 >99%"
+            },
+            {
+              "name": "FinanceFeeds",
+              "url": "https://financefeeds.com/brent-crude-oil-price-91-66-tuesday-goldman-glut-warning-bull-96-bear-88",
+              "date": "2026-12-01",
+              "note": "参考价，标题级"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政 · 全球大事",
+      "items": [
+        {
+          "title": "俄罗斯加紧打击乌克兰能源设施，冬季临近",
+          "summary": "ABC News 引路透 12-01 报道，俄罗斯持续对乌克兰多地发动打击，能源设施成为重点目标，入冬前许多人无家可归或失去供暖。能源基础设施战是本周俄乌主线。",
+          "sources": [
+            {
+              "name": "ABC News / Reuters",
+              "url": "https://www.abc.net.au/news/2026-12-01/russia-energy-strikes-ukraine-winter/107440888",
+              "date": "2026-12-01 01:13",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "伊朗重申外交承诺，特朗普称谈判在美军威胁下继续",
+          "summary": "ILKE 12-01 报道，伊朗重申其决策将以国家利益为导向、与美国的外交接触继续，此前特朗普称尽管有军事威胁谈判仍在继续。中东局势在霍尔木兹通航议题外维持高通胀风险。",
+          "sources": [
+            {
+              "name": "ILKE News Agency",
+              "url": "https://ilkha.com/english/world/iran-reaffirms-commitment-to-diplomacy-as-trump-says-talks-continue-despite-us-military-threats-550851",
+              "date": "2026-12-01",
+              "note": "原文标题级"
+            }
+          ]
+        },
+        {
+          "title": "美军在霍尔木兹摧毁伊朗革命卫队布雷无人机",
+          "summary": "World Watch 12-01 世界简报：美军在霍尔木兹海峡摧毁伊朗革命卫队（IRGC）布雷无人机。海峡通航安全与油运风险仍是隔夜地缘焦点。",
+          "sources": [
+            {
+              "name": "World Watch",
+              "url": "https://worldwatch.media/en/digest/2026-12-01",
+              "date": "2026-11-30 20:41 UTC",
+              "note": "简报摘要，待核"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-01 09:05 CST",
+    "scope": "覆盖 2026-11-30 09:00 — 2026-12-01 09:00，重点隔夜欧美；早报无【A股行情】子模块",
+    "gaps": "财经【石油&黄金】与部分时政源（CNBC/MarketWatch/FinanceFeeds、ILKE、World Watch）正文抓取 truncated 或仅标题级，金价/油价为现货/CFD/期货参考口径非结算价；【AI×游戏开发】Make It 3D 来自社区讨论/媒体转述，未见官方发布页，标待核；Tencent Hy3D 3.6 一手功能来自厂商页经 Pokde.Net 转述；Rocket 关停、Gravity 棋盘游戏为标题级；x_search 本轮未用，Reddit 站点搜索本机 HTTP 403；四主题均有可信落点，无空白主题",
+    "publish": "公网主站 https://Jweeeeee.github.io/overseas-game-trend-daily/news/ ；本地降级 http://192.168.31.66:8765"
+  }
+}
