@@ -1,0 +1,281 @@
+{
+  "id": "2026-12-01-evening",
+  "type": "晚报",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01 23:20 CST",
+  "window": "2026-12-01 09:00 - 18:00",
+  "highlights": [
+    "The Sandbox 推出 AI 原生多人游戏创作平台 Studio，主打提示词驱动的 TypeScript 引擎与一键网页发布",
+    "Anthropic 因安全与对齐考量推迟下一代 Claude 模型预训练，业内外关注前沿模型放缓信号",
+    "A股 12 月首个交易日全线回调，沪指 -0.58%、创业板指 -2.88%，两市缩量至 1.90 万亿"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】The Sandbox 推出 AI 原生创作平台 Studio：提示词驱动、单链接发布、内建变现",
+          "summary": "Animoca Brands 旗下 The Sandbox 于 12-01 发布 The Sandbox Studio，一个 AI 原生多人游戏创作平台。核心为面向提示词工作流的 TypeScript 引擎，创作者可接入 Cursor、Claude Code、OpenAI Codex、Gemini、Meshy、Scenario、Tripo、ElevenLabs 等自有 AI 工具；内建匹配/多人同步/资产托管/云服务器扩容，支持单链接在桌面、平板、手机浏览器及 Telegram 小游戏即时发布，绕过应用商店审核。对接 Xsolla 覆盖 200+ 地区、1000+ 支付方式。首发含 120+ 款封闭测试期社区游戏，12-31 前创作者保留扣除支付费后的 100% 收入。官方稿原文核实。",
+          "sources": [
+            {
+              "name": "PR Newswire（The Sandbox 官方稿）",
+              "url": "https://www.prnewswire.com/news-releases/the-sandbox-studio-launches-enabling-creators-to-turn-concept-prototypes-into-published-monetizable-multiplayer-games-302953674.html",
+              "date": "2026-12-01 10:00 ET",
+              "note": "官方主域全文，原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】RoGenie：在 Roblox Studio 内工作的 AI agent，可写 Luau、建地图并自行 playtest 修错",
+          "summary": "新工具聚合页列出 RoGenie——一个直接在 Roblox Studio 内运行的 AI agent：用自然语言描述游戏，它会规划搭建、编写类型化 Luau、生成地图/UI/系统，再以玩家身份 playtest、诊断运行时故障并修复，内置 120+ 模型无需 API key。来自工具聚合页，非厂商一手发布页，标注单源待核，作为「AI×游戏开发」工作流样例收录。",
+          "sources": [
+            {
+              "name": "ToolDrop · New AI Tool Releases",
+              "url": "https://trytooldrop.com/new-releases/",
+              "date": "2026-12-01",
+              "note": "工具聚合页，单源待核"
+            }
+          ]
+        },
+        {
+          "title": "COLOPL《クイズアクションRPG ウィズジェネレーション》12-01 正式上线",
+          "summary": "COLOPL 宣布由 STAR STUDIOS 制作的手机新游《ウィズジェネレーション》（问答动作 RPG）于 2026-12-01 正式开服，同步公开序章 PV 与电视广告。官方新闻稿原文核实。",
+          "sources": [
+            {
+              "name": "株式会社コロプラ 官方新闻稿",
+              "url": "https://colopl.co.jp/news/pressrelease/2026120101.php",
+              "date": "2026-12-01",
+              "note": "官方主域，原文核实"
+            }
+          ]
+        },
+        {
+          "title": "《三國志 戦棋版》12-01 正式开服，事前登录突破 60 万",
+          "summary": "Qookka Entertainment 宣布 SLG 手游《三國志 戦棋版》于 2026-12-01 正式上线，事前登录人数突破 60 万，同步开启 FFT 联动与「天下一棋道会」。官方发布页原文核实。",
+          "sources": [
+            {
+              "name": "PR TIMES（Qookka 官方）",
+              "url": "https://prtimes.jp/main/html/rd/p/000000064.000159236.html",
+              "date": "2026-12-01 13:00 JST",
+              "note": "官方发布页，原文核实"
+            }
+          ]
+        },
+        {
+          "title": "韩国僵尸「吸血鬼幸存者」类新游 Z-mergency: Zombie Survivors 正式上线",
+          "summary": "Gamemeca 报道，以韩国为背景的僵尸幸存者类（Vampire Survivors-like）新作 Z-mergency: Zombie Survivors 于 2026-12-01 正式上线。媒体转述，标注单源待核。",
+          "sources": [
+            {
+              "name": "Gamemeca",
+              "url": "https://www.gamemeca.com/en/view.php?gid=1784558",
+              "date": "2026-12-01 17:53 KST",
+              "note": "游戏媒体转述，单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Anthropic 因安全与对齐考量推迟下一代 Claude 模型预训练",
+          "summary": "Business Standard 与 The Neuron 12-01 报道，Anthropic CEO Dario Amodei 表示将推迟下一代模型的预训练，以便加强安全措施、改善模型对齐（让 AI 行为与人类价值一致），并呼吁 OpenAI、Google 跟进。此为「前沿模型主动放缓」信号，两源交叉；具体推迟时长与内部安排各源表述不一，按原文口径呈现。",
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/technology/artificial-intelligence/anthropic-delays-training-of-latest-ai-model-over-safety-concerns-126120100057_1.html",
+              "date": "2026-12-01",
+              "note": "媒体正文，原文核实"
+            },
+            {
+              "name": "The Neuron",
+              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/",
+              "date": "2026-12-01",
+              "note": "AI 日报，交叉旁证"
+            }
+          ]
+        },
+        {
+          "title": "12-01 模型价格与默认档位重排：Gemini 4 Neon/Carbon 上线、GPT-6.2 Sol 成为默认组",
+          "summary": "AI 定价追踪站 iadecider 12-01 重读公开定价 API 后发现，Gemini 4 Neon 与 Carbon 上线，GPT-6.2 Sol 以 $12/$60 成为默认组，11-25 的四个旧模型 ID 无一保持不变。Digest AI 同日列出各实验室最新模型（NVIDIA Nemotron 3.5 Parse、OpenAI 6.2 Astra、Google Gemini 4 Neon、Meta Muse Ember）。均为聚合站追踪，非厂商一手公告，标注待核。",
+          "sources": [
+            {
+              "name": "iadecider · AI Provider News",
+              "url": "https://iadecider.com/ai-news",
+              "date": "2026-12-01",
+              "note": "聚合追踪，待核"
+            },
+            {
+              "name": "Digest AI · Latest models",
+              "url": "https://digestai.news/models/latest",
+              "date": "2026-12-01",
+              "note": "聚合追踪，待核"
+            }
+          ]
+        },
+        {
+          "title": "Ai2 开源 Olmicro 系列（275M–2.7B），主打研究与实验",
+          "summary": "AI Daily 聚合报道，Ai2（Allen Institute for AI）发布完全开源的 Olmicro 系列 5 个基础语言模型，参数量 275M 至 2.7B，均支持最高 64K 上下文，采用混合架构，面向研究与实验。聚合站转述，标注单源待核。",
+          "sources": [
+            {
+              "name": "AI Daily · Nomorph",
+              "url": "https://nomorph.com/en/daily/2026-12-01",
+              "date": "2026-12-01",
+              "note": "聚合站转述，单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】中信证券：12 月起国产大模型加速发布，国模配国芯 2027 年满足更多训练推理需求",
+          "summary": "在 12-01 A股收评中，中信证券指出市场对国产大模型分歧加大，主因外部算力链扰动、海外模型技术瓶颈与国内新模型发布放缓；但产业逻辑仍支撑——预计 12 月起新一代国产模型加速发布，国模配国芯加快迭代，2027 年国产芯片将满足更多大型模型训练与推理需求，对板块中期表现保持乐观。机构观点，原文核实。",
+          "sources": [
+            {
+              "name": "新华财经（中国金融信息网）",
+              "url": "https://www.cnfin.com/gs-lb/detail/20261201/4502789_1.html",
+              "date": "2026-12-01",
+              "note": "机构观点，原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】Google Gemini 4 API 价格调整，12 月起多档上调",
+          "summary": "多家定价追踪站 12-01 报道，Google Gemini 4 Argon/Carbon 相关 API 价格自 12-01 起上调（输入/输出档位均调高），延续近期 AI 推理定价上行趋势。来源为聚合/追踪站引用 Google AI Studio 定价文档，未取到一手全文，标注待核；具体数值以官方定价页为准。",
+          "sources": [
+            {
+              "name": "iadecider · AI Provider News",
+              "url": "https://iadecider.com/ai-news",
+              "date": "2026-12-01",
+              "note": "聚合追踪，待核"
+            },
+            {
+              "name": "Google AI Studio · Pricing",
+              "url": "https://aistudio.google.com/docs/pricing",
+              "date": "2026-12-01",
+              "note": "官方定价页（未取到全文）"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】金价受强美元与加息预期压制，现货金约 3625 美元、布伦特约 92 美元；口径分歧标注",
+          "summary": "CNBC 12-01（美东 11-30 23:55）报道，金价周二走低，强美元与下周美联储加息预期压制需求，投资者等待美国就业数据。Centino 12-01 06:31 GMT 给出参考口径：黄金 3625.52 美元 +0.04%、白银 +1.10%、布伦特 92.06 美元 +1.79%；FXStreet 09:24 GMT 称现货金 11 月末自 52 周低位技术性反弹至 3670–3700 区间。各源为现货/CFD/期货不同口径且时点不同，数字不完全一致，如实并列不硬统一；对比基准为上一交易日/上周，非交易所结算价。",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/gold-prices-metal-federal-reserve-dollar.html",
+              "date": "2026-12-01 04:55 GMT",
+              "note": "标题级（正文截断）"
+            },
+            {
+              "name": "Centino Capital",
+              "url": "https://centrinocapital.com/insights/market-news-2026-12-01",
+              "date": "2026-12-01 06:31 GMT",
+              "note": "参考报价，原文核实"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/analysis/gold-bitcoin-and-oil-navigating-the-december-fed-gauntlet-after-a-bruising-november-202612010924",
+              "date": "2026-12-01 09:24 GMT",
+              "note": "分析，原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12 月首个交易日全线回调：沪指 -0.58%、创业板指 -2.88%，两市缩量至 1.90 万亿",
+          "summary": "12-01（交易日）收盘：上证指数 3653.22 点 -0.58%（成交 8873 亿），深证成指 11001.46 点 -1.37%（成交 10123 亿），创业板指 2469.09 点 -2.88%（成交 5092 亿），科创综指 1546.94 点 -2.74%。沪深两市成交合计 18995.64 亿元、较上一交易日缩量 4241.8 亿（金十：沪市 8872.96 亿、深市 10122.68 亿）；中际旭创成交 218.68 亿居首。涨幅居前：稀土永磁、房地产、MLCC、煤炭、金属新材料、白酒，北方稀土/中国稀土等多股涨停；跌幅居前：影视院线、游戏、通信服务、AI视频、短剧游戏，华是科技跌超 10%、九阳股份跌停。缺口：westock CLI 本轮不可用（安装经 SHA256 清单校验拒绝，未绕过），以上为媒体原文口径非交易所原始值；北向资金具体净流入数值未取到，不硬编。",
+          "sources": [
+            {
+              "name": "新华财经（中国金融信息网）收评",
+              "url": "https://www.cnfin.com/gs-lb/detail/20261201/4502789_1.html",
+              "date": "2026-12-01 15:00",
+              "note": "收评原文，原文核实"
+            },
+            {
+              "name": "金十数据",
+              "url": "https://flash.jin10.com/detail/20261201150158215800",
+              "date": "2026-12-01 15:01:58",
+              "note": "成交额数据，原文核实"
+            },
+            {
+              "name": "21 世纪经济报道（新浪财经转载）",
+              "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkarnqa2983789.shtml",
+              "date": "2026-12-01",
+              "note": "交叉旁证"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "伊朗警告：若美国恢复军事行动，将打击中东美企数据中心",
+          "summary": "Anadolu 12-01 全球简报报道，伊朗警告若华盛顿恢复对德黑兰的军事行动，将 targeting 美国在中东的企业数据中心，并称可能引发「本世纪最大经济危机」。原文为标题/摘要级，按该口径呈现，待后续跟进。",
+          "sources": [
+            {
+              "name": "Anadolu Agency · Morning Briefing",
+              "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449",
+              "date": "2026-12-01 09:23 GMT",
+              "note": "标题/摘要级"
+            }
+          ]
+        },
+        {
+          "title": "美军在霍尔木兹摧毁伊朗布雷无人艇；伊朗里亚尔创历史新低",
+          "summary": "World Watch 12-01 全球新闻摘要：美军击毁一艘试图在霍尔木兹海峡布雷的伊朗无人艇，德黑兰对美经济损伤警告使对峙从军事转向经济层面；伊朗里亚尔汇率创历史新低。FDD Overnight Brief 亦称伊朗正扩大对霍尔木兹航运的袭击、瞄准助力石油外运的拖船网络。均为简报/转述口径。",
+          "sources": [
+            {
+              "name": "World Watch",
+              "url": "https://worldwatch.media/en/digest/2026-12-01",
+              "date": "2026-12-01",
+              "note": "新闻摘要，原文核实"
+            },
+            {
+              "name": "FDD Overnight Brief",
+              "url": "https://www.fdd.org/overnight-brief/december-1-2026/",
+              "date": "2026-12-01",
+              "note": "转述 WSJ，待核"
+            }
+          ]
+        },
+        {
+          "title": "特朗普与以色列反对派领袖 Eisenkot 首次通话；爱沙尼亚封锁对俄边界至少六个月",
+          "summary": "AP 12-01 报道，特朗普与受命组建以色列下一届政府的反对派领袖 Gadi Eisenkot 首次通话（此前特朗普多次为内塔尼亚胡背书）。另据 One Turn / 10 Things 汇总，爱沙尼亚因一起被指由俄方策划的无人机工厂纵火未遂事件，关闭与俄罗斯的全部五个公路与步行过境点至少六个月（铁路货运豁免）。两事均为当日媒体原文核实。",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/mideast-israel-west-bank-iran-december-1-2026-cc674d27b102be4d9707105a774afc06",
+              "date": "2026-12-01 09:15 GMT",
+              "note": "原文核实"
+            },
+            {
+              "name": "One Turn",
+              "url": "https://oneturn.news/day/2026-12-01/",
+              "date": "2026-12-01",
+              "note": "汇总，原文核实"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-01 23:20 CST",
+    "scope": "窗口 2026-12-01 09:00–18:00；检索通道 advanced_search(exa, timeRange=day) 四主题分批 + web_fetch 原文核实；本轮未用 research（避免 \"verified\" 词典垃圾）与 x_search；CNBC/Anadolu 等部分正文为标题级。",
+    "gaps": "A股 westock CLI 本轮不可用（安装经 SHA256 清单校验拒绝、疑似发布源被篡改，未绕过），行情为媒体原文口径非交易所原始值，北向资金净流入具体数值未取到、不硬编。金价/油价为现货/CFD/期货不同口径且时点不同，各源数字并列不硬统一。RoGenie、Olmicro、模型定价调整、Anthropic 推迟时长等来自聚合/单源，标注待核。本期未取到可确证的主题配图，按禁编造原则未放图。四主题均有可信落点，无空白主题。"
+  }
+}
