@@ -558,5 +558,49 @@
   "crazygames:steam-city": {
     "title": "蒸汽城市",
     "desc": ""
+  },
+  "newgrounds:1064845": {
+    "title": "皮平斯与公司",
+    "desc": ""
+  },
+  "crazygames:8-ball-pool-wyr": {
+    "title": "8球台球",
+    "desc": ""
+  },
+  "crazygames:chest-captain-idle-rpg": {
+    "title": "宝箱船长：放置RPG",
+    "desc": ""
+  },
+  "crazygames:bubble-blast-pwd": {
+    "title": "泡泡爆破",
+    "desc": ""
+  },
+  "crazygames:car-out-jam-parking-puzzle": {
+    "title": "开车出去！堵塞停车谜题",
+    "desc": ""
+  },
+  "crazygames:leaf-cleanup-simulator": {
+    "title": "落叶清理模拟器",
+    "desc": ""
+  },
+  "crazygames:basket-random": {
+    "title": "随机篮球",
+    "desc": ""
+  },
+  "crazygames:yarn-fever-unravel-puzzle": {
+    "title": "毛线狂热：拆线谜题",
+    "desc": ""
+  },
+  "crazygames:crab-cove-pixel-puzzle": {
+    "title": "螃蟹湾：像素谜题",
+    "desc": ""
+  },
+  "crazygames:bricks-breaker": {
+    "title": "打砖块",
+    "desc": ""
+  },
+  "crazygames:jewel-coloring-crystal-sorting": {
+    "title": "宝石涂色：水晶分类",
+    "desc": ""
   }
 }
