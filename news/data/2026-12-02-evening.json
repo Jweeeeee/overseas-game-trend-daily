@@ -1,0 +1,275 @@
+{
+  "id": "2026-12-02-evening",
+  "type": "晚报",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02 18:10 CST",
+  "window": "2026-12-02 09:00 - 18:00",
+  "highlights": [
+    "A股探底回升三大指数集体收红、科创综指涨2.14%，算力芯片领涨；沪指3667.76点涨0.40%",
+    "Gravity 开启合成解谜RPG《Mergeball Hero》全球CBT；Reallusion 推出 Voice Performer 音频驱动面部动画",
+    "Google DeepMind 发布 CellGemma 开源细胞反应预测模型；金价回落至3601美元、美元逼近21个月高位"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏（欧美休闲手游）",
+      "items": [
+        {
+          "title": "Gravity 开启合成解谜 RPG《Mergeball Hero》全球封闭测试",
+          "summary": "12-02 01:00 ET 官方稿：物理合成+卡组构筑+实时1v1 PvP，110 种宝珠分5稀有度5属性、10 位英雄，可组合遗物与宠物。CBT 12-02 至 12-09 开放韩国/日本/台湾/泰国/美加英法德，Google Play 与 TestFlight 下载。",
+          "image": "https://mmx.prnewswire.com/media/MS2044319/20261130011235EST_image_1.jpg?id=OA3104659&p=medium",
+          "imageCredit": "PR Newswire / Gravity",
+          "sources": [
+            {
+              "name": "PR Newswire（Gravity 官方稿）",
+              "url": "https://www.prnewswire.com/news-releases/gravity-launches-global-cbt-for-its-new-mobile-merge-puzzle-rpg-mergeball-hero-302953338.html",
+              "date": "2026-12-02 01:00 ET",
+              "note": "一手原文核实，含 CBT 时间与玩法细节"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Reallusion 推出 Voice Performer：音频直接驱动表情动画",
+          "summary": "12-01 发布，基于 NVIDIA Audio2Face 并集成 ElevenLabs TTS（18000+语音/30+语言）。支持7种情绪标签、句中情绪切换、12种表演风格与实时预览滑杆，可按自定义录音或文本生成带情感的面部表演，FBX/USD 导出到 Blender/Unreal/Maya。随 iClone 免费更新，适合大量 NPC 与分支对话。",
+          "image": "https://magazine.reallusion.com/wp-content/uploads/2026/12/Import-Custom-Audio-Files.jpg",
+          "imageCredit": "Reallusion Magazine",
+          "sources": [
+            {
+              "name": "Reallusion Magazine（官方发布）",
+              "url": "https://magazine.reallusion.com/2026/12/01/voice-performer-launch-expressive-audio-to-animation-in-iclone/amp",
+              "date": "2026-12-01",
+              "note": "一手原文核实，角色/面部动画工作流"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】MCP 与对话式 3D 工具持续落地游戏美术管线",
+          "summary": "Meshy 官网展示 AI 自动绑定骨骼（Auto-Rig）、视频动作捕捉与 MCP/Agent 集成（可在 Claude、Cursor 内直接生成3D）；社区另有 Krikey AI 3D 角色与动作套件发布。均为厂商/社区自述，属工具能力更新而非当日一手发布，供美术管线选型参考。",
+          "sources": [
+            {
+              "name": "Meshy AI Tutorials",
+              "url": "https://www.meshy.ai/tutorials",
+              "date": "厂商页面（无当日日期）",
+              "note": "工具官网自述，非当日首发，待核"
+            }
+          ]
+        },
+        {
+          "title": "Softgames 转向收购休闲游戏：20 年 500+ 发行后聚焦有留存的老标题",
+          "summary": "12-01 报道：这家发了 500 多款游戏、目前仅约 7 款在积极运营的厂商，正主动收购拥有成熟受众、留存数据和清晰 IP 的休闲标题。反映休闲赛道存量并购与买量成本压力下的整合取向。",
+          "sources": [
+            {
+              "name": "Game Dev Wire",
+              "url": "https://gamedevwire.com/articles/softgames-targets-casual-game-acquisitions-after-20-years-and-500-launches",
+              "date": "2026-12-01",
+              "note": "媒体报道，摘要级"
+            }
+          ]
+        },
+        {
+          "title": "HighXP 获 220 万美元种子轮，做社交休闲游戏",
+          "summary": "12-02 05:04 稿：印度班加罗尔休闲游戏工作室 HighXP 完成 220 万美元种子轮，由 3one4 Capital 领投，用于开发社交型休闲游戏。另 SuperGaming 宣布 12-31 关闭印度实体 June Gaming，Indus 工作室转由新加坡继续运营。",
+          "sources": [
+            {
+              "name": "PR/Forpressrelease",
+              "url": "http://forpressrelease.com/forpressrelease/617095/5/casual-gaming-studio-highxp-raises-22-million-to-launch-casual-social-games",
+              "date": "2026-12-02 05:04",
+              "note": "新闻稿，单源待核"
+            },
+            {
+              "name": "TalkEsport",
+              "url": "https://www.talkesport.com/news/india/supergaming-june-gaming-shut-down-december-31-indus-prime-rush/",
+              "date": "2026-12-02",
+              "note": "媒体报道"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI：模型 / 产品 / 研究 / 监管",
+      "items": [
+        {
+          "title": "Google DeepMind 发布 CellGemma：开源细胞反应预测模型",
+          "summary": "12-02 头条：在 5.64 亿个细胞状态上训练的开源基础模型，可预测人类细胞对候选治疗的反应，现代工作站 GPU 即可本地跑虚拟筛选。实验室概念验证中用它找到提升甲状腺癌细胞 GPNMB 表达的药物，使 GPNMB CAR-T 得以清除癌细胞。",
+          "sources": [
+            {
+              "name": "e/acc AI Daily（引 Google DeepMind 一手）",
+              "url": "https://e-acc.ai/daily/2026-12-02",
+              "date": "2026-12-02",
+              "note": "一手源 deepmind.google，三方交叉"
+            },
+            {
+              "name": "Google DeepMind 原文",
+              "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+              "date": "2026-12-02",
+              "note": "一手公告"
+            }
+          ]
+        },
+        {
+          "title": "Amazon Ergo 开源编码模型 + StepFun Step 5 旗舰模型同日发布",
+          "summary": "12-01：Amazon 发布开源权重推理模型 Ergo（面向编码与 agent），Hugging Face 开放权重、Bedrock 同日上线，定价每百万输入/输出 token 1/3 美元；StepFun 发布 Step 5（600B 总参/27B 激活/1M 上下文），Artificial Analysis 智能指数 40，加权输出 token 减少 53%。benchmark 多为厂商自测。",
+          "sources": [
+            {
+              "name": "e/acc AI Daily",
+              "url": "https://e-acc.ai/daily/2026-12-02",
+              "date": "2026-12-02",
+              "note": "聚合转述，self-reported 基准待独立复核"
+            }
+          ]
+        },
+        {
+          "title": "前沿模型「减速」成共识：Anthropic 推迟预训练，OpenAI 提议共享能力上限",
+          "summary": "12-02 综述（事件发生于 11-30）：Anthropic 将下一代前沿模型预训练至少推迟六周（11月→1月）以强化权重保护与对齐，Amodei 提出风险评估/强制审计/政府评估员入驻/60-90天缓冲期等五项立法原则；Altman 与 Brockman 同日发文主张随安全手段收紧或放宽能力限制，并称9月已暂停最强模型训练做安全。",
+          "sources": [
+            {
+              "name": "DataForge Daily AI News",
+              "url": "https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-02/",
+              "date": "2026-12-02",
+              "note": "原文核实，附 Amodei/OpenAI 一手链接"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经：三子模块（轻量，不做深度投研）",
+      "items": [
+        {
+          "title": "【AI&科技线】NVIDIA 新设首席合规/安全官，强制海外 neocloud 客户运行 GPU 追踪工具",
+          "summary": "12-02 综述（11-30 宣布）：NVIDIA 设首席合规官与首席安全官，要求所有非美「neocloud」客户运行其5月开源的 Fleet Intelligence 工具记录 GPU 活动，供美商务部 BIS 核查芯片位置（称不直接回传 NVIDIA）。背景是禁运的 Blackwell 现身中国数据中心；黄仁勋 12-01 众院、12-03 参院银行委员会作证。",
+          "sources": [
+            {
+              "name": "DataForge（引 TechCrunch）",
+              "url": "https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-02/",
+              "date": "2026-12-02",
+              "note": "二次转述，政策细节待一手核"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】OpenAI 与 AWS 在 re:Invent 扩大合作，GPT-6 Cyber 上线 Bedrock",
+          "summary": "12-02 一手：双方在 Amazon Bedrock 上线网络安全模型，合格客户可通过 Daybreak Red/Blue 计划访问 GPT-6 Cyber、GPT-6 Sol/Luna，GPT-6.2 Cyber 即将上线；并设联合工程计划帮企业在自有 AWS 环境落地 AI。",
+          "sources": [
+            {
+              "name": "OpenAI News（一手）",
+              "url": "https://openai.com/index/openai-aws-reinvent-2026",
+              "date": "2026-12-02",
+              "note": "一手原文，经 e/acc 聚合"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】金价回落至 3601 美元、布伦特涨 0.82% 至 95.57 美元",
+          "summary": "对比上一观测周期（12-01）：现货黄金 $3,601.38/oz（-0.14%，前值 $3,625.52），白银 $43.02（-0.35%）；布伦特 $95.57/桶（+0.82%，延续前一交易日 +4.81% 涨势）。驱动：美元逼近21个月高位104.74、Fed 12月加息25bp概率升至88%、霍尔木兹油轮触雷；UBS 将年底金价目标 4500→4250 美元。口径：Centrino CFD/现货参考价，时点 12-02 约 05:30 UTC，非交易所结算价。",
+          "sources": [
+            {
+              "name": "Centrino Capital Market News",
+              "url": "https://centrinocapital.com/insights/market-news-2026-12-02",
+              "date": "2026-12-02 05:30 UTC",
+              "note": "原文核实，CFD 参考口径，引 Reuters"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/02/gold-dollar-us-jobs-federal-reserve.html",
+              "date": "2026-12-01 23:39 EST",
+              "note": "标题级，强美元压制金价"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12-02 收盘：三大指数集体收红、科创综指涨2.14%，算力芯片领涨",
+          "summary": "交易日以当日收盘为锚：沪指 3667.76 点 +0.40%、深成指 11062.43 +0.55%、创业板指 2484.30 +0.62%、科创综指 1580.02 +2.14%；沪深两市成交约 1.82 万亿元、较上日缩量约 813 亿元，超3800只个股上涨。华为算力/算力芯片/数据安全/软件开发领涨，汽车整车/保险/贵金属下跌；新易盛成交180.3亿居首。北向资金具体数值未取到——不硬编。（westock CLI 本轮不可用，数据为财经媒体原文口径，非交易所原始值）",
+          "image": "https://imgcdn.yicai.com/uppics/images/2026/12/da40a08d0760c14cd12d3dcd6e37a865.jpg",
+          "imageCredit": "第一财经",
+          "sources": [
+            {
+              "name": "第一财经（收盘）",
+              "url": "https://www.yicai.com/news/103464386.html",
+              "date": "2026-12-02 15:20",
+              "note": "原文核实，点位/涨跌幅/成交额"
+            },
+            {
+              "name": "新浪财经（澎湃）",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatrph9328213.shtml",
+              "date": "2026-12-02 15:14",
+              "note": "成交额交叉核对"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "伊朗把霍尔木兹袭击扩大到拖船、3 油轮触雷；特朗普称「不寻求」协议",
+          "summary": "12-02：伊朗对霍尔木兹海峡航运的袭击扩大到协助大船通行的拖船，3 艘油轮触雷；特朗普称美国不再寻求与德黑兰达成协议、伊朗「军事和经济处于非常糟糕状态」，并称可随时结束冲突。卡塔尔斡旋，伊朗议长警告若美不解除对伊港口封锁将报复。",
+          "sources": [
+            {
+              "name": "World Watch 全球简报",
+              "url": "https://worldwatch.media/en/digest/2026-12-02",
+              "date": "2026-12-02",
+              "note": "汇总多源"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+              "date": "2026-12-02",
+              "note": "标题级，正文未取到"
+            }
+          ]
+        },
+        {
+          "title": "沙特与卡塔尔签署防务协定，加强联合协调",
+          "summary": "12-02：卡塔尔国防大臣宣布沙特与卡塔尔签署防务协定，称将巩固两国「防务伙伴关系」与协调。同日美参议院一群议员提议：未经国会批准不得为对伊朗进攻性行动提供资金。",
+          "sources": [
+            {
+              "name": "Al Jazeera 直播",
+              "url": "https://aljazeera.com/amp/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination",
+              "date": "2026-12-02",
+              "note": "直播摘要级"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://cnb.cx/4tvrCQ5",
+              "date": "2026-12-02",
+              "note": "参院限制战争资金，标题级"
+            }
+          ]
+        },
+        {
+          "title": "特朗普称伊朗「进展」论调延续，美中期选举后国会格局成焦点",
+          "summary": "12-02：特朗普称伊朗「进展不利」、与以色列领导人 Eisenkot 通话「非常好」；美国中期选举后民主党拿下一系列关键席位，参议院多数党领袖舒默连任，成为后续对伊政策与立法的国会背景。",
+          "sources": [
+            {
+              "name": "JNS",
+              "url": "https://jns.org/news/u-s-news/trump-iran-not-doing-well-eisenkot-has-a-little-bit-of-a-lead",
+              "date": "2026-12-02",
+              "note": "标题级，单源待核"
+            },
+            {
+              "name": "Washington Examiner（12-02 期）",
+              "url": "https://www.washingtonexaminer.com/issue/december-2-2026/",
+              "date": "2026-12-02",
+              "note": "选举格局，摘要级"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-02 18:10 CST",
+    "scope": "覆盖窗口 2026-12-02 09:00-18:00；四主题共 15 条（游戏5/AI3/财经4/时政3），游戏含【AI×游戏开发】2条，财经按【AI&科技线】→【石油&黄金】→【A股行情】排序",
+    "gaps": "westock CLI 本轮不可用（NO_WESTOCK_IN_PATH），A股/金油数据为财经媒体原文口径、非交易所原始值；北向资金具体数值未取到，不硬编；金价油价为 CFD/现货参考价（12-02 05:30 UTC），非结算价；AI 多条来自聚合站与厂商自测基准，标注待核；Al Jazeera/CNBC 时政条目正文受拦截仅取标题级；Meshy/工具页为厂商自述非当日首发；today 无未覆盖主题空白"
+  }
+}
