@@ -1,0 +1,269 @@
+{
+  "id": "2026-12-02-morning",
+  "type": "早报",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02 09:05 CST",
+  "window": "2026-12-01 09:00 - 2026-12-02 09:00（重点隔夜欧美）",
+  "highlights": [
+    "OpenAI 推 GPT-6.2 Cyber、Anthropic 发更经济的 Claude Opus 5.5，前沿模型竞争转向网络安全与成本效率",
+    "英伟达 GTC 密集发布：与 SpaceX 合作把 Vera Rubin 送上轨道、联手 Cerebras 拆分智能体推理，同时因新出口管制暂停对东南亚四国发货",
+    "伊朗把霍尔木兹袭击扩大到拖船、3 艘油轮触雷，布伦特涨近 4% 至约 93 美元；现货金站上 3610 美元"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏（欧美休闲手游）",
+      "items": [
+        {
+          "title": "【AI×游戏开发】RoGenie：在 Roblox Studio 内用一句话搭完整游戏并自动 playtest",
+          "summary": "AI 智能体直接在你打开的 Studio 工程里写 Luau、建地图/UI/经济系统、插入并生成素材（3D 模型/动画/音乐/音效），再像真实玩家一样试玩、读运行时状态、发现失败并自动修脚本重测；Windows 端还能在自建 Blender 里建模绑定后送回 Studio（MeshParts + Roblox Animation）。内置 120+ 主流模型、无需 API key，是「AI 深入开发具体环节」的可上手工作流样本。工具官网产品页为原文核实，非当日首发，标为持续可用工具。",
+          "sources": [
+            {
+              "name": "RoGenie 官网产品页",
+              "url": "https://rogenie.ai/",
+              "date": "持续更新（页面抓取 2026-12-02）",
+              "note": "官方一手产品页，原文核实；Blender 集成/模型清单为厂商自述"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】AI 游戏工具链继续密集上新：Ludo、SpriteShip、Phaser 主打「一句话出素材」",
+          "summary": "Ludo.ai 主打生产级 sprite/图标/UI/纹理/3D 一键生成并直插引擎；SpriteShip 让角色/道具/环境/UI 共享同一项目美术方向、可局部重绘与导出；Phaser 把 22 款美术/音乐/音效工具集中在一个页面、可让 bot 代做。均为工具官网自述，窗口内无当日官方首发页，标本周持续可用，供 UI/角色/音效环节选型参考。",
+          "sources": [
+            {
+              "name": "Ludo.ai Features",
+              "url": "https://ludo.ai/features",
+              "date": "持续更新（抓取 2026-12-02）",
+              "note": "厂商官网自述"
+            },
+            {
+              "name": "SpriteShip Features",
+              "url": "https://spriteship.com/features",
+              "date": "持续更新（抓取 2026-12-02）",
+              "note": "厂商官网自述"
+            },
+            {
+              "name": "Phaser Game Tools",
+              "url": "https://www.phaser.io/game-tools",
+              "date": "持续更新（抓取 2026-12-02）",
+              "note": "厂商官网自述"
+            }
+          ]
+        },
+        {
+          "title": "ZeptoLab 经典解谜《Cut the Rope Remastered》12 月 3 日上线，走无广告无内购买断制",
+          "summary": "重制版保留原版关卡，并新增主角 Om Nom 的家庭主题内容，主打 premium 买断（预约价 2.99 美元、原价 3.99），不含 IAP 与广告。对休闲解谜品类而言，是「经典 IP + 去广告买断」变现路线的一次回归测试。",
+          "image": "https://www.hardcoredroid.com/wp-content/upLoads/2026/10/cut-the-rope-800x450.jpg",
+          "imageCredit": "Hardcore Droid",
+          "sources": [
+            {
+              "name": "Hardcore Droid",
+              "url": "https://www.hardcoredroid.com/zeptolab-announces-upcoming-android-launch-of-classic-puzzler-cut-the-rope-remastered/",
+              "date": "2026-10-31",
+              "note": "原文核实；Games Press 官方稿需登录未取到正文"
+            },
+            {
+              "name": "App Store 预约页",
+              "url": "https://apps.apple.com/us/app/cut-the-rope-remastered/id6790417429",
+              "date": "2026-12-02",
+              "note": "官方预约入口"
+            }
+          ]
+        },
+        {
+          "title": "12 月首日 19 款新游进入软启动，混休/合成/解谜仍是主力",
+          "summary": "softlaunch.games 归档显示 12 月 1 日有 19 款 iOS/Android 新游首次进入软启动，含 Basketball Club: Scout & Draft、Emberlore – Story Fire、Kingdom Manager、Tabletop Tales、Shuffle Loop 等，品类集中在体育策略、合成、放置与排序解谜。属榜单观测，非厂商官宣。",
+          "sources": [
+            {
+              "name": "softlaunch.games 归档",
+              "url": "https://softlaunch.games/archive-2026-12.html",
+              "date": "2026-12-01",
+              "note": "榜单观测站，单源"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI（模型 / 产品 / 研究 / 监管）",
+      "items": [
+        {
+          "title": "OpenAI 正式推出 GPT-6.2 Cyber：主打网络安全能力与更高 token 效率",
+          "summary": "OpenAI 宣称该模型具备「前所未有的网络安全能力」且 token 使用效率更高，符合条件的客户可通过 OpenAI API、Codex 与 Amazon Bedrock 提前体验；Bedrock 侧还通过 Daybreak Red/Blue 提供 GPT-6 Cyber、GPT-6 Sol、GPT-6 Luna 等。第一财经 12-02 08:38 原文核实；厂商能力表述为其自述。",
+          "sources": [
+            {
+              "name": "第一财经",
+              "url": "https://www.yicai.com/news/103463470.html",
+              "date": "2026-12-02 08:38",
+              "note": "原文核实，转述 OpenAI 官方发文"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic 推出更经济的 Claude Opus 5.5：对标 Fable 5.1、成本明显更低",
+          "summary": "据 Anthropic 新闻稿，Opus 5.5 在多数任务上达到与更高级 Fable 5.1 相当的表现，但显著便宜于上一代 Opus 5，并引入与 Fable 类似的网络安全与生物风险限制措施。AK&M 12-02 03:33 原文核实（俄通社转述），非 Anthropic 主域原文，标注为媒体转述。",
+          "sources": [
+            {
+              "name": "AK&M Information Agency",
+              "url": "https://www.akm.ru/eng/news/anthropic-has-introduced-a-more-economical-opus-5-5-model-/",
+              "date": "2026-12-02 03:33",
+              "note": "媒体转述 Anthropic 新闻稿，非厂商主域"
+            }
+          ]
+        },
+        {
+          "title": "英伟达 GTC：与 SpaceX 合作把 Vera Rubin 送上轨道建「太空数据中心」",
+          "summary": "NVIDIA 发布 Space Computing 全栈平台与 Kyber Galaxy 基础设施，把 Vera Rubin NVL72（72 颗 Rubin GPU + 36 颗 Vera CPU）改造成抗辐射、太阳能供电、辐射散热的太空计算系统，用于承接地球侧推理与卫星地理空间数据处理，计划 2027 年发射。官方新闻稿原文核实，含马斯克与 Ian Buck 表述，属前瞻规划。",
+          "image": "https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_mid.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf",
+          "imageCredit": "NVIDIA Newsroom",
+          "sources": [
+            {
+              "name": "NVIDIA Newsroom",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+              "date": "2026-12-01",
+              "note": "官方主域原文核实"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件（轻量）",
+      "items": [
+        {
+          "title": "【AI&科技线】英伟达联手 Cerebras 拆分智能体推理；GTC 同步宣布美国本土扩产",
+          "summary": "双方达成多年战略合作：用 NVIDIA GB300 NVL72 机架做提示词处理（prefill）、Cerebras CS-3 做 token 生成（decode），由开源 Dynamo 编排，主打长上下文、超低延迟的智能体推理；2027 路线图含 Vera Rubin NVL72 与 CS-4/CS-5。同期 NVIDIA 称 2026 年美国数据中心投资可支撑 30 万+ 制造岗位、计划在本土产出最高 5000 亿美元算力基础设施（均为厂商规划口径）。官方新闻稿原文核实。",
+          "image": "https://iprsoftwaremedia.com/219/files/202612/e28af0e41ba5bb77eaddc721f3f69a95/6b0e4bcf3d63329a6fd60bb2_nvidia-and-cerebras/nvidia-and-cerebras_mid.png?v=627c4ab4-6712-4f30-9d0f-b1783499d9da",
+          "imageCredit": "NVIDIA Newsroom",
+          "sources": [
+            {
+              "name": "NVIDIA Newsroom（Cerebras 合作）",
+              "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+              "date": "2026-12-01",
+              "note": "官方主域原文核实"
+            },
+            {
+              "name": "NVIDIA 投资者关系（美国制造）",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Expand-US-Manufacturing-Create-Jobs-and-Invest-in-American-Workers/default.aspx",
+              "date": "2026-12-01",
+              "note": "官方，规划口径"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】美收紧出口管制：英伟达暂停对东南亚四国发货，芯片走私链被曝光",
+          "summary": "据媒体，英伟达已要求制造伙伴暂停向马来西亚、新加坡、泰国、印尼发运搭载其先进处理器的服务器；财新报道称管制正在拖慢亚洲数据中心设备交付与融资。《卫报》12-01 调查则梳理了经走私、租赁、囤积绕过禁令的路径。均为媒体报道/调查，非官方公告原文，标单源与媒体转述待核。",
+          "sources": [
+            {
+              "name": "The Guardian（调查）",
+              "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+              "date": "2026-12-01",
+              "note": "媒体调查，正文抓取被截断，标题级+摘要"
+            },
+            {
+              "name": "Caixin Global",
+              "url": "https://www.caixinglobal.com/2026-12-01/in-depth-us-ai-chip-controls-disrupt-southeast-asias-data-center-boom-102510239.html",
+              "date": "2026-12-01",
+              "note": "媒体报道"
+            },
+            {
+              "name": "ILKE News Agency",
+              "url": "https://www.ilkha.com/english/science-technology/nvidia-halts-ai-server-shipments-to-asian-countries-amid-new-us-export-controls-578175",
+              "date": "2026-12-02",
+              "note": "媒体转述，正文抓取受限"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】霍尔木兹 3 艘油轮触雷推布伦特涨近 4% 至约 93 美元；现货金站上 3610",
+          "summary": "伊朗革命卫队称 3 艘油轮在霍尔木兹海峡触雷，布伦特原油涨近 4% 至约 93 美元/桶（World Watch 12-02 多源汇总，对比事发前约 89–90 美元）。现货黄金 12-02 突破 3610 美元/盎司、日内约 +0.08%（对比前一交易日收盘，新浪财经 7×24）；瑞银把 2026 年底金价目标从 4500 下调至 4250 美元。金价为现货、油价为即期参考口径，非交易所结算价。",
+          "sources": [
+            {
+              "name": "World Watch 12-02 简报",
+              "url": "https://worldwatch.media/en/digest/2026-12-02",
+              "date": "2026-12-01 20:41 UTC",
+              "note": "多源汇总（8 源），含油轮触雷与油价"
+            },
+            {
+              "name": "新浪财经 期货快讯",
+              "url": "https://finance.sina.com.cn/headline/2026-12-02/doc-inkasuiu9747322.shtml",
+              "date": "2026-12-02",
+              "note": "现货金点位与瑞银目标价"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "伊朗把霍尔木兹袭击扩大到拖船，特朗普称美国「不寻求」与德黑兰协议",
+          "summary": "伊朗对霍尔木兹海峡航运的打击扩大到协助大船通行的拖船；特朗普表示美国「不寻求」达成协议，卡塔尔称正推动恢复停滞的美伊谈判。有官员称内塔尼亚胡在本周美国反对下暂缓打击伊朗。直接抬高航运与油价风险。World Watch 12-02 汇总 8 家来源（含路透系、Times of Israel、Middle East Eye），属多源交叉。",
+          "sources": [
+            {
+              "name": "World Watch 12-02 简报",
+              "url": "https://worldwatch.media/en/digest/2026-12-02",
+              "date": "2026-12-01 20:41 UTC",
+              "note": "多源汇总，非单一原始报道"
+            },
+            {
+              "name": "Middle East Eye（特朗普表态）",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-us-not-looking-deal-iran",
+              "date": "2026-12-01",
+              "note": "原始来源之一"
+            }
+          ]
+        },
+        {
+          "title": "美国中期选举结果重塑华盛顿：民主党拿下参众两院，舒默连任参院民主党领袖",
+          "summary": "多家报道称民主党在中期选举中取得参议院与众议院多数，舒默击败 Van Hollen 连任参议院民主党领袖，incoming 国会多数将挑战特朗普关税政策。纽约联储研究称约 26% 的关税由美国方面承担。属选举结果与政策展望，媒体转述待逐项核实。",
+          "sources": [
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/issue/december-2-2026/",
+              "date": "2026-12-02",
+              "note": "标题级"
+            },
+            {
+              "name": "ILKE News Agency",
+              "url": "https://www.ilkha.com/english/politics/us-midterm-election-results-reshape-washington-balance-and-move-global-markets-573710",
+              "date": "2026-12-02",
+              "note": "媒体转述"
+            }
+          ]
+        },
+        {
+          "title": "俄罗斯导弹击中波兰，乌盟友刚结束战后首次大规模军演；刚果埃博拉死亡超 6000",
+          "summary": "据 Defense News，俄罗斯导弹击中波兰，华沙称这是针对乌克兰盟友「战后首次大规模部队演练」的挑衅；另有报道称内塔尼亚胡在美国反对下暂缓对伊朗动武。刚果（金）埃博拉死亡人数已超 6000，叛军暴力与对医疗队的袭击干扰应对（PBS NewsHour）。均为外媒报道，标题级/摘要级。",
+          "sources": [
+            {
+              "name": "Defense News",
+              "url": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/",
+              "date": "2026-11-30",
+              "note": "标题级"
+            },
+            {
+              "name": "PBS NewsHour（埃博拉）",
+              "url": "https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response",
+              "date": "2026-12-01",
+              "note": "标题级"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "生成于 2026-12-02 09:05 CST，覆盖 2026-12-01 09:00 至 2026-12-02 09:00（重点隔夜欧美）。",
+    "scope": "检索范围：web_search/advanced_search（exa，timeRange=day）四主题分批 + web_fetch 原文核实；本轮未用 research（避免 \"verified\" 词典垃圾）/x_search。证据分级：官方主域（NVIDIA/OpenAI 系、First Financial、AK&M）> 媒体原文 > 聚合/单源待核。",
+    "gaps": "缺口与不确定性：Games Press 官方稿需登录、Cut the Rope 细节以 Hardcore Droid 为准；RoGenie/Ludo/SpriteShip/Phaser 为工具官网自述、非当日首发，标持续可用；Ludo/SpriteShip/Phaser 属本周工具动态、非严格 24h 首发；Claude Opus 5.5 为 AK&M 转述新闻稿、非 Anthropic 主域原文；芯片管制四国停运为媒体转述、未见官方公告原文；《卫报》走私调查正文抓取被截断，仅标题级+摘要；伊朗/波兰/埃博拉多为多源汇总或标题级，未逐条回到一手通讯社原文；金价/油价为现货与即期参考口径、非交易所结算价；本期未跑 last30days 社区声音（预算取舍）。"
+  }
+}
