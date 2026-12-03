@@ -1,0 +1,227 @@
+{
+  "id": "2026-12-03-morning",
+  "type": "早报",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03 09:05 CST",
+  "window": "2026-12-02 09:00 - 12-03 09:00",
+  "highlights": [
+    "Unity Spark AI 游戏创作平台进入闭测：浏览器内用文字提示生成可玩游戏；Hyper3D 补上低模与可编辑绑定",
+    "游戏产业并购回暖：Scopely 35 亿美元收购 Niantic 游戏部门、EQT 25 亿美元收购 Keywords Studios",
+    "OpenAI Dots 智能助手下放至 Plus 用户并进入欧洲；伊朗威胁打击地区能源枢纽，美众院投票限制对伊战争权"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏（欧美休闲手游）",
+      "items": [
+        {
+          "title": "【AI×游戏开发】Unity Spark 进入闭测：浏览器内用文字提示生成可玩游戏",
+          "summary": "12-02 官方公告：Unity Spark 是 AI 原生游戏创作平台，用户在浏览器里用日常语言描述游戏，AI agent 借 Unity Runtime 生成可玩作品，可在网页编辑器微调后发布到 Playground 或 Unity Play。直连 Unity Asset Store 调用角色/环境/特效/音效素材。美国用户经 Google Playground 申请，国际用户走官网邀请制。",
+          "image": "https://static.invenglobal.com/upload/image/2026/12/03/i1796258527566649.png",
+          "imageCredit": "Unity / Inven Global",
+          "sources": [
+            {
+              "name": "Inven Global（12-02 原文核实）",
+              "url": "https://www.invenglobal.com/articles/29428/unity-spark-launches-closed-beta-for-ai-game-creation",
+              "date": "2026-12-02",
+              "note": "一手公告转述，含官方图"
+            },
+            {
+              "name": "Games Newswire",
+              "url": "https://newswire.games/2026/12/02/unity-spark-ai-game-beta/",
+              "date": "2026-12-02",
+              "note": "聚合交叉，闭测机制说明"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Hyper3D 补上低模重建与可编辑角色绑定",
+          "summary": "12-02 报道（引 QbitAI 12-01）：Hyper3D Low-Poly 把近 200 万面机甲重建到目标面数、保留轮廓并提供法线烘焙；Hyper3D Rigging 生成骨架与权重，含人形/四足/龙/怪物预设与 250+ 动作，可按文字指令加尾巴/双马尾骨链，导出 FBX/GLB/USDZ。Unity 中国 Codely Generators 上线首日集成 Low-Poly。厂商演示数据，非全流程基准。",
+          "sources": [
+            {
+              "name": "Logic Foundry（12-02 原文核实）",
+              "url": "https://logicfoundry.app/2026/12/02/hyper3d-adds-mesh-reduction-and-editable-character-rigging-for-game-assets/",
+              "date": "2026-12-02",
+              "note": "原文核实，美术管线工具"
+            }
+          ]
+        },
+        {
+          "title": "Scopely 35 亿美元收购 Niantic 游戏部门（含 Pokémon Go）",
+          "summary": "12-03 03:06 稿：沙特主权基金 PIF 控制的 Scopely 签署协议，收购 Niantic 的游戏开发部门，含 Pokémon Go。为休闲/定位手游赛道又一大额并购。AK&M 单源转述，交易细节待一手核实。",
+          "sources": [
+            {
+              "name": "AK&M",
+              "url": "https://www.akm.ru/eng/news/saudi-arabia-s-scopely-acquires-pok-mon-go-developer-from-niantic-for-3-5-billion/",
+              "date": "2026-12-03 03:06",
+              "note": "媒体转述，单源待核"
+            }
+          ]
+        },
+        {
+          "title": "游戏产业 M&A 回暖：VC 退潮、项目融资与发行商出手成主线",
+          "summary": "12-02 PocketGamer.biz 引 Aream & Co 数据：1 亿美元以上内容交易恢复，H2 2026 至今 10 笔、H1 10 笔，远高于 2025 同期；Q3 交易额 640 亿美元主要来自 550 亿收购 EA 与 60 亿收购 Moonton（均 PIF 支持）。VC 今年仅 7.5 亿美元（2021 年为 61 亿），开发工作室融资处低位，UA 放贷与项目融资补位。",
+          "image": "https://media.pocketgamer.biz/images/142511/90406/aream-and-co-wiggin-games-summit-7_l1200.jpg",
+          "imageCredit": "PocketGamer.biz / Wiggin Games Summit",
+          "sources": [
+            {
+              "name": "PocketGamer.biz（12-02 原文核实）",
+              "url": "https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026/",
+              "date": "2026-12-02",
+              "note": "会议演讲报道，含图表"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI：模型 / 产品 / 研究 / 监管",
+      "items": [
+        {
+          "title": "OpenAI 把 Dots 智能助手下放至 Plus 用户，首次进入欧洲",
+          "summary": "12-02 14:05 ET：OpenAI 将可主动代用户浏览网页/发邮件/下单的 Dots 助手，从每月 100 美元 Pro 扩展到 20 美元 Plus，并首次覆盖欧洲经济区、英国、瑞士。原因是模型 token 效率提升——GPT-6.2 Sol 在较难日常任务上成本约为 GPT-6 Astra 的七分之一。同期推出 Plus/Pro 新版移动体验。",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Family-scheduling-e1796235501328.png?format=webp&w=1440&quality=75",
+          "imageCredit": "Fortune / OpenAI",
+          "sources": [
+            {
+              "name": "Fortune（12-02 原文核实）",
+              "url": "https://fortune.com/2026/12/02/openai-makes-compute-heavy-dots-available-for-lower-subscription-tier-citing-improved-efficiency/",
+              "date": "2026-12-02 14:05 ET",
+              "note": "一手采访，含官方图"
+            }
+          ]
+        },
+        {
+          "title": "Google 模型在 OpenRouter 的 AI 支出占比首次反超 Anthropic",
+          "summary": "12-02 报道：开发者在 OpenRouter 上对 Google 与 Anthropic 模型的花费中，Google 占比升至 51.5%，一周内提升逾 10 个百分点，为 2026 年首次反超。被视为开发者用脚投票，利好 Alphabet。Yahoo Finance 标题级，正文未取全，具体口径待核。",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/technology/ai/articles/google-overtook-anthropic-ai-model-201617821.html",
+              "date": "2026-12-02",
+              "note": "标题级，正文 Cloudflare 截断"
+            }
+          ]
+        },
+        {
+          "title": "Astral 发布 ty 1.0 Python 类型检查器，宣称提速 24 倍",
+          "summary": "12-02：Astral 发布 ty 1.0 Python 类型检查器，宣称在 OpenAI 场景下实现 24 倍速提升；同日消息还有韩国警方就 Claude 相关事件搜查一住宅。来自 MLQ.ai 每日汇总，均为聚合转述、待一手核实。",
+          "sources": [
+            {
+              "name": "MLQ.ai（AI 每日汇总）",
+              "url": "https://mlq.ai/ai-models/openai",
+              "date": "2026-12-02",
+              "note": "聚合站，单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经：三子模块（轻量，不做深度投研）",
+      "items": [
+        {
+          "title": "【AI&科技线】OpenAI 融资遇冷：200 亿美元目标难达，年内现金烧或升至 450 亿",
+          "summary": "12-02 Fortune 引 FT/The Information：OpenAI 难以完成最近 200 亿美元融资目标，已下调目标估值与募资额；今年现金消耗预计高于预期、达 450 亿美元。算力账单受审视。与同日 Dots 下放形成对照——一边扩用户，一边控成本。二手转述，待一手核。",
+          "sources": [
+            {
+              "name": "Fortune（引 FT / The Information）",
+              "url": "https://fortune.com/2026/12/02/openai-makes-compute-heavy-dots-available-for-lower-subscription-tier-citing-improved-efficiency/",
+              "date": "2026-12-02",
+              "note": "原文核实，二手引述"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】EQT 25 亿美元收购 Keywords Studios，游戏外包服务整合",
+          "summary": "12-03 02:58 稿：瑞典 EQT 管理的财团签约以 25 亿美元收购爱尔兰游戏开发服务公司 Keywords Studios。叠加 Scopely 35 亿收购 Niantic 游戏部门，隔夜游戏产业资本动作密集。AK&M 单源转述，待一手核实。",
+          "sources": [
+            {
+              "name": "AK&M",
+              "url": "https://www.akm.ru/eng/news/swedish-eqt-acquires-irish-keywords-studios-for-2-5-billion/",
+              "date": "2026-12-03 02:58",
+              "note": "媒体转述，单源待核"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】金价约 3601 美元受强美元压制，ADP 疲软后盘中回升；布伦特约 95.6 美元",
+          "summary": "对比上一观测周期（12-02 早间）：现货黄金参考价约 $3,601.38/oz（-0.14%，Centrino 12-02 05:30 UTC CFD 口径），白银约 $43；布伦特约 $95.57/桶（+0.82%）。隔夜分歧：ADP 就业数据不及预期一度推动金价回升（FXStreet 12-02 19:09 GMT 标题级），但强美元与 5% 美债收益率、下周加息押注继续施压（CNBC 标题级）。口径：CFD/现货参考价，非交易所结算价；CNBC 正文 Cloudflare 截断、FXStreet 安全验证拦截，仅取标题级。",
+          "sources": [
+            {
+              "name": "Centrino Capital",
+              "url": "https://centrinocapital.com/insights/market-news-2026-12-02",
+              "date": "2026-12-02 05:30 UTC",
+              "note": "原文核实，CFD 参考价"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/news/gold-defies-5-us-treasury-yields-as-adp-miss-lifts-bullion-202612021909",
+              "date": "2026-12-02 19:09 GMT",
+              "note": "标题级，安全验证拦截正文"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/02/gold-dollar-us-jobs-federal-reserve.html",
+              "date": "2026-12-01 23:39 EST",
+              "note": "标题级，正文截断"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "伊朗威胁：若遭空袭将打击地区能源枢纽及周边基础设施",
+          "summary": "12-03：伊朗高级军事官员称，若伊朗设施遭空袭，德黑兰将摧毁地区能源枢纽及所有周边基础设施。特朗普敦促国会批准 1.5 万亿美元军事预算，政府可能在 12 月因战争拨款面临停摆。Al Jazeera 直播原文核实。",
+          "sources": [
+            {
+              "name": "Al Jazeera 直播（12-03 原文核实）",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
+              "date": "2026-12-03",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "美众院 215-208 投票限制特朗普对伊朗的单边军事行动",
+          "summary": "12-03 稿：美国众议院周三以 215 票对 208 票通过决议，限制总统对伊朗的单边军事行动，反映对这场未经明确授权、代价高昂战争的关切升温。ILKE 标题级，正文未取全，待一手核。",
+          "sources": [
+            {
+              "name": "ILKE News Agency",
+              "url": "https://ilkha.com/english/world/us-house-votes-to-curb-trump-s-war-powers-on-iran-537172",
+              "date": "2026-12-03",
+              "note": "标题级，待一手核"
+            }
+          ]
+        },
+        {
+          "title": "新华社每日世界简报（12-03）",
+          "summary": "12-03 新华社英文《Daily World Briefing》汇总当日全球要闻。作为时政覆盖范围交叉核对的官方简报来源；条目级细节以各自一手报道为准。",
+          "sources": [
+            {
+              "name": "Xinhua English",
+              "url": "https://english.news.cn/20261203/e3c889415bba4a58a15ecdf8bc5b005e/c.html",
+              "date": "2026-12-03",
+              "note": "官方简报，摘要级"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-03 09:05 CST",
+    "scope": "覆盖窗口 2026-12-02 09:00 - 12-03 09:00；四主题共 14 条（游戏4/AI3/财经3/时政3），游戏含【AI×游戏开发】2条，财经按【AI&科技线】→【石油&黄金】、早报无【A股行情】",
+    "gaps": "westock CLI 本轮不可用（NO_WESTOCK_IN_PATH），金油为财经媒体/CFD 参考口径、非交易所原始值；CNBC/FXStreet 正文受 Cloudflare 拦截仅取标题级；Scopely/EQT 并购、Google OpenRouter 份额、Astral ty、美众院投票均为单源/聚合转述，标注待核；Yahoo Finance 正文截断；未用 research/x_search（含 verified 词返回词典垃圾、X 直连不可达）；窗口内四主题均有可信落点无空白"
+  }
+}
