@@ -1,0 +1,267 @@
+{
+  "id": "2026-12-03-evening",
+  "type": "晚报",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03 18:10 CST",
+  "window": "2026-12-03 09:00 - 18:00",
+  "highlights": [
+    "A股三大指数午后回落小幅收跌，沪指3664.02跌0.10%、两市成交1.63万亿缩量1900亿，化工/量子科技/华为算力活跃",
+    "Unity Spark 12月3日启动AI游戏创作平台闭测，自然语言生成可玩游戏并直连Asset Store",
+    "伊朗警告若能源设施遇袭将摧毁地区石油终端，金价3651.85、布伦特94.51、美元创21月新高"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】Unity Spark 启动 AI 游戏创作平台闭测",
+          "summary": "Unity 12月3日宣布对 Unity Spark 启动封闭测试：用户在浏览器用自然语言描述想做的游戏，AI 智能体即生成可玩版本；采用 Unity Runtime 引擎技术（角色可移动交互，而非静态图文），直连 Unity Asset Store 调用角色/背景/特效/音效素材，并支持网页编辑器反复迭代与多用户/AI 协作。邀请制。",
+          "image": "https://cdn.digitaltoday.co.kr/news/photo/202612/720221_667401_185.png",
+          "imageCredit": "DigitalToday / Unity",
+          "sources": [
+            {
+              "name": "DigitalToday（12-03 原文核实）",
+              "url": "https://www.digitaltoday.co.kr/en/view/134277/unity-begins-closed-beta-of-unity-spark-ai-game-creation",
+              "date": "2026-12-03 09:22 KST",
+              "note": "声明含 AI 辅助、编辑部审核；晚间更新版，早报已引 Inven Global 12-02 报道"
+            },
+            {
+              "name": "Inven Global",
+              "url": "https://www.invenglobal.com/articles/29428/unity-spark-launches-closed-beta-for-ai-game-creation",
+              "date": "2026-12-02",
+              "note": "早报同源，交叉"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】UECP V2.6.8 支持 UE 5.9 Preview 2、新增 310 项 AI 工具",
+          "summary": "UECP Docs 更新日志显示 12月3日发布 V2.6.8：支持 Unreal Engine 5.9 Preview 2，并新增 310 项 AI 工具，覆盖 UE 5.7/5.8/5.9（Windows）；5.6 停留在 V2.3.5、5.5 与 Mac/Linux 停留在 V2.3.0。属引擎侧 AI 工具链的版本更新（工具官网自述）。",
+          "sources": [
+            {
+              "name": "UECP Docs Changelog",
+              "url": "https://www.gamedevcore.com/docs/updates",
+              "date": "2026-12-03",
+              "note": "工具方更新日志，单一来源"
+            }
+          ]
+        },
+        {
+          "title": "Pocket Gamer 本周 5 款新游：Digimon Alysion、Cut the Rope Remastered 等",
+          "summary": "Pocket Gamer 12月3日周榜精选：Digimon Alysion（万代卡牌游戏数字化，含剧情与进化机制）、Cut the Rope Remastered（买断制 3D 重制）、Plants vs Zombies: Replanted（Apple Arcade）、HoYoverse《Petit Planet》慢节奏生活模拟、骰子 roguelite《Dicevaders》。",
+          "image": "https://media.pocketgamer.com/artwork/na-33822-1796284152/games-of-the-week-dec-3-2026_jpg_820.jpg",
+          "imageCredit": "Pocket Gamer",
+          "sources": [
+            {
+              "name": "Pocket Gamer（原文核实）",
+              "url": "https://www.pocketgamer.com/new-weekly-mobile-games/december-3rd-2026/",
+              "date": "2026-12-03",
+              "note": "周榜为编辑精选，非榜单排名"
+            }
+          ]
+        },
+        {
+          "title": "Cut the Rope Remastered 上线：3.99 美元买断、无广告无内购",
+          "summary": "ZeptoLab 经典解谜《Cut the Rope》重制版 12月3日正式登陆 iOS/Android，以 3.99 美元独立买断形式发售，脱离 Apple Arcade 订阅、无广告无内购，汇集系列五部作品关卡并以 3D 呈现。买断制变现是其相对主流 F2P 的差异化信号。",
+          "sources": [
+            {
+              "name": "Pocket Gamer",
+              "url": "https://www.pocketgamer.com/new-weekly-mobile-games/december-3rd-2026/",
+              "date": "2026-12-03",
+              "note": "原文核实价格与模式"
+            },
+            {
+              "name": "GameForce Mobile",
+              "url": "https://www.gameforcemobile.com/news/5776-cut-the-rope-remastered-returns-december-3-without-advertising-or-microtransactions",
+              "date": "2026-10-31",
+              "note": "上市日期交叉"
+            }
+          ]
+        },
+        {
+          "title": "新品：Claw Machine Defenders 把娃娃机机制融合塔防",
+          "summary": "GameMeca 12月3日报道新游《Claw Machine Defenders》上线，将抓娃娃机（crane）机制与塔防玩法结合。单一媒体来源，玩法细节待更多证据。",
+          "sources": [
+            {
+              "name": "GameMeca",
+              "url": "https://www.gamemeca.com/en/view.php?gid=1784740",
+              "date": "2026-12-03 06:01 UTC",
+              "note": "单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "OpenAI 官方宣布 Dots 智能体下放至 ChatGPT Plus",
+          "summary": "OpenAI 12月2日官方公告，将计算密集型的 Dots 智能体向 ChatGPT Plus 订阅用户开放（此前仅限更高层级），官方称源于效率提升。早报已引 Fortune 报道，此处补官方一手来源。",
+          "sources": [
+            {
+              "name": "OpenAI 官方",
+              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+              "date": "2026-12-02",
+              "note": "官方主域，一手"
+            }
+          ]
+        },
+        {
+          "title": "Google 推 Gemini 4 Live 与 Live Translate，主打实时语音",
+          "summary": "多家 AI 聚合源报道 Google 推出 Gemini 4 Live 与 Live Translate，聚焦更快的实时语音交互、更自然的语音翻译与更广语言支持；有来源称回应起始延迟约 0.39 秒、较前代快约 3 倍。均为聚合/媒体来源，官方原文未取到，参数待核。",
+          "sources": [
+            {
+              "name": "digestai.news",
+              "url": "https://digestai.news/models/latest",
+              "date": "2026-12-03",
+              "note": "聚合，待核"
+            },
+            {
+              "name": "九峰 AI Blog",
+              "url": "https://blog.jiufeng.ai/blog/ai-news-2026-12-03",
+              "date": "2026-12-03",
+              "note": "聚合，0.39 秒数据待核"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI 模型继续留在 Grok Build（原 Cursor）",
+          "summary": "The AI Rankings 12月3日简报称，在 SpaceX 收购 Cursor 并将其更名为 Grok Build 后，OpenAI 一度计划切断模型供应，周三达成新协议，其模型（含 Astra 版本）将继续保留在 Grok Build 内、但 usage 规则收紧。聚合来源，待官方确认。",
+          "sources": [
+            {
+              "name": "The AI Rankings",
+              "url": "https://theairankings.com/daily/2026-12-03/",
+              "date": "2026-12-03",
+              "note": "聚合简报，单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】昇腾 950DT 承接 DeepSeek V4.1 Flash 规模化推理",
+          "summary": "新华财经引华泰证券观点：昇腾 950DT 已承接 DeepSeek V4.1 Flash 规模化真实推理流量，国产算力在头部模型上的生产部署获公开验证。12月1日 DeepSeek 更新开源推理框架 DeepInfer，披露昇腾 950DT 线上运行数据及性能曲线，单卡吞吐与卡时收入已有量化参照。",
+          "sources": [
+            {
+              "name": "新华财经（原文核实）",
+              "url": "https://www.cnfin.com/yw-lb/detail/20261203/4503918_1.html",
+              "date": "2026-12-03",
+              "note": "引华泰证券研报观点"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】Q3 全球 NAND 闪存营收环比增约 23%、同比增约 400% 创单季新高",
+          "summary": "Counterpoint Research 12月3日报告：受强劲 AI 需求带动，2026 年 Q3 全球 NAND 闪存比特出货量环比+6%、同比+14%；价格上涨推动营收环比约+23%、同比约+400%，创单季历史新高。报告称营收增量几乎全部来自涨价，出货量贡献有限。",
+          "sources": [
+            {
+              "name": "新华财经 / Counterpoint",
+              "url": "https://www.cnfin.com/yw-lb/detail/20261203/4503918_1.html",
+              "date": "2026-12-03",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】金价 3651.85、布伦特 94.51，美元创 21 月新高",
+          "summary": "Centrino 12月3日快照（05:30 UTC，CFD 参考口径）：黄金 3651.85 美元/盎司（标题口径日内-0.26%，前一日曾涨近2%后回落）、白银 45.16（+1.40%）、布伦特 94.51（-0.86%，美国原油库存增330万桶远超预期、但中东紧张提供支撑）。美元指数 104.97 创 21 个月高位，市场已完全定价下周加息25bp、50bp概率9%。对比基准：上一观测快照（12-02）黄金 3601.38、布伦特 95.57——绝对点位与日内涨跌幅口径不同，并列不硬统一。",
+          "sources": [
+            {
+              "name": "Centrino Capital（原文核实）",
+              "url": "https://centrinocapital.com/insights/market-news-2026-12-03",
+              "date": "2026-12-03 05:30 UTC",
+              "note": "CFD 参考价，非交易所结算价"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/gold-holds-steady-as-focus-shifts-to-us-payrolls-report.html",
+              "date": "2026-12-03 01:40 EST",
+              "note": "正文 Cloudflare 截断，仅标题级"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】三大指数午后回落小幅收跌，成交 1.63 万亿缩量 1900 亿",
+          "summary": "12月3日收盘（交易日，以当日收盘为锚）：沪指 3664.02（-0.10%）、深证成指 11035.20（-0.25%）、创业板指 2464.51（-0.80%）、科创综指 1569.45（-0.67%）。沪深两市成交 1.63 万亿、较上一交易日缩量约 1900 亿，新易盛成交 167.32 亿居首。化学原料/贵金属/量子科技/华为算力（常山北明6连板）涨幅居前，影视院线/白酒/短剧游戏/稀土永磁跌幅居前。北向资金具体数值未取到，westock 结构化接口本轮不可用，点位与资金为媒体原文口径。",
+          "sources": [
+            {
+              "name": "新华财经 · 收评（原文核实）",
+              "url": "https://www.cnfin.com/yw-lb/detail/20261203/4503918_1.html",
+              "date": "2026-12-03",
+              "note": "收盘点位与板块，一手原文"
+            },
+            {
+              "name": "金十数据",
+              "url": "https://flash.jin10.com/detail/20261203150227419800",
+              "date": "2026-12-03 15:02",
+              "note": "成交额 16282.7 亿、新易盛居首"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "伊朗警告若能源设施遇袭将摧毁地区石油终端，美方称暂无立即军事行动",
+          "summary": "World Watch 12月3日汇总：伊朗军方参谋长 Abdollahi 称，若伊朗电力/天然气/石油设施遭袭，将摧毁地区基础设施与石油终端；美国国务卿鲁比奥表示特朗普认为暂无立即对伊朗动武的必要，维持经济压力并等待新年。伊朗革命卫队称两艘油轮在霍尔木兹海峡触雷（未独立证实）。",
+          "sources": [
+            {
+              "name": "World Watch（聚合原文核实）",
+              "url": "https://worldwatch.media/en/digest/2026-12-03",
+              "date": "2026-12-03",
+              "note": "多源汇总：Middle East Eye / Hindustan Times / Asharq Al-Awsat"
+            },
+            {
+              "name": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-military-chief-iran-will-destroy-regional-infrastructure-if-its",
+              "date": "2026-12-03",
+              "note": "一手转述"
+            }
+          ]
+        },
+        {
+          "title": "刚果（金）埃博拉疫苗试验启动，疫情已致超 6000 人死亡",
+          "summary": "PBS NewsHour：刚果民主共和国伊图里省布尼亚 12月3日启动实验性埃博拉疫苗首批接种，当地疫情死亡人数已超 6000。属全球突发公共卫生事件。",
+          "sources": [
+            {
+              "name": "PBS NewsHour（via World Watch）",
+              "url": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
+              "date": "2026-12-03",
+              "note": "一手媒体"
+            }
+          ]
+        },
+        {
+          "title": "11 月全球气温首次较工业化前水平升高逾 2°C",
+          "summary": "欧盟哥白尼计划数据显示，2026 年 11 月全球气温首次较工业化前水平高出 2°C 以上，主因一次极强厄尔尼诺事件。Le Monde 报道，经 World Watch 汇总。",
+          "sources": [
+            {
+              "name": "Le Monde / Copernicus（via World Watch）",
+              "url": "https://www.lemonde.fr/planete/article/2026/12/02/climat-le-seuil-de-2-c-de-rechauffement-par-rapport-a-l-ere-preindustrielle-depasse-en-novembre-une-premiere_6817568_3244.html",
+              "date": "2026-12-02",
+              "note": "原文法语，标题级"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-03 18:10 CST",
+    "scope": "覆盖窗口 2026-12-03 09:00 - 18:00；四主题共 15 条（games 5 / ai 3 / finance 4 / world 3）。检索：advanced_search(exa, timeRange=day) 分主题 + web_fetch 原文核实。",
+    "gaps": "westock 结构化接口本轮不可用（NO_WESTOCK_IN_PATH），A股点位/资金与金油价格为媒体原文/参考口径，非交易所结算价；北向资金具体数值未取到，未硬编。OpenAI Dots _downstream、Gemini 4 Live、Grok Build 保留模型、Claw Machine Defenders 等为媒体/聚合来源，单源待核；CNBC 金油正文 Cloudflare 截断仅标题级；DigitalToday Unity Spark 稿声明含 AI 辅助并经编辑审核，早报已引 Inven Global 12-02 同源报道。金价日内涨跌幅与两日快照点位口径不同，已并列未硬统一。"
+  }
+}
