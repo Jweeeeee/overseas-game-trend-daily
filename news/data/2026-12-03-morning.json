@@ -221,7 +221,7 @@
   ],
   "footer": {
     "time": "2026-12-03 09:05 CST",
-    "scope": "覆盖窗口 2026-12-02 09:00 - 12-03 09:00；四主题共 14 条（游戏4/AI3/财经3/时政3），游戏含【AI×游戏开发】2条，财经按【AI&科技线】→【石油&黄金】、早报无【A股行情】",
+    "scope": "覆盖窗口 2026-12-02 09:00 - 12-03 09:00；四主题共 13 条（游戏4/AI3/财经3/时政3），游戏含【AI×游戏开发】2条，财经按【AI&科技线】→【石油&黄金】、早报无【A股行情】",
     "gaps": "westock CLI 本轮不可用（NO_WESTOCK_IN_PATH），金油为财经媒体/CFD 参考口径、非交易所原始值；CNBC/FXStreet 正文受 Cloudflare 拦截仅取标题级；Scopely/EQT 并购、Google OpenRouter 份额、Astral ty、美众院投票均为单源/聚合转述，标注待核；Yahoo Finance 正文截断；未用 research/x_search（含 verified 词返回词典垃圾、X 直连不可达）；窗口内四主题均有可信落点无空白"
   }
 }
