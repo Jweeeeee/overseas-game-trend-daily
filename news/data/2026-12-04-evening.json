@@ -1,0 +1,299 @@
+{
+  "id": "2026-12-04-evening",
+  "type": "晚报",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04 21:15 CST",
+  "window": "2026-12-04 09:00 - 18:00",
+  "highlights": [
+    "A股放量回调：沪指 -1.24%、创业板指 -4.48%，两市成交约 2.02 万亿放量近 3950 亿，白酒/银行逆市走强、算力硬件领跌。",
+    "霍尔木兹升级：伊朗称三艘油轮触雷起火，布伦特一度回落至 90 美元附近；金价受强美元压制回落。",
+    "美国收紧芯片管制持续发酵：黄仁勋参议院作证承认芯片遭走私，国会推进更严出口限制，亚洲 AI 数据中心融资受审视。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏（欧美休闲手游）",
+      "items": [
+        {
+          "title": "HoYoverse《Petit Planet》12 月 4 日全球上线，松冈茉優电视广告同日开播",
+          "summary": "米哈游（COGNOSPHERE）慢生活星球经营手游《プチプラネット/Petit Planet》12 月 4 日正式登陆移动端，官方同日投放松冈茉出演的电视广告并公开特别评论视频；Pocket Gamer 同日报道称其为「可建造并照料自己星球」的生活模拟。属于大厂休闲化产品线的新增落地。",
+          "sources": [
+            {
+              "name": "COGNOSPHERE 官方新闻稿（PR TIMES）",
+              "url": "https://prtimes.jp/main/html/rd/p/000000476.000096124.html",
+              "date": "2026-12-04",
+              "note": "官方一手，原文核实"
+            },
+            {
+              "name": "Pocket Gamer",
+              "url": "https://www.pocketgamer.com/petit-planet/out-now-on-mobile/",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "PocketGamer.biz 本周新游汇总：Petit Planet、My Hero Ultra Rumble、Tacet 等",
+          "summary": "PocketGamer.biz 12 月 4 日汇总过去一周破土而出的新游，覆盖休闲与中重度多个品类，可作为欧美手游上新节奏的观察窗口（榜单观测，非单品深度评测）。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/new-release-roundup-petit-planet-my-hero-ultra-rumble-tacet-and-more/",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "Playrix 推出故事驱动三消新作《Homescapes》",
+          "summary": "Playrix 发布《Gardenscapes》玩法衍生的故事向三消新作《Homescapes》，围绕主角在祖宅的家庭冒险展开——老牌休闲厂商继续在成熟三消框架上做叙事包装。",
+          "sources": [
+            {
+              "name": "ForPressRelease",
+              "url": "https://www.forpressrelease.com/forpressrelease/366982/5/playrix-launches-homescapes-the-new-story-based-match-3-adventure",
+              "date": "2026-12-04",
+              "note": "新闻稿，原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Google Labs 推出 Pillowfort：浏览器内用 Gemini 4 生成可玩 2D/3D 游戏",
+          "summary": "Google Labs 12 月 3 日发布实验性游戏创作画布 Pillowfort——用自然语言与 Gemini 4 构建、迭代并导出可玩的 2D/3D 游戏，支持圈选、涂画或钉住元素直接改写运行中的游戏。对休闲原型快速验证有直接参考价值（官方博客原文核实，12-03 发布、非当日首发）。",
+          "sources": [
+            {
+              "name": "Google Labs 官方博客",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+              "date": "2026-12-03",
+              "note": "官方一手，原文核实"
+            },
+            {
+              "name": "Gamedev AI Tools 本周页",
+              "url": "https://gamedevaitools.com/new/",
+              "date": "2026-12-01",
+              "note": "交叉印证"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Meshy Character Studio：一句话生成 3D 角色并由 AI agent 指挥表演",
+          "summary": "Meshy 官方 Cookbook 介绍 Character Studio——本地运行的网页应用，用一句话描述角色即由 Meshy API 生成 3D 模型、上色、绑骨并让角色站立待机，再由 AI agent 指挥动作。面向角色设计环节的可复用工作流（11-24 发布，本周更新非当日首发，官网自述）。",
+          "sources": [
+            {
+              "name": "Meshy 官方 Cookbook",
+              "url": "https://www.meshy.ai/developers/cookbook/recipes/character-studio/",
+              "date": "2026-11-24",
+              "note": "官方一手，标注时点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI（模型 / 产品 / 研究 / 监管）",
+      "items": [
+        {
+          "title": "Gemini 4 Neon 进入 Google Search 的 AI Mode",
+          "summary": "9to5Google 12 月 4 日报道，Gemini 4 Neon 现已在 Google 搜索的 AI Mode 中开放，搜索用户可直接调用该模型能力。属模型分发渠道扩展（原文核实）。",
+          "sources": [
+            {
+              "name": "9to5Google",
+              "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "Qwen4-35B-A3B 开源权重上架，Apache 2.0、API 定价 $0.06/$0.36",
+          "summary": "聚合源报道，Qwen 团队在 Hugging Face 公开首个 Qwen4 开源权重模型 Qwen4-35B-A3B，Apache 2.0 许可，API 定价约 $0.06/$0.36（每百万 token 输入/输出）。单源聚合、待官方或二手交叉核实。",
+          "sources": [
+            {
+              "name": "iadecider AI News",
+              "url": "https://iadecider.com/ai-news/2026/12",
+              "date": "2026-12-04",
+              "note": "聚合单源待核"
+            }
+          ]
+        },
+        {
+          "title": "Allen AI 发布 Molmo 3 开源视觉语言模型，加入 3D 理解与空间定位",
+          "summary": "AI Daily 12 月 4 日简报称 Allen AI 放出 Molmo 3 开源视觉语言模型，新增 3D 理解与空间 grounding 能力。聚合简报级信息，具体基准与权重许可待一手核实。",
+          "sources": [
+            {
+              "name": "PynoAI News",
+              "url": "https://news.pynoai.com/en/daily/2026-12-04",
+              "date": "2026-12-04",
+              "note": "聚合待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】美国收紧芯片管制，亚洲 AI 数据中心融资遭银行重新审视",
+          "summary": "路透 12 月 4 日报道，新一轮美国芯片出口管制促使银行收紧对亚洲 AI 数据中心项目的融资审查。另据 Euronews/Business Standard，黄仁勋在参议院银行委员会作证时承认芯片被走私，国会正推进更严格的英伟达芯片与 ASML 设备对华出口限制。",
+          "sources": [
+            {
+              "name": "Reuters（Investing.com 转载）",
+              "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/world-news/us-congress-moves-closer-to-tougher-curbs-on-nvidia-chip-sales-to-china-126120400074_1.html",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】中国科技企业转向国产芯片，DeepSeek 本周起改用本土方案",
+          "summary": "Semafor 12 月 4 日报道，英伟达风波推动华盛顿强化对华技术贸易限制，中国科技巨头将支出从英伟达转向国产半导体厂商，DeepSeek 本周开始采用本土芯片。TrendForce 同日指出出口管制与中期选举结果正拖慢 AI 服务器供应链采购节奏。",
+          "sources": [
+            {
+              "name": "Semafor",
+              "url": "https://www.semafor.com/article/12/04/2026/chinese-tech-firms-pivot-to-domestic-chips-as-us-curbs-exports",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            },
+            {
+              "name": "TrendForce",
+              "url": "https://www.trendforce.com/presscenter/news/20261204-13338.html",
+              "date": "2026-12-04",
+              "note": "官方研究稿"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】油价延续跌势、金价受强美元压制，市场等待美国非农",
+          "summary": "CNBC 12 月 4 日报道，美国原油与成品油库存上升盖过中东供应担忧，油价延续跌势，布伦特一度回落至约 90 美元附近、WTI 约 84 美元；黄金在前一日触及两周高位后回落，强美元与美债收益率上行压制金价，市场等待非农就业数据。Investing.com 数据显示黄金期货一度跌 2.69% 至约 3669.50 美元（06:05 UTC），白银期货跌 4.93%。以上为现货/期货参考口径，非结算价，各源报价存在分歧未强行统一。",
+          "sources": [
+            {
+              "name": "CNBC（油价）",
+              "url": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            },
+            {
+              "name": "CNBC（黄金）",
+              "url": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/analysis/gold-is-falling-again-as-bitcoin-driven-rally-gives-way-to-monetary-policy-reality-200692905",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】三大指数放量回调，创业板指跌 4.48%，白酒银行逆市上涨",
+          "summary": "12 月 4 日（周五）A股收盘：上证指数 3618.69 点、跌 1.24%（成交 9341.60 亿）；深证成指 10701.06 点、跌 3.03%（成交 10891.00 亿）；创业板指 2354.09 点、跌 4.48%（成交 5180.67 亿）。沪深两市成交约 2.02 万亿元、较上一交易日放量约 3950 亿元；全市场上涨约 449 只、下跌约 4750 只，涨停 39 家、跌停 67 家，最高 3 连板（大唐电信）。板块上白酒、家电、银行逆市走强，电子化学品、元件、电池与算力硬件领跌；中际旭创成交额居首。结构化数据源 westock 本轮不可用，以上为媒体收评原文口径，北向资金具体净额未取到，不硬编。",
+          "sources": [
+            {
+              "name": "中国经济网",
+              "url": "http://finance.ce.cn/stock/gsgdbd/202612/t20261204_3320282.shtml",
+              "date": "2026-12-04",
+              "note": "原文核实，点位/成交额"
+            },
+            {
+              "name": "澎湃新闻（新浪财经转载）",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkaycth9809168.shtml",
+              "date": "2026-12-04",
+              "note": "原文核实，指数涨跌"
+            },
+            {
+              "name": "界面新闻（新浪财经转载）",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayctk9662099.shtml",
+              "date": "2026-12-04",
+              "note": "原文核实，板块与 ETF"
+            },
+            {
+              "name": "21财经雷达（新浪财经转载）",
+              "url": "http://finance.sina.com.cn/roll/2026-12-04/doc-inkayizu5556414.shtml",
+              "date": "2026-12-04",
+              "note": "原文核实，涨跌家数/涨停"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "伊朗称三艘油轮在霍尔木兹海峡触雷起火，冲突强度升至夏季以来最高",
+          "summary": "美联社 12 月 4 日报道，伊朗革命卫队海军称三艘试图通过霍尔木兹海峡的油轮触雷，引发火灾与爆炸；半岛电视台分析认为这是伊朗在不触发全面战争前提下试图打破美国封锁的举动。伊朗同时主办欧亚邻国峰会，以展示制裁的局限。以上含伊朗单方声明，待独立核实。",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/mideast-iran-saudi-yemen-israel-december-4-2026-ccff1468a2a8e87631164e28f37b5ffc",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            },
+            {
+              "name": "Al Jazeera（分析）",
+              "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "特朗普拒绝伊朗「七日重开海峡」方案，称封锁将继续执行",
+          "summary": "Ilke 与 World Watch 12 月 4 日汇总，特朗普拒绝了伊朗提出的可在七天内重开霍尔木兹海峡的方案，尽管德黑兰呼吁通过谈判框架停止敌对行动；特朗普同时否认正在考虑更换国防部长。美伊外交仍无实质进展。",
+          "sources": [
+            {
+              "name": "Ilke News Agency",
+              "url": "https://ilkha.com/english/world/trump-rejects-iran-s-seven-day-hormuz-plan-as-tehran-pushes-for-diplomatic-resolution-565164",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            },
+            {
+              "name": "World Watch 每日汇总",
+              "url": "https://worldwatch.media/en/digest/2026-12-04",
+              "date": "2026-12-04",
+              "note": "多源汇总"
+            }
+          ]
+        },
+        {
+          "title": "NPR 晨报：黄仁勋国会作证、后量子加密警告与美伊冲突并列为头条",
+          "summary": "NPR 12 月 4 日 Up First 将黄仁勋国会作证、美国机构发布后量子加密警告、以及美伊冲突列为当日头条；另报叙利亚海军一名指挥官与三名军官在联合军演「事故」中死亡，引发局势升级担忧。",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-04 21:15 CST（窗口 09:00–18:00，延迟处理）",
+    "scope": "检索范围：web_search/advanced_search（exa，timeRange=day）四主题分批，web_fetch 抓原文核实；本轮未用 research（避免 verified 词典垃圾）、未用 x_search。四主题共 15 条：游戏 5 / AI 3 / 财经 4 / 时政 3。",
+    "gaps": "缺口如实说明：①结构化数据源 westock CLI 本轮不在 PATH，A股/金油价格走媒体收评与行情网站原文口径，非交易所原始结构化值，北向资金净额未取到故不硬编。②CNBC、Investing、AP 等部分正文受 Cloudflare 拦截或超时，仅取搜索摘要/标题级。③Qwen4-35B-A3B、Molmo 3 等 AI 条目来自聚合简报、单源待核。④伊朗霍尔木兹触雷为伊方单方声明，待独立核实。⑤【AI×游戏开发】窗口内无当日官方一手发布，采用本周（12-03/11-24）官方更新并标明时点。⑥本轮检索未返回可核验的图片 URL，按禁编造图链规则本期不放图。四主题均有可信落点，无空白主题。"
+  }
+}
