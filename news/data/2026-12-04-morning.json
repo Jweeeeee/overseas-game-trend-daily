@@ -1,0 +1,281 @@
+{
+  "id": "2026-12-04-morning",
+  "type": "早报",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04 09:05 CST",
+  "window": "2026-12-03 09:00 - 2026-12-04 09:00（重点隔夜欧美）",
+  "highlights": [
+    "Google Labs 发布浏览器端 AI 游戏画布 Pillowfort，文字/草图几分钟出可玩 2D/3D，设计工具链竞争升温",
+    "Rovio 一口气公布两款《愤怒的小鸟》新手游 + 电影联动，经典 IP 跨 Roblox/Fortnite 多平台铺开",
+    "隔夜黄金反弹至两周高位、油价因供给消息下挫，市场聚焦美国非农与 12 月加息定价"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏（欧美休闲手游 / 大厂 / 新游）",
+      "items": [
+        {
+          "title": "Rovio 公布两款《愤怒的小鸟》新手游，配套第三部电影跨平台联动",
+          "summary": "Rovio 推出 Angry Birds Match（消除解谜），并授权土耳其 Cypher Games 开发 Angry Birds Smash；同步在 Roblox 上线 Angry Birds Tower Defense、12 月 16 日登陆 Fortnite 的 Angry Birds: Egg Wars，Angry Birds 2 加入电影角色 Fuzzy（至 1 月 19 日）。Rovio 称该 IP 累计移动下载已超 50 亿次，第三部电影 12 月 23 日上映。",
+          "image": "https://gameforcemobile.com/images/news/2026-12-03/angry-birds-new-games.jpg",
+          "imageCredit": "Gameforce Mobile",
+          "sources": [
+            {
+              "name": "Gameforce Mobile",
+              "url": "https://gameforcemobile.com/news/6147-rovio-reveals-two-new-angry-birds-mobile-games-plus-fortnite-roblox-and-movie-inspired-adv",
+              "date": "2026-12-03",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Google Labs 推出 Pillowfort：浏览器里的 AI 游戏画布",
+          "summary": "Pillowfort 是基于 Gemini 4 的浏览器实验工具，从文字构想、上传草图或 remix 现有游戏起步，自动承担搭建、编码与素材生成，创作者可暂停实机直接在画面上圈画批注修改，支持多人协作与后台改包；成品可分享链接或导出 ZIP。首批在美国、印度、日本等 7 国对 18+ 开放。对休闲手游策划，这意味着原型验证门槛进一步下降。",
+          "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/googlepillowfort.png",
+          "imageCredit": "SiliconANGLE / Google Labs",
+          "sources": [
+            {
+              "name": "Google Labs 官方博客",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort",
+              "date": "2026-12-03",
+              "note": "官方一手（正文截断，标题级）"
+            },
+            {
+              "name": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games",
+              "date": "2026-12-03",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】腾讯推出 Aizao AI 游戏创作智能体，文本直出可玩游戏",
+          "summary": "据 Gate News 报道，腾讯上线 Aizao，用文本提示经 18 步自动任务编排生成可玩游戏，覆盖美术、逻辑、关卡等全流程。为媒体转述、单源待核，暂无官方发布页交叉，作为『AI 一句话做游戏』赛道的新样本记录。",
+          "sources": [
+            {
+              "name": "Gate News",
+              "url": "https://gate.com/news/detail/tencent-launches-aizao-ai-game-creation-agent-26045285",
+              "date": "2026-12-03",
+              "note": "媒体转述，单源待核"
+            }
+          ]
+        },
+        {
+          "title": "Activision 收购 Methodical Games 负责下一代《光环》",
+          "summary": "在经历多轮裁员与工作室剥离后，Xbox/Activision 收购 Methodical Games 牵头开发下一款 Halo 作品。Game Developer 12 月 3 日报道，另附 Halo 主视觉图。属大厂 IP 团队重整动向，与休闲手游非直接赛道，但反映头部厂商仍在加码长线 IP。",
+          "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt61f4923ddda4e3c4/6911d07165d9f3475e4cfe89/Halo_Header.png?width=1280&auto=webp&quality=80&disable=upscale",
+          "imageCredit": "Game Developer / Xbox",
+          "sources": [
+            {
+              "name": "Game Developer",
+              "url": "https://gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
+              "date": "2026-12-03",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "HoYoverse 休闲生活模拟《Petit Planet》12 月 4 日全球上线",
+          "summary": "米哈游旗下《Petit Planet》定于 12 月 4 日 09:00 CST（02:00 CET）在 Android / iOS / PC 全球开服，已开放预下载，被媒体定位为移动端『动物森友会』竞品。另 Roblox 于 12 月 3 日开启浏览器版公测，减轻对独立 App 的依赖。",
+          "sources": [
+            {
+              "name": "Gameforce Mobile",
+              "url": "https://gameforcemobile.com/news/6153-hoyoverse-s-cozy-life-simulator-petit-planet-prepares-for-its-worldwide-december-4-launch",
+              "date": "2026-12-03",
+              "note": "原文摘要"
+            },
+            {
+              "name": "Gameforce Mobile（Roblox 公测）",
+              "url": "https://gameforcemobile.com/news/6131-roblox-begins-public-beta-for-browser-based-gaming-as-the-platform-looks-beyond-dedicated-",
+              "date": "2026-12-03",
+              "note": "原文摘要"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI（模型 / 产品 / 工作流 / 监管）",
+      "items": [
+        {
+          "title": "OpenAI 把 compute 密集的 Dots 智能体下放至 ChatGPT Plus，并降价约 80 美元",
+          "summary": "多家聚合源与 The AI Rankings 报道，OpenAI 将 Dots 智能体向 Plus 订阅用户开放、拓展至欧洲（EEA/英国/瑞士），并下调价格；ChatGPT 移动端新增 Dots 标签页。降本来自 token 效率提升。官方一手页见下条来源，聚合源为交叉旁证。",
+          "sources": [
+            {
+              "name": "The AI Rankings",
+              "url": "https://theairankings.com/daily/2026-12-03/",
+              "date": "2026-12-03",
+              "note": "聚合交叉"
+            },
+            {
+              "name": "University 365",
+              "url": "https://www.university-365.com/post/ai-news-thursday-3-december-2026-gemini-4-live-openai-dots-price-cut-claude-on-premises",
+              "date": "2026-12-03",
+              "note": "聚合交叉"
+            }
+          ]
+        },
+        {
+          "title": "Google 发布 Gemini 4 Live 与 Live Translate，主打低延迟",
+          "summary": "Google 在 12 月 3 日推出 Gemini 4 Live 与 Live Translate，宣称在语音/实时翻译场景取得显著延迟优势；同日 Google Labs 上线基于 Gemini 4 的 Pillowfort（见游戏区）。以上来自聚合快讯，官方细节页未逐一取到，标为待核。",
+          "sources": [
+            {
+              "name": "digestai.news",
+              "url": "https://digestai.news/models/latest",
+              "date": "2026-12-04",
+              "note": "聚合单源待核"
+            },
+            {
+              "name": "University 365",
+              "url": "https://www.university-365.com/post/ai-news-thursday-3-december-2026-gemini-4-live-openai-dots-price-cut-claude-on-premises",
+              "date": "2026-12-03",
+              "note": "聚合交叉"
+            }
+          ]
+        },
+        {
+          "title": "Cognition 为 Devin 编程平台融资逾 30 亿美元",
+          "summary": "SiliconANGLE 12 月 3 日报道，Cognition 为其 Devin vibe coding 平台募得 30 亿美元以上。同期应用安全公司 Aikido 融资 3.7 亿美元、Method 融资 1.4 亿美元，反映资本继续向 AI 编程与安全基础设施集中。",
+          "sources": [
+            {
+              "name": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+              "date": "2026-12-03",
+              "note": "原文摘要（列表页核实）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件（轻量）",
+      "items": [
+        {
+          "title": "【AI&科技线】AI 编程与安全融资潮：Cognition 30 亿美元领跑",
+          "summary": "从产业与资本视角看，12 月 3 日 Cognition（Devin）30 亿美元级融资、Aikido 3.7 亿美元、Method 1.4 亿美元，叠加 Amazon 收购 Decart AI 优化技术动向，显示资金正集中流向 AI 编码代理与安全基建，而非通用模型层。",
+          "sources": [
+            {
+              "name": "SiliconANGLE（Cognition）",
+              "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+              "date": "2026-12-03",
+              "note": "原文摘要"
+            },
+            {
+              "name": "SiliconANGLE（安全融资）",
+              "url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+              "date": "2026-12-03",
+              "note": "原文摘要"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】英伟达轨道机架与新一代 Nemotron 模型推进",
+          "summary": "The Morning Build 报道英伟达 orbital racks（轨道算力机架）动向；模型聚合页显示 NVIDIA Nemotron 4 于 12 月 1 日发布。均属产业侧科技线补充，官方细节未逐条取到，标为待核。",
+          "sources": [
+            {
+              "name": "The Morning Build",
+              "url": "https://themorningbuild.com/digest/2026-12-03/",
+              "date": "2026-12-03",
+              "note": "聚合待核"
+            },
+            {
+              "name": "digestai.news",
+              "url": "https://digestai.news/models/latest",
+              "date": "2026-12-04",
+              "note": "聚合待核"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】黄金反弹至逾两周高位，油价因供给累积下挫",
+          "summary": "路透/Investing 报道，黄金因美联储利率预期转软、加密资产抛售而升至逾两周高点；CNBC 报道布伦特原油周四下跌，美国库存累积与创纪录产量抵消了海湾油轮遇袭的供给担忧（另有源称 WTI 单日跌约 3%、布伦特跌约 2.5%）。市场聚焦美国非农，利率期货对 12 月 9 日加息 25bp 的定价一度约九成。以上为隔夜盘中/参考口径（含 CFD），非交易所结算价，且部分源正文被 Cloudflare 截断仅取标题级。",
+          "sources": [
+            {
+              "name": "Investing.com / Reuters",
+              "url": "https://www.investing.com/news/economy-news/gold-extends-gains-as-markets-brace-for-key-us-jobs-report-5063785",
+              "date": "2026-12-04",
+              "note": "标题级，正文 403"
+            },
+            {
+              "name": "CNBC（油价）",
+              "url": "https://www.cnbc.com/2026/12/03/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries.html",
+              "date": "2026-12-03",
+              "note": "标题级，正文截断"
+            },
+            {
+              "name": "Nord Globle（利率定价）",
+              "url": "https://nordgloble.com/market-news/market-pulse-december-03-2026",
+              "date": "2026-12-03",
+              "note": "标题级参考"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "加沙国际部队：约 500 名士兵可在 60 天内部署；利雅得办公楼被拦截导弹碎片击中",
+          "summary": "美联社 12 月 3 日报道，负责加沙非军事化的国际部队指挥官称约 500 名士兵可在未来 60 天内部署；同为当日，利雅得一栋办公楼被拦截巡航导弹碎片击中，4 人受伤。原文页被 Cloudflare 拦截，仅取搜索摘要，标标题级。",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/mideast-israel-iran-saudi-yemen-december-3-2026-be41149543a64bbe6f48dde616505b0d",
+              "date": "2026-12-03",
+              "note": "Cloudflare 拦截，标题级"
+            }
+          ]
+        },
+        {
+          "title": "霍尔木兹局势升级：伊朗称两艘油轮触雷，并威胁打击地区 AI 数据中心",
+          "summary": "新华社英文简报与 Democracy Now 报道，伊朗海军称两艘油轮在霍尔木兹海峡触雷爆炸并起火；伊朗革命卫队威胁若遭攻击将打击地区能源与 AI 数据中心。相关袭击说法多为伊朗单方声明、部分未经证实，标『待回应』。",
+          "sources": [
+            {
+              "name": "Xinhua English",
+              "url": "https://english.news.cn/20261203/e3c889415bba4a58a15ecdf8bc5b005e/c.html",
+              "date": "2026-12-03",
+              "note": "原文摘要"
+            },
+            {
+              "name": "Democracy Now!",
+              "url": "https://www.democracynow.org/2026/12/3/headlines",
+              "date": "2026-12-03",
+              "note": "原文摘要"
+            }
+          ]
+        },
+        {
+          "title": "俄连续第三日空袭基辅，商场遇袭至少 4 死；德国召见俄大使",
+          "summary": "World Brief Now 与 CFR 简报：俄罗斯对基辅商场发动袭击造成至少 4 人死亡，为连续第三天日间打击；德国就俄使馆外墙受损召见俄罗斯大使。美国国务卿鲁比奥警告俄乌战争有向其他地区『转移』的风险。",
+          "sources": [
+            {
+              "name": "World Brief Now",
+              "url": "https://worldbriefnow.com/editions/2026-12-03/0600/",
+              "date": "2026-12-03",
+              "note": "原文摘要"
+            },
+            {
+              "name": "CFR Daily News Brief",
+              "url": "https://link.cfr.org/public/44962651",
+              "date": "2026-12-03",
+              "note": "原文摘要"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "生成于 2026-12-04 09:05 CST，覆盖 2026-12-03 09:00 至 2026-12-04 09:00（隔夜欧美）。",
+    "scope": "检索范围：web_search / advanced_search(exa·keenable, timeRange=day) 四主题分批 + web_fetch 原文核实；结构化金油价格尝试 westockdata 但 CLI 不可用，改媒体口径；未用 research/x_search。四主题共 14 条（games 5 / ai 3 / finance 3 / world 3）。",
+    "gaps": "缺口：Google Labs 官方博客与 CNBC/Investing 正文 Cloudflare 截断或 403，仅取标题级；Gate News 腾讯 Aizao 为媒体转述单源待核；Gemini 4 Live、NVIDIA 轨道机架/ Nemotron 4 为聚合待核；霍尔木兹油轮触雷为伊朗单方声明未证实；黄金/油价为隔夜盘中与 CFD 参考口径、非结算价，未硬统一；westock CLI 不可用、北向资金未取到不硬编数字；Games Press 官方稿需登录。社区声音（last30days）本期跳过。"
+  }
+}
