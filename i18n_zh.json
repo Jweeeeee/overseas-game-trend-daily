@@ -718,5 +718,69 @@
   "crazygames:police-vs-thief-1-2-players": {
     "title": "警察大战小偷：1~2 人",
     "desc": ""
+  },
+  "crazygames:fragen": {
+    "title": " Fragen 问答",
+    "desc": ""
+  },
+  "newgrounds:1065838": {
+    "title": "希特勒悖论",
+    "desc": ""
+  },
+  "newgrounds:1065425": {
+    "title": "仪式合规部",
+    "desc": ""
+  },
+  "crazygames:timber-clicker-rng": {
+    "title": "木材点击器 RNG",
+    "desc": ""
+  },
+  "crazygames:sprunki-itn": {
+    "title": "斯普伦基",
+    "desc": ""
+  },
+  "crazygames:cubes-2048-royale": {
+    "title": "方块 2048  Royale",
+    "desc": ""
+  },
+  "crazygames:tentrix": {
+    "title": "十格方块",
+    "desc": ""
+  },
+  "crazygames:1-speed---monkey-parkour-obby": {
+    "title": "+1 速度：猴子跑酷障碍跑",
+    "desc": ""
+  },
+  "crazygames:immortals-revenge": {
+    "title": "不朽者的复仇",
+    "desc": ""
+  },
+  "crazygames:wrestle-bros": {
+    "title": "摔跤兄弟",
+    "desc": ""
+  },
+  "crazygames:kingdom-war-idle-defense": {
+    "title": "王国战争：塔防放置",
+    "desc": ""
+  },
+  "crazygames:medieval-army-conquest": {
+    "title": "中世纪军队征服",
+    "desc": ""
+  },
+  "crazygames:bank-heist": {
+    "title": "银行劫案",
+    "desc": ""
+  },
+  "crazygames:soccer-random": {
+    "title": "随机足球",
+    "desc": ""
+  },
+  "crazygames:torch-survivors-hos": {
+    "title": "火把幸存者",
+    "desc": ""
+  },
+  "crazygames:road-to-glory-champions-league-aip": {
+    "title": "荣耀之路：欧洲杯",
+    "desc": ""
   }
 }
