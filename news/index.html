@@ -70,6 +70,24 @@
   .err{background:#fff4f4;border:1px solid #f2c9c9;color:#8a2b2b;padding:16px;border-radius:12px;font-size:14px}
   .empty{padding:30px 10px;text-align:center;color:var(--sub)}
   .empty small{display:block;font-size:12px;margin-top:6px;color:#98a0aa}
+  .top20{margin-top:26px}
+  .top20 .tw-note{font-size:13px;color:var(--sub);margin:6px 0 12px}
+  .themes{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+  .theme-chip{font-size:12px;background:var(--soft);color:var(--accent);border-radius:999px;padding:4px 10px}
+  .tw-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+  table.tw{border-collapse:collapse;width:100%;min-width:640px;font-size:13px}
+  table.tw th,table.tw td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  table.tw th{background:#f7f8fa;font-weight:700;color:var(--sub);white-space:nowrap;position:sticky;top:0}
+  table.tw tr:last-child td{border-bottom:none}
+  .tw .rk{font-weight:800;color:var(--accent);min-width:26px}
+  .tw .code{font-family:ui-monospace,monospace;color:var(--sub);white-space:nowrap}
+  .tw .up{color:#d0332c;font-weight:700;white-space:nowrap}
+  .tw .down{color:#17864a;font-weight:700;white-space:nowrap}
+  .tw .why{font-size:12.5px;line-height:1.55;min-width:280px}
+  .tw .thm{font-size:11.5px;color:#8a929c;white-space:nowrap}
+  .tw .why .thm{white-space:normal;margin-top:3px}
+  .mc{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);margin:12px 0 0}
+  .mc b{color:var(--ink)}
   @media(max-width:420px){.wrap{padding:0 10px 50px}.brand h1{font-size:21px}.card{padding:16px}h2.title{font-size:20px}}
 </style>
 </head>
@@ -128,7 +146,7 @@ function normIssues(m){
   const byDate={};list.forEach(x=>{(byDate[x.date]=byDate[x.date]||[]).push(x);});
   return {list,byDate};
 }
-function renderIssue(d){
+async function renderIssue(d){
   const hl=(d.highlights||[]).map(t=>`<li>${esc(t)}</li>`).join('');
   const sections=(d.sections||[]).map(sec=>{
     const items=(sec.items||[]).map(it=>{
@@ -143,12 +161,35 @@ function renderIssue(d){
     }).join('');
     return `<section><div class="section-head"><span class="ic">${esc(sec.icon||'•')}</span><h3>${esc(sec.title)}</h3><span class="cnt">${(sec.items||[]).length} 条</span></div><div class="card">${items||'<div class="empty">本窗口未检索到可信更新</div>'}</div></section>`;
   }).join('');
+  let top20Html='';
+  try{
+    const t=await fetchJSON('data/a-share-hot-stocks-'+encodeURIComponent(d.date||'')+'.json');
+    const chips=(t.themes||[]).map(x=>`<span class="theme-chip">${esc(x.id)} ${esc(x.name)}</span>`).join('');
+    const rows=(t.stocks||[]).map(st=>{
+      const pct=Number(st.pct);
+      const cls=pct>0?'up':(pct<0?'down':'');
+      const sign=pct>0?'+':'';
+      const pctTxt=isFinite(pct)?sign+pct.toFixed(2)+'%':'—';
+      return `<tr><td class="rk">${esc(st.rank)}</td><td class="code">${esc(st.code)}</td><td>${esc(st.name)}</td><td class="thm">${esc(st.theme||'')}</td><td class="${cls}">${pctTxt}</td><td class="why">${esc(st.reason||'')}<div class="thm">${esc(st.hotspotSource||'')}</div></td></tr>`;
+    }).join('');
+    const mk=t.marketCheck||{};
+    const mcHtml=mk.tradeDate?`<div class="mc"><span>行情基准 <b>${esc(mk.tradeDate)}</b></span><span>上涨 <b>${esc(mk.upCount)}</b></span><span>下跌 <b>${esc(mk.downCount)}</b></span></div>`:'';
+    top20Html=`<section class="top20"><div class="section-head"><span class="ic">📈</span><h3>A股利好标的 TOP20 · 近3日热点映射</h3><span class="cnt">${(t.stocks||[]).length} 只</span></div>
+      <article class="card">
+        <p class="tw-note">${esc(t.basis||'')}。${esc(t.method||'')}</p>
+        <div class="themes">${chips}</div>
+        <div class="tw-scroll"><table class="tw"><thead><tr><th>#</th><th>代码</th><th>名称</th><th>主线</th><th>涨跌</th><th>利好缘由</th></tr></thead><tbody>${rows}</tbody></table></div>
+        ${mcHtml}
+        <p class="tw-note" style="margin-top:12px">${esc(t.disclaimer||'')}</p>
+      </article></section>`;
+  }catch(e){/* 该日期无 TOP20 数据则静默跳过 */}
   const f=d.footer||{};
   return `<article class="card"><div class="kicker">${esc(d.type||'日报')} · ${esc(d.date||'')}</div>
     <h2 class="title">${esc(d.type||'新闻')} · ${esc(d.date||'')}</h2>
     <p class="window">覆盖窗口：${esc(d.window||'')}</p>
     ${hl?`<div class="kicker">今日最值得看</div><ul class="hl">${hl}</ul>`:''}</article>
     ${sections}
+    ${top20Html}
     <article class="card foot"><div class="kicker">证据与缺口</div>
     ${f.time?`<p><strong>时点</strong>：${esc(f.time)}</p>`:''}
     ${f.scope?`<p><strong>范围</strong>：${esc(f.scope)}</p>`:''}
@@ -205,7 +246,7 @@ async function selectFile(file,pushHash=true){
   $('#main').innerHTML='<div class="empty">正在读取 '+esc(file)+' …</div>';
   try{
     const d=await fetchJSON('data/'+encodeURIComponent(file));
-    $('#main').innerHTML=renderIssue(d);
+    $('#main').innerHTML=await renderIssue(d);
   }catch(e){$('#main').innerHTML='<div class="err">读取 '+esc(file)+' 失败：'+esc(e.message)+'</div>';}
 }
 async function boot(){
