@@ -1,0 +1,285 @@
+{
+  "id": "2026-12-05-morning",
+  "type": "早报",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05 11:20 CST",
+  "window": "2026-12-04 09:00 - 2026-12-05 09:00（重点隔夜欧美）",
+  "highlights": [
+    "11月全球手游收入 32 亿美元、同比 -18%，为 2019 年 11 月来最差月份；Roblox 首登收入榜，王者荣耀跌至第4",
+    "Google Labs Pillowfort 与 Unity Spark 闭测密集落地，AI 原生游戏创作平台成新赛道",
+    "金价 12-04 回落至约 3653 美元（-2.15%）但周线二连阳；伊朗就霍尔木兹重开提 7 项条件"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏（欧美休闲手游）",
+      "items": [
+        {
+          "title": "11月全球手游榜单：Roblox 首登收入榜，王者荣耀跌出前三",
+          "summary": "AppMagic 数据：11月全球手游内购收入约 32 亿美元，同比 -18%、环比 -9%，为 2019 年 11 月以来最差月份。Roblox 以 7840 万美元首登收入榜；王者荣耀从第一骤降至第四（6320 万美元，环比 -39%）；Monopoly Go 7270 万美元居次。下载端 Free Fire 连续第五月第一（3330 万次），Block Blast 2320 万次超越 Roblox；多家发行商因 GTA6 首发避开 11 月新游。",
+          "image": "https://media.pocketgamer.biz/images/142512/90407/monthly-mobile-charts-november-2026-lead-image_l1200.jpg",
+          "imageCredit": "PocketGamer.biz / AppMagic",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/november-2026-mobile-game-charts/",
+              "date": "2026-12-04",
+              "note": "原文核实，含 AppMagic 月度榜单与图表"
+            }
+          ]
+        },
+        {
+          "title": "Monster Hunter Outlanders 首月 2000 万美元，日本贡献 65%",
+          "summary": "腾讯天美工作室获卡普空授权开发的 Monster Hunter Outlanders 10月底上线，首月玩家支出约 2000 万美元，排名从 264 位冲至收入榜 33 位（含 Garena 东南亚口径为第19）。日本市场贡献近 1250 万美元、占全球 65%；变现含付费货币、战令与抽卡。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/november-2026-mobile-game-charts/",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "Fortnite 全球 iOS 回归带动 11 月 870 万下载，创 2018 年来最强",
+          "summary": "Epic 与苹果长期诉讼后恢复全球 iOS 分发，11 月 iOS 新增 560 万（环比 +195%），加 Google Play 共 870 万次安装，为 5 月回归以来最强、2018 年来次高；当月收入 710 万美元创回归后新高。Top5 市场为美、法、德、英、澳。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/november-2026-mobile-game-charts/",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Google Labs 推出 Pillowfort：用 Gemini 4 画布生成可玩 2D/3D 游戏",
+          "summary": "Google Labs 于 12-03 发布实验性游戏创作工具 Pillowfort，用户在一个网页画布上通过 Gemini 4 构建、迭代并导出可玩的 2D 与 3D 游戏，目前面向七个国家的创作者开放。这是继 Unity Spark 之后又一个「提示词驱动→可玩游戏」的 AI 原生创作入口，对休闲手游原型验证与买量素材快速试错有直接参考价值。",
+          "sources": [
+            {
+              "name": "Google Blog（官方）",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+              "date": "2026-12-03",
+              "note": "官方博客，正文截断、标题与摘要级核实"
+            },
+            {
+              "name": "Gamedev AI Tools",
+              "url": "https://gamedevaitools.com/new/",
+              "date": "2026-12-04",
+              "note": "本周工具更新页，交叉佐证"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Unity Spark 开启闭测：浏览器描述想法，AI agent 实现成可玩游戏",
+          "summary": "Unity 于 12-02 发布 Unity Spark 上手指南，12-03 启动封闭测试。用户在浏览器中用自然语言描述目标游戏，AI agent 直接实现为可玩版本（含代码、WASD 移动/E 交互等控制）。官方示例展示了网页管理员如何零代码做出一款可玩游戏，适合快速原型与玩法验证。",
+          "image": "https://cdn.digitaltoday.co.kr/news/photo/202612/720221_667401_185.png",
+          "imageCredit": "DigitalToday",
+          "sources": [
+            {
+              "name": "Unity 官方博客",
+              "url": "https://unity.com/blog/how-to-use-unity-spark",
+              "date": "2026-12-02",
+              "note": "官方指南"
+            },
+            {
+              "name": "DigitalToday",
+              "url": "https://www.digitaltoday.co.kr/en/view/134277/unity-begins-closed-beta-of-unity-spark-ai-game-creation-platform",
+              "date": "2026-12-03",
+              "note": "闭测消息与配图"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI（模型 / 产品 / 工作流）",
+      "items": [
+        {
+          "title": "Gemini 4 Neon 接入 Google Search AI Mode",
+          "summary": "12-04 起，Google Search 的 AI Mode 开始支持 Gemini 4 Neon 模型，搜索用户可直接调用该模型处理更复杂查询。这标志 Gemini 4 系列从独立应用走向搜索主入口分发。",
+          "sources": [
+            {
+              "name": "9to5Google",
+              "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+              "date": "2026-12-04",
+              "note": "原文标题级核实"
+            }
+          ]
+        },
+        {
+          "title": "Google 发布 Gemini 4 Live 与 Live Translate：0.39 秒起答、70+ 语言实时翻译",
+          "summary": "Google 于 12-02 发布 Gemini 4 Live 语音模型，把首字响应延迟压到约 0.39 秒，并支持 70 多种语言边说边译；同步向消费级应用与开发者 API 铺开，目标是把语音助手的尴尬停顿降到最低。",
+          "sources": [
+            {
+              "name": "Real Python",
+              "url": "https://realpython.com/ai-news-weekly-2026-12-04/",
+              "date": "2026-12-04",
+              "note": "周报核实"
+            },
+            {
+              "name": "join.dev",
+              "url": "https://join.dev/news/ai/2026-12-04/",
+              "date": "2026-12-04",
+              "note": "交叉佐证"
+            }
+          ]
+        },
+        {
+          "title": "Amazon 发布可自由下载的大型编程 AI 模型",
+          "summary": "12-04 消息：Amazon 放出一款可下载的大型代码生成模型，开发者可本地部署使用，延续「开放权重 + 编码代理」的路线。具体参数与许可条款以厂商发布页为准。",
+          "sources": [
+            {
+              "name": "Real Python",
+              "url": "https://realpython.com/ai-news-weekly-2026-12-04/",
+              "date": "2026-12-04",
+              "note": "周报核实，单源待核模型细节"
+            }
+          ]
+        },
+        {
+          "title": "订阅与 Agent 计费调整：OpenAI dots 纳入 Plus、Anthropic 给 Max/Ultra 加月度 API 额度",
+          "summary": "本周（11-30 至 12-05）两项影响工作流的调整：OpenAI 于 12-02 把 dots 功能免费纳入 ChatGPT Plus（含英国/欧盟/瑞士）；Anthropic 为 Max 与 Ultra 订阅增加月度 API 额度，改变「订阅 vs 按量控制台」的成本取舍。均为周报聚合，具体额度以官方账单页为准。",
+          "sources": [
+            {
+              "name": "TrustLoud 周报",
+              "url": "https://trustloud.com/ai-news-this-week-nov-30-dec-6-2026/",
+              "date": "2026-12-04",
+              "note": "聚合待核"
+            },
+            {
+              "name": "AI Journey 周报",
+              "url": "https://aijourney.space/updates/weekly/2026-12-05/",
+              "date": "2026-12-05",
+              "note": "聚合待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经（轻量）",
+      "items": [
+        {
+          "title": "【AI&科技线】Gemini 4 Neon 进入搜索 AI Mode，AI 分发渠道进一步集中",
+          "summary": "Google 把 Gemini 4 Neon 接入搜索的 AI Mode，意味着旗舰模型的分发从独立 App 扩展到全球搜索入口。对产业链而言，模型能力正被平台方整合进流量主入口，第三方 AI 应用的获客成本与差异化空间将被重新定价。",
+          "sources": [
+            {
+              "name": "9to5Google",
+              "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+              "date": "2026-12-04",
+              "note": "事件源，产业解读为本报分析"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】Amazon 开放权重编程模型，编码代理竞争转向可本地部署",
+          "summary": "Amazon 发布可下载的大型编程 AI 模型，延续开放权重路线。叠加本周 OpenAI dots 下放 Plus、Anthropic 增加订阅 API 额度，主流厂商的竞争焦点正从「闭源能力领先」转向「部署形态与单位成本」。",
+          "sources": [
+            {
+              "name": "Real Python",
+              "url": "https://realpython.com/ai-news-weekly-2026-12-04/",
+              "date": "2026-12-04",
+              "note": "周报核实，单源待核"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】金价 12-04 回落至约 3653 美元（-2.15%），周线仍二连阳；布伦特约 92 美元",
+          "summary": "以 12-03 收盘为基准：12-04 现货黄金参考价约 3653.15 美元/盎司，日跌约 2.15%（CFD 口径）；布伦特原油约 92.01 美元/桶，日跌约 1.00%；美元指数一度触及 21 个月高位后回落。美国弱就业数据缓和了对进一步加息的担忧，金价周线仍录得连续第二周上涨。对比基准=12-03 收盘，时点=2026-12-04 美股时段，口径=CFD/期货参考价，非交易所结算价。",
+          "sources": [
+            {
+              "name": "Centino Capital",
+              "url": "https://centrinocapital.com/insights/market-news-2026-12-04",
+              "date": "2026-12-04",
+              "note": "原文核实，CFD 参考价"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html",
+              "date": "2026-12-04",
+              "note": "标题级，正文 Cloudflare 截断"
+            },
+            {
+              "name": "CNBC（美元）",
+              "url": "https://www.cnbc.com/2026/12/04/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow.html",
+              "date": "2026-12-04",
+              "note": "标题级"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "伊朗就重开霍尔木兹提 7 项条件，特朗普称进一步打击「合理」",
+          "summary": "伊朗方面提出重开霍尔木兹海峡的七项条件，特朗普表示对伊朗进一步打击「说得通」，对峙叠加扫雷损伤与军事压力。同期一架美军 F-16 在霍尔木兹附近坠毁，飞行员被美军无人艇救起（华尔街日报引述知情人士）。",
+          "sources": [
+            {
+              "name": "World Watch",
+              "url": "https://worldwatch.media/en/digest/2026-12-05",
+              "date": "2026-12-05",
+              "note": "原文核实"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/world/2026/12/05",
+              "date": "2026-12-05",
+              "note": "标题级"
+            },
+            {
+              "name": "Iran International",
+              "url": "https://www.iranintl.com/en/liveblog/202612032147",
+              "date": "2026-12-05",
+              "note": "直播转述，单源待核"
+            }
+          ]
+        },
+        {
+          "title": "特朗普：不预期普京出席本月佛罗里达 G20 峰会",
+          "summary": "特朗普 12-04 表示，不预期俄罗斯总统普京出席本月在佛罗里达举行的 G20 峰会，莫斯科将改派一名高级官员与会。此前特朗普曾邀请普京参会。",
+          "sources": [
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-5-2026",
+              "date": "2026-12-05",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "俄罗斯萨罗夫核中心爆炸致 5 人死亡（多源聚合，待官方确认）",
+          "summary": "多源聚合报道：俄罗斯萨罗夫（Sarov）一处核研究中心发生爆炸，官方称造成 5 人死亡；由 Sky News 首发、多家媒体跟进。目前细节有限，伤亡与原因以俄方正式通报为准。",
+          "sources": [
+            {
+              "name": "Balusco（多源聚合）",
+              "url": "https://balusco.com/uk/world",
+              "date": "2026-12-05",
+              "note": "聚合标题级，待官方确认"
+            },
+            {
+              "name": "新华社每日世界简报",
+              "url": "https://english.news.cn/20261205/8ea3364f78e142f986a99d25006bcd49/c.html",
+              "date": "2026-12-05",
+              "note": "标题级"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-05 11:20 CST",
+    "scope": "覆盖 2026-12-04 09:00 至 12-05 09:00（重点隔夜欧美）；四主题共 15 条，另附 A股利好标的 TOP20 版块。",
+    "gaps": "①CNBC 两篇金价/美元正文被 Cloudflare 截断，仅标题级；Google Pillowfort 官方博客正文截断，按标题与摘要级核实；Balusco/新华社为聚合标题级，萨罗夫爆炸待官方确认。②本轮未用 research（避免 verified 触发词典垃圾）/x_search。③westock CLI 不可用（NO_WESTOCK_IN_PATH），A股行情与 TOP20 沿用 12-04 周五收盘快照；今日周六休市，早报不出【A股行情】子模块。④Anthropic/Amazon 模型细节为周报单源聚合，以厂商发布页为准。⑤图片均为检索返回的真实 URL，未编造。"
+  }
+}
