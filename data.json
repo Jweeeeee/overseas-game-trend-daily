@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:35:29.968Z",
+  "generatedAt": "2026-12-06T01:03:25.591Z",
   "sites": [
     "CrazyGames",
     "Coolmath Games",
@@ -9,6 +9,130 @@
   ],
   "note": "GamePix / itch.io 因 Cloudflare 403 未纳入；截图为站点实际提供的封面/图，有几张放几张。",
   "reports": [
+    {
+      "date": "2026-12-06",
+      "from": "2026-12-05",
+      "demo": false,
+      "siteStatus": [
+        {
+          "name": "CrazyGames",
+          "before": 15,
+          "now": 15
+        },
+        {
+          "name": "Coolmath Games",
+          "before": 15,
+          "now": 15
+        },
+        {
+          "name": "Game Jolt",
+          "before": 36,
+          "now": 36
+        },
+        {
+          "name": "Newgrounds",
+          "before": 41,
+          "now": 41
+        },
+        {
+          "name": "Kongregate",
+          "before": 49,
+          "now": 49
+        }
+      ],
+      "top": [
+        {
+          "site": "Newgrounds",
+          "siteKey": "newgrounds",
+          "id": "newgrounds:1065655",
+          "title": "Fracta",
+          "detail": "https://www.newgrounds.com/portal/view/1065655",
+          "meta": "",
+          "rankNow": 1,
+          "nNow": 41,
+          "rankBefore": null,
+          "nBefore": 41,
+          "delta": 1,
+          "isNew": true,
+          "cover": "https://picon.ngfiles.com/1065000/flash_1065655_card.webp?f1796237036",
+          "desc": "",
+          "titleZh": "分形",
+          "descZh": ""
+        },
+        {
+          "site": "Newgrounds",
+          "siteKey": "newgrounds",
+          "id": "newgrounds:1064990",
+          "title": "CMAN!!",
+          "detail": "https://www.newgrounds.com/portal/view/1064990",
+          "meta": "",
+          "rankNow": 5,
+          "nNow": 41,
+          "rankBefore": 8,
+          "nBefore": 41,
+          "delta": 0.075,
+          "isNew": false,
+          "cover": "https://picon.ngfiles.com/1064000/flash_1064990_card.webp?f1795931793",
+          "desc": "",
+          "titleZh": "CMAN!!",
+          "descZh": ""
+        },
+        {
+          "site": "Newgrounds",
+          "siteKey": "newgrounds",
+          "id": "newgrounds:1061495",
+          "title": "Season Shift",
+          "detail": "https://www.newgrounds.com/portal/view/1061495",
+          "meta": "",
+          "rankNow": 37,
+          "nNow": 41,
+          "rankBefore": 39,
+          "nBefore": 41,
+          "delta": 0.05,
+          "isNew": false,
+          "cover": "https://picon.ngfiles.com/1061000/flash_1061495_card_fallback.jpg?f1794257244",
+          "desc": "Shift the world",
+          "titleZh": "季节更迭",
+          "descZh": "改变世界。"
+        },
+        {
+          "site": "Newgrounds",
+          "siteKey": "newgrounds",
+          "id": "newgrounds:1065259",
+          "title": "Smack My Meat Around",
+          "detail": "https://www.newgrounds.com/portal/view/1065259",
+          "meta": "",
+          "rankNow": 8,
+          "nNow": 41,
+          "rankBefore": 9,
+          "nBefore": 41,
+          "delta": 0.025,
+          "isNew": false,
+          "cover": "https://picon.ngfiles.com/1065000/flash_1065259_card.webp?f1796061700",
+          "desc": "",
+          "titleZh": "暴打我的肉",
+          "descZh": ""
+        },
+        {
+          "site": "Newgrounds",
+          "siteKey": "newgrounds",
+          "id": "newgrounds:1062547",
+          "title": "My Beautiful Son",
+          "detail": "https://www.newgrounds.com/portal/view/1062547",
+          "meta": "",
+          "rankNow": 24,
+          "nNow": 41,
+          "rankBefore": 25,
+          "nBefore": 41,
+          "delta": 0.025,
+          "isNew": false,
+          "cover": "https://picon.ngfiles.com/1062000/flash_1062547_card_fallback.jpg?f1794771443",
+          "desc": "Collect food for your new found son in a dangerous forest",
+          "titleZh": "我美丽的儿子",
+          "descZh": "在危险的森林里为你新出生的儿子收集食物。"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "from": "2026-12-04",
