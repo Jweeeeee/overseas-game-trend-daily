@@ -858,5 +858,29 @@
   "newgrounds:1065655": {
     "title": "分形",
     "desc": ""
+  },
+  "newgrounds:1061308": {
+    "title": "RPG²",
+    "desc": "RPG 角色扮演"
+  },
+  "newgrounds:1062739": {
+    "title": "跳跃",
+    "desc": "一款关于男子对抗侵入性念头的短篇游戏。"
+  },
+  "newgrounds:1060749": {
+    "title": "扎斯塔瓦",
+    "desc": "王国已经消亡。没人记得它是否真的存在过，只记得它之后发生的事……"
+  },
+  "kongregate:/en/games/Tamasenco/wild-west-saga": {
+    "title": "狂野西部传奇",
+    "desc": ""
+  },
+  "kongregate:/en/games/kanoapps/mob-wars-la-cosa-nostra": {
+    "title": "黑帮战争：我们的事业",
+    "desc": ""
+  },
+  "kongregate:/en/games/restorationgl/project-restoration": {
+    "title": "修复计划",
+    "desc": ""
   }
 }
