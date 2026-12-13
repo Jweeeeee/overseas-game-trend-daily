@@ -970,5 +970,53 @@
   "crazygames:drift-hunters": {
     "title": "漂移猎手",
     "desc": ""
+  },
+  "newgrounds:1066895": {
+    "title": "超级礼物交换",
+    "desc": "一款围绕节日礼物交换展开的轻松小游戏。"
+  },
+  "newgrounds:1066499": {
+    "title": "给我果汁！",
+    "desc": "一款以果汁为主题的休闲小游戏。"
+  },
+  "crazygames:build-and-crush": {
+    "title": "建造与粉碎",
+    "desc": "先搭建再摧毁的沙盒建造类休闲游戏。"
+  },
+  "crazygames:london-black-cab-driver": {
+    "title": "伦敦黑色出租车司机",
+    "desc": "扮演伦敦经典黑色出租车司机的驾驶模拟游戏。"
+  },
+  "crazygames:indian-bike-driving-3d": {
+    "title": "印度摩托驾驶 3D",
+    "desc": "3D 摩托车驾驶模拟游戏。"
+  },
+  "coolmath:rodha-2": {
+    "title": "罗达 2",
+    "desc": "Rodha 系列续作，战车驾驶与特技题材游戏。"
+  },
+  "crazygames:grow-a-garden---growden-io": {
+    "title": "成长花园.io",
+    "desc": "Grow a Garden 风格的种植经营类多人小游戏。"
+  },
+  "crazygames:thief-puzzle": {
+    "title": "小偷谜题",
+    "desc": "以潜行偷取为题材的益智解谜游戏。"
+  },
+  "crazygames:dude-vs-winter": {
+    "title": "老兄大战寒冬",
+    "desc": "生存对抗题材的休闲动作游戏。"
+  },
+  "crazygames:bao-pile-sort-the-shop": {
+    "title": "包包堆叠：整理商店",
+    "desc": "商店整理与物品分类归类类小游戏。"
+  },
+  "crazygames:airline-pilot-simulator-3d": {
+    "title": "飞行员模拟 3D",
+    "desc": "3D 客机飞行驾驶模拟游戏。"
+  },
+  "crazygames:playground": {
+    "title": "游乐场",
+    "desc": "一个开放式的立体沙盒游戏，创意与破坏并存——你可以建造宏伟城市、策划史诗大战，或尽情制造混乱。"
   }
 }
