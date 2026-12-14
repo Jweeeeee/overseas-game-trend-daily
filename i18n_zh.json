@@ -1018,5 +1018,41 @@
   "crazygames:playground": {
     "title": "游乐场",
     "desc": "一个开放式的立体沙盒游戏，创意与破坏并存——你可以建造宏伟城市、策划史诗大战，或尽情制造混乱。"
+  },
+  "newgrounds:1067689": {
+    "title": "圣母升天（2019）",
+    "desc": ""
+  },
+  "crazygames:gin-rummy-zal": {
+    "title": "Gin Rummy Mania",
+    "desc": ""
+  },
+  "crazygames:find-the-cow-lqn": {
+    "title": "找牛",
+    "desc": ""
+  },
+  "crazygames:bear-s-fish-farm": {
+    "title": "熊的鱼塘",
+    "desc": ""
+  },
+  "crazygames:open-house": {
+    "title": "开放日",
+    "desc": ""
+  },
+  "crazygames:yatzy": {
+    "title": "雅茨",
+    "desc": ""
+  },
+  "crazygames:hidden-object-street-of-secrets": {
+    "title": "隐藏物体：秘密街道",
+    "desc": ""
+  },
+  "crazygames:what-s-the-difference-online": {
+    "title": "有什么不同？",
+    "desc": ""
+  },
+  "crazygames:crazy-combos": {
+    "title": "疯狂组合",
+    "desc": ""
   }
 }
