@@ -1,0 +1,264 @@
+{
+  "id": "2026-12-08-evening",
+  "type": "晚报",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08 21:30 CST",
+  "window": "2026-12-08 09:00 - 18:00（当日；本期延迟至 21:21 执行，覆盖原定窗口）",
+  "highlights": [
+    "Misfitz 等轻量撤离射击 12-08 集中上线，休闲赛道新品与买量数据同步升温",
+    "【AI×游戏开发】Google 官方博客发布 Pillowfort，对话/圈注即可生成可玩 2D/3D 游戏",
+    "OpenAI 与 Anthropic 首次公开模型进步“速度计”，但刹车阈值分歧未解；A股三大指数收涨、国防军工领涨"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "Misfitz 12-08 上线：前 King/Supercell 团队做轻量撤离射击",
+          "summary": "Antihero Studios（2024 年成立、多名前 King/Supercell 员工，今年早期融资 450 万美元）的类 Brawl Stars 撤离射击 Misfitz 于 12-08 登陆 iOS/Android，主打 2–7 分钟一局的快节奏、随时可脱队单飞的社交玩法；同日 Godforge（类 Raid: Shadow Legends）开启第二轮两周 beta。",
+          "image": "https://media.pocketgamer.com/artwork/na-38958-1796303283/misfitz-characters-and-relics-1-_jpg_820.jpg",
+          "sources": [
+            {
+              "name": "PocketGamer",
+              "url": "https://pocketgamer.com/misfitz/available-for-pre-registration",
+              "date": "2026-12-03",
+              "note": ""
+            },
+            {
+              "name": "Mobilegamer.biz",
+              "url": "https://mobilegamer.biz/new-game-digest-petit-planet-misfitz-cut-the-rope-two-new-century-games-mo-co-more",
+              "date": "2026-12-04",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "本周新游与休闲赛道：Petit Planet 全球上线、Century Games 加码 merge",
+          "summary": "HoYoverse  cozy 生活模拟《Petit Planet》12-04 全球上线 iOS/Android/PC；Whiteout Survival 厂商 Century Games 新上架两款 merge-and-makeover  puzzler；Cut the Rope Remastered 脱离 Apple Arcade 独占，2.99 美元买断。休闲/合成赛道新品节奏密集。",
+          "sources": [
+            {
+              "name": "Appgamer",
+              "url": "https://appgamer.com/new-cozy-games-for-mobile-in-december-2026",
+              "date": "2026-12-07",
+              "note": ""
+            },
+            {
+              "name": "Mobilegamer.biz",
+              "url": "https://mobilegamer.biz/new-game-digest-petit-planet-misfitz-cut-the-rope-two-new-century-games-mo-co-more",
+              "date": "2026-12-04",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "买量变现数据：AppLovin 主导休闲游戏应用内广告",
+          "summary": "AppsFlyer 数据：AppLovin 11 月承载 Whiteout Survival 95%、Block Blast 65%、Coin Master/Royal Match 各约 65%/64% 的应用内广告展示；GTA VI 上市周末曾致手游下载短期下滑，感恩节后美国手游安装回升 16.9%、IAP 收入增 10.8%。",
+          "sources": [
+            {
+              "name": "Mobilegamer.biz",
+              "url": "https://mobilegamer.biz/data-digest-gta-vi-dents-downloads-applovin-dominates-in-app-ads-sled-surfers-stats-more",
+              "date": "2026-12-02",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Google 官方发布 Pillowfort：Gemini 4 驱动的 2D/3D 游戏创作画布",
+          "summary": "Google Labs 官方博客 12-03 发布实验性游戏创作画布 Pillowfort：浏览器端从想法/手绘草图/remix 现有游戏起步，AI 承担编码与素材生成，用户可在画布上圈注、涂画、钉评论直接改游戏，支持分享链接与导出 ZIP；与 ustwo、plai 及独立开发者共建，首批在美/印/日/墨/尼日利亚/巴基斯坦/菲律宾对 18+ 开放。",
+          "sources": [
+            {
+              "name": "Google Blog（官方主域）",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort",
+              "date": "2026-12-03",
+              "note": ""
+            },
+            {
+              "name": "Deccan Herald",
+              "url": "https://deccanherald.com/technology/artificial-intelligence/pillowfort-google-launches-advanced-gen-ai-tool-to-build-2d-and-3d-games-4246266",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Unity Spark：对话描述即可在浏览器生成可玩游戏",
+          "summary": "Unity 官方博客介绍 Unity Spark——浏览器端的 AI 游戏创作工具：用自然语言描述游戏，AI agent 调用 Asset Store 现成素材或自动生成素材完成搭建，用户通过对话继续调整；面向 18+ 创作者、邀请制封闭 beta，采用 AI credits 计费。定位“AI 打杂、设计在你手里”。",
+          "sources": [
+            {
+              "name": "Unity Blog（官方）",
+              "url": "https://unity.com/blog/how-to-use-unity-spark",
+              "date": "2026-12-02",
+              "note": ""
+            },
+            {
+              "name": "Unity Blog（案例）",
+              "url": "https://unity.com/blog/how-a-web-manager-built-a-video-game-with-unity-spark",
+              "date": "2026-12-02",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "OpenAI 与 Anthropic 首次公开模型进步“速度计”，刹车阈值却不一致",
+          "summary": "两家头部实验室首次披露衡量模型进步的内部指标：OpenAI 报告基础模型 log-perplexity 从 2022 年约 0.99 降至当前 GPT-6.2 Astra 的 0.76、未发布模型 0.73；Anthropic 报告同类分数从 2023 年 3 月 0.313 降至 2026 年 9 月 Claude Fable 5.2 的 0.237、未发布模型 0.225。双方都认为该指标商业敏感、此前秘不外宣。",
+          "sources": [
+            {
+              "name": "Fast Company",
+              "url": "https://fastcompany.com/91654551/anthropic-reveals-a-closely-guarded-metric-in-the-push-to-slow-down-ai",
+              "date": "2026-12-07",
+              "note": ""
+            },
+            {
+              "name": "Yahoo Finance / AFP",
+              "url": "https://finance.yahoo.com/news/politics/articles/openai-anthropic-unveil-ai-speedometers-070007275.html",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "“有速度计、无刹车”：度量单位与 slowing threshold 仍未达成共识",
+          "summary": "OpenAI 与 Anthropic 就“何时该减速”公开辩论：双方指标口径不可比，Anthropic 认为 OpenAI 的指标易被游戏化；Google 未披露任何指标。两家近月因安全事件已实际踩过刹车（OpenAI 暂停 8/9 月部分训练、Anthropic 把下一轮推迟至 1 月），但在 Google/Meta 竞争下并未停下发布新模型。",
+          "sources": [
+            {
+              "name": "Euronews / AFP",
+              "url": "https://euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-not-on-the-li",
+              "date": "2026-12-08",
+              "note": ""
+            },
+            {
+              "name": "Yahoo Finance / AFP",
+              "url": "https://finance.yahoo.com/news/politics/articles/openai-anthropic-unveil-ai-speedometers-070007275.html",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】英伟达芯片卖家转向美国数据中心订单，BIS 新规挤压海外独立产能",
+          "summary": "CNBC 12-08 引述消息人士：因商务部 BIS 于 11-19 生效的新规对境外芯片出货加严合规，部分英伟达芯片卖家优先接美国本土数据中心订单（含两笔合计约 1.5 亿美元服务器交易）；规则豁免五个新许可国（印尼、马来西亚、新加坡、泰国、巴西）的美国母公司但需月度报告，分析称利好美国 hyperscaler、挤压东南亚独立算力。",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】政治局会议定调 2027：完善资本市场稳市机制，财政积极+货币适度宽松",
+          "summary": "中共中央政治局 12-07 开会分析研究 2027 年经济工作，提出“稳中求进、以进促稳”，实施更加积极有效的财政政策与适度宽松的货币政策，并明确“完善资本市场稳市机制、促进资本市场平稳健康发展”，为中央经济工作会议定调；对 A股风险偏好形成政策面支撑。",
+          "sources": [
+            {
+              "name": "新浪财经 / 博时市场点评",
+              "url": "https://cj.sina.cn/articles/view/6192937794/17120bb4202002x1u5",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】COMEX 黄金收 3805.70 美元涨 0.59%，白银跌 1.46%；布油 90.26",
+          "summary": "财联社 12-08：COMEX 黄金期货收 3805.70 美元/盎司、较前一交易日 +0.59%，COMEX 白银 45.45 美元 -1.46%；现货金 12-08 在 3776–3783 美元区间震荡（对比 12-04 收盘 3794.59）。FT 12-08 10:45 GMT 快照：布伦特 90.26 美元 +0.41%、WTI 82.07 美元 +0.59%。美元指数回落至 104.66，市场定价本周加息 25bp。口径：COMEX 期货收盘 + 现货/CFD 快照，对比基准为前一交易日收盘。",
+          "sources": [
+            {
+              "name": "财联社",
+              "url": "https://m.cls.cn/detail/2555508",
+              "date": "2026-12-08",
+              "note": ""
+            },
+            {
+              "name": "FT Markets",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=COMEX+Gold",
+              "date": "2026-12-08",
+              "note": ""
+            },
+            {
+              "name": "同花顺财经",
+              "url": "https://news.10jqka.com.cn/20261208/c682648502.shtml",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】三大指数收涨、国防军工领涨，两市成交 1.57 万亿",
+          "summary": "12-08 收盘：上证指数 3639.59 点 +1.08%、深证成指 10768.18 点 +1.59%、创业板指 2335.84 点 +1.51%、科创50 +2.85%；两市成交 15687.46 亿元（较前一交易日回落），5235 只上涨/312 只下跌。申万一级 28 个行业上涨，国防军工 +4.36% 领涨，有色金属、美容护理各 +3.79%；银行 -0.96%、食品饮料 -0.79% 居跌幅前列。两融余额 22182.44 亿元。数据来源 Wind/新浪财经，截至 12-08 收盘。",
+          "sources": [
+            {
+              "name": "新浪财经 / 博时（Wind）",
+              "url": "https://cj.sina.cn/articles/view/6192937794/17120bb4202002x1u5",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "美国政府停摆倒计时：12-11 资金截止，两党围绕伊朗战争资金妥协",
+          "summary": "距 12-11 资金截止仅数日，参众两院就短期支出法案谈判，民主党推动借机限制对伊朗军事行动、部分共和党人同意切断“进攻性行动”资金、民主党或追加弹药补充资金作为交换；几乎无人愿在圣诞前停摆，但停摆期限与伊朗授权深度绑定，下一步截止或推至明年 3 月。",
+          "sources": [
+            {
+              "name": "USA Today",
+              "url": "https://usatoday.com/story/news/politics/2026/12/07/congress-shutdown-deal-iran-war-funding/93091990007",
+              "date": "2026-12-07",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "特朗普放话“不再需要与伊朗打交道”，称伊朗已无石油",
+          "summary": "特朗普 12-08 对记者称伊朗“已走到尽头”、“我们不再需要与德黑兰打交道，他们没有石油”，并谈及可能的政府停摆。华盛顿与耶路撒冷紧张关系亦有升温报道（社媒/电视快讯转述，待主流媒体正文核实）。",
+          "sources": [
+            {
+              "name": "ILTV News（快讯转述）",
+              "url": "https://www.youtube.com/watch?v=ChmGtV-XPj0",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "德国极右翼 AfD 首次谋求执掌部分政府",
+          "summary": "纽约时报 12-08 实时报道：德国极右翼德国选择党（AfD）在首次争取参与执政的努力中未达目标，但已具备执政资格，问题只剩层级——包括最高层级。欧洲政治右移再受关注。",
+          "sources": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-08 21:30 CST",
+    "scope": "覆盖 12-08 09:00—18:00（本期延迟至 21:21 执行，按原定窗口取材），四主题共 14 条；晚报刊【A股行情】子模块。社区声音本期省略；X 直连未用 x_search。",
+    "gaps": "本轮未用 research/x_search（避免 verified 词典垃圾与直连不可达）；特朗普对伊朗表态为社媒/电视快讯转述、待主流媒体正文核实；Google Pillowfort/Unity Spark 用官方主域博客核实；黄金油价为 COMEX 期货收盘 + CFD 快照口径、非交易所逐笔；A股成交额/资金为 Wind 转述口径；早报 TOP20 文件本期由收盘行情覆盖更新；延迟执行已在窗口字段披露。"
+  }
+}
