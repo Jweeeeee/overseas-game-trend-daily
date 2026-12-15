@@ -1,0 +1,283 @@
+{
+  "id": "2026-12-15-evening",
+  "type": "晚报",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15 18:06 CST",
+  "window": "2026-12-15 09:00 - 18:00",
+  "highlights": [
+    "游戏并购密集：Kakao Games 7400 万美元拿下 Me2on 39.56%、Scopely 35 亿美元收购 Niantic 游戏部门（含 Pokémon Go）；Moon Active 年内第三轮裁员约 200 人。",
+    "【AI×游戏开发】Epic 发布 Unreal Engine 5.9，Unreal Canvas 可在编辑器内从文本生成概念图/3D 网格/视频；DeepSeek V4.1 Flash 1214 上线（第三方追踪，单源待核）。",
+    "A股 12-15 沪指 3627.56 -0.14%、深成指 +0.21%、创业板 +0.28%、成交 1.36 万亿；金价 CFD 3704.53 美元 +1.11%，G20 迈阿密峰会开幕、习近平呼吁开放合作。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "Kakao Games 7400 万美元收购 Me2on 39.56% 股权，押注社交赌场经常性收入",
+          "summary": "Game Dev Wire 12-15 报道：Kakao Games 以 980 亿韩元（约 7400 万美元）收购社交赌场与休闲游戏厂商 Me2on 39.56% 股权，成为最大股东，交易 11-27 交割、12-14 完成披露。Me2on 前三季度营收 699 亿韩元、营业利润 113 亿韩元（利润率超 16%），超 80% 收入来自海外。这是双 CEO（金泰焕、李时宇）2026 年 6 月上任后首笔收购，意在用可预期的经常性收入平滑爆款波动、获取北美/欧洲营销能力；Kakao Games 截至 Q3 累计营业亏损 748 亿韩元。行业信号：成体系的休闲/社交赌场组合当前享溢价倍数。",
+          "image": "https://gamedevwire.com/media/0e/0ee22fdbf9e36f9f.1280.webp",
+          "imageCredit": "Game Dev Wire / pixabay · Kakao Games 收购 Me2on",
+          "sources": [
+            {
+              "name": "Game Dev Wire",
+              "url": "https://gamedevwire.com/articles/kakao-games-buys-control-of-me2on-in-74m-stake-deal",
+              "date": "2026-12-15",
+              "note": "行业媒体，转述 Business Korea 原始报道"
+            },
+            {
+              "name": "Business Korea（原文）",
+              "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283223",
+              "date": "2026-12-15",
+              "note": "原始来源"
+            }
+          ]
+        },
+        {
+          "title": "Scopely 35 亿美元收购 Niantic 游戏部门，Pokémon Go 易主",
+          "summary": "AK&M 12-15 报道：沙特公共投资基金（PIF）旗下 Scopely 已达成协议，以 35 亿美元收购 Niantic 的游戏开发部门，其中包括 Pokémon Go。交易延续近月游戏行业并购密集态势（此前 Scopely 收 Niantic、EQT 收 Keywords 等），对买量变现与存量 IP 运营格局有直接影响。单一媒体转述、条款细节待官方确认，标单源待核。",
+          "sources": [
+            {
+              "name": "AK&M EN",
+              "url": "https://www.akm.ru/eng/news/saudi-arabia-s-scopely-acquires-pok-mon-go-developer-from-niantic-for-3-5-billion/",
+              "date": "2026-12-15",
+              "note": "媒体转述，单源待核"
+            }
+          ]
+        },
+        {
+          "title": "Moon Active 年内第三轮裁员约 200 人，营收却预计创纪录",
+          "summary": "Game Dev Wire 12-15 报道：《皇室战争》开发商 Moon Active 再裁约 200 人（约占员工 10%），为 2026 年第三轮裁员，但公司预测 2026 年营收将创纪录。WireIsrael 同日指出以色列游戏业呈现「营收创纪录 + 数百人裁员」悖论——AI 提效与组织精简同步发生，是欧美休闲手游人力结构变化的观察样本。",
+          "sources": [
+            {
+              "name": "Game Dev Wire",
+              "url": "https://gamedevwire.com/articles/moon-active-cuts-200-more-jobs-in-third-layoff-round-of-a-record-revenue-year",
+              "date": "2026-12-15",
+              "note": "行业媒体"
+            },
+            {
+              "name": "WireIsrael",
+              "url": "https://www.wireisrael.com/news/israeli-gaming-layoffs-ai-15",
+              "date": "2026-12-15",
+              "note": "交叉来源"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Unreal Engine 5.9 上线 Unreal Canvas：编辑器内从文本生成概念图/网格/视频",
+          "summary": "Animation World Network 12-14 报道：Epic Games 发布 Unreal Engine 5.9，推出实验性工作区 Unreal Canvas，美术可直接从文本提示生成概念图、图像、3D 网格与视频，并扩展了与 AI 智能体协作的工具链。Epic 开发者社区同步上线「用 Canvas 与 AI 智能体搭建机机甲蟹」实操课程，展示从网格生成到组装的完整流程。属 AI 在美术资产生产环节的可上手工作流。AWN 原文抓取遇 Cloudflare 验证，细节以检索摘要 + Epic 官方课程页为准。",
+          "sources": [
+            {
+              "name": "Animation World Network",
+              "url": "https://www.awn.com/news/unreal-engine-59-puts-image-mesh-and-video-generation-editor",
+              "date": "2026-12-14",
+              "note": "行业媒体，抓取受 Cloudflare 验证，以检索摘要为准"
+            },
+            {
+              "name": "Epic Developer Community · 官方课程",
+              "url": "https://dev.epicgames.com/community/learning/courses/YWO/building-a-mech-crab-in-unreal-engine-5-9-with-unreal-canvas-and-ai-agents",
+              "date": "2026-12-14",
+              "note": "官方一手，实操案例"
+            }
+          ]
+        },
+        {
+          "title": "Roblox 测试移动端前置广告，创作者无法选择退出",
+          "summary": "Gaming.net 12-15 报道：Roblox 开始测试移动端 pre-roll 前置广告，且创作者无法选择退出（no creator opt-out）。在平台买量与变现竞争加剧（AppLovin 收紧中介市场、Meta 回归）的背景下，这一变化直接影响中小开发者的广告收益分配与用户体验，值得休闲手游团队跟踪。",
+          "sources": [
+            {
+              "name": "Gaming.net",
+              "url": "https://www.gaming.net/roblox-to-test-mobile-pre-roll-ads-with-no-creator-opt-out/",
+              "date": "2026-12-15",
+              "note": "行业媒体"
+            },
+            {
+              "name": "Gamigion · AppLovin 中介市场",
+              "url": "https://www.gamigion.com/applovin-tightens-its-grip-on-mediation-meta-is-back/",
+              "date": "2026-12-15",
+              "note": "变现格局交叉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "DeepSeek 发布 V4.1 Flash 1214：24 小时内唯一确认的新模型",
+          "summary": "模型发布追踪站 benchlm.ai / llm-stats 记录：截至 12-15，最近 24 小时内唯一确认的新模型发布为 DeepSeek V4.1 Flash 1214（12-14 至 12-15）；本周共 12 款，含 Cloudflare Clef 2、OpenAI GPT-6.3 Astra 等。第三方追踪站口径、非厂商公告，标单源待核。",
+          "sources": [
+            {
+              "name": "BenchLM · New AI Models",
+              "url": "https://benchlm.ai/model-updates",
+              "date": "2026-12-15",
+              "note": "第三方追踪站"
+            },
+            {
+              "name": "LLM Stats · AI Updates",
+              "url": "https://llm-stats.com/llm-updates",
+              "date": "2026-12-15",
+              "note": "交叉追踪"
+            }
+          ]
+        },
+        {
+          "title": "Google Gemini Enterprise Agent 平台 12-15 更新：Harbor 沙盒环境化智能体评估",
+          "summary": "Google Cloud 官方发布说明 12-15 新增 Feature Preview：可在 Harbor 沙盒中用环境化方式评估智能体，测试其执行 shell、文件、技能等多步任务的能力；该平台可直接集成 Google Workspace 并连接多个外部云平台数据。属 AI 工程与智能体评测方向的官方更新。",
+          "sources": [
+            {
+              "name": "Google Cloud · Gemini Enterprise Agent Platform Release Notes",
+              "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+              "date": "2026-12-15",
+              "note": "官方一手"
+            },
+            {
+              "name": "Google Blog · Gemini agent 扩展",
+              "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+              "date": "2026-12-15",
+              "note": "官方博客"
+            }
+          ]
+        },
+        {
+          "title": "美股科技/芯片股集体下挫，AI 叙事降温叠加 Oracle 财报前观望",
+          "summary": "CNBC / MarketWatch 报道：周一（12-14）美股三大指数收跌——道指 -1.01% 报 48499.55、标普 500 -1.15% 报 6984.58、纳指 -1.18% 报 23308.75，科技与芯片股领跌，市场在 Oracle 盘后财报前观望。Ryan Detrick 指出标普 12 月已跌 4.4%，若年末无反弹将出现史上首次「连续四个月下跌」。隔夜口径，供 AI/科技情绪面参考。",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+              "date": "2026-12-14",
+              "note": "指数收盘数据"
+            },
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-last-week-oracle-results-on-tap",
+              "date": "2026-12-14",
+              "note": "科技股抛售交叉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】Oracle 云营收增 62%、RPO 达 6640 亿美元；全球半导体营收 2026 年料达 1.9 万亿美元",
+          "summary": "Oracle 官方投资者公告：最新季度云营收（IaaS+SaaS）同比 +62% 至 116 亿美元，其中云基础设施 IaaS +121%；当季新增逾 300 亿美元 AI 云合同，剩余履约义务（RPO）升至 6640 亿美元，非 GAAP EPS 1.92 美元（+30%）。另据 Economic Times 12-15 引述报告，AI 需求推动 2026 年全球半导体营收有望达 1.9 万亿美元。产业侧信号：AI 云订单与芯片需求仍在高位，但美股当日科技股回调显示估值分歧。",
+          "sources": [
+            {
+              "name": "Oracle Investor Relations（官方）",
+              "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+              "date": "2026-12-14",
+              "note": "官方财报"
+            },
+            {
+              "name": "Economic Times · 半导体营收预测",
+              "url": "https://electronics.economictimes.indiatimes.com/news/semiconductors/global-semiconductor-revenue-to-reach-1-9-trillion-in-2026-as-ai-fuels-demand-report/136723773",
+              "date": "2026-12-15",
+              "note": "报告转述"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】金价 CFD 报 3704.53 美元、单日 +1.11%；布油约 85.23 美元 +0.5%",
+          "summary": "TradingEconomics 12-15 数据：黄金 CFD 报 3704.53 美元/盎司，较前一日 +1.11%（近一月 -3.95%、同比 -13.92%）；布伦特原油期货约 85.23 美元/桶、日内 +0.5%（Times of India 商品版）。对比基准：相对上一交易日（12-14）收盘口径；时点 2026-12-15 日内、口径为 CFD/期货，非现货定盘价。霍尔木兹海峡油轮遇袭消息推升地缘风险溢价，但金价仍在 3700 美元附近承压于加息预期。",
+          "sources": [
+            {
+              "name": "TradingEconomics · Gold",
+              "url": "https://tradingeconomics.com/commodity/gold",
+              "date": "2026-12-15",
+              "note": "CFD 口径，日内数据"
+            },
+            {
+              "name": "Times of India · 商品版（Brent）",
+              "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-where-are-gold-rates-headed-on-december-15-2026-and-in-the-near-term-mcx-gold-silver-prices/articleshow/136747783.cms",
+              "date": "2026-12-15",
+              "note": "期货口径交叉"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12-15 沪指 3627.56 -0.14%、深成指 +0.21%、创业板 +0.28%，成交 1.36 万亿",
+          "summary": "中新经纬 12-15 收评：A股三大指数低开后震荡运行，午后一度集体翻红。截至收盘，沪指跌 0.14% 报 3627.56 点（搜狐历史行情口径），深证成指涨 0.21%，创业板指涨 0.28%；两市成交额约 1.36 万亿元，较上一交易日缩量。板块结构以题材轮动为主；主力/北向资金逐项净额本次未取到结构化数据，列缺口不硬编。数据来自官方媒体收评与行情页，非实时。",
+          "sources": [
+            {
+              "name": "东方财富 · 市场数据（中新经纬 12-15 收评）",
+              "url": "https://stock.eastmoney.com/a/cscsj.html",
+              "date": "2026-12-15",
+              "note": "官方媒体收评"
+            },
+            {
+              "name": "搜狐证券 · 上证指数历史行情",
+              "url": "https://q.stock.sohu.com/zs/000001/lshq.shtml",
+              "date": "2026-12-15",
+              "note": "点位交叉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "G20 迈阿密峰会开幕：习近平呼吁开放合作促全球增长，泽连斯基推进安全保障会谈",
+          "summary": "新华社 12-15 报道：在第 21 届 G20 迈阿密峰会上，中国国家主席习近平呼吁 G20 成员展现担当、推动世界经济成长与全球治理，并在尊重各国经济政策主权基础上加强财政货币政策协调。乌克兰总统泽连斯基同日表示已指示谈判团队与美欧伙伴就安全保障安排后续会谈，强调未来数周须务实推进。峰会聚焦增长、去监管、能源与创新。",
+          "sources": [
+            {
+              "name": "新华社 · Daily World Briefing（原文）",
+              "url": "https://english.news.cn/20261215/b67b172662b44ab08858f5a3e6179358/c.html",
+              "date": "2026-12-15",
+              "note": "官方通讯社一手"
+            }
+          ]
+        },
+        {
+          "title": "伊朗称霍尔木兹海峡三艘油轮触雷起火，美方否认相关报告",
+          "summary": "新华社 12-15 报道：伊朗武装部队称三艘「违规」油轮在霍尔木兹海峡触雷后爆炸起火，其中两艘在美军舰队护航下试图驶出海峡时相撞触雷。美国中央司令部此前否认伊朗革命卫队关于五艘商船触雷的说法，双方叙述存在争议。该海域是原油运输要道，事件推升油运与油价地缘溢价。",
+          "sources": [
+            {
+              "name": "新华社 · Daily World Briefing",
+              "url": "https://english.news.cn/20261215/b67b172662b44ab08858f5a3e6179358/c.html",
+              "date": "2026-12-15",
+              "note": "官方通讯社，双方说法并列"
+            },
+            {
+              "name": "World Watch · 事件综述",
+              "url": "https://worldwatch.media/en/digest/2026-12-15",
+              "date": "2026-12-15",
+              "note": "交叉来源"
+            }
+          ]
+        },
+        {
+          "title": "以色列空袭黎巴嫩贝卡谷地真主党设施；英国向 600 万低收入家庭发放能源补贴",
+          "summary": "新华社 12-15 简报：以色列军方称当夜空袭黎巴嫩东部贝卡谷地的真主党地下武器储存设施，其中一处曾用于制造导弹，旨在阻止其重建武器产能。英国政府同日宣布约 600 万低收入家庭有资格获得 150 英镑冬季能源账单折扣（Warm Home Discount），以应对 1 月能源价格大幅上涨；该计划去年扩大后已覆盖约 230 万户新增家庭。",
+          "sources": [
+            {
+              "name": "新华社 · Daily World Briefing",
+              "url": "https://english.news.cn/20261215/b67b172662b44ab08858f5a3e6179358/c.html",
+              "date": "2026-12-15",
+              "note": "官方通讯社一手"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-15 18:06 CST（生成）；采样 2026-12-15T18:00+08:00",
+    "scope": "窗口 2026-12-15 09:00-18:00；检索范围：web_search 游戏/AI/财经/时政分批（偏 today），advanced_search 定向补窗口内条目，web_fetch 核实 Kakao 收购与新华社简报原文，结构化金融数据用 a-stock-data-quant 引擎（12-15 收盘快照）与 TradingEconomics；共 14 条（games 5 / ai 3 / finance 3 / world 3）。",
+    "gaps": "DeepSeek V4.1 Flash 1214 为第三方模型追踪站口径（单源待核）；Scopely 收购 Niantic 为媒体转述（单源待核）；AWN 原文抓取遇 Cloudflare 验证，UE5.9 细节以检索摘要 + Epic 官方课程页为准；主力/北向资金逐项净额未取到结构化数据，不硬编。本期未取到确证可用的新闻配图 URL，仅 Kakao 条用检索返回的真实图片，其余不放图。社区声音（last30days）本次预算省略；x_search 本次未调用。本地 14B 草稿层（summarize/extract/comment）试运行成功，仅用于压缩初稿，所有条目已逐条核对来源、数字与时点后才写入，草稿未直接作为事实采用。"
+  }
+}
