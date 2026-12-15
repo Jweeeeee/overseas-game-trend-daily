@@ -138,7 +138,7 @@
   ],
   "footer": {
     "time": "生成于 2026-11-23 18:06 CST，覆盖 09:00–18:00（北京时间）",
-    "scope": "检索通道：web_search（游戏/AI/财经/时政四组）+ research/web_fetch 原文核实；结构化行情以 Trading Economics 转述 CME 为准；无 API key 未跑 last30days 社区声音。",
+    "scope": "检索通道：web_search（游戏/AI/财经/时政四组）+ research/web_fetch 核实；结构化行情以 Trading Economics 转述 CME 为准；无 API key 未跑 last30days 社区声音。",
     "gaps": "游戏板块本窗口无当日重大发布，收录 11-20 前后重要动向并标注；X 直连不可达；美联储「加息」方向与常规预期相反，已在正文标注待官方确认；部分条目单源待核；金价属 CFD 参考价非官方结算价。"
   }
 }
