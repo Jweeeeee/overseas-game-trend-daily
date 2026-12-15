@@ -1,0 +1,266 @@
+{
+  "id": "2026-12-05-evening",
+  "type": "晚报",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05 18:15 CST",
+  "window": "2026-12-05 09:00 - 18:00",
+  "highlights": [
+    "美国11月非农意外减少6K（预期+90K），现货金价单日涨约105美元至3795、COMEX收3820.10，周涨约4.13%",
+    "油价延续跌势：布伦特收91.63（-1.40%）、WTI 83.15（-1.43%），周线布油约-4%",
+    "英伟达因10-Q可能延迟下跌7.8%，拖累纳指-2.37%、标普-1.47%",
+    "A股周六休市：【A股行情】按规则用12-04周五收盘复盘，非农冲击待12-07周一反映"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业·游戏（欧美休闲手游）",
+      "items": [
+        {
+          "title": "HoYoverse 时隔两年推新作《Petit Planet》，切入治愈系生活模拟",
+          "summary": "PocketGamer.biz 12-04 汇总：原神厂商 HoYoverse 上线首款非动作类新游 Petit Planet，跨平台，玩家扮演星球管理员种植、钓鱼、烹饪、装扮，靠社交连接推动世界成长——大厂向休闲治愈赛道扩张的直接信号。",
+          "image": "https://media.pocketgamer.biz/images/142532/90417/new-mobile-games-december-1-2026_l1200.jpg",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/new-release-roundup-petit-planet-my-hero-ultra-rumble-tacet-and-more/",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Google Labs 推出 Pillowfort：对话式生成可玩的 2D/3D 游戏",
+          "summary": "Google 官方 12-03 发布实验性网页画布 Pillowfort，可从想法/草图/ remix 现有游戏起步，通过对话、圈选、涂鸦、便签实时修改游戏，支持分享可玩链接与导出 ZIP；基于 Gemini 4，首批在美国、印度、日本等 7 国上线，其他地区候补。",
+          "sources": [
+            {
+              "name": "Google Blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+              "date": "2026-12-03",
+              "note": "官方原文"
+            },
+            {
+              "name": "Gamedev AI Tools",
+              "url": "https://gamedevaitools.com/new/",
+              "date": "2026-12-04",
+              "note": "本周更新核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】The Sandbox Studio 公测：AI 提示词驱动的多人网页游戏创作平台",
+          "summary": "Animoca Brands 12-01 宣布 The Sandbox Studio 公测免费开放，TypeScript 原生引擎可用自然语言提示，也可接入 Cursor/Claude Code/Codex/Gemini/Meshy/Scenario/Tripo/ElevenLabs；单链接网页发布、多人/托管/扩容内置，销售走 Xsolla，内测期已建 230+ 社区游戏。",
+          "sources": [
+            {
+              "name": "Animoca Brands",
+              "url": "https://www.animocabrands.com/announcement/the-sandbox-studio-launches-enabling-creators-to-turn-concept-prototypes-into-published-monetizable-multiplayer-games",
+              "date": "2026-12-01",
+              "note": "厂商自述，条款需核实"
+            },
+            {
+              "name": "Gamedev AI Tools",
+              "url": "https://gamedevaitools.com/new/",
+              "date": "2026-12-04",
+              "note": "本周更新核实"
+            }
+          ]
+        },
+        {
+          "title": "腾讯《Don’t Starve: Newhome》国服上线，预约破 3000 万",
+          "summary": "PocketGamer.biz 12-04：盛趣游戏获 Klei 正版授权开发的饥荒手游国服正式上线，此前预约超 3000 万，将沙盒生存 IP 带到移动端。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/new-release-roundup-petit-planet-my-hero-ultra-rumble-tacet-and-more/",
+              "date": "2026-12-04",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "OpenGame Game Jam #1 设 10 万美元奖池，ElevenLabs/fal.ai/Meshy 设赞助赛道",
+          "summary": "Gamedev AI Tools 12-04：浏览器游戏创作 jam 11-18 开赛、12-18 截止，总奖金 10 万美元（最佳游戏 5 万 + 10 个类型赛道各 5000），三家 AI 工具商另设赞助奖；可用任意引擎与工具，网页导出即可。",
+          "sources": [
+            {
+              "name": "Gamedev AI Tools",
+              "url": "https://gamedevaitools.com/new/",
+              "date": "2026-12-04",
+              "note": "本周更新核实"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI（模型/产品/工作流/监管）",
+      "items": [
+        {
+          "title": "MiniMax 发布 M4 旗舰模型，主打 100 万 token 上下文",
+          "summary": "AIBriefs 12-05 每日简报头条：MiniMax 推出 M4 旗舰模型，上下文窗口达 100 万 token；该页受 Vercel 安全检查拦截，仅取标题级，具体规格待官方核实。",
+          "sources": [
+            {
+              "name": "AIBriefs",
+              "url": "https://aibriefs.news/briefing/2026-12-05",
+              "date": "2026-12-05",
+              "note": "标题级，Cloudflare 拦截，待核"
+            }
+          ]
+        },
+        {
+          "title": "Qwen 开源 Qwen4-35B-A3B，Gemini 4 Live 首响压至 0.39 秒",
+          "summary": "Darius/Epoch 0 12-05 聚合：阿里 Qwen 开源 35B 总参/3B 激活的 Qwen4-35B-A3B（HuggingFace 一手）；Google Gemini 4 Live 把首个响应延迟降到 0.39 秒；OpenAI 同日发文解释其对齐度量方法。后两条来自聚合简报、单源待核。",
+          "sources": [
+            {
+              "name": "Darius",
+              "url": "https://www.darius.wiki/en/daily/2026-12-05/",
+              "date": "2026-12-05",
+              "note": "聚合，部分单源"
+            },
+            {
+              "name": "Epoch 0",
+              "url": "https://epoch0.tokyo/daily/2026-12-05/en",
+              "date": "2026-12-05",
+              "note": "聚合待核"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic 披露预训练 loss 曲线，含两个未发布模型",
+          "summary": "Epoch 0 12-05：Anthropic 公开覆盖两个未发布模型的预训练损失曲线，并说明单一 loss 指标不等于模型能力；Claude 3.5/3.6/3.7 Sonnet 曲线近乎重合。同日 AI Magazine（Cloudflare 拦截）报道 AWS 与 Anthropic 扩大 Claude 在 AWS AI Factories 的部署合作。",
+          "sources": [
+            {
+              "name": "Epoch 0",
+              "url": "https://epoch0.tokyo/daily/2026-12-05/en",
+              "date": "2026-12-05",
+              "note": "聚合原文"
+            },
+            {
+              "name": "AI Magazine",
+              "url": "https://aimagazine.com/artificial-intelligence-ai/articles/aws-anthropic-openai-this-weeks-top-five-stories-in-ai",
+              "date": "2026-12-05",
+              "note": "Cloudflare 拦截标题级"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】英伟达或延迟提交 10-Q，股价跌 7.8% 拖累美股 AI 板块",
+          "summary": "Stockbiz 12-05 转引路透/Semafor：英伟达因可能延迟提交季度 10-Q 报告下跌 7.8%，引发对 AI 投资热潮估值的担忧。12-04 收盘标普 500 跌 1.47% 至 7297.07，纳指跌 2.37% 至 24186.78，道指跌 0.77%；信息技术板块领跌 3.8%。",
+          "sources": [
+            {
+              "name": "Stockbiz（转引 Reuters）",
+              "url": "https://stockbiz.vn/en/news/market-on-december-5-oil-plunges-gold-surges-wall-street-tumbles-on-ai-stocks/43042381",
+              "date": "2026-12-05",
+              "note": "原文核实，二次转引"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】市场下调 2027 年加息预期，但仍预计 12 月会议加息 25bp",
+          "summary": "Stockbiz 12-05：非农意外减少 6K（预期 +90K），投资者普遍仍预期美联储下周会议加息 25 基点，但已下调 2027 年进一步加息押注。失业率反降至 4.0%（前值 4.1%）。",
+          "sources": [
+            {
+              "name": "Stockbiz",
+              "url": "https://stockbiz.vn/en/news/market-on-december-5-oil-plunges-gold-surges-wall-street-tumbles-on-ai-stocks/43042381",
+              "date": "2026-12-05",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】非农暴冷推升金价：现货约 3795 美元/盎司、COMEX 收 3820.10，布油跌至 91.63",
+          "summary": "FX Recap 12-05 03:30 UTC：现货金涨约 105 美元至 3795.15，创 11-17 以来新高；Stockbiz 引 COMEX 12-04 收 3820.10（+1.30%），周涨约 4.13%，白银周涨 6.4%。油价因需求担忧与库存上升延续跌势：布伦特收 91.63（-1.40%）、WTI 83.15（-1.43%），布油周线约 -4%。不同源报价口径（现货/期货/CFD）与时点不同，未强行统一。",
+          "sources": [
+            {
+              "name": "FX Recap",
+              "url": "https://fxrecap.com/forex-news/gold/gold-3795-after-flat-us-payrolls-real-yields-fall",
+              "date": "2026-12-05",
+              "note": "原文核实，现货口径 03:30 UTC"
+            },
+            {
+              "name": "Stockbiz",
+              "url": "https://stockbiz.vn/en/news/market-on-december-5-oil-plunges-gold-surges-wall-street-tumbles-on-ai-stocks/43042381",
+              "date": "2026-12-05",
+              "note": "COMEX 口径"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】周六休市：12-04 周五放量回调复盘，沪指 -1.24%、创业板指 -4.48%",
+          "summary": "12-04（周五）A股收盘：上证 3618.69（-1.24%，成交 9341.60 亿）、深成指 10701.06（-3.03%，10891.00 亿）、创业板指 2354.09（-4.48%，5180.67 亿）；两市成交约 2.02 万亿、放量约 3950 亿；上涨约 449 只、下跌约 4750 只，涨停 39 跌停 67。北向资金净额本轮未取到，不硬编。今日 12-05 周六休市，非农冲击待 12-07 周一反映（前瞻：关注金价大涨对贵金属板块、油价下跌对油运/石油板块的传导）。",
+          "sources": [
+            {
+              "name": "新闻日报 12-04 晚报（含当日收评来源）",
+              "url": "https://Jweeeeee.github.io/news-daily-brief/data/2026-12-04-evening.json",
+              "date": "2026-12-04",
+              "note": "沿用上一交易日复盘口径，westock 不可用"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "特朗普称美国“在等伊朗”，宣称封锁令伊朗损失逾 300 亿美元石油收入",
+          "summary": "耶路撒冷邮报 12-05 03:11：特朗普在里根国防论坛称可随时“了结”伊朗但选择等待；称战前伊朗日均出口约 200 万桶、现海上出口为零，封锁与制裁令其损失超 300 亿美元、货币 10 个月贬值 80%。上述数字未经独立核实；伊朗方面另有报道称仍在规避霍尔木兹封锁出口石油。",
+          "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749185",
+          "sources": [
+            {
+              "name": "The Jerusalem Post",
+              "url": "https://www.jpost.com/middle-east/iran-news/article-917153",
+              "date": "2026-12-05",
+              "note": "原文核实，数字为单方声明"
+            }
+          ]
+        },
+        {
+          "title": "特朗普为对伊朗战争与关税辩护，中期选举失利后仍强硬",
+          "summary": "AP 12-04 / Guardian 12-05：特朗普在里根图书馆演讲拒绝批评其伊朗战争与关税政策，称正引领美国经历比里根时代“更巨大彻底的复兴”。中期选举共和党失利、民主党赢得众院多数后，选民对战争成本不满升温。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/trump-reagan-library-defense-forum-fec8f7c7a918f096a7d0c0c3c1af95be",
+              "date": "2026-12-04",
+              "note": "原文标题级"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+              "date": "2026-12-05",
+              "note": "搜索摘要"
+            }
+          ]
+        },
+        {
+          "title": "美众院 215-208 通过限制总统对伊朗战争权",
+          "summary": "ILKE 12-05：美国众议院周三以 215-208 票通过决议，限制特朗普对伊朗的单边军事行动，反映对这场未经明确授权、代价高昂战争的担忧加剧。",
+          "sources": [
+            {
+              "name": "ILKE News",
+              "url": "https://ilkha.com/english/world/us-house-votes-to-curb-trump-s-war-powers-on-iran-537172",
+              "date": "2026-12-05",
+              "note": "原文核实"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-05 18:15 CST（窗口 09:00-18:00）",
+    "scope": "检索范围：advanced_search（exa，timeRange=day）四主题分批 + web_fetch 原文核实；本轮未用 research（避免 verified 词典垃圾）、未用 x_search。四主题共 15 条：游戏 5 / AI 3 / 财经 4 / 时政 3；附加 TOP20 版块 20 只。",
+    "gaps": "缺口如实说明：①结构化数据源 westock CLI 不可用，A股/金油走媒体与行情网站原文口径，北向资金未取到不硬编。②AIBriefs（Vercel 检查）、AI Magazine（Cloudflare）、CNBC 正文受拦截，仅标题级；MiniMax M4、AWS-Anthropic 合作单源待核。③Qwen4-35B-A3B 有 HF 一手，Gemini 4 Live 0.39 秒为聚合待核。④特朗普对伊朗“损失 300 亿美元/海上出口归零”为单方声明、未经独立核实。⑤【AI×游戏开发】本期有 Google/Animoca 官方一手稿（12-03/12-01），非当日首发已标时点。⑥周六休市，【A股行情】沿用 12-04 周五收盘复盘，非农冲击待 12-07 周一反映。⑦TOP20 为近3日热点定性映射、非投资建议。"
+  }
+}
