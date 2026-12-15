@@ -1,0 +1,180 @@
+{
+  "id": "2026-12-11-morning",
+  "type": "早报",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11 18:12 CST",
+  "window": "2026-12-10 18:00 - 2026-12-11 09:00（隔夜欧美为主；本期补发）",
+  "highlights": [
+    "【AI×游戏开发】Unreal Engine 5.9 上线：Unreal Canvas 在编辑器内生成概念图/3D 网格，Unreal Assistant 接入 Claude Code 与 Codex",
+    "Nvidia 支持的 Nscale 因融资停滞暂停为 Anthropic 建西弗吉尼亚数据中心，446 亿美元 AI 交易悬而未决",
+    "隔夜油价大跌：布油跌约 2% 至 88.4 美元、WTI 跌 2.2% 至 80.1 美元；美国众议院投票限制对伊朗战争介入"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】Unreal Engine 5.9 上线：编辑器内 AI 生成概念图与 3D 网格",
+          "summary": "Epic Games 12-10（美西时间）正式发布 Unreal Engine 5.9，新增 Unreal Canvas（实验性）可在编辑器内生成概念图、图片、3D 网格与视频；Unreal Assistant 支持在引擎内调用 Claude Code、Codex 等 AI 工具，并新增 Unreal MCP 与 Web 实验性构建目标。The Verge 报道引述 Epic 官方与 Tim Sweeney「all in on AI」表态，属官方发布+媒体交叉。",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/games/1053876/the-latest-unreal-engine-update-lets-game-developers-generate-assets-with-ai",
+              "date": "2026-12-10",
+              "note": "媒体交叉"
+            },
+            {
+              "name": "Unreal Engine 官方",
+              "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+              "date": "2026-12-10",
+              "note": "官方发布"
+            },
+            {
+              "name": "GameBusiness.jp",
+              "url": "https://www.gamebusiness.jp/article/2026/12/11/29104.html",
+              "date": "2026-12-11",
+              "note": "日文媒体核实"
+            }
+          ]
+        },
+        {
+          "title": "PocketGamer.biz：2026 年 Mobile Mavens 评选的杰出手游公司（第一部分）",
+          "summary": "PocketGamer.biz 12-10 发布行业分析师评选的 2026 年度杰出手游公司第一部分，供欧美休闲手游竞品与团队观察；属编辑评选、非榜单量化数据。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/the-mobile-mavens-standout-games-companies-of-2026-part-1/",
+              "date": "2026-12-10",
+              "note": "编辑评选"
+            }
+          ]
+        },
+        {
+          "title": "GameRefinery 11 月手游市场回顾：休闲品类用月度元目标与合作事件拉长留存",
+          "summary": "GameRefinery 12-10 发布 11 月手游市场回顾，指出休闲开发者把实时活动日历串成月度元目标、把合作活动做成高风险事件以维持参与度；属行业分析机构观察，非官方数据。",
+          "sources": [
+            {
+              "name": "GameRefinery",
+              "url": "https://www.gamerefinery.com/mobile-game-market-review-november-2026/",
+              "date": "2026-12-10",
+              "note": "行业分析"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Meta 发布 Muse Wonder：首个对标 GPT/Claude 的前沿模型",
+          "summary": "Eastern Newsline 12-11 报道 Meta 发布 Muse Wonder，为其首个对标 OpenAI GPT 与 Anthropic Claude 的前沿 AI 模型。当前仅见媒体单源报道，官方发布页未在本次检索中出现，标「单源待核」。",
+          "sources": [
+            {
+              "name": "Eastern Newsline",
+              "url": "https://easternnewsline.com/news/technology/news/meta-releases-muse-wonder-its-first-frontier-ai-model-built-rival-gpt-and-claude-4299301",
+              "date": "2026-12-11",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "AI 日报聚合：Google 推出 Gemini Transcribe 1，Anthropic 开放 Claude Duet",
+          "summary": "Communeify 12-11 AI Daily（自动编译）列 Google 发布 Gemini Transcribe 1 与 AlphaFold Kinome、Anthropic 向 Pro 至 Team 订户开放 Claude Duet；两条均为聚合转述、未见一手官方页，标「单源待核」，具体能力以官方为准。",
+          "sources": [
+            {
+              "name": "Communeify AI Daily",
+              "url": "https://www.communeify.com/en/blog/ai-daily-2026-12-11/",
+              "date": "2026-12-11",
+              "note": "聚合转述·单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】Nscale 因融资停滞暂停 Anthropic 数据中心项目，446 亿美元 AI 交易承压",
+          "summary": "《华尔街日报》12-10/11 报道，Nvidia 支持的英国 AI 数据中心建设商 Nscale 暂停西弗吉尼亚州项目（原为 Anthropic 提供算力），正在争取融资；MarketWatch 称涉及与 Anthropic 的 446 亿美元 AI 交易。属媒体转述（WSJ 付费墙），金额与进度以公司公告为准。",
+          "sources": [
+            {
+              "name": "The Wall Street Journal",
+              "url": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c",
+              "date": "2026-12-11",
+              "note": "付费墙·媒体转述"
+            },
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1",
+              "date": "2026-12-11",
+              "note": "媒体交叉"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】布油跌约 2% 至 88.4 美元、WTI 跌 2.2% 至 80.1 美元（12-11 10:10 IST 快照）",
+          "summary": "HDFC SKY 12-11 10:10 IST 报道：布伦特原油期货跌约 2% 至 88.4 美元/桶，WTI 跌 2.2% 至 80.1 美元/桶，两油周线均接近 -3%；对比基准为上一交易日，口径为期货快照（来源 oilprice.com），触发因素为美国众议院投票限制对伊朗战争介入与以色列政局变化带来的地缘风险溢价回落。另 Trading Economics 12-11 CFD 快照显示黄金 3729.78 美元/盎司、较前日 3683.57 上涨 1.25%（OTC/CFD 口径、非官方结算价）。",
+          "sources": [
+            {
+              "name": "HDFC SKY",
+              "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-11-2026-brent-falls-2percent-to-88-4-as-iran-war-risk-premium-eases",
+              "date": "2026-12-11",
+              "note": "期货快照·10:10 IST"
+            },
+            {
+              "name": "Trading Economics",
+              "url": "https://tradingeconomics.com/commodity/gold",
+              "date": "2026-12-11",
+              "note": "黄金 CFD 快照"
+            }
+          ],
+          "image": "https://static.hdfcsky.com/wp-content/uploads/2026/12/oil_prices_today_december_11_2026.webp"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "美国众议院投票寻求限制对伊朗战争介入，民主党称结束战争难度上升",
+          "summary": "CNN 12-11 00:01 ET 报道：众议院以微弱优势通过决议，要求在国会未进一步授权时停止伊朗战争；此前中期选举共和党大败反映选民对战争的厌倦。美国对伊朗海上封锁持续，财政部长称已在德黑兰造成「恐慌」。属媒体报道，决议后续法律效力未定。",
+          "sources": [
+            {
+              "name": "CNN",
+              "url": "https://www.cnn.com/2026/12/11/politics/iran-war-funding-shutdown-democrats-trump",
+              "date": "2026-12-11",
+              "note": "媒体报道"
+            }
+          ]
+        },
+        {
+          "title": "以色列政局变动：前军方参谋长 Eisenkot 取代内塔尼亚胡出任总理",
+          "summary": "HDFC SKY 12-11 引述报道称，前以军总参谋长 Gadi Eisenkot 于周四获议会批准组建脆弱的少数派政府，取代本雅明·内塔尼亚胡；外界预期其对伊朗采取较低对抗姿态。属媒体转述，组阁稳定性待观察。",
+          "sources": [
+            {
+              "name": "HDFC SKY",
+              "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-11-2026-brent-falls-2percent-to-88-4-as-iran-war-risk-premium-eases",
+              "date": "2026-12-11",
+              "note": "媒体转述"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-11 18:12 CST",
+    "scope": "覆盖 12-10 18:00—12-11 09:00 隔夜窗口，四主题共 9 条；早报无【A股行情】子模块。社区声音本期省略。",
+    "gaps": "本期为 18:12 补发（定时任务 09:00 触发时未完成），检索覆盖隔夜窗口；Meta Muse Wonder、Google/Anthropic 产品更新为单源/聚合转述，标单源待核；金油为盘中期货/CFD 快照、非交易所结算；窗口内未检索到更多可核实的欧美休闲手游大厂要闻。"
+  }
+}
