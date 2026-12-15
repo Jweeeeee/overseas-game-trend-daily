@@ -1,0 +1,259 @@
+{
+  "id": "2026-12-09-morning",
+  "type": "早报",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09 09:10 CST",
+  "window": "2026-12-08 09:00 - 2026-12-09 09:00（隔夜欧美为主）",
+  "highlights": [
+    "【AI×游戏开发】Roblox 12-08 把移动端 AI 游戏创作工具 Build 推向美国，2027 拟全球推行",
+    "微软总裁 Brad Smith 发 AI 安全白皮书、提五步立法，呼吁 2027 上半年国会行动",
+    "美股科技股反弹三大指数收涨；德国 AfD 二战后首次执掌州政府"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】Roblox 把 AI 游戏创作工具 Build 推向美国",
+          "summary": "Roblox 12-08 官宣在美推出 Build——一款面向移动端的 AI 游戏创作工具，用户用自然语言描述即可设计游戏；首批面向美国合资格玩家，全球推行计划于 2027 年。该工具 2026-07 首次在移动端亮相，此次为规模化落地。",
+          "sources": [
+            {
+              "name": "Roblox Newsroom（官方）",
+              "url": "https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
+              "date": "2026-12-08",
+              "note": ""
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "REPLACED 12-08 登陆 Android，玩家数破 90 万",
+          "summary": "Atari 与 Sad Cat Studios 的赛博朋克电影化动作平台游戏《REPLACED》于 12-08 登陆 Google Play Android 平台，官方称全平台玩家数已突破 90 万。该作此前已在主机与 PC 发行，本次为移动端拓展。",
+          "sources": [
+            {
+              "name": "Gematsu",
+              "url": "https://www.gematsu.com/2026/10/replaced-coming-to-android-on-december-8",
+              "date": "2026-10",
+              "note": ""
+            },
+            {
+              "name": "Noisy Pixel",
+              "url": "https://noisypixel.net/replaced-android-december-8-900000-players/",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "英国 16 岁以下社交媒体禁令定档 2027-05-26，在线游戏豁免",
+          "summary": "英国政府 12-08 宣布，针对 16 岁以下用户的社交媒体访问禁令将于 2027 年 5 月 26 日生效；以在线游戏为主要目的的服务不在封锁之列，免受账户禁令约束。对游戏出海与青少年合规口径影响直接。",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/ckn90qz0e4lyo",
+              "date": "2026-12-08",
+              "note": ""
+            },
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.com/r/PG.Biz/The+",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "Playrix 传裁员：从峰值 4500 人压到 700–900 人，转向 AI 提效",
+          "summary": "PocketGamer.biz 12-08 报道，《Gardenscapes》《Township》厂商 Playrix 多年来持续滚动裁员，目标从峰值约 4500 人压缩至 700–900 人，最新一轮在 10 月进行、约半数被裁；约 40 名买量（UA）员工中已有约 15 人离岗。报道指公司转向 AI 工具自动化更多工作。属媒体转述、非公司公告。",
+          "image": "https://media.pocketgamer.biz/images/142564/90437/playrix_l1200.jpg",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/playrix-reportedly-cutting-staff-from-4500-to-under-900/",
+              "date": "2026-12-08",
+              "note": ""
+            },
+            {
+              "name": "Mobilegamer.biz",
+              "url": "https://mobilegamer.biz/playrix-quietly-slashes-workforce-as-it-aims-to-get-from-4500-staff-to-under-900/",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "微软总裁 Brad Smith 发 AI 安全白皮书，提五步立法",
+          "summary": "微软总裁 Brad Smith 12-08 在官方博客发文，主张“AI 安全不能等”，提出五步立法框架：以法律限制最危险能力、对前沿模型实施政府评估、对云服务做 KYC 防滥用、提升社会韧性、加强国际合作，并支持 2027 上半年国会立法。文中引用 Anthropic 关于前沿节奏的观点与 OpenAI 改进 perplexity 指标的工作。",
+          "sources": [
+            {
+              "name": "Microsoft Blog（官方）",
+              "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "Concept 为“Operator AI 同僚”融资 1800 万美元",
+          "summary": "初创公司 Concept 12-09 宣布融资 1800 万美元，用于打造面向“Operator AI agent”的协作型 AI 同僚产品，让 AI agent 以同事身份参与工作流。金额为媒体披露口径，产品形态尚处早期。",
+          "sources": [
+            {
+              "name": "Emergent",
+              "url": "https://emergent.sh/news/concept-raises-18m-operator-ai-agent-coworker",
+              "date": "2026-12-09",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "特朗普 AI 工作组召集网络安全圆桌",
+          "summary": "Politico 12-08 报道，特朗普政府的 AI 工作组召集企业高管举行网络安全主题圆桌会议，聚焦 AI 系统的安全风险与行业协作。会议结论与后续政策动作尚待官方披露。",
+          "sources": [
+            {
+              "name": "Politico",
+              "url": "https://www.politico.com/news/2026/12/08/trumps-ai-task-force-summons-ceos-cybersecurity-roundtable-01199614",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】科技股反弹，美股三大指数 12-08 收涨",
+          "summary": "美联社数据：12-08 标普500 涨 34.54 点/+0.5% 至 7257.08，道指涨 318.19 点/+0.6% 至 50738.80，纳指涨 200.07 点/+0.8% 至 24026.10；罗素2000 跌 0.3%。微软、苹果等科技权重领涨，抵消部分 AI 个股与大盘亏损；油价与美债收益率上行，欧洲股市下跌。市场仍波动。",
+          "sources": [
+            {
+              "name": "WTOP / AP",
+              "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-8-2026/",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】英伟达多线动态：黄仁勋缺席 TSMC 动工、对华监管条件",
+          "summary": "12-08 多条英伟达相关报道：黄仁勋缺席台积电（TSMC）亚利桑那凤凰城厂动工仪式（KJZZ）；PBS 转述英伟达同意遵守中国监管的非公开条件、不再阻拦对华芯片出口收紧条款；CNBC 另报特朗普对英伟达持股的相关押注。均为媒体报道口径，公司层面未逐条确认。",
+          "sources": [
+            {
+              "name": "KJZZ",
+              "url": "https://kjzz.org/the-show/2026-12-08/nvidia-ceo-noticeably-absent-at-recent-tsmc-groundbreaking-in-phoenix",
+              "date": "2026-12-08",
+              "note": ""
+            },
+            {
+              "name": "CNBC",
+              "url": "https://cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】COMEX 黄金 12-08 结算 3771.10 美元五连涨，布油 93.07",
+          "summary": "道琼斯市场数据（FactSet）：12-08 交割的 COMEX 前月黄金上涨 12.70 美元/+0.34%，结算于 3771.10 美元/盎司（前收 3758.40），为连续第五个交易日上涨、五日累计 +4.74%，创 11-17 以来最高结算，年内仍 -12.82%。现货金 12-08 纽约时段跌 0.3% 至 3765.81 美元，市场在美联储 12-09 决议前观望（AFP）。油价方面，Yahoo Finance 12-08 报布伦特 93.07 美元/桶。口径：COMEX 期货结算 + 现货/CFD 快照，对比基准为前一交易日结算。",
+          "sources": [
+            {
+              "name": "Morningstar / Dow Jones",
+              "url": "https://www.morningstar.com/news/dow-jones/202612086579/comex-gold-settles-034-higher-at-377110-data-talk",
+              "date": "2026-12-08",
+              "note": ""
+            },
+            {
+              "name": "Nation Thailand / AFP",
+              "url": "https://www.nationthailand.com/business/trading-investment/40074426",
+              "date": "2026-12-08",
+              "note": ""
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/energy/articles/current-price-oil-december-8-134500925.html",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "德国 AfD 二战后首次执掌州政府，Siegmund 当选萨克森-安哈尔特州长",
+          "summary": "12-08，36 岁的 Ulrich Siegmund 在萨克森-安哈尔特州议会第二轮投票中以 44 票当选州长，成为二战后德国首位执掌州政府的极右翼德国选择党（AfD）人物。他将领导少数政府、或依赖 BSW 在个别法案上支持。该党被德国国内情报机构列为右翼极端主义，多国政要与媒体关注欧洲政治右移。",
+          "image": "https://static.dw.com/image/80170867_605.jpg",
+          "sources": [
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/germanys-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209",
+              "date": "2026-12-08",
+              "note": ""
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "美国政府停摆倒计时：短期拨款法案推进，周五午夜截止",
+          "summary": "距本周五午夜资金截止仅数日，众议院共和党 12-08 提出短期拨款法案（延续至明年 3 月 19 日）以避免圣诞前停摆。特朗普放话若停摆将削减对乌援助、撤走部分海外美军，两党还在围绕伊朗战争资金附加条件角力。下一步截止或推至 2027 年 3 月。",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+              "date": "2026-12-08",
+              "note": ""
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "佩洛西国会告别演说，结束近 40 年政治生涯",
+          "summary": "12-08 晚，美国众议院前议长南希·佩洛西在众议院发表告别演说，结束近 40 年国会生涯。她鼓励同僚“记住从政初心”、拒绝渐进主义、以行动推动改变，并回顾废除奴隶制、扩大投票权等历程。民主党正准备在新年重新掌权。",
+          "sources": [
+            {
+              "name": "WTOP / AP",
+              "url": "https://wtop.com/us-politics/2026/12/pelosis-farewell-address-caps-nearly-40-years-in-congress/",
+              "date": "2026-12-08",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-09 09:10 CST",
+    "scope": "覆盖 12-08 09:00—12-09 09:00（隔夜欧美为主），四主题共 13 条；早报刊【AI×游戏开发】、【AI&科技线】与【石油&黄金】，不刊【A股行情】。社区声音本期省略；X 直连未用 x_search。",
+    "gaps": "本轮未用 research/x_search（避免 verified 词典垃圾与直连不可达）；Playrix 裁员、英伟达对华监管条件、Concept 融资均为媒体转述/聚合口径、非公司公告；Google×Unity Playground 与 Unity Spark 为 10 月旧闻、Pillowfort 昨报已用，未当隔夜新条目重复；黄金为 COMEX 期货结算 + 现货/CFD 快照口径、非交易所逐笔；A股 09:00 未开盘、本期无 A股行情子模块；美股指数为 12-08 收盘、来源美联社。"
+  }
+}
