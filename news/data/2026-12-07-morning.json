@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-07-morning",
+  "type": "早报",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07 09:05 CST",
+  "window": "2026-12-06 09:00 - 2026-12-07 09:00",
+  "highlights": [
+    "特朗普拒绝伊朗7天重开霍尔木兹提议，油价亚洲时段反弹（布伦特破92美元），美债收益率回升（2年4.90%/10年5.20%）",
+    "上周美股 AI 板块与加密双杀：纳指周跌、比特币跌破5万美元，ASX 12-07 开盘前美债继续承压",
+    "本周模型密集发布：Qwen4-35B-A3B、Amazon Ergo（1.1T 开源权重）、Gemini 4 Live，19 款模型经厂商一手核实",
+    "美政府资金 12-11 到期，民主党以停摆为筹码争取限制伊朗战争资金"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业·游戏（欧美休闲手游）",
+      "items": [
+        {
+          "title": "Rovio《Angry Birds Match》美国软启动，消遣类 IP 三消再试水",
+          "summary": "Appgamer 12-05 更新：Rovio 的 Angry Birds Match 已在美国进入软启动。同期 Android/iOS 三消新品密集，OSHI NO KO Puzzle Star 全球上线、Royal Kingdom 加 Advent Calendar，节日档休闲买量竞争升温。",
+          "sources": [
+            {
+              "name": "Appgamer",
+              "url": "https://www.appgamer.com/new-and-updated-match-3-games-for-mobile-in-december-2026",
+              "date": "2026-12-05",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "Sparkling Society《My Animal Town》12月登陆手机，主打治愈系小镇经营",
+          "summary": "Occcy 12-06：My Animal Town: Cozy Life Sim 由 Sparkling Society Games 推出，玩家扮演村庄设计师，定位「经营一座小镇而非完成一条任务线」——与 HoYoverse《Petit Planet》同属年末 cozy 生活模拟集中上新潮。",
+          "sources": [
+            {
+              "name": "Occcy",
+              "url": "https://occcy.com/my-animal-town-launch-december-2026/",
+              "date": "2026-12-06",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "韩风放置 RPG《꼬마도깨비 키우기》12-07 上线；Norse Saga 同日跨服更新",
+          "summary": "一人开发团队 SP Speedy Games 的韩风放置 RPG 12-07 正式上线（Google Play 事前登录）；GameHaunt 报道 PlayPark/Ujoy 的二次元 MMORPG《Norse Saga》12-07 上线 Clash of Gods 更新，新增两个跨服魔神战模式与新角色 Nezha S。小型团队与成熟产品两条运营路径并行。",
+          "sources": [
+            {
+              "name": "GameChosun",
+              "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=227803",
+              "date": "2026-12-07",
+              "note": "原文核实"
+            },
+            {
+              "name": "GameHaunt",
+              "url": "https://gamehaunt.com/mobile/",
+              "date": "2026-12-05",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Google Labs Pillowfort：Gemini 4 驱动、与 Ustwo/Plai 共建，七国上线",
+          "summary": "AIReport 12-07 更新：Google Labs 的 Pillowfort 是一款用 Gemini 4 驱动、 anyone 都能构建与 remix 2D/3D 游戏的工具，与 Ustwo、Plai 合作开发，现于美国、印度、日本等七国开放，其余地区候补。对话式改游戏 + 官方工作坊合作，是「AI 降低游戏创作门槛」的又一主流样本。",
+          "sources": [
+            {
+              "name": "AIReport.NET",
+              "url": "https://www.aireport.net/Gn_38044d9f4fec",
+              "date": "2026-12-07",
+              "note": "聚合转述 Google 官方，正文抓取超时待核"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Unity Spark 闭测首测反馈：网页生成可玩游戏、自动导入资产",
+          "summary": "开发者 yosuke4061 12-06 发布 Unity Spark 闭测（v0.1.2）上手实测：浏览器里从聊天提示一路走到网页可玩游戏，支持 Google Playground、自动资产导入等。属于个人一手试用体验，非官方规格；可与 Epic v44.00 的 UEFN AI 接入对照看引擎侧 agent 化趋势。",
+          "sources": [
+            {
+              "name": "yosuke4061 blog",
+              "url": "https://yosuke4061.com/new_toppage/briefings/brief182_en/",
+              "date": "2026-12-06",
+              "note": "个人实测，非官方"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI（模型/产品/工作流/监管）",
+      "items": [
+        {
+          "title": "19 款模型一周集中发布，Qwen4-35B-A3B / Amazon Ergo / Gemini 4 Live 领衔",
+          "summary": "MLQ.ai 12-06：11-30 至 12-06 共 19 款 AI 模型发布经厂商 model card/发布页核实，其中 15 款放出可下载权重、4 款仅 API。AIModelComparison 更新：Qwen4-35B-A3B（12-04，Apache2.0，35B/3B 原生多模态 MoE + 1M 上下文，$0.06/$0.36）；Amazon Ergo（1.1T 开源权重）；Gemini 4 Live。",
+          "sources": [
+            {
+              "name": "MLQ.ai",
+              "url": "https://mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live/",
+              "date": "2026-12-06",
+              "note": "原文核实"
+            },
+            {
+              "name": "AIModelComparison",
+              "url": "https://aimodelcomparison.net/new-ai-models",
+              "date": "2026-12-07",
+              "note": "模型跟踪"
+            }
+          ]
+        },
+        {
+          "title": "大厂瞄准英伟达：AWS 与科技集团加入开放权重竞赛，中国厂商权衡发布限制",
+          "summary": "Digital Today 12-07 09:50 KST：美国科技集团加入开放权重竞赛，AWS 与 NVIDIA 各自推进 AI 芯片与开源模型布局；同时中国主导的厂商在权衡放开权重的边界。开源权重与自研芯片正成为挑战 NVIDIA 生态的两条主线。",
+          "sources": [
+            {
+              "name": "Digital Today",
+              "url": "https://www.digitaltoday.co.kr/en/view/135599/open-weight-landscape-shifts-as-big-tech-targets-nvidia-with-ai-chips",
+              "date": "2026-12-07",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "MiniMax M4 主打百万上下文，OpenAI 模型称独立完成数学证明（聚合待核）",
+          "summary": "PulseAugur 12-07 简报头条：MiniMax M4 以超大上下文上线，OpenAI 模型宣称独立完成一项数学证明。均为聚合简报、无一手链接，待官方核实。",
+          "sources": [
+            {
+              "name": "PulseAugur",
+              "url": "https://pulseaugur.com/briefing/2026-12-07",
+              "date": "2026-12-07",
+              "note": "聚合单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】美股 AI 与芯片板块领跌，OpenAI 营收落后目标拖累年终涨势",
+          "summary": "ABC News 12-07 / Faircurve 12-07：上周美股以又一轮大幅抛售收官，AI 与芯片板块领跌，导火索包括 OpenAI 被曝营收落后内部目标、11 月非农意外减少 6000。亚洲股市 12-07 开盘前普遍承压，ASX 期货微涨但防御板块跑赢。",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882",
+              "date": "2026-12-07",
+              "note": "原文核实"
+            },
+            {
+              "name": "Faircurve",
+              "url": "https://faircurve.io/insights/global-pulse/global-market-pulse-2026-12-07",
+              "date": "2026-12-07",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】美债收益率升至多年高位：10年 5.20%、2年 4.90%，Fed 周三决议在即",
+          "summary": "GMT EIGHT 12-07：因油价站上 100 美元与 Fed 持续鹰派信号，美债收益率全曲线升至多年高位，10 年期升 4bp 至 5.20%、2 年期升 5bp 至 4.90%，日本与澳洲国债同步下跌。市场聚焦周三 Fed 决议（预期加息 25bp）与周四 CPI。",
+          "sources": [
+            {
+              "name": "GMT EIGHT",
+              "url": "https://gmteight.com/flash/detail/1532559",
+              "date": "2026-12-07",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】特朗普拒绝伊朗重开霍尔木兹提议，油价亚洲时段反弹、布伦特破 92",
+          "summary": "GMT EIGHT 12-07：特朗普拒绝伊朗最新重开霍尔木兹提议，油价亚洲时段上涨，布伦特日内涨 0.40% 突破 92 美元/桶（对比上周五收 90.84，约 +1.3%）；印尼、日本国债同步走弱。伊朗方面称美方数日前曾表示愿讨论方案（MSN/卡塔尔），外交口径与公开表态存在分歧，地缘溢价仍在。黄金现货上周五收约 3795、COMEX 2月 3783.30（周涨3.1%），周一早盘未纳入结算。",
+          "sources": [
+            {
+              "name": "GMT EIGHT",
+              "url": "https://gmteight.com/flash/detail/1532559",
+              "date": "2026-12-07",
+              "note": "原文核实，油价亚洲时段"
+            },
+            {
+              "name": "MSN News",
+              "url": "https://www.ms.now/news/us-iran-war-talks-strait-of-hormuz-doha",
+              "date": "2026-12-06",
+              "note": "原文核实"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "特朗普拒绝伊朗 7 天重开霍尔木兹方案，德黑兰称条件未满足前不重开",
+          "summary": "ILKE 12-07：特朗普拒绝伊朗提出的 7 天内重开霍尔木兹、结束冲突的方案；伊朗外长 Araghchi 周一称重开需美国先满足伊方条件。伊朗副外长称已提交可两日内结束敌对的方案但未获明确回应，卡塔尔斡旋持续。外交口径分歧，为标题/转述级，待主流交叉。",
+          "sources": [
+            {
+              "name": "ILKE News",
+              "url": "https://ilkha.com/english/world/trump-reportedly-rejects-iran-s-seven-day-plan-to-reopen-strait-of-hormuz-564999",
+              "date": "2026-12-07",
+              "note": "标题级待核"
+            },
+            {
+              "name": "Iran International",
+              "url": "https://www.iranintl.com/en/202612065006",
+              "date": "2026-12-06",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "美政府资金 12-11 到期，民主党以停摆为筹码争取限制伊朗战争资金",
+          "summary": "AP/NBC 12-05 至 12-06：随着 12-11 联邦资金到期，共和党参院需民主党票避免停摆，民主党据此要求限制对伊朗军事行动资金（含港口封锁）；部分共和党人对两党协议持开放态度，短期延长方案可能性仍在。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/government-funding-shutdown-deadline-trump-iran-war-eeccad52e4d6cdebb884339ee8b438ba",
+              "date": "2026-12-05",
+              "note": "原文标题级"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/politics/congress/government-shutdown-deadline-nears-congress-two-paths-iran-war-rcna611985",
+              "date": "2026-12-05",
+              "note": "搜索摘要"
+            }
+          ]
+        },
+        {
+          "title": "Woolworths 1030 万客户数据在暗网出售；澳洲市场关注 RBA 决议",
+          "summary": "ABC News 12-07：澳大利亚 Woolworths 超市 1030 万客户资料被黑客在暗网兜售，成为重大数据泄露事件。同日 ASX 在 RBA 利率决议前小幅走高，市场注意力集中在美债收益率与美联储路径。",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882",
+              "date": "2026-12-07",
+              "note": "原文核实"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-07 09:05 CST（窗口 2026-12-06 09:00 - 12-07 09:00）",
+    "scope": "检索范围：advanced_search（exa，timeRange=day）四主题分批 + web_fetch 原文核实；本轮未用 research（避免 verified 词典垃圾）、未用 x_search。四主题共 14 条：游戏 5 / AI 3 / 财经 3 / 时政 3；附加 TOP20 20 只。",
+    "gaps": "缺口如实说明：①结构化数据源 westock CLI 不可用，油价/金价/美债走媒体与行情网站原文口径，非交易所结构化值；早报不出【A股行情】。②本期检索未返回可核验的图片 URL，按禁编造图链规则本期不放图。③AIReport Pillowfort、PulseAugur MiniMax M4/OAI 数学证明为聚合转述，正文抓取超时或单源待核。④特朗普拒绝伊朗方案、伊朗外长表态为区域媒体/转述标题级，外交口径存在分歧待主流交叉。⑤【AI×游戏开发】本期为 Google Pillowfort（AIReport 转述待核）与 Unity Spark 个人实测（非官方），非官方一手发布。⑥TOP20 为近3日热点定性映射、非投资建议，周一早报发出时 A股未开盘，行情沿用 12-04 周五收盘。"
+  }
+}
