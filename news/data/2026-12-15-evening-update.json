@@ -1,0 +1,212 @@
+{
+  "issue": "2026-12-15-evening",
+  "baseGeneratedAt": "2026-12-15 18:06 CST",
+  "cutoff": "2026-12-15 23:39",
+  "generatedAt": "2026-12-16 00:05",
+  "label": "合刊补录",
+  "highlights": [
+    "爱诗新模型能生成更长的广告素材。对游戏厂商，最值得查的是留住一个玩家到底能省多少钱。",
+    "美光将在北京时间 12 月 18 日早上举行财报电话会。留意服务器需求对游戏设备厂商采购的影响。",
+    "OpenAI 展示桌面操作提速，数学家公开 abc 猜想的形式化核验结果。两项进展的验证方式大不同。"
+  ],
+  "sections": [
+    {
+      "id": "watch",
+      "title": "潜伏观察",
+      "items": [
+        {
+          "title": "巨人网络参投了爱诗，游戏获客能省钱吗？",
+          "summary": "12 月 15 日，爱诗发布 PixVerse V7，连续音视频生成最长可达 60 秒。巨人网络（002558）参投了爱诗，还没看到它在游戏投放中省下多少钱。",
+          "sources": [
+            {
+              "name": "PixVerse V7 发布",
+              "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7"
+            },
+            {
+              "name": "证券之星 · 参投",
+              "url": "https://finance.stockstar.com/IG2026121500019033.shtml"
+            },
+            {
+              "name": "公司三季报",
+              "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-10-30/c16b15a5-fc00-4bf3-ac59-135d64073dd4.PDF#page=2"
+            },
+            {
+              "name": "历史行情",
+              "url": "https://cn.investing.com/equities/giant-network-historical-data"
+            }
+          ],
+          "chain": "游戏发行商花钱做素材、买广告。生成视频能省制作费，若反复重做或引来的玩家留不住，省下的钱会被吃掉。",
+          "valuation": "第三季度扣除非经常损益后的净利润约 8.62 亿元，同比增长 27.18%。这是新品发布前的业绩。缺少可比估值分位和投资收益测算，暂不能判定便宜。",
+          "sentiment": "12 月 15 日收跌 3.00%，近五个交易日累计约涨 1.17%，当天成交量较前一天少约 41%。看不到持续追捧，也不能据此认定低估。",
+          "trigger": "先找真实投放案例。同款游戏、同渠道，把制作费和广告费加起来，除以第七天还在玩的新增人数。连续两批下降，才值得上调判断。",
+          "invalid": "只有视频变长或点击变便宜，留存成本不降，就撤掉降本预期。"
+        }
+      ]
+    },
+    {
+      "id": "opportunities",
+      "title": "机会发现",
+      "items": [
+        {
+          "title": "内存供应若收紧，游戏机还能打折吗？",
+          "summary": "北京时间 12 月 18 日 05:30，美光举行财报电话会。先查消费电子能拿到多少货，供货变化还需要厂商确认。",
+          "sources": [
+            {
+              "name": "美光 · 财报日程",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+            },
+            {
+              "name": "公社原帖",
+              "url": "https://www.jiuyangongshe.com/a/2zdd9jwj97g"
+            }
+          ],
+          "chain": "如果产能优先给服务器，消费级内存交货可能变慢。游戏机厂可以少打折、自己承担成本，或先用库存缓冲。三种选择对销量和利润的影响不同。",
+          "valuation": "还缺采购合同价与库存天数，不能把服务器的涨幅直接套到游戏机成本上。",
+          "sentiment": "供应紧张已有社区讨论。开会时间已确认，厂商怎么分配产能仍待证实。",
+          "trigger": "听管理层是否明确消费级供货减少，再拿同款主机、同一地区的促销折扣和到货时间对照。",
+          "invalid": "消费级交期稳定，主机折扣也没缩小，就暂不推演终端涨价。"
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "title": "预期兑现",
+      "items": [
+        {
+          "title": "甲骨文交付提速，旧订单正在变成收入",
+          "summary": "最新一季云收入同比增长 80%，未履行合同金额从上季末的 6640 亿美元回落到 6380 亿美元。这里兑现的是部分经营预期。",
+          "sources": [
+            {
+              "name": "甲骨文季度披露",
+              "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+            },
+            {
+              "name": "甲骨文上一季",
+              "url": "https://www.oracle.com/sg/news/announcement/q1fy27-earnings-release-2026-09-10/"
+            }
+          ],
+          "chain": "客户签约后，还要等机房交付、通电并开始使用，收入才能逐步确认。合同余额同时受新签约和履约等因素影响。",
+          "valuation": "缺少境内供应商订单、毛利和最新估值对照，不给出个股溢价。",
+          "sentiment": "不能从单季营收推断股价已充分反映，也不能把旧合同当成本季新订单。",
+          "trigger": "下一次优先找机房实际验收、通电时间及供应商签单金额。",
+          "invalid": "只有建设计划、没有交付，或客户推迟启用，就下调短期收入预期。"
+        }
+      ]
+    },
+    {
+      "id": "horizon",
+      "icon": "◎",
+      "title": "前沿大事",
+      "items": [
+        {
+          "title": "OpenAI 发布 Skydive，游戏复测能节省多少人力？",
+          "summary": "在 OpenAI 的桌面测试中，单个任务约从 11 分钟缩到 2 分钟，成功率相近。要验证游戏复测收益，可以固定一组登录、领奖、切换场景任务，连人工接管和漏检一起计时。",
+          "sources": [
+            {
+              "name": "OpenAI · 发布与测试口径",
+              "url": "https://openai.com/index/meet-skydive/"
+            }
+          ]
+        },
+        {
+          "title": "abc 猜想证明公开，独立核验到哪一步？",
+          "summary": "莱文特团队公开了可由计算机逐步检查的证明。MIT 数学家 Sutherland 列出的有理数版检查通过，另有文件把该命题与常用表述相连。下一步看独立团队能否复核完整过程。",
+          "sources": [
+            {
+              "name": "项目 11 · 有理数 abc",
+              "url": "https://math.mit.edu/~drew/alpoge-anon-claude/project-11/index.html#AbcInequalityRationalsProved"
+            },
+            {
+              "name": "abc 题面对照",
+              "url": "https://math.mit.edu/~drew/alpoge-anon-claude/bridges/index.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "icon": "◌",
+      "title": "观点交锋",
+      "items": [
+        {
+          "title": "机器人第二波，先看昨天领涨的还能不能接力",
+          "summary": "12 月 15 日，财富号作者 AI逻辑挖掘看好机器人硬件需求。淘股吧作者子语观市更在意领涨股频繁轮换。两种判断可以同时成立。下一交易日单列首板股，看继续封板的比例，再对照硬件订单。作者观点不代表资金流向。",
+          "sources": [
+            {
+              "name": "财富号原帖",
+              "url": "https://caifuhao.eastmoney.com/news/20261215220005115298190"
+            },
+            {
+              "name": "淘股吧原帖",
+              "url": "https://www.tgb.cn/a/2xy3in61iHN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "icon": "＋",
+      "title": "晚间增量",
+      "items": [
+        {
+          "title": "利比亚油港临时停运，先看几天后能否补装",
+          "summary": "北京时间 22:08，金十援引工程师消息称天气影响四个出口终端。停运时长和实际少装量待核。若复航后迅速补装，短时受阻对供给的影响就会减弱。",
+          "sources": [
+            {
+              "name": "金十 · 临时停运",
+              "url": "https://flash.jin10.com/detail/20261215220812102800"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "match": "Scopely 35 亿美元收购 Niantic 游戏部门，Pokémon Go 易主",
+      "item": {
+        "title": "更正｜Scopely 收购 Niantic 游戏业务早已完成",
+        "summary": "Scopely 确认于 2025 年 5 月 29 日完成交割。初版误列为当天并购，已从本期新增催化中移除。",
+        "sources": [
+          {
+            "name": "Scopely 交割公告",
+            "url": "https://www.scopely.com/en/news/scopely-to-acquire-niantic-games-business-which-includes-pokemon-go-one-of-the-most-successful-mobile-games-of-all-time"
+          }
+        ]
+      }
+    },
+    {
+      "match": "美股科技/芯片股集体下挫，AI 叙事降温叠加 Oracle 财报前观望",
+      "item": {
+        "title": "时点更正｜甲骨文财报已发布",
+        "summary": "初版的财报前观望描述对应较早时段。公司已于美国当地 12 月 14 日公布第二财季数据，不能沿用这一解释判断后续市场波动。",
+        "sources": [
+          {
+            "name": "甲骨文季度披露",
+            "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+          }
+        ]
+      }
+    },
+    {
+      "match": "【AI&科技线】Oracle 云营收增 62%、RPO 达 6640 亿美元；全球半导体营收 2026 年料达 1.9 万亿美元",
+      "item": {
+        "title": "【AI 与科技】甲骨文财季更正",
+        "summary": "初版采用第一财季数据。第二财季云收入为 143 亿美元，未履行合同金额为 6380 亿美元。上方投资机会区解释两项数字的不同含义。",
+        "sources": [
+          {
+            "name": "甲骨文季度披露",
+            "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+          },
+          {
+            "name": "甲骨文上一季",
+            "url": "https://www.oracle.com/sg/news/announcement/q1fy27-earnings-release-2026-09-10/"
+          }
+        ]
+      }
+    }
+  ],
+  "note": "本期跨日补录。按北京时间整理，初版底稿保留，正文已标注并购和财季更正。五日涨幅以 12 月 8 日收盘为基准。社区观点用于提出问题，未核实身份的同名账号未收录。"
+}
