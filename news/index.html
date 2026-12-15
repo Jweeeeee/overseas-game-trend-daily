@@ -220,9 +220,55 @@ async function supplement(d){
     return e;
   }catch{return null}
 }
+const handover='2026-12-16';
+function chinaNow(){
+  return new Date(Date.now()+28800000).toISOString().slice(0,16).replace('T',' ');
+}
+function reviewed(e,d){
+  const isAM=d.type==='早报';
+  if(!e||e.reviewer!=='Codex'||!['news','independent'].includes(e.basis)||e.issue!==d.id||
+     d.id!==d.date+(isAM?'-morning':'-evening')||typeof e.note!=='string'||!e.note.trim()||
+     ![e.generatedAt,e.cutoff].every(v=>typeof v==='string'&&v.startsWith(d.date+' ')&&/ (?:[01]\d|2[0-3]):[0-5]\d$/.test(v))||
+     e.generatedAt<e.cutoff||e.generatedAt>chinaNow()||e.cutoff.slice(11)<(isAM?'08:00':'17:00')||
+     (isAM&&e.generatedAt.slice(11)>='12:00')||!Array.isArray(e.sections)||e.sections.length!==3)return false;
+  const seen=new Set();
+  return Object.keys(lanes).every(id=>{
+    const a=e.sections.find(s=>s?.id===id)?.items;
+    if(!Array.isArray(a)||a.length>1)return false;
+    if(!a.length)return true;
+    const i=a[0];
+    if(!i||seen.has(i.title))return false;
+    seen.add(i.title);
+    return ['title','summary',...Object.keys(fields)].every(k=>typeof i[k]==='string'&&i[k].trim())
+      && Array.isArray(i.sources)&&i.sources.every(x=>x?.name&&/^https:\/\//.test(x.url)&&urlOK(x.url))
+      && new Set(i.sources.map(x=>x.url)).size>=2;
+  });
+}
+async function readReview(d){
+  if(d.date<handover||!/^(\d{4}-\d\d-\d\d)-(morning|evening)$/.test(d.id))return null;
+  try{
+    const a=await fetchJSON('data/'+d.id+'-analysis.json',true);
+    return reviewed(a,d)?a:null;
+  }catch{return null}
+}
+function research(d,u,a){
+  if(d.date<handover)return analysis(d,u);
+  const night=u&&{...u,sections:u.sections.filter(s=>Object.hasOwn(lanes,s.id))};
+  const updated=reviewed(night,d)&&(!a||night.generatedAt>a.generatedAt);
+  const r=updated?night:a;
+  const am=d.type==='早报',now=chinaNow();
+  if(!r){
+    const late=now>=d.date+(am?' 09:00':' 18:00');
+    const text=d.standalone?'本期新闻和投资复核均待同步。':late?'暂未读到本期复核结果，请勿沿用上期判断。':'新闻已发布，投资分析待复核。目标在'+(am?' 09:00':' 18:00')+' 前更新。';
+    return '<section class="radar" id="research" data-pending><h3>投资机会</h3><div class="card">'+text+'</div></section>';
+  }
+  const label=updated?'夜间复核':am?(r.generatedAt.slice(11)<'09:15'?'集合竞价前':r.generatedAt.slice(11)<'09:30'?'集合竞价期间':'开盘后补录'):'盘后复核';
+  const note='<div class="card"><div class="late">Codex · '+label+' · 北京时间 '+esc(r.generatedAt)+'<br>证据截至 '+esc(r.cutoff)+(r.basis==='independent'?' · 独立取材':'')+'</div>'+esc(r.note)+'</div>';
+  return analysis({sections:r.sections},null).replace('</small></div>','</small></div>'+note);
+}
 async function renderIssue(d){
   const merged=d.date>'2026-12-15'||d.id==='2026-12-15-evening';
-  const u=await supplement(d);
+  const [u,a]=await Promise.all([d.standalone?null:supplement(d),readReview(d)]);
   const highlights=Array.isArray(u?.highlights)?u.highlights:d.highlights;
   const news=(d.sections||[]).filter(s=>!Object.hasOwn(lanes,s.id)).map(s=>({...s,items:(s.items||[]).map(i=>
     u?.corrections?.find(c=>c.match===i.title)?.item||i)}));
@@ -273,7 +319,7 @@ async function renderIssue(d){
     <p class="window">初版时段：${esc(d.window||'')}</p>
     ${hl?`<div class="kicker">今日最值得看</div><ul class="hl">${hl}</ul>`:''}</article>
     ${stamp}${nav}
-    ${merged?analysis(d,u):''}
+    ${merged?research(d,u,a):''}
     ${sections}
     ${top20Html?'<details><summary>历史题材榜单</summary>'+top20Html+'</details>':''}
     ${u?.note?'<article class="card foot"><div class="kicker">夜间核对</div><p>'+esc(u.note)+'</p></article>':''}
@@ -334,10 +380,25 @@ async function selectFile(file,pushHash=true){
   renderNav();renderDates();renderTypes();renderArchive();
   $('#main').innerHTML='<div class="empty">正在读取 '+esc(file)+' …</div>';
   try{
-    const d=await fetchJSON('data/'+encodeURIComponent(file));
+    const d=x.standalone?{...x,sections:[],window:'新闻正文待同步'}:await fetchJSON('data/'+encodeURIComponent(file));
+    if(d.id!==file.replace(/\.json$/,'')&&x.date>=handover)throw Error('期号不符');
     const content=await renderIssue(d);
     if(STATE.current!==x)return;
     $('#main').innerHTML=content;
+    clearTimeout(STATE.recheck);
+    if((x.standalone||$('#research[data-pending]'))&&x.date===chinaNow().slice(0,10)&&chinaNow().slice(11)<(x.type==='早报'?'09:30':'19:00')){
+      const refresh=async()=>{
+        if(STATE.current!==x)return;
+        if(!document.hidden){
+          if(x.standalone){await boot();return}
+          const r=await readReview(d);
+          if(STATE.current!==x)return;
+          if(r){$('#research').outerHTML=research(d,null,r);return}
+        }
+        STATE.recheck=setTimeout(refresh,90000);
+      };
+      STATE.recheck=setTimeout(refresh,90000);
+    }
     document.querySelectorAll('.radar-nav button').forEach(el=>el.onclick=()=>{
       const target=document.getElementById(el.dataset.go);
       if(target)window.scrollBy({top:target.getBoundingClientRect().top-$('header.top').getBoundingClientRect().height-10,behavior:'smooth'});
@@ -348,6 +409,16 @@ async function boot(){
   try{
     const m=await fetchJSON('data/manifest.json');
     $('#subtitle').textContent=m.subtitle||'游戏 · AI · 财经 · 时政与全球大事';
+    const today=chinaNow().slice(0,10),clock=chinaNow().slice(11);
+    const wanted=decodeURIComponent(location.hash.slice(1));
+    if(today>=handover){
+      for(const [part,type,start] of [['morning','早报','08:30'],['evening','晚报','17:30']]){
+        const id=today+'-'+part,file=id+'.json';
+        if(clock<start||m.issues.some(x=>x.file===file)||wanted&&wanted!==file)continue;
+        const row={id,type,date:today,file,standalone:true};
+        if(wanted===file||await readReview(row))m.issues.push(row);
+      }
+    }
     const {list,byDate}=normIssues(m);
     STATE.list=list;STATE.byDate=byDate;
     if(!list.length){$('#main').innerHTML='<div class="empty">暂无日报<small>首期生成后会自动出现在这里</small></div>';renderDates();renderArchive();return;}
