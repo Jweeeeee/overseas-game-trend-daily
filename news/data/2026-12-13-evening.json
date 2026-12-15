@@ -1,0 +1,285 @@
+{
+  "id": "2026-12-13-evening",
+  "type": "晚报",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13 18:06 CST",
+  "window": "2026-12-13 09:00 - 18:00（周日休市）",
+  "highlights": [
+    "Google Play 推「买一次、全屏玩」：Dispatch / REPLACED 上线并开放 9 款 2027 独立游戏预注册，云存档打通 Googlebook / 手机 / 平板 / Windows。",
+    "【AI×游戏开发】Unity 中国 TJ Codely 接入 Kimi K3.1 Pro 连续自主开发 20+ 小时；PlayStation 明确 AI 用来提效而非替代创作者。",
+    "周日无 A 股交易：12-11 沪指 3629.10 -0.65%、两市成交 1.71 万亿；G20 迈阿密峰会 12-14/15 开幕，特朗普周二会习近平。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "Google Play「买一次、全屏玩」：Dispatch 与 REPLACED 上线，9 款 2027 独立游戏开放预注册",
+          "summary": "Google 12-11 官方博客宣布，获奖独立游戏 Dispatch 与 REPLACED 登陆 Google Play，并开放 Chosen by Odin、OKU、Super Battle Golf、Fabledom 等 9 款 2027 新作预注册。全部按「Buy Once, Play Anywhere」定价，一次购买解锁 Googlebook、安卓手机/平板与 Windows PC，云存档跨设备续玩；两款首发作限期九折。窗口内多家媒体（12-13 09:00 UTC）延续报道。官方主域为准。",
+          "sources": [
+            {
+              "name": "Google 官方博客 · Googlebook 独立游戏",
+              "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games",
+              "date": "2026-12-11",
+              "note": "官方一手"
+            },
+            {
+              "name": "Lockergnome · 跨屏买断与云存档细节",
+              "url": "https://lockergnome.com/dispatch-replaced-google-play-googlebook-cloud-saves",
+              "date": "2026-12-13",
+              "note": "媒体转述，窗口内延续报道"
+            }
+          ]
+        },
+        {
+          "title": "GTA 6 横扫 TGA 2026：九项提名拿下八项含年度游戏",
+          "summary": "GamesIndustry.biz 报道，GTA 6 在 The Game Awards 2026 获九项提名中的八项，包括 GOTY 年度游戏。同页还披露 PlayStation 在开发流程中使用 AI 工具提效，以及 EA CEO Andrew Wilson 或将牵头合并公司的消息（预期「未来数周」公布）。颁奖结果上期已报，此条补获奖口径与后续动向。",
+          "sources": [
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
+              "date": "2026-12-12",
+              "note": "行业媒体，TGA 结果"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Unity 中国 TJ Codely 接入 Kimi K3.1 Pro：连续自主开发 20+ 小时重建 Unity 工程",
+          "summary": "12-09 更新的官方案例：Unity 中国面向 Unity / 团结引擎开发者的 AI 智能体 TJ Codely 接入 Kimi K3.1 Pro，在明确需求与验收标准后连续自主开发 20 多小时、无需人工干预，把一款科幻射击网页 Demo 重建为可迭代的原生 Unity 工程。属 AI 在「工程搭建—运行反馈—问题修复」游戏开发环节的落地工作流案例，官方站一手。",
+          "sources": [
+            {
+              "name": "Kimi 官方案例 · Unity 中国 TJ Codely",
+              "url": "https://kimi.com/customers/unity-cn",
+              "date": "2026-12-09",
+              "note": "官方客户案例，更新于 12-09；窗口外案例，窗口内无更强新品故列此"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】PlayStation CTO：AI 用来「放大创作产能」，不替代人",
+          "summary": "12-10 报道，PlayStation Studios CTO Luis Villegas 称 AI 是审视数十年前旧管线、提效迭代的「完美借口」，目标是让开发者专注创意；一线应用包括 Mockingbird 从动捕生成面部动画、AI 发丝动画、Destiny 反作弊机器学习（省下数百小时人工）。Sony CEO 亦强调「AI 用于增强而非取代」。属 AI 在具体开发环节的可复用工作流。",
+          "sources": [
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+              "date": "2026-12-10",
+              "note": "行业媒体采访，官方高管表态"
+            },
+            {
+              "name": "PC Gamer",
+              "url": "https://pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry",
+              "date": "2026-12-10",
+              "note": "交叉来源"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Cloudflare 发布 Clef 2：57B 开源决策模型上线 Workers AI",
+          "summary": "Cloudflare 12-11 发布第二代开源决策模型 Clef 2（@cf/cloudflare/clef-2），基于 Qwen4-35B-A3B MoE 骨干、57B 参数，读文本/JSON/最多 32 张图，单次输出各选项概率；6.5 万 token 上下文、Apache 2.0 开放权重（Hugging Face），输入价 0.24 美元/百万 token。官方称 12 项决策基准中 9-10 项超过一代。窗口内多家媒体延续报道。",
+          "sources": [
+            {
+              "name": "Cloudflare 官方更新日志",
+              "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai",
+              "date": "2026-12-11",
+              "note": "官方一手"
+            },
+            {
+              "name": "AI/TLDR · Clef 2 规格",
+              "url": "https://ai-tldr.dev/models/clef-2",
+              "date": "2026-12-13",
+              "note": "规格交叉"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI 推出 GPT-6.3 Astra：常驻模式 + 原生音视频理解",
+          "summary": "AI 模型追踪站记录 OpenAI 12-11 发布旗舰前沿模型 GPT-6.3 Astra，主打 agentic coding、Persistent Mode 常驻模式与原生音视频理解。追踪站注明 12-13 当日无新增模型发布，近 7 日为 GPT-6.3 Astra（12-11）与 Meta Muse Ember 1.1（12-08）。第三方追踪站口径，标单源待核。",
+          "sources": [
+            {
+              "name": "AI Model Releases Tracker",
+              "url": "https://af.net/realtime/openai-introduces-gpt-6-3-astra-with-persistent-mode-and-native-audio-visual-understanding/",
+              "date": "2026-12-11",
+              "note": "第三方追踪站，单源待核"
+            },
+            {
+              "name": "AI Releases Tracker",
+              "url": "https://aireleasetracker.com/latest",
+              "date": "2026-12-13",
+              "note": "发布日历交叉"
+            }
+          ]
+        },
+        {
+          "title": "Black Hat 2026：三大 AI 编码智能体曝严重漏洞",
+          "summary": "安全媒体披露 Black Hat 2026 上针对 Anthropic Claude Code、Google Gemini CLI、OpenAI Codex 的严重漏洞：Claude Code 提示注入可致远程代码执行与凭据窃取（CVE-2026-54316，已多次修补）；Gemini CLI 绕过执行限制、CVSS 10.0，改变非交互环境信任模型；Codex 通过可写 AGENTS.md 持久提示注入，官方已加固仓库工作流并将 AGENTS.md 列为不可信输入。",
+          "sources": [
+            {
+              "name": "eSecurity Planet",
+              "url": "https://www.esecurityplanet.com/threats/black-hat-2026-critical-flaws-found-in-anthropic-google-and-openai-coding-agents/",
+              "date": "2026-12-13",
+              "note": "安全媒体，含厂商响应"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】AI 数据中心抢芯片，电脑价格创纪录上涨；三星拟投 Rebellions、博通上调 AI 营收预期",
+          "summary": "英国《金融时报》12-13 分析：AI 数据中心对存储芯片需求激增，美国截至 11 月一年电脑价格 +10.5%、欧元区截至 10 月 +13.4%、加拿大 +10.8%、英国近 8%，均为有统计约十年来最快；韩国 DRAM 出口价美元计一年翻逾三倍，摩根大通估内存涨价给美国核心通胀加 20-40 基点。同日三星电子拟经 Catalyst Fund 向韩国 AI 芯片初创 Rebellions 投资约 2 亿美元（本轮共约 3 亿、估值 5 万亿韩元，待完成）；博通把 2027 财年 AI 营收预期上调 100 亿至 1250 亿美元，AI 芯片收入同比 +245%。",
+          "image": "https://files.tradersunion.com/images/regional-news/custom-by-date/2026/12/13/small/4683392_small.jpg",
+          "imageCredit": "Traders Union · AI 芯片需求推高电脑价格",
+          "sources": [
+            {
+              "name": "中新经纬（转载 FT 中文网）",
+              "url": "https://k.sina.com.cn/article_5993531560_1653e08a802001qymv.html",
+              "date": "2026-12-13",
+              "note": "FT 分析转述"
+            },
+            {
+              "name": "Traders Union · FT 数据汇总",
+              "url": "https://tradersunion.com/news/economic-data/show/4683392-ai-chip-demand-computer-price-increases",
+              "date": "2026-12-13",
+              "note": "交叉来源"
+            },
+            {
+              "name": "Seoul Economic Daily · 三星投资 Rebellions",
+              "url": "https://en.sedaily.com/business/2026/12/13/samsung-electronics-to-invest-200-million-in-rebellions",
+              "date": "2026-12-13",
+              "note": "韩媒，单源待核（条款未定）"
+            },
+            {
+              "name": "Yahoo Finance / Benzinga · 博通财报",
+              "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-expects-ai-customers-023005871.html",
+              "date": "2026-12-13",
+              "note": "财报交叉"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】金价高位 3728 美元、布油周五重挫至 84.51 美元",
+          "summary": "路透商品报价（截至 12-13，延迟约 15 分钟）：COMEX 黄金 3,728.00 美元/盎司、+0.16%；布伦特原油 84.51 美元/桶、-0.31%（期货口径）。周末无新交易日：现货金周五收约 3,731.8 美元/盎司，受美债收益率回落支撑；布伦特周五单日跌逾 6% 至 84.51 美元、WTI 跌至 76.88 美元（8 月以来最低），主因库存累积与需求担忧。对比基准：相对上一交易日（12-11/12-12 收盘）周五口径；时点 2026-12-13 周末沿用。",
+          "sources": [
+            {
+              "name": "Reuters · 商品报价（Gold / Brent）",
+              "url": "https://reuters.com/markets/commodities",
+              "date": "2026-12-13",
+              "note": "期货报价，延迟约15分钟"
+            },
+            {
+              "name": "NewZMoney · 周末收盘金价与油价",
+              "url": "https://vietnam.vn/en/vang-sjc-tang-len-136-trieu-dong-gia-dau-brent-lao-doc-hon-6-newzmoney",
+              "date": "2026-12-13",
+              "note": "周末收盘口径"
+            },
+            {
+              "name": "Barron's · 布伦特连续合约",
+              "url": "https://barrons.com/market-data/futures/brn00",
+              "date": "2026-12-13",
+              "note": "期货口径交叉"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】周日休市：12-11 沪指 3629.10 -0.65%、成交 1.71 万亿，厨卫电器/新零售领涨；12-15 前瞻",
+          "summary": "12-13 周日无交易，复盘上一交易日 2026-12-11：上证指数 3629.10 点 -0.65%（成交 8518.78 亿），深证成指 10684.36 点 -1.03%（成交 8623.35 亿），创业板指 2316.96 点 -0.96%；两市合计成交约 1.7142 万亿元、较前日放量约 469 亿。个股超 2900 只上涨、2400 余只下跌，厨卫电器、新零售掀涨停潮，创业板盘中一度跌超 3%。资金：结构化北向/主力当日明细本次未取到，列缺口不硬编。下一交易日 12-14（周一）前瞻：关注周末 G20 政策预期、AI 存储涨价链与缩量后能否企稳。数据来自官方媒体收评，非实时。",
+          "sources": [
+            {
+              "name": "中国经济网 · 12-11 收评",
+              "url": "http://finance.ce.cn/stock/gsgdbd/202612/t20261211_3327608.shtml",
+              "date": "2026-12-11",
+              "note": "官方媒体收评"
+            },
+            {
+              "name": "新浪财经 · 12-11 收评（成交与板块）",
+              "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkctzrp4920891.shtml",
+              "date": "2026-12-11",
+              "note": "交叉来源"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "G20 迈阿密峰会 12-14/15 开幕：普京视频出席、泽连斯基未受邀，特朗普周二会习近平",
+          "summary": "多源报道：约 35 国领导人与高官齐聚佛州，峰会 12-14/15 在特朗普旗下 Doral 高尔夫度假村举行，为其 2009 年后美国首次主办 G20。特朗普称普京将以视频方式参加、俄外长拉夫罗夫亲赴；乌克兰总统泽连斯基未受邀并公开表达不满；南非被排除。白宫称议题聚焦增长、去监管、能源与创新，另涉伊朗与乌克兰战争、贸易、AI 治理与关税；特朗普拟签越南贸易协议，周二晚与习近平第四次会晤但美方淡化突破预期，普遍预期少量成果。",
+          "image": "https://aljazeera.com/wp-content/uploads/2026/12/epa_6b1e39a61a6a-1797142950.jpg?resize=770%2C513&quality=80",
+          "imageCredit": "EPA / Al Jazeera · 特朗普 12-12 启程赴迈阿密",
+          "sources": [
+            {
+              "name": "The Guardian · 领导人抵达迈阿密",
+              "url": "https://theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+              "date": "2026-12-12",
+              "note": "主域报道"
+            },
+            {
+              "name": "Al Jazeera · 普京视频出席 / 泽连斯基不满",
+              "url": "https://aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+              "date": "2026-12-13",
+              "note": "窗口内更新"
+            },
+            {
+              "name": "DW · 习特会预期",
+              "url": "https://dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928",
+              "date": "2026-12-13",
+              "note": "交叉来源"
+            }
+          ]
+        },
+        {
+          "title": "特朗普签署临时拨款法案避免政府停摆，联邦资金维持至 3-19",
+          "summary": "美联社 12-12 报道，特朗普周六签署短期拨款法案，避免午夜前政府停摆，为多数联邦机构提供资金至 2027-03-19； Veterans Affairs、军事建设与立法分支获全年资金。参议院周五深夜在最后期限前通过，民主党在 11 月中期选举后将于 1 月掌控两院，届时再起预算之争。特朗普称「不会停摆」，两党关系良好。",
+          "sources": [
+            {
+              "name": "PBS NewsHour / AP",
+              "url": "https://pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+              "date": "2026-12-12",
+              "note": "通讯社报道"
+            }
+          ]
+        },
+        {
+          "title": "伊朗战争与中东局势：美方称封锁已切断伊朗对华石油出口，胡塞无人机袭利雅得/亚丁",
+          "summary": "半岛电视台 12-13 直播：伊朗外长阿拉格奇抵达利比亚会谈，美方宣称对伊朗港口的海上封锁「有效切断伊朗对中国的石油出口」；沙特-led 联军在利雅得附近击落胡塞无人机，亚丁港胡塞无人机袭击致 5 人死亡、荷台达 2 死。另据当日综合，霍尔木兹海峡与富查伊拉附近油轮遇袭，伊朗因封锁关闭办公室节油；美国密尔沃基伊斯兰中心枪击案（19 岁枪手着带纳粹标志防弹衣、1 死 1 伤）特朗普称「可怕」并赞持枪保安；塞尔维亚贝尔格莱德附近国防工厂爆炸致 7-11 人死亡。多家媒体，伤亡数字以原文口径列示。",
+          "sources": [
+            {
+              "name": "Al Jazeera · 伊朗战争直播",
+              "url": "https://aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?update=5240807",
+              "date": "2026-12-13",
+              "note": "窗口内直播更新"
+            },
+            {
+              "name": "Bota.news · 12-13 综合简报",
+              "url": "https://bota.news/edition/2026-12-13",
+              "date": "2026-12-13",
+              "note": "多方综合，单源待核"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-13 18:06 CST（生成）；采样 2026-12-13T18:00+08:00",
+    "scope": "窗口 2026-12-13 09:00-18:00（周日休市）；检索范围：web_search 游戏/AI/财经/时政分批（偏 today），research/web_fetch 未逐条抓原文（标题与摘要以检索返回为准），结构化金融数据以 Reuters / 官方媒体收评口径；共 13 条（games 4 / ai 3 / finance 3 / world 3）。",
+    "gaps": "周日无 A 股交易，A股行情为 12-11 收盘复盘+12-15 前瞻；结构化北向/主力当日资金明细未取到，已列缺口不硬编。Google 官方博客 12-11、Cloudflare Clef 2 与 GPT-6.3 Astra 均 12-11 发布、窗口内媒体延续报道；Unity Kimi 案例更新于 12-09（窗口内无更强新品）。GPT-6.3 Astra 与三星投资 Rebellions 条款为第三方/单源待核。社区声音（last30days）本次预算省略；x_search 本次未调用。"
+  }
+}
