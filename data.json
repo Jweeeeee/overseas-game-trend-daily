@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:33:08.022Z",
+  "generatedAt": "2026-12-15T01:02:17.485Z",
   "sites": [
     "CrazyGames",
     "Coolmath Games",
@@ -9,6 +9,112 @@
   ],
   "note": "GamePix / itch.io 因 Cloudflare 403 未纳入；截图为站点实际提供的封面/图，有几张放几张。",
   "reports": [
+    {
+      "date": "2026-12-15",
+      "from": "2026-12-14",
+      "demo": false,
+      "siteStatus": [
+        {
+          "name": "CrazyGames",
+          "before": 40,
+          "now": 40
+        },
+        {
+          "name": "Coolmath Games",
+          "before": 15,
+          "now": 15
+        },
+        {
+          "name": "Game Jolt",
+          "before": 36,
+          "now": 36
+        },
+        {
+          "name": "Newgrounds",
+          "before": 42,
+          "now": 42
+        },
+        {
+          "name": "Kongregate",
+          "before": 49,
+          "now": 49
+        }
+      ],
+      "top": [
+        {
+          "site": "Newgrounds",
+          "siteKey": "newgrounds",
+          "id": "newgrounds:1067974",
+          "title": "Nice Friends",
+          "detail": "https://www.newgrounds.com/portal/view/1067974",
+          "meta": "",
+          "rankNow": 2,
+          "nNow": 42,
+          "rankBefore": null,
+          "nBefore": 42,
+          "delta": 0.9756,
+          "isNew": true,
+          "cover": "https://picon.ngfiles.com/1067000/flash_1067974_card.webp?f1797262730",
+          "desc": "",
+          "titleZh": "不错的朋友",
+          "descZh": ""
+        },
+        {
+          "site": "Newgrounds",
+          "siteKey": "newgrounds",
+          "id": "newgrounds:1067803",
+          "title": "Raccoon Rascal",
+          "detail": "https://www.newgrounds.com/portal/view/1067803",
+          "meta": "",
+          "rankNow": 3,
+          "nNow": 42,
+          "rankBefore": null,
+          "nBefore": 42,
+          "delta": 0.9512,
+          "isNew": true,
+          "cover": "https://picon.ngfiles.com/1067000/flash_1067803_card.webp?f1797190417",
+          "desc": "",
+          "titleZh": "浣熊捣蛋鬼",
+          "descZh": ""
+        },
+        {
+          "site": "Newgrounds",
+          "siteKey": "newgrounds",
+          "id": "newgrounds:1065274",
+          "title": "Unifrost",
+          "detail": "https://www.newgrounds.com/portal/view/1065274",
+          "meta": "",
+          "rankNow": 13,
+          "nNow": 42,
+          "rankBefore": 14,
+          "nBefore": 42,
+          "delta": 0.0244,
+          "isNew": false,
+          "cover": "https://picon.ngfiles.com/1065000/flash_1065274_card.webp?f1796066519",
+          "desc": "",
+          "titleZh": "单霜",
+          "descZh": ""
+        },
+        {
+          "site": "Newgrounds",
+          "siteKey": "newgrounds",
+          "id": "newgrounds:1065305",
+          "title": "Advent Chickendar 2026",
+          "detail": "https://www.newgrounds.com/portal/view/1065305",
+          "meta": "",
+          "rankNow": 14,
+          "nNow": 42,
+          "rankBefore": 15,
+          "nBefore": 42,
+          "delta": 0.0244,
+          "isNew": false,
+          "cover": "https://picon.ngfiles.com/1065000/flash_1065305_card.webp?f1796074868",
+          "desc": "",
+          "titleZh": "2026 小鸡降临节",
+          "descZh": ""
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "from": "2026-12-13",
