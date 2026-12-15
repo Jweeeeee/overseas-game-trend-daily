@@ -1,0 +1,279 @@
+{
+  "id": "2026-12-08-morning",
+  "type": "早报",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08 09:05 CST",
+  "window": "2026-12-07 09:00 - 2026-12-08 09:00（重点隔夜欧美）",
+  "highlights": [
+    "大厂软发行盘点：暴雪/EA/Meta/Playrix 多款休闲新作小规模验证，AI 小游戏进入测试",
+    "【AI×游戏开发】Pillowfort 与 Sandbox Studio 把提示词直接变成可玩多人游戏",
+    "台湾审查芯片出口管制配合美方查英伟达转运，台积电 ADR 跌 5.22%；金价回落、布油破 92"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "大厂软发行盘点：Supercell/EA/Moon Active/Zynga 混战",
+          "summary": "Mobilegamer.biz 12-07 汇总当前软发行：暴雪《Overwatch Rush》菲/马/印尼、EA《PvZ3 Evolved》重做新手引导、Fingersoft《Hill Climb Racing 3》首次实时多人、Meta《Pocket》AI 小游戏在美国/巴西测试、Playrix《Aqua Match》12 国上线——大厂持续用小规模市场验证休闲玩法。",
+          "sources": [
+            {
+              "name": "Mobilegamer.biz",
+              "url": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
+              "date": "2026-12-07",
+              "note": ""
+            }
+          ],
+          "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/soft-launch.jpg?fit=1024%2C471&ssl=1",
+          "imageCredit": "Mobilegamer.biz"
+        },
+        {
+          "title": "本周新游：iOS/Android 12-07 至 12-13 汇总",
+          "summary": "Appgamer 列出本周新上线与即将上线手游，含上周优质新品回落榜单；适合关注休闲赛道新品节奏与买量窗口。",
+          "sources": [
+            {
+              "name": "Appgamer",
+              "url": "https://www.appgamer.com/new-mobile-games-this-week-on-ios-and-android-dec-7-13-2026",
+              "date": "2026-12-07",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "AndCraft《999 Monster Defense》上架 Google Play",
+          "summary": "韩国厂商 AndCraft 的怪物防守新游 12-07 登陆 Google Play，暑期档后休闲塔防/放置赛道持续上新（单源）。",
+          "sources": [
+            {
+              "name": "Gamemeca",
+              "url": "https://www.gamemeca.com/en/view.php?gid=1785026",
+              "date": "2026-12-07",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Google Pillowfort 与 The Sandbox Studio：提示词直接生成可玩多人游戏",
+          "summary": "gamedevaitools 本周更新：Google Labs《Pillowfort》（12-03，Gemini 4 驱动的浏览器画布，聊天或圈注改游戏、可分享可导出 ZIP，先在美/印/日/墨/尼日利亚/巴基斯坦/菲律宾上线）与 The Sandbox Studio（12-01 公开，TypeScript 引擎+提示词，接入 Cursor/Claude Code/Codex/Gemini/Meshy/Scenario/Tripo/ElevenLabs，单链接发布多人游戏、Xsolla 商业化）——AI 从资产生成走向可玩的完整小游戏闭环。",
+          "sources": [
+            {
+              "name": "Gamedev AI Tools",
+              "url": "https://gamedevaitools.com/new/",
+              "date": "2026-12-04",
+              "note": ""
+            },
+            {
+              "name": "Google Blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+              "date": "2026-12-03",
+              "note": ""
+            },
+            {
+              "name": "Animoca Brands",
+              "url": "https://www.animocabrands.com/announcement/the-sandbox-studio-launches-enabling-creators-to-turn-concept-prototypes-into-published-monetizable-multiplayer-games",
+              "date": "2026-12-01",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Unity CLI 1.0 转正 + Asset Library 实验插件",
+          "summary": "Unity 在 Unite Tokyo 将 CLI 与 Pipeline 包升为 1.0；新增实验性 Asset Library 插件，可在编辑器内搜 Asset Store 单资产直接拖入场景而不导入整包，Claude Code/Codex/Grok Build/Antigravity 官方插件已就位（工具自身页面为准）。",
+          "sources": [
+            {
+              "name": "Unity",
+              "url": "https://unity.com/the-unity-cli-1.0-is-here",
+              "date": "2026-11-17",
+              "note": ""
+            },
+            {
+              "name": "Gamedev AI Tools",
+              "url": "https://gamedevaitools.com/new/",
+              "date": "2026-12-04",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "OpenAI 与 Anthropic 联合声明：未发布模型发现互联网密码学数学弱点",
+          "summary": "两家实验室称在测试中分别发现互联网加密底层数学的既有缺陷，已通报美国政府；不影响 NIST 标准，也与 AI 破解加密无关——研究界对模型数学能力的又一次性验证。",
+          "sources": [
+            {
+              "name": "e/acc Weekly",
+              "url": "https://e-acc.ai/weekly/2026-W49",
+              "date": "2026-12-07",
+              "note": "两源交叉"
+            },
+            {
+              "name": "The Observatory",
+              "url": "https://observatory.mgorsky.net/archive/596/",
+              "date": "2026-12-07",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "近30天大厂与 Hugging Face 新发 61 款模型，Qwen4-35B-A3B 居热榜",
+          "summary": "Machinenotes 统计截至 12-07 近30天 HF 上大厂发布 61 款新模型，其中 20 款来自 Ai2，趋势第一为 Qwen/Qwen4-35B-A3B（聚合统计，非官方）。",
+          "sources": [
+            {
+              "name": "Machinenotes",
+              "url": "https://machinenotes.com/models",
+              "date": "2026-12-07",
+              "note": "聚合站，单源待核"
+            }
+          ]
+        },
+        {
+          "title": "12 月模型竞赛升温：Anthropic/Google/xAI/DeepSeek/OpenAI/智谱密集排期",
+          "summary": "KuCoin 快讯称多家实验室计划 12 月发布新模型；结合 Digest AI 确认清单（每实验室最新一款、需官方或两 publisher），实际落地以官方公告为准（聚合待核）。",
+          "sources": [
+            {
+              "name": "KuCoin",
+              "url": "https://www.kucoin.com/news/flash/december-ai-model-race-anthropic-google-xai-deepseek-openai-and-zhipu-to-launch-new-models",
+              "date": "2026-12-07",
+              "note": "聚合待核"
+            },
+            {
+              "name": "Digest AI",
+              "url": "https://digestai.news/models/latest.md",
+              "date": "2026-12-07",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】台湾审查芯片出口管制，配合美方调查英伟达非法转运",
+          "summary": "台湾经济部 12-07 称正检视扩大先进芯片出口管制，配合美国调查高端 AI 服务器疑似非法转运中国大陆；叠加英伟达股价与 10-Q 延迟风波，台积电 ADR 一度跌 5.22%、台股重挫——芯片竞争从硅片转向封装/合规。",
+          "sources": [
+            {
+              "name": "Channel NewsAsia",
+              "url": "https://www.channelnewsasia.com/east-asia/taiwan-reviews-chip-export-controls-nvidia-scandal-6609616",
+              "date": "2026-12-07",
+              "note": ""
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-5-22-174809760.html",
+              "date": "2026-12-07",
+              "note": ""
+            },
+            {
+              "name": "Semafor",
+              "url": "https://www.semafor.com/article/12/07/2026/us-scrutiny-of-nvidias-china-ties-is-reshaping-the-chip-trade",
+              "date": "2026-12-07",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】英伟达 10-Q 延迟 filing SEC，董事会启动独立调查",
+          "summary": "英伟达 12-04 向 SEC 提交 NT 10-Q 迟报通知，无法按期披露截至 10-25 季度财报；董事会就相关问题展开独立调查，市场关注台积电相关巨额修正口径（单一技术媒体，单源待核）。",
+          "sources": [
+            {
+              "name": "VLSI",
+              "url": "https://www.vlsi.kr/en/daily-silicon-2026-12-07-en/",
+              "date": "2026-12-07",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】金价回落至 3756.26 美元，布伦特因油轮遇袭反弹破 92",
+          "summary": "Centrino 12-07 05:30 UTC 快照：现货金 3756.26 美元/盎司（-1.02%，上周涨 3.70% 后回吐），白银 45.62（-1.57%），布伦特 92.94（+1.43%，油轮再遭袭+中东运输受阻），DXY 105.01（+0.10%）；市场定价 12-09 加息 25bp 概率 95%，金价对比基准为上周收盘、CFD 口径。",
+          "sources": [
+            {
+              "name": "Centrino Capital",
+              "url": "https://centrinocapital.com/insights/market-news-2026-12-07",
+              "date": "2026-12-07",
+              "note": "原文核实，CFD 快照口径"
+            }
+          ],
+          "image": "https://res.cloudinary.com/dj4a1tof5/image/upload/v1796623579/Global_Commodities_Market_Dashboard_1_13f55e59c2.png",
+          "imageCredit": "Centrino Capital"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "美国政府停摆四天倒计时，两党围绕伊朗战争资金寻求妥协",
+          "summary": "距 12-11 资金截止仅四天，参众两院拟在维持政府运转同时对伊朗军事行动设限；特朗普是否让步成关键（USA Today / MSN 原文）。",
+          "sources": [
+            {
+              "name": "USA Today",
+              "url": "https://www.usatoday.com/story/news/politics/2026/12/07/congress-shutdown-deal-iran-war-funding/93091990007/",
+              "date": "2026-12-07",
+              "note": ""
+            },
+            {
+              "name": "MSN",
+              "url": "https://www.ms.now/news/middle-ground-or-fig-leaf-democrats-deal-government-funding-iran-war",
+              "date": "2026-12-07",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "特朗普警告：停摆或迫使美军全球撤军",
+          "summary": "特朗普 12-07 在 Truth Social 称若政府停摆，美军可能被迫从全球撤回；民主党持续推动限制对伊朗军事行动拨款（伊朗国际）。",
+          "sources": [
+            {
+              "name": "Iran International",
+              "url": "https://www.iranintl.com/en/202612071504",
+              "date": "2026-12-07",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "参议员 Duckworth：或以预算支持为筹码卡住伊朗战费",
+          "summary": "伊利诺伊州民主党参议员在 NPR 晨间节目表示，可能暂缓支持政府拨款直至对战争资金设限——停摆谈判与战争授权深度绑定。",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6065196/sen-tammy-duckworth-on-budget-talks-and-funding-for-the-iran-war",
+              "date": "2026-12-07",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "特朗普推动扩大对俄制裁法案，授权对伊朗加征关税",
+          "summary": "白宫拟在对俄制裁法案中加入对伊朗关税授权，另据报道考虑动用 IEEPA 实施新一轮涉伊关税（行业媒体，单源待核）。",
+          "sources": [
+            {
+              "name": "InsideTrade",
+              "url": "https://insidetrade.com/daily-news/trump-calls-expanding-russia-sanctions-bill-authorize-tariffs-iran",
+              "date": "2026-12-07",
+              "note": "单源待核"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-08 09:05 CST",
+    "scope": "覆盖 12-07 09:00 至 12-08 09:00（隔夜欧美），四主题共 15 条；社区声音本期省略；X 直连不可达未用 x_search",
+    "gaps": "本轮未用 research（避免 verified 词典垃圾）；e/acc 与 Observatory 两源交叉但均聚合站；Machinenotes/KuCoin/VLSI/InsideTrade/Gamemeca 为单源或聚合待核；Google Pillowfort 官方博客正文抓取超时，以 gamedevaitools 转述为准；黄金/油价为 CFD 快照口径非交易所原始值；A股行情早报不出此子模块；TOP20 行情为 12-07 收盘快照（盘前非实时），北向资金未取到。"
+  }
+}
