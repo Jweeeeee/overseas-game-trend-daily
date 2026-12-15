@@ -1,0 +1,216 @@
+{
+  "id": "2026-12-12-evening",
+  "type": "晚报",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12 18:18 CST",
+  "window": "2026-12-12 09:00 - 2026-12-12 18:00（当日盘中；周六休市）",
+  "highlights": [
+    "【AI×游戏开发】Xogot AI 开源：AI agent 可直接操作 Godot 编辑器做关卡/UI/动画",
+    "【A股行情】12-12 周六休市：上一交易日沪指 3629.10 -0.65%、成交 1.71 万亿；12-11 大消费领涨、华为算力退潮",
+    "RISC-V 竞逐 AI 增量市场（2025 全球出货 70 亿颗、中国占 46%）；塞尔维亚工业区爆炸约 700 伤"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】Xogot AI 开源：AI agent 可直接操作 Godot 编辑器做关卡/UI/动画",
+          "summary": "12-12 10:58 JST（北京时间 09:58）报道，Godot 的 Windows/Linux 插件兼 CLI 工具 Xogot AI 以开源方式发布，可由 AI agent 操控 Godot 编辑器完成 2D/3D 关卡设计、UI 搭建、动画制作与调试；同期更新 Blender 5.3.1、MetaHuman for Blender 1.0.7、Substance 3D Sampler 6.1。未找到项目官方发布页，标单源待核。",
+          "sources": [
+            {
+              "name": "GAME NEWS TOKYO",
+              "url": "https://game-news.asia/article/1024962",
+              "date": "2026-12-12",
+              "note": "媒体转述·单源待核"
+            },
+            {
+              "name": "Game Maker's Journal（日文原稿）",
+              "url": "https://gamemakers.jp/article/2026_12_12_153785/",
+              "date": "2026-12-12",
+              "note": "日文原始报道"
+            }
+          ],
+          "image": "https://image6.game-news.asia/img/2026/2026-12-12/gamemakersjparticle2026_12_12_153785_jpg.webp"
+        },
+        {
+          "title": "索尼音乐成为 GungHo 最大股东：286 亿日元收购约 23% 股份",
+          "summary": "12-12 报道，Sony Music Entertainment 从 SON Financial LLC 购入 12,006,500 股（约 23% 股权、286 亿日元），成为《智龙迷城》开发商 GungHo Online Entertainment 的最大股东，交易已于 12-09 完成。未见双方官方公告原文，标单源待核。",
+          "sources": [
+            {
+              "name": "Archyde",
+              "url": "https://www.archyde.com/sony-music-entertainment-becomes-largest-shareholder-in-gungho-online-entertainment/",
+              "date": "2026-12-12",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "《Hitman World of Assassination》玩家破 8800 万、销量 2800 万套",
+          "summary": "IO Interactive 在 TGA 期间公布 Hitman 系列累计玩家 8800 万、销量 2800 万套；2027 年将推出 4 个新罕见目标（首个 2 月上线），合作模式推迟至 2028，并与 Saber Interactive 合作《Hitman Classic Trilogy Remastered》2027 发售。属官方公告经媒体转述。",
+          "sources": [
+            {
+              "name": "IO Interactive 官方",
+              "url": "https://ioi.dk/hitman/news/2026/hitman-ioi-access-announcements",
+              "date": "2026-12-12",
+              "note": "官方公告"
+            },
+            {
+              "name": "Warp Pipes 摘要",
+              "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-12",
+              "date": "2026-12-12",
+              "note": "媒体摘要"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "OpenAI 发布 GPT-6.3 Astra：原生音视频感知 + 24 小时 Persistent 模式（当日跟进）",
+          "summary": "12-11 19:00 UTC 发布（北京时间 12-12 03:00，早报已刊），本期跟踪：API 定价维持 8 美元/百万输入、40 美元/百万输出 token，标准/快速模式提速 25%；Persistent 模式可在 Codex/Responses API 自主运行超 24 小时，开放数学研究基准 78.5%、KernelGen 1P 76.5%。官方 + VentureBeat/CNBC 交叉。",
+          "sources": [
+            {
+              "name": "OpenAI 官方",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+              "date": "2026-12-11",
+              "note": "官方发布"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+              "date": "2026-12-11",
+              "note": "媒体交叉"
+            }
+          ]
+        },
+        {
+          "title": "土耳其科研机构发布 Bilge 系列土耳其语大模型",
+          "summary": "12-12 09:22 UTC（北京时间 17:22）报道，土耳其国家科研机构在 Bilge 项目下发布三个 AI 模型，目标是降低对境外 AI 供应商依赖、提升土耳其语处理能力。仅一家媒体转述、未见 TÜBİTAK 官方页，标单源待核。",
+          "sources": [
+            {
+              "name": "Turkey Unfolding",
+              "url": "https://turkeyunfolding.com/turkey-releases-bilge-a-family-of-turkish-language-ai-models/",
+              "date": "2026-12-12",
+              "note": "单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】RISC-V 竞逐 AI 增量市场：2025 全球出货 70 亿颗、中国占 46%",
+          "summary": "财联社记者现场报道 2026 RISC-V 产业发展大会（上海张江）：2025 年全球 RISC-V 芯片出货 70 亿颗、中国占 46%，但中国产值仅占全国 IC 设计业销售额 3.1%；预计 2027 年全球年出货 500 亿颗、2028 年服务器渗透率有望达 15%。产业链含芯原股份、兆易创新、国芯科技、卓易信息等；工信部等九部委「十五五」规划明确推进 RISC-V 研发产业化。媒体现场报道 + 官方规划引用。",
+          "sources": [
+            {
+              "name": "财联社",
+              "url": "https://www.cls.cn/detail/2560422",
+              "date": "2026-12-12",
+              "note": "记者现场报道·行业规划"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】黄金反弹至 3725.94 美元涨 1.15%，WTI 跌 5.75% 至 77.20 美元（12-12 CFD 更新）",
+          "summary": "Trading Economics 报价页（页面 12-12 更新、报价时点 12-11）：黄金 CFD 3725.94 美元/盎司，较前日 +42.37、+1.15%（前值 3683.57），周五金价自约 3650 反弹至约 3720、全周仍约跌 2%；WTI 77.20 美元/桶 -5.75%（前值 81.91），布伦特 84.77 美元 -6.00%，创 8-10 以来最低。对比基准为上一交易日收盘/上期报价，口径 OTC/CFD 参考价、非官方结算价；休市日沿用 12-11 时点。",
+          "sources": [
+            {
+              "name": "Trading Economics · Gold",
+              "url": "https://tradingeconomics.com/commodity/gold",
+              "date": "2026-12-11",
+              "note": "CFD 快照·页面12-12更新"
+            },
+            {
+              "name": "Trading Economics · Crude Oil",
+              "url": "https://tradingeconomics.com/commodity/crude-oil",
+              "date": "2026-12-11",
+              "note": "CFD 快照·页面12-12更新"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12-12 周六休市：12-11 沪指 3629.10 -0.65%、两市 1.71 万亿；12-14 周一前瞻",
+          "summary": "12-12 为周六休市。上一交易日 12-11 收盘：沪指 3629.10（-0.65%）、深成指 10684.36（-1.03%）、创业板指 2316.96（-0.96%）、科创50 -2.82%、北证50 -1.58%；两市成交约 1.71 万亿元、放量约 469 亿元，超 2900 只个股上涨。板块两端：大消费（食品饮料/零售/旅游）与电力领涨、DeepSeek 概念拉升；贵金属走弱、华为算力退潮（四川长虹、拓维信息、捷荣技术跌停）。主力/北向资金净额新闻源未给出——缺口，不硬编。下一交易日 12-14（周一）前瞻：关注大消费承接、半导体/华为算力能否止跌及量能延续。",
+          "sources": [
+            {
+              "name": "财联社·每日收评",
+              "url": "https://www.cls.cn/detail/2559837",
+              "date": "2026-12-11",
+              "note": "媒体交叉·点位与板块"
+            },
+            {
+              "name": "智通财经/新浪财经·A股收评",
+              "url": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-11/doc-inkctzrp4911219.shtml",
+              "date": "2026-12-11",
+              "note": "媒体交叉"
+            },
+            {
+              "name": "每日经济新闻·盘后播报",
+              "url": "https://www.nbd.com.cn/articles/2026-12-11/4675938.html",
+              "date": "2026-12-11",
+              "note": "媒体交叉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "塞尔维亚 Baric 工业区剧烈爆炸：官方称 1 死约 700 伤",
+          "summary": "12-12，塞尔维亚贝尔格莱德附近 Baric 的 Prva Iskra 工业园区（含弹药/化工设施）A 区发生剧烈爆炸并引发火灾浓烟，官方通报 1 人死亡、约 700 人受伤，空气已恢复安全，事故原因待查。路透引述官方 + 半岛电视台直播跟踪，属媒体交叉。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/explosion-serbia-defence-facility-injures-700-official-says-2026-12-12/",
+              "date": "2026-12-12",
+              "note": "媒体交叉·引官方"
+            },
+            {
+              "name": "Al Jazeera 直播",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700",
+              "date": "2026-12-12",
+              "note": "媒体交叉"
+            }
+          ]
+        },
+        {
+          "title": "加泰罗尼亚独派领袖普伊格德蒙特结束 9 年流亡返回西班牙",
+          "summary": "12-12，2017 年推动加泰独立公投的 Carles Puigdemont 自比利时返回西班牙，结束 9 年流亡。此前 11 月底西班牙最高法院适用特赦法、撤销剩余刑事指控，清除最后法律障碍；他计划访问家乡 Amer 重建独立运动，背景是马德里右翼政府成形、独立支持度回落。Reuters + Al Jazeera 交叉。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/catalan-separatist-puigdemont-heads-back-spain-belgian-exile-after-amnesty-2026-12-12/",
+              "date": "2026-12-12",
+              "note": "媒体交叉"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push",
+              "date": "2026-12-12",
+              "note": "媒体交叉"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-12 18:18 CST",
+    "scope": "覆盖 12-12 09:00—18:00（当日盘中，周六休市），四主题共 10 条（games3 / ai2 / finance3 / world2）；【AI×游戏开发】1 条；财经按【AI&科技线】→【石油&黄金】→【A股行情】顺序、晚报 A股行情已刊。",
+    "gaps": "12-12 周六休市，A股行情沿用上一交易日 12-11 收盘 + 12-14 前瞻；主力/北向资金净额未取到结构化数据，不硬编；Xogot/Sony-GungHo/Bilge 为单源待核；金油为 CFD 参考价、非结算价；窗口内欧美休闲手游买量/变现无可信更新。社区声音本期省略。"
+  }
+}
