@@ -1,0 +1,162 @@
+{
+  "id": "2026-12-12-morning",
+  "type": "早报",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12 18:15 CST",
+  "window": "2026-12-11 18:00 - 2026-12-12 09:00（隔夜欧美；本期补发）",
+  "highlights": [
+    "【AI×游戏开发】Unity Spark 封闭测试：浏览器内用 AI 从文字生成可玩 2D/3D 游戏原型（单源待核）",
+    "OpenAI 发布 GPT-6.3 Astra：原生音视频感知 + 24 小时 Persistent 模式，API 价格不变",
+    "加州州长 Newsom 签署 AI 安全行政令；美参议院 82-14 通过临时拨款法案避免政府停摆"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】Unity Spark 开启封闭测试：浏览器内用 AI 从文字生成 2D/3D 游戏原型",
+          "summary": "Unity 12-11（UTC 17:39，北京时间 12-12 01:39）开放 Unity Spark 封闭测试，v0.1.0 支持文本描述生成可玩 2D/3D 原型、助手迭代与网页发布，内置自主/规划编辑、设计记忆与自动测试，覆盖场景、材质、物理、动画、UI 及 3D 模型/贴图/精灵/天空/音效生成。限制：消耗 AI 积分，暂不能导出到 Unity Editor、C# 或插件。未见 Unity 官方发布页原文，标单源待核。",
+          "sources": [
+            {
+              "name": "Foro3D",
+              "url": "https://foro3d.com/en/2026/diciembre/unity-spark-abre-su-beta-cerrada-prototipos-con-ia-desde-el-navegador.html",
+              "date": "2026-12-11",
+              "note": "媒体转述·单源待核"
+            }
+          ]
+        },
+        {
+          "title": "TGA 2026 颁奖：《GTA 6》横扫 8 奖，《Where Winds Meet》获最佳手游",
+          "summary": "TGA 2026 于 12-11 在洛杉矶举行，GTA 6 获年度游戏等 8 项大奖，《Where Winds Meet》（燕云十六声）获最佳手游，《塞尔达传说：时之笛 重制版》获最佳艺术指导；新游公布含《巫师 4》（2028）、《生化危机：代号维罗妮卡》重制。多源一致，属媒体交叉核实。",
+          "sources": [
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
+              "date": "2026-12-11",
+              "note": "媒体交叉"
+            },
+            {
+              "name": "GameLuma 每日简报",
+              "url": "https://news.gameluma.com/en/daily/2026-12-12",
+              "date": "2026-12-12",
+              "note": "媒体交叉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "OpenAI 发布 GPT-6.3 Astra：原生音视频感知 + 24 小时 Persistent 模式",
+          "summary": "12-11 19:00 UTC（北京时间 12-12 03:00）发布，API 定价维持 8 美元/百万输入、40 美元/百万输出 token，标准/快速模式提速 25%、订阅用量提升 3 倍。原生音视频感知使 LVBench 一小时视频问答准确率 90.6%、单次成本由 5.11 降至 0.26 美元；Persistent 模式可在 Codex/Responses API 自主运行超 24 小时。官方发布 + VentureBeat/CNBC 交叉。",
+          "sources": [
+            {
+              "name": "OpenAI 官方",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+              "date": "2026-12-11",
+              "note": "官方发布"
+            },
+            {
+              "name": "VentureBeat",
+              "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+              "date": "2026-12-11",
+              "note": "媒体交叉"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+              "date": "2026-12-11",
+              "note": "媒体交叉"
+            }
+          ],
+          "image": "https://images.ctfassets.net/jdtwqhzvc2n1/15KzHgEpg5K6OdWZsUIQZ3/9646a5fd7d2a3bb62e710e2d405c7f17/Emerald_Command_Bridge_Under_Stellar_Watch.png?w=1000&q=100"
+        },
+        {
+          "title": "加州州长 Newsom 签署 AI 安全行政令：推进紧急关停、RSI 上限与加密要求",
+          "summary": "12-11 16:01 UTC（北京时间 12-12 00:01）发布，指令州机构建设相关能力，为待决立法提供紧急关停机制、递归自我改进（RSI）上限与更强加密要求，延续 9 月「AI kill switch」与 11-18 强制安全标准路线。官方主域发布。",
+          "sources": [
+            {
+              "name": "Governor of California",
+              "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+              "date": "2026-12-11",
+              "note": "官方发布"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】黄仁勋就芯片违规转运中国致歉，承诺整改海外业务",
+          "summary": "在 12-10 众议院情报委员会闭门听证前提交的书面证词中，黄仁勋承认英伟达芯片疑似被转运至中国，承诺提供完整集成式计算机系统并在全生命周期保留所有权以掌握去向，并为访华期间设备无人看管致歉；美司法部本周另起诉三名商人串谋转运服务器至中国。VOA 单源引述公开证词与起诉书，标单源待核。",
+          "sources": [
+            {
+              "name": "美国之音中文网",
+              "url": "https://www.voachinese.com/a/nvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211/8234046.html",
+              "date": "2026-12-12",
+              "note": "单源待核·引公开证词"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】黄金反弹至 3725.94 美元涨 1.15%，原油跌约 6%（CFD 快照）",
+          "summary": "Trading Economics 报价页：黄金 CFD 3725.94 美元/盎司，较前日 +42.37 美元、+1.15%（前值 3683.57）；WTI 报 77.20 美元/桶 -5.75%（前值 81.91），布伦特 84.77 美元 -6.00%，受美以释放伊朗冲突降温信号影响。对比基准为上一交易日收盘/上期报价，时点 12-11（页面 12-12 更新），口径 OTC/CFD 参考价、非官方结算价。",
+          "sources": [
+            {
+              "name": "Trading Economics · Gold",
+              "url": "https://tradingeconomics.com/commodity/gold",
+              "date": "2026-12-11",
+              "note": "CFD 快照·时点12-11"
+            },
+            {
+              "name": "Trading Economics · Crude Oil",
+              "url": "https://tradingeconomics.com/commodity/crude-oil",
+              "date": "2026-12-11",
+              "note": "CFD 快照·时点12-11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "美参议院 82-14 通过临时拨款法案，避免政府停摆",
+          "summary": "美东时间 12-11 深夜，参议院以 82 票对 14 票通过众议院版持续决议案，在午夜资金到期前数小时避免政府停摆，联邦资金维持至 3 月 19 日。投票因佛州参议员 Rick Scott 试图附加「永久夏令时」法案拖延数小时；民主党借该法案施压结束伊朗战争未果。多源一致，属媒体交叉。",
+          "sources": [
+            {
+              "name": "Federal News Network",
+              "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/",
+              "date": "2026-12-11",
+              "note": "媒体交叉"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/",
+              "date": "2026-12-11",
+              "note": "媒体交叉"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-12 18:15 CST",
+    "scope": "覆盖 12-11 18:00—12-12 09:00 隔夜窗口，四主题共 7 条（games2 / ai2 / finance2 / world1）；早报无【A股行情】子模块。",
+    "gaps": "本期为 18:15 补发（09:00 定时触发时未完成）；Unity Spark 未抓到官方发布页标单源待核；金油为 CFD 快照、非结算价；窗口内买量/变现数据有限，游戏以 AI×游戏开发与 TGA 颁奖为主。社区声音本期省略。"
+  }
+}
