@@ -7,7 +7,7 @@
   "highlights": [
     "爱诗新模型能生成更长的广告素材。对游戏厂商，最值得查的是留住一个玩家到底能省多少钱。",
     "美光将在北京时间 12 月 18 日早上举行财报电话会。留意服务器需求对游戏设备厂商采购的影响。",
-    "OpenAI 展示桌面操作提速，数学家公开 abc 猜想的形式化核验结果。两项进展的验证方式大不同。"
+    "OpenAI 展示桌面操作提速。另看 abc 猜想争议，从宣布结果到交付证明，时间线究竟说明了什么？"
   ],
   "sections": [
     {
@@ -39,7 +39,41 @@
           "valuation": "第三季度扣除非经常损益后的净利润约 8.62 亿元，同比增长 27.18%。这是新品发布前的业绩。缺少可比估值分位和投资收益测算，暂不能判定便宜。",
           "sentiment": "12 月 15 日收跌 3.00%，近五个交易日累计约涨 1.17%，当天成交量较前一天少约 41%。看不到持续追捧，也不能据此认定低估。",
           "trigger": "先找真实投放案例。同款游戏、同渠道，把制作费和广告费加起来，除以第七天还在玩的新增人数。连续两批下降，才值得上调判断。",
-          "invalid": "只有视频变长或点击变便宜，留存成本不降，就撤掉降本预期。"
+          "invalid": "只有视频变长或点击变便宜，留存成本不降，就撤掉降本预期。",
+          "entities": [
+            {
+              "name": "爱诗科技",
+              "code": "",
+              "product": "PixVerse V7，能把文本或图片做成视频",
+              "business": "向创作者提供视频生成工具，游戏团队可以用它试做广告素材。",
+              "impact": "如果客户从免费试用变成持续付费，才有收入增量。重点看复购和单条可用素材的生成成本。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "产品发布",
+                  "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7"
+                }
+              ]
+            },
+            {
+              "name": "巨人网络",
+              "code": "深圳 002558",
+              "product": "《球球大作战》《征途》《超自然行动组》",
+              "business": "做游戏研发和运营，是爱诗的投资方。",
+              "impact": "投资收益要看股权价值能否兑现。游戏业务能否受益，另看是否真实使用工具并降低了获客成本。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "巨人半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225514014.PDF#page=9"
+                },
+                {
+                  "name": "参投报道",
+                  "url": "https://finance.stockstar.com/IG2026121500019033.shtml"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -49,7 +83,7 @@
       "items": [
         {
           "title": "内存供应若收紧，游戏机还能打折吗？",
-          "summary": "北京时间 12 月 18 日 05:30，美光举行财报电话会。先查消费电子能拿到多少货，供货变化还需要厂商确认。",
+          "summary": "美光将在北京时间 12 月 18 日 05:30 开财报电话会。要看游戏机还能不能打折，先查两家主机厂手上有多少库存、下一批内存买得有多贵。",
           "sources": [
             {
               "name": "美光 · 财报日程",
@@ -60,11 +94,77 @@
               "url": "https://www.jiuyangongshe.com/a/2zdd9jwj97g"
             }
           ],
-          "chain": "如果产能优先给服务器，消费级内存交货可能变慢。游戏机厂可以少打折、自己承担成本，或先用库存缓冲。三种选择对销量和利润的影响不同。",
-          "valuation": "还缺采购合同价与库存天数，不能把服务器的涨幅直接套到游戏机成本上。",
-          "sentiment": "供应紧张已有社区讨论。开会时间已确认，厂商怎么分配产能仍待证实。",
+          "chain": "内存采购变贵 → 主机厂决定自己承担还是少打折 → 玩家决定现在买还是等 → 销量变化才可能传到屏幕等零件订单。",
+          "valuation": "这条线先看每台主机能留下多少利润。缺少下一批采购价与促销补贴，暂不能判断哪家股票便宜。",
+          "sentiment": "内存紧张已被讨论过，新的信息差在于哪一家更早用完低价库存。市场已经反映多少，仍缺可比数据。",
           "trigger": "听管理层是否明确消费级供货减少，再拿同款主机、同一地区的促销折扣和到货时间对照。",
-          "invalid": "消费级交期稳定，主机折扣也没缩小，就暂不推演终端涨价。"
+          "invalid": "消费级交期稳定，主机折扣也没缩小，就暂不推演终端涨价。",
+          "entities": [
+            {
+              "name": "任天堂",
+              "code": "东京 7974",
+              "product": "Nintendo Switch 2",
+              "business": "卖掌机、游戏和会员服务。装进主机的内存越贵，每卖一台留给厂商的钱就可能越少。",
+              "impact": "公司在 11 月说明，库存会延后成本影响。先看同款主机的节日套装有没有少送游戏、少打折。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "任天堂财报问答",
+                  "url": "https://www.nintendo.co.jp/ir/pdf/2026/261106_2e.pdf#page=5"
+                }
+              ]
+            },
+            {
+              "name": "索尼集团",
+              "code": "东京 6758",
+              "product": "PlayStation 5（PS5）",
+              "business": "做主机，也经营 PlayStation 游戏商店。主机是玩家进入商店的入口。",
+              "impact": "索尼此前表示已备足本财年计划所需的内存。供货有保障也可能买得贵，主要看促销幅度和硬件利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "索尼供货说明",
+                  "url": "https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q1_sonyspeech.pdf#page=9"
+                },
+                {
+                  "name": "采购成本问答",
+                  "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/25q4_qa.pdf#page=3"
+                }
+              ]
+            },
+            {
+              "name": "美光科技",
+              "code": "纳斯达克 MU",
+              "product": "英伟达 H200 上使用的 HBM3E 高速内存",
+              "business": "生产内存和闪存。AI 服务器要用高速内存，消费设备也需要内存。",
+              "impact": "听财报时看它是否明确说消费级供货减少。仅凭 AI 销售增长，不能断言主机厂缺货，也不能认定具体供货关系。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "美光产品说明",
+                  "url": "https://www.micron.com/products/memory/hbm/hbm3e"
+                },
+                {
+                  "name": "财报日程",
+                  "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+                }
+              ]
+            },
+            {
+              "name": "南极光",
+              "code": "深圳 300940",
+              "product": "Switch 2 屏幕后面的背光模组",
+              "business": "做照亮液晶屏的组件。公司年报确认参与这款主机的背光供应。",
+              "impact": "它卖的是背光组件。若主机少打折导致销量走低，任天堂又削减备货，才可能影响它的订单。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "南极光年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225230795.PDF#page=29"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -89,7 +189,37 @@
           "valuation": "缺少境内供应商订单、毛利和最新估值对照，不给出个股溢价。",
           "sentiment": "不能从单季营收推断股价已充分反映，也不能把旧合同当成本季新订单。",
           "trigger": "下一次优先找机房实际验收、通电时间及供应商签单金额。",
-          "invalid": "只有建设计划、没有交付，或客户推迟启用，就下调短期收入预期。"
+          "invalid": "只有建设计划、没有交付，或客户推迟启用，就下调短期收入预期。",
+          "entities": [
+            {
+              "name": "甲骨文 Oracle",
+              "code": "纽交所 ORCL",
+              "product": "Oracle 数据库、OCI 云服务器",
+              "business": "企业租用它的服务器来跑数据库或训练模型，按合同和实际服务情况付费。",
+              "impact": "机房通电、客户启用，才能把一部分已签订单变成收入。看下一季云收入和实际交付。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "季度披露",
+                  "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+                }
+              ]
+            },
+            {
+              "name": "英伟达 NVIDIA",
+              "code": "纳斯达克 NVDA",
+              "product": "家用电脑里熟悉的 GeForce 显卡，云端用的则是 B200 等计算芯片",
+              "business": "甲骨文的云平台提供搭载英伟达芯片的计算服务。",
+              "impact": "只有扩建带来新增采购，才可能拉动芯片订单。甲骨文确认旧合同收入，不能当作英伟达又拿到一笔订单。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "甲骨文云产品",
+                  "url": "https://www.oracle.com/cloud/compute/gpu/"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -109,16 +239,28 @@
           ]
         },
         {
-          "title": "abc 猜想证明公开，独立核验到哪一步？",
-          "summary": "莱文特团队公开了可由计算机逐步检查的证明。MIT 数学家 Sutherland 列出的有理数版检查通过，另有文件把该命题与常用表述相连。下一步看独立团队能否复核完整过程。",
+          "title": "abc 猜想争议：谁先宣布，谁先拿出证明？",
+          "summary": "按北京时间，12 月 8 日莱文特团队公布了 41 条命题，当时未附证明。12 月 13 日，据《科学美国人》报道的时间线转述，OpenAI 于 01:29 公布研究结果，莱文特于 02:41 联系 MIT 的 Sutherland，06:41 发去证明文件。Sutherland 后来公布了核验结果。OpenAI 的论文明确不主张优先权。公开和交稿的先后，无法判定谁私下先做完。",
           "sources": [
             {
-              "name": "项目 11 · 有理数 abc",
-              "url": "https://math.mit.edu/~drew/alpoge-anon-claude/project-11/index.html#AbcInequalityRationalsProved"
+              "name": "最初声明",
+              "url": "https://x.com/__alpoge__/status/2130080183470411888"
             },
             {
-              "name": "abc 题面对照",
-              "url": "https://math.mit.edu/~drew/alpoge-anon-claude/bridges/index.html"
+              "name": "OpenAI 发布记录",
+              "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026"
+            },
+            {
+              "name": "论文优先权说明",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/build/main.tex#L374-L382"
+            },
+            {
+              "name": "时间线转述",
+              "url": "https://vibemathlab.com/news/alpoge-abc-lean-proofs-sutherland-check-all-41-pass-2026-12"
+            },
+            {
+              "name": "MIT 核验记录",
+              "url": "https://math.mit.edu/~drew/alpoge-anon-claude/"
             }
           ]
         }
@@ -208,5 +350,5 @@
       }
     }
   ],
-  "note": "本期跨日补录。按北京时间整理，初版底稿保留，正文已标注并购和财季更正。五日涨幅以 12 月 8 日收盘为基准。社区观点用于提出问题，未核实身份的同名账号未收录。"
+  "note": "本期跨日补录。按北京时间整理，初版底稿保留，正文已标注并购和财季更正。五日涨幅以 12 月 8 日收盘为基准。社区观点用于提出问题，未核实身份的同名账号未收录。 12 月 16 日补充产品关联及 abc 事件时间线，保留原截稿时间。关联强弱只表示与事件的距离。"
 }
