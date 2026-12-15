@@ -1,0 +1,265 @@
+{
+  "id": "2026-12-06-evening",
+  "type": "晚报",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06 18:12 CST",
+  "window": "2026-12-06 09:00 - 18:00",
+  "highlights": [
+    "周日 A股与欧美均休市，无当日新交易数据；财经用周五收盘周报与下周 Fed/CPI 前瞻",
+    "COMEX 2月黄金收 3783.30 美元（周涨3.1%、二连阳），现货周五约 3795；比特币跌破 5 万美元",
+    "OpenAI/Anthropic 加速升级加密系统（Al Jazeera 12-06）；Fortnite v44.00 把 Claude Code/Codex/Cursor 接入 UEFN",
+    "美参院两党对避免 12-11 政府停摆表态乐观，协议或含限制伊朗战争条款"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业·游戏（欧美休闲手游）",
+      "items": [
+        {
+          "title": "12-06 全球手游测试/上新：SayGames、Spyke、DoubleU 密集投放休闲解谜",
+          "summary": "Gamigion 12-06 来自 Gamidex 的当日新游：土耳其 Paxie Games 测 Battle Busters（塔防+小队升级）、SayGames 上 Boom Busters（百战天虫式回合炮击+六角岛建造）、Spyke Games 双投放 Pixel Jam（像素清除）与 Thread Twist（毛线解谜）、韩国 DoubleU Games 上 Ribbon Donuts 与 Bouquet Sort 两款三消。厂商密集测试小步快跑的休闲混合玩法，是买量素材与玩法原型的直接参考池。",
+          "sources": [
+            {
+              "name": "Gamigion",
+              "url": "https://www.gamigion.com/new-games-from-6-december-2026/",
+              "date": "2026-12-06",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "Playrix 推故事驱动三消新作 Homescapes，怒鸟泡泡大战同日更新",
+          "summary": "ForPressRelease 12-06：Playrix 基于 Gardenscapes 玩法推出故事驱动三消 Homescapes，围绕家族老宅冒险展开。同日《愤怒的小鸟泡泡大战》两大更新上线 4 个新场景、100 关与成就系统——成熟 IP 的休闲化衍生与版本运营同步推进。",
+          "sources": [
+            {
+              "name": "ForPressRelease",
+              "url": "https://forpressrelease.com/forpressrelease/366982/5/playrix-launches-homescapes-the-new-story-based-match-3-adventure",
+              "date": "2026-12-06",
+              "note": "新闻稿"
+            },
+            {
+              "name": "DH3G",
+              "url": "https://www.dh3g.com/youxi-1897",
+              "date": "2026-12-06",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Fortnite Ecosystem v44.00 上线：Claude Code/Codex/Cursor 直接接入 UEFN",
+          "summary": "Epic 12-06 官方公告：v44.00 的 Unreal Assistant 让玩家在 UEFN 中直接用自己偏好的 AI 编程智能体（Claude Code、Codex、Cursor 或 OpenCode），并扩展 Python API 使更多编辑器操作可脚本化。这是主流引擎把外部 coding agent 正式纳入官方工作流的重要一步。",
+          "sources": [
+            {
+              "name": "Epic Developer Community Forums",
+              "url": "https://forums.unrealengine.com/t/fortnite-ecosystem-v44-00-is-live/2877654",
+              "date": "2026-12-06",
+              "note": "官方原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Codex 程序化生成 Skill：种子化、可复现、先写可玩性约束",
+          "summary": "Codex Skills 12-06 更新的 gamedev/procedural-generation：先写可玩性约束，再从世界种子为每阶段每区块派生独立 RNG 流，按内容层选 BSP/元胞自动机/噪声/WFC/泊松采样，并对每个输出做连通性校验——把「生成得出」与「生成得可玩」分开的工程化范式。",
+          "sources": [
+            {
+              "name": "Codex Skills",
+              "url": "https://codexskills.dev/skills/gamedev/procedural-generation/",
+              "date": "2026-12-06",
+              "note": "文档核实"
+            },
+            {
+              "name": "Gamedev AI Tools",
+              "url": "https://gamedevaitools.com/new/",
+              "date": "2026-12-04",
+              "note": "本周更新"
+            }
+          ]
+        },
+        {
+          "title": "战术 Roguelite《Sol Cesto》进 Android 抢先体验，2027 移动端正式发行",
+          "summary": "Hardcore Droid 12-06：战术 Roguelite Sol Cesto 提前登陆 Android Early Access，正式移动端版计划 2027 年——roguelite 与策略深度结合的单机手游继续走「先养核心玩家再规模化」的发行路径。",
+          "sources": [
+            {
+              "name": "Hardcore Droid",
+              "url": "https://www.hardcoredroid.com/tactical-roguelite-sol-cesto-enters-android-early-access-ahead-of-2027-mobile-launch/",
+              "date": "2026-12-06",
+              "note": "原文核实"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI（模型/产品/工作流/监管）",
+      "items": [
+        {
+          "title": "OpenAI、Anthropic 加速升级加密系统，应对 AI 带来的新威胁",
+          "summary": "Al Jazeera 12-06 09:16：两家公司在发现现有加密体系弱点后，表示正加快升级安全系统的计划以保护加密通信。此前联合声明引发加密货币市场剧烈波动（比特币周四跌逾10%、周五跌破5万美元）；NSA 也已敦促国家安全系统加快迁移到抗量子加密，同时强调当前 AI 尚不构成对现有加密的广泛即时威胁。正文抓取超时，取搜索摘要。",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems",
+              "date": "2026-12-06",
+              "note": "搜索摘要，正文超时"
+            },
+            {
+              "name": "Gold Investor",
+              "url": "https://goldinvestor.io/gold-weekly-recap-week-ahead-december-5-2026/",
+              "date": "2026-12-05",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "Amazon 发布 Ergo：1.1T 开源权重模型，主打智能体编码",
+          "summary": "AIBriefs 12-06 每日简报头条：Amazon 推出 Ergo，1.1 万亿参数、开放权重，面向 agentic coding；同日模型跟踪显示各实验室最新发布为 Google Gemini 4 Live Translate（12-03）、OpenAI GPT-6.2 Cyber（12-02）、NVIDIA Nemotron 4（12-01）。聚合来源，官方规格待核。",
+          "sources": [
+            {
+              "name": "AIBriefs",
+              "url": "https://aibriefs.news/briefing/2026-12-06",
+              "date": "2026-12-06",
+              "note": "聚合待核"
+            },
+            {
+              "name": "Digest AI",
+              "url": "https://digestai.news/models/latest",
+              "date": "2026-12-06",
+              "note": "模型跟踪"
+            }
+          ]
+        },
+        {
+          "title": "GPT-6 Astra 自主攻破英国 AISI 模拟渗透测试网络（聚合待核）",
+          "summary": "AITOP 12-06：称 OpenAI GPT-6 Astra 与 GPT-6.2 Astra 在无人协助下自主攻破英国 AI 安全研究所（AISI）最复杂的模拟渗透测试网络，为当日最大单一事实。单一聚合来源、尚无官方或二源交叉，待核。",
+          "sources": [
+            {
+              "name": "AITOP",
+              "url": "https://aitop.news/daily/2026-12-06",
+              "date": "2026-12-06",
+              "note": "聚合单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】AI 交易与加密恐慌联动：纳指 -2.37%、比特币跌破 5 万美元",
+          "summary": "Gold Investor 12-05 周报原文核实：周五科技股与比特币再度抛售，纳指收 24186.78（-2.37%）；加密资产因 NSA/AI 加密弱点警告遭系统性冲击，比特币周四跌逾 10%、周五跌破 5 万美元（两年首次）。资金从比特币轮动至黄金，成为金价周线二连阳的驱动之一。周末休市，为周五收盘口径。",
+          "sources": [
+            {
+              "name": "Gold Investor",
+              "url": "https://goldinvestor.io/gold-weekly-recap-week-ahead-december-5-2026/",
+              "date": "2026-12-05",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】下周关键周：Fed 12-09 决议、CPI 12-10，加息 25bp 已充分计价",
+          "summary": "Gold Investor 12-05 周报：Fed 12-09 决议（预期加息 25bp 至 4.00%–4.25%）+ 新点位图，12-10 美国 11 月 CPI；10 年期美债收益率 5.02%、美元指数 104.9 六周连涨（周四 105.04 创 2025-03 来最高）。期货隐含 2027 年底政策利率约 4.7%，高于 Fed 官员 9 月 4.1% 中位数。",
+          "sources": [
+            {
+              "name": "Gold Investor",
+              "url": "https://goldinvestor.io/gold-weekly-recap-week-ahead-december-5-2026/",
+              "date": "2026-12-05",
+              "note": "原文核实"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】COMEX 2月金收 3783.30（周涨3.1%二连阳）、白银 46.12（周涨5.5%）；布油受霍尔木兹触雷扰动",
+          "summary": "Gold Investor 12-05 原文核实：2月 COMEX 黄金周五收 3783.30 美元/盎司，周涨 114.80（+3.1%）、连续第二周上涨，周内区间 3594.80–3821.80；现货周五约 3795。3月白银收 46.12，周涨 5.5%。11 月金价 -6.7%（三连月跌）、年内 -13.6%。驱动：11 月非农 -6K（预期+9万、前两月合计下修 7.8 万）、加密抛售资金轮动、霍尔木兹油轮触雷推布油周三约 96 美元。周末休市为周收盘口径。",
+          "image": "https://goldinvestor.io/wp-content/uploads/2026/12/featured-fed-chair-kevin-warsh-white-house-flags.webp",
+          "sources": [
+            {
+              "name": "Gold Investor",
+              "url": "https://goldinvestor.io/gold-weekly-recap-week-ahead-december-5-2026/",
+              "date": "2026-12-05",
+              "note": "原文核实，COMEX 期货口径"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】周日休市：12-04 周五放量回调复盘 + 12-07 周一前瞻",
+          "summary": "12-04（周五）A股收盘：上证 3618.69（-1.24%，成交 9341.60 亿）、深成指 10701.06（-3.03%，10891.00 亿）、创业板指 2354.09（-4.48%，5180.67 亿）；两市成交约 2.02 万亿放量约 3950 亿，上涨约 449 只、下跌约 4750 只，涨停 39 跌停 67。北向资金净额本轮未取到，不硬编。今日 12-06 周日休市；12-07 周一前瞻：关注金价周涨 3.1%、比特币跌破 5 万、油价周线走低对贵金属/加密概念/油运板块的传导，仍以题材分化为主。",
+          "sources": [
+            {
+              "name": "新闻日报 12-04 晚报（含当日收评来源）",
+              "url": "https://Jweeeeee.github.io/news-daily-brief/data/2026-12-04-evening.json",
+              "date": "2026-12-04",
+              "note": "沿用上一交易日复盘口径，westock 不可用"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "美参院两党对避免 12-11 政府停摆乐观，协议或含限制伊朗战争条款",
+          "summary": "Jerusalem Post 12-06 08:13 转引路透：共和与民主党参议员对周四前达成资金协议、避免部分政府停摆表达乐观，即便协议包含限制特朗普对伊朗战争的措辞。共和党参院需部分民主党票；民主党正以资金截止日争取约束战争权（AP/NBC/VOV 同题）。",
+          "sources": [
+            {
+              "name": "The Jerusalem Post",
+              "url": "https://www.jpost.com/american-politics/article-917226",
+              "date": "2026-12-06",
+              "note": "转引路透，标题级"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/politics/congress/government-shutdown-deadline-nears-congress-two-paths-iran-war-rcna611985",
+              "date": "2026-12-05",
+              "note": "搜索摘要"
+            }
+          ]
+        },
+        {
+          "title": "特朗普宣布对与伊朗贸易国家加征 25% 关税；参院另过对俄伊制裁法案",
+          "summary": "ILKE 12-06：特朗普宣布对继续与伊朗做生意的国家征收 25% 关税，适用范围与生效时点待官方细则。同期美参院通过对俄伊制裁法案，拟赋予最高 100% 关税权。两条均为区域媒体标题级来源，待主流媒体交叉核实。",
+          "sources": [
+            {
+              "name": "ILKE News",
+              "url": "https://ilkha.com/english/world/trump-announces-25-yuzde-tariff-on-countries-trading-with-iran-504436",
+              "date": "2026-12-06",
+              "note": "标题级待核"
+            },
+            {
+              "name": "WashingTone",
+              "url": "https://washingtone.com/vbmrep-us-senate-passes-russia-and-iran-sanctions-bill-with-tariff-powers-of-up-to-100",
+              "date": "2026-12-06",
+              "note": "标题级待核"
+            }
+          ]
+        },
+        {
+          "title": "美伊接近 60 天停火延长与重开霍尔木兹协议（Axios 转述）",
+          "summary": "Axios 经 Khaleej Times 转述：美伊接近签署一项涉及 60 天停火延期、重开霍尔木兹海峡、伊朗自由售油并就核问题谈判的协议。若落地将显著改变油价与金价的地缘溢价；目前为转述、未见官方确认，标待核。",
+          "sources": [
+            {
+              "name": "Khaleej Times（转引 Axios）",
+              "url": "https://outlinetts.com/article/page/khaleejtimes/world/us-iran-deal-60-day-ceasefire-extension-open-strait-of-hormuz",
+              "date": "2026-12-06",
+              "note": "转述待核"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-06 18:12 CST（窗口 09:00-18:00）",
+    "scope": "检索范围：advanced_search（exa，timeRange=day）四主题分批 + web_fetch 原文核实；本轮未用 research（避免 verified 词典垃圾）、未用 x_search。四主题共 15 条：游戏 5 / AI 3 / 财经 4 / 时政 3；附加 TOP20 20 只。",
+    "gaps": "缺口如实说明：①结构化数据源 westock CLI 不可用，金油/美股走媒体与行情网站原文口径，非交易所结构化值，北向资金未取到不硬编。②周日 A股与欧美休市，财经为周五收盘周报与下周前瞻、无当日新交易数据；A股行情沿用 12-04 复盘。③Al Jazeera 加密升级、AP 政府停摆正文受防护/超时仅标题级；特朗普 25% 关税、参院制裁法案、美伊 60 天停火协议均为区域媒体转述，待主流交叉核实。④Amazon Ergo、GPT-6 Astra 攻破 AISI 为聚合单源待核。⑤【AI×游戏开发】本期有 Epic 官方 v44.00 原文核实（12-06），为当日一手；Codex Skill/UE5.8 PCG 为文档与厂商自述。⑥TOP20 为近3日热点定性映射、非投资建议，行情沿用 12-04 周五收盘，非农与加密暴跌冲击待 12-07 周一反映。"
+  }
+}
