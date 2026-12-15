@@ -1,0 +1,185 @@
+{
+  "id": "2026-12-11-evening",
+  "type": "晚报",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11 18:14 CST",
+  "window": "2026-12-11 09:00 - 2026-12-11 18:00（当日盘中至收盘）",
+  "highlights": [
+    "【AI×游戏开发】Nexon 发布无代码 AI 游戏创作功能「휙」，枫之谷世界支持策划/开发/美术/测试四类 AI 协作",
+    "Anthropic 推出更经济的 Claude Opus 5.5；Yandex 发布具备推理能力的 YandexGPT 4",
+    "A股三大指数集体收跌：沪指 3629.10 -0.65%、成交 1.71 万亿放量 469 亿；旅游酒店逆势走强"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】Nexon 上线无代码 AI 创作功能「휙」，四类 AI 协作覆盖游戏与网漫制作",
+          "summary": "韩联社 12-11 16:19 KST 报道，Nexon 推出无需 coding 的 AI 创作功能「휙」（Hwilk），面向枫之谷世界（MapleStory Worlds），由策划、开发、资源、测试四类 AI 分工协作，支持游戏与网漫制作；计划 2027 年 4 月全球上线并向全部用户开放工具。Newspim 12-11 英文稿交叉。属公司发布+媒体转述。",
+          "sources": [
+            {
+              "name": "韩联社 Yonhap",
+              "url": "https://www.yna.co.kr/view/AKR20261211136200017?section=industry%2Ftechnology-science",
+              "date": "2026-12-11",
+              "note": "公司发布·媒体转述"
+            },
+            {
+              "name": "Newspim",
+              "url": "https://global.newspim.com/news/view/20261211000937",
+              "date": "2026-12-11",
+              "note": "媒体交叉"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】LightSpeed Studios 推出 Kubee：AI 游戏创作、发行与社交一体化",
+          "summary": "aigame.news 12-11 报道（引 PocketGamer.biz），LightSpeed Studios 上线 Kubee——把 AI 游戏制作、发布与社交游玩整合在同一平台，桌面网页版全球可用。属媒体转述，功能范围与商业化条款以官方页为准。",
+          "sources": [
+            {
+              "name": "aigame.news",
+              "url": "https://aigame.news/en/news/lightspeed-studios-kubee-ai-game-creation",
+              "date": "2026-12-11",
+              "note": "媒体转述"
+            }
+          ]
+        },
+        {
+          "title": "《愤怒的小鸟》正式进入 Smash Wars 联动",
+          "summary": "Gamigion 12-11 06:17 UTC 报道 Angry Birds 加入 Smash Wars；属移动端游戏行业媒体短讯，细节以官方公告为准。",
+          "sources": [
+            {
+              "name": "Gamigion",
+              "url": "https://www.gamigion.com/angry-birds-has-officially-entered-the-smash-wars/",
+              "date": "2026-12-11",
+              "note": "行业媒体短讯"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Anthropic 推出更经济的 Claude Opus 5.5",
+          "summary": "AK&M 12-11 12:54（莫斯科时间）引 Anthropic 新闻稿报道，Claude Opus 5.5 以更低成本完成多数任务、对标更高阶模型。属媒体转述官方新闻稿，定价与基准以 Anthropic 官方为准。",
+          "sources": [
+            {
+              "name": "AK&M",
+              "url": "https://www.akm.ru/eng/news/anthropic-has-introduced-a-more-economical-opus-5-5-model-/",
+              "date": "2026-12-11",
+              "note": "引官方新闻稿·媒体转述"
+            }
+          ]
+        },
+        {
+          "title": "Yandex 发布 YandexGPT 4：具备推理能力、上下文处理量提升约四倍",
+          "summary": "AK&M 12-11 报道 Yandex 发布新一代 YandexGPT 4 系列（含 Pro 模型），支持推理并处理约四倍文本量；Yandex B2B Tech 同日开放俄市场最大语言模型云端访问。属公司新闻稿经媒体转述。",
+          "sources": [
+            {
+              "name": "AK&M",
+              "url": "https://www.akm.ru/eng/press/yandex-launches-a-new-generation-of-yandexgpt-4-language-models-they-have-learned-to-reason-and-proc/",
+              "date": "2026-12-11",
+              "note": "引官方新闻稿"
+            },
+            {
+              "name": "AK&M B2B",
+              "url": "https://www.akm.ru/eng/press/yandex-b2b-tech-has-opened-access-to-the-largest-language-model-on-the-russian-market/",
+              "date": "2026-12-11",
+              "note": "引官方新闻稿"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】美股科技股回调：英伟达跌 5.46%、微软跌 3.56%，AI 数据中心融资受阻叠加加息预期",
+          "summary": "Trading Economics 12-11 美股快照：Nvidia 125.57 -5.46%、Microsoft 441.60 -3.56%、Apple 341.43 -3.08%、Amazon 249.89 -2.97%；同日 Nscale 暂停 Anthropic 数据中心项目（融资受阻），Fed 加息 25bp 并暗示 2027 继续加息，风险偏好回落。属行情快照+媒体交叉，非实时。",
+          "sources": [
+            {
+              "name": "Trading Economics",
+              "url": "https://tradingeconomics.com/commodity/gold",
+              "date": "2026-12-11",
+              "note": "美股行情快照"
+            },
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1",
+              "date": "2026-12-11",
+              "note": "媒体交叉"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】黄金回升 1.25% 至 3729.78 美元、布油跌约 4.6% 至 86.06 美元（12-11 CFD 快照）",
+          "summary": "Trading Economics 12-11 CFD 口径：黄金 3729.78 美元/盎司，较前日 3683.57 上涨 1.25%（美元小幅回落与股市动荡提振避险，但周线仍约 -2%）；布伦特 86.06 美元/桶 -4.57%、WTI 78.10 美元/桶 -4.65%，地缘溢价回落。对比基准为上一交易日、时点为 12-11 盘中 CFD 快照，非交易所结算价。",
+          "sources": [
+            {
+              "name": "Trading Economics · Gold",
+              "url": "https://tradingeconomics.com/commodity/gold",
+              "date": "2026-12-11",
+              "note": "OTC/CFD 快照"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】三大指数集体收跌：沪指 3629.10 -0.65%、深成指 -1.03%、创业板指 -0.96%，成交 1.71 万亿",
+          "summary": "12-11 为交易日且已收盘。东方财富/财联社/每经口径一致：上证指数收 3629.10 点跌 0.65%，深证成指收 10684.36 点跌 1.03%，创业板指收 2316.96 点跌 0.96%，科创50 跌 2.82%、北证50 跌 1.58%。沪深两市成交合计 1.71 万亿元（沪市 8518.78 亿、深市 8623.35 亿），较上一交易日放量约 469 亿元；创业板指尾盘一度翻红、早盘曾跌逾 3%。板块两端：旅游及酒店全天强势，半导体、通信设备早盘领跌。主力/北向资金逐项净额本窗口未取到结构化数据，列为缺口不硬编。",
+          "sources": [
+            {
+              "name": "东方财富·大盘分析",
+              "url": "https://stock.eastmoney.com/a/cdpfx.html",
+              "date": "2026-12-11",
+              "note": "收评·点位与成交额"
+            },
+            {
+              "name": "财联社·每日收评",
+              "url": "https://www.cls.cn/detail/2559837",
+              "date": "2026-12-11",
+              "note": "收评·板块"
+            },
+            {
+              "name": "每经（搜狐转载）",
+              "url": "https://m.sohu.com/a/1113432503_115362",
+              "date": "2026-12-11",
+              "note": "成交额分市场"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "美国伊朗战争资金争端持续：众议院限制介入、参议院停摆谈判僵持",
+          "summary": "CNN 12-11 报道，众议院投票寻求在国会未授权时停止伊朗战争，民主党称结束战争难度上升；美国对伊朗海上封锁进入更深阶段。参议院围绕拨款与伊朗战争资金的僵局仍未解，政府停摆风险延续。属媒体报道，程序走向未定。",
+          "sources": [
+            {
+              "name": "CNN",
+              "url": "https://www.cnn.com/2026/12/11/politics/iran-war-funding-shutdown-democrats-trump",
+              "date": "2026-12-11",
+              "note": "媒体报道"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-11 18:14 CST",
+    "scope": "覆盖 12-11 09:00—18:00（当日盘中至收盘），四主题共 9 条；【AI×游戏开发】2 条；财经按【AI&科技线】→【石油&黄金】→【A股行情】顺序，晚报 A股行情已刊。社区声音本期省略。",
+    "gaps": "当日可核实的欧美休闲手游买量/变现新数据有限，游戏以 AI×游戏开发工具与联动短讯为主；Anthropic/Yandex 模型更新为引新闻稿的媒体转述，官方页未在本次检索核对；金油为盘中 CFD/期货快照、非结算价；A股主力/北向资金逐项净额未取到结构化数据，不硬编。"
+  }
+}
