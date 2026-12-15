@@ -1,0 +1,157 @@
+{
+  "id": "2026-12-13-morning",
+  "type": "早报",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13 09:08 CST",
+  "window": "2026-12-12 09:00 — 2026-12-13 09:00（周日，重点隔夜欧美）",
+  "highlights": [
+    "周日窗口硬新闻稀少：TGA 2026 同期具体新作公布、12-12 一批欧美休闲手游软核测试为游戏端看点；上期已报的颁奖结果不重复。",
+    "黄金 CFD 12-11 收 3725.94 美元涨 1.15%，原油续跌（WTI -5.75%/布伦特 -6.00%）；周末无新交易日，沿用 12-11 收盘。",
+    "特朗普周六签署临时拨款法案避免政府停摆，联邦资金维持至 3-19。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "TGA 2026 具体新作公布：Mikami 新工作室三作、BioShock Memento Mori、Armored Core 新作",
+          "summary": "Game Informer 汇总 TGA 2026 当晚全部公布：生化危机之父 Shinji Mikami 新工作室 Unbound 公布三款新作（Project Sanguis、Codename: Rain、Lufona: Lior's Nocturne，由 ShiftUp 发行）；BioShock Memento Mori 与 BioShock 1 重制（2028）首次公开；FromSoftware 公布 Armored Core Prisoner's Vigil（2027，首次加入跨平台联机）。时点 12-11 晚（美东）——上期 12-12 早报已报颁奖结果，此条补同期具体新作公布，非新增颁奖信息。",
+          "image": "https://static.gameinformer.com/sites/default/files/styles/content_header_l/public/2026/12/10/5d0f8aa6/bioshock_02.jpg.webp",
+          "imageCredit": "Game Informer / BioShock Memento Mori 公布图",
+          "sources": [
+            {
+              "name": "Game Informer · TGA 2026 全部公布汇总",
+              "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock",
+              "date": "2026-12-11",
+              "note": "媒体一手汇总，官方公布为主；时点为美东 12-11 晚"
+            }
+          ]
+        },
+        {
+          "title": "12-12 欧美休闲手游软核测试：Miniclip 试 Fruit Streak、多款合成/整理新游",
+          "summary": "Gamigion 12-12 汇总 8 款当日新上架/软核测试手游：Miniclip 测试 Fruit Streak（水果分类+冰沙合成）、Azur Games 的 Laundry Simulator: 3D Sim（洗衣模拟+经营）、SayGames 的 ShikaBlocks（数织+方块拼图）、iKame 的 Fish Up Puzzle 等。多为超休闲合成/整理/放置品类，落在欧美休闲手游买量与玩法试水主线。均为软核/测试阶段，非全球正式上线。",
+          "sources": [
+            {
+              "name": "Gamigion · 8 NEW Mobile Games from 12 December 2026",
+              "url": "https://www.gamigion.com/8-new-mobile-games-from-12-december-2026/",
+              "date": "2026-12-12",
+              "note": "行业媒体当日汇总，含各游戏商店直链；软核测试信息"
+            }
+          ]
+        },
+        {
+          "title": "TGA 余波：House House 创始人获奖现场呼吁抵制 Xbox Game Pass",
+          "summary": "《Big Walk》开发商 House House 联合创始人在 TGA 2026 获奖致辞中呼吁玩家取消 Game Pass 订阅、抵制 Xbox，引发行业讨论。时点 12-11 晚（美东），为 TGA 现场发言延伸；上期早报只报颁奖结果，未含此发言。",
+          "sources": [
+            {
+              "name": "Game Informer · House House 创始人获奖发言",
+              "url": "https://www.gamedeveloper.com/the-game-awards-2026/2026/12/11/house-house-co-founder-says-to-cancel-game-pass-subscription",
+              "date": "2026-12-11",
+              "note": "媒体报道，单条发言；时点美东 12-11 晚"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "GPT-6.3 Astra 定价与能力细节披露：API $8/$40 每百万 token、原生音视频理解",
+          "summary": "Neowin、Times of India 12-11/12-12 报道 OpenAI 旗舰 GPT-6.3 Astra 细节：API 定价输入 $8/输出 $40 每百万 token（与 GPT-6.2 Astra 持平），Plus 档额度为 3 倍；原生音视频理解可识别语调变化并回看关键视频帧。上期 12-12 早报已报发布本身，此条为定价与能力细节跟进。",
+          "sources": [
+            {
+              "name": "Neowin · OpenAI releases GPT-6.3 Astra",
+              "url": "https://www.neowin.net/news/openai-releases-gpt-63-astra-to-challenge-gemini-4-neon-and-claude-fable-52/",
+              "date": "2026-12-11",
+              "note": "科技媒体报道，定价与能力细节；官方参数仍需以 OpenAI 文档为准"
+            }
+          ]
+        },
+        {
+          "title": "AI 模型发布追踪：2026 年 21 家厂商发布 28 款模型、17 款开放权重",
+          "summary": "AI 模型实时追踪站 af.net 统计：2026 年 12 月已有 21 家厂商发布 28 款模型，其中 17 款为开放权重；前沿竞赛集中于 OpenAI、Anthropic、Google、Meta、DeepSeek、Qwen 等。属行业格局快照，非单一发布事件。",
+          "sources": [
+            {
+              "name": "af.net · AI Model Releases in December 2026",
+              "url": "https://af.net/realtime/ai-model-releases-december-2026/",
+              "date": "2026-12-12",
+              "note": "第三方追踪站统计，非官方数据，供格局参考"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】微软总裁 Brad Smith 呼吁国会 2027 上半年通过 AI 安全立法",
+          "summary": "CNBC 报道，微软总裁兼副董事长 Brad Smith 敦促美国国会于 2027 年上半年通过 AI 安全法规，主张对「危险 AI」设定法律限制、赋予联邦政府阻止模型发布的权力，理由是 AI 网络攻击激增。时点 12-08，近几日持续发酵；属科技政策视角，与主题 2 的模型/产品本身区分。",
+          "sources": [
+            {
+              "name": "CNBC · Microsoft president asks Congress to pass AI safety regulation",
+              "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+              "date": "2026-12-08",
+              "note": "主流媒体报道，附微软官方博客原文；时点偏早已在窗口外，作为持续发酵政策议题标注"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】黄金 CFD 3725.94 美元涨 1.15%，原油续跌（WTI -5.75%/布油 -6.00%）",
+          "summary": "Trading Economics 数据（12-11 收盘，周末无新交易日沿用）：黄金 CFD 报 3725.94 美元/盎司，较上一交易日 +1.15%（+42.37 美元），但仍处周线约 -2% 的回调通道；WTI 原油 77.20 美元 -5.75%、布伦特 84.77 美元 -6.00%。对比基准为上一交易日收盘、时点 12-11，口径为 CFD（非官方结算价）。驱动因素：美联储 12-10 加息 25bp 至 4.25% 并暗示 2027 续加息，美元走强压制贵金属；油价受库存累积与需求担忧拖累。",
+          "sources": [
+            {
+              "name": "Trading Economics · Gold / Commodities",
+              "url": "https://tradingeconomics.com/commodity/gold",
+              "date": "2026-12-11",
+              "note": "CFD 参考价，非官方基准；周末无新交易日，数据时点 12-11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "特朗普周六签署临时拨款法案，联邦资金维持至 3-19、避免政府停摆",
+          "summary": "美联社报道，特朗普于周六（12-12）签署立法，为大多数联邦机构提供资金至 3 月 19 日，避免潜在政府停摆。这是 12-12 早报「参议院 82-14 通过临时拨款法案」之后的落地签署进展，落在本次窗口内。",
+          "sources": [
+            {
+              "name": "AP（经 The Telegraph 转载）· Trump signs bill keeping government open",
+              "url": "https://www.thetelegraph.com/business/article/trump-signs-bill-that-keeps-the-government-open-22577841.php",
+              "date": "2026-12-12",
+              "note": "美联社稿、媒体转述；原文站点有反爬验证，内容经多家转载交叉确认"
+            }
+          ]
+        },
+        {
+          "title": "美国政坛热议：万安推进民粹议程，共和党谋划中期选举路线",
+          "summary": "华盛顿邮报 12-12 分析，副总统万斯（Vance）在共和党筹划中期选举路径之际加倍推进民粹议程；同期民主党就「不设伊朗战争限制」的拨款法案出现分歧。属美国当前热议政治议题，观点性报道。",
+          "sources": [
+            {
+              "name": "The Washington Post · Vance doubles down on populist agenda",
+              "url": "https://www.washingtonpost.com/politics/2026/12/12/vance-doubles-down-populist-agenda-republicans-try-chart-path-forward/",
+              "date": "2026-12-12",
+              "note": "媒体报道/分析，观点性内容"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-13 09:08 CST",
+    "scope": "覆盖 12-12 09:00 — 12-13 09:00（周日，重点隔夜欧美）；四主题共 9 条（游戏 3 / AI 2 / 财经 2 / 时政 2），早报无【A股行情】子模块。窗口内四主题硬新闻整体稀少，按纪律如实收敛，不用旧闻补位。",
+    "gaps": "【AI×游戏开发】子模块本窗口未检索到可信的新工具/新工作流发布（检索范围：Game Developer、GamesIndustry、PocketGamer.biz、官方发布页；命中多为 12-03 及更早的 Pillowfort/Ludo.ai/Motus 旧闻），按 SKILL.md 省略并在本说明；上期已报的 TGA 颁奖结果、GPT-6.3 Astra 首发、Unity Spark/Xogot 均去重不重复。x_search 直连不可用、由网页搜索二手结果代替，美国热议条目标注为媒体转述；金油为 CFD 参考价非官方结算价、周末沿用 12-11 收盘；财经【AI&科技线】微软 AI 立法条时点 12-08 已在窗口外，作为持续发酵议题标注。社区声音（last30days）本期省略。A股行情子模块早报不出。"
+  }
+}
