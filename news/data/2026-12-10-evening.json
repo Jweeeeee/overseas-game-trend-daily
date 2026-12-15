@@ -1,0 +1,264 @@
+{
+  "id": "2026-12-10-evening",
+  "type": "晚报",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10 18:12 CST",
+  "window": "2026-12-10 09:00 - 2026-12-10 18:00（当日盘中至收盘）",
+  "highlights": [
+    "【AI×游戏开发】腾讯发布 Hy3D PolyGen 3.0，图像转低模游戏资产、Flash 版 15 秒出结果",
+    "OpenAI 发布 GPT-6 Astra：首个在准备度框架下达到网络安全 Critical 阈值的模型",
+    "A股三大指数集体收涨：沪指 +0.49% 报 3652.71，成交 1.68 万亿放量 2455 亿；美联储 12-09 加息 25bp 至 4.00%-4.25%"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】腾讯发布 Hy3D PolyGen 3.0：图像转低模游戏资产，Flash 版 15 秒出结果",
+          "summary": "腾讯 12-10 发布 Hy3D PolyGen 3.0，可从图像生成低多边形 3D 资产，或对已有高精模型做重拓扑（retopology）；用户可指定目标面数，支持把部件拆为可独立编辑的网格，最大面数从 2 万提升到 6 万。旗舰版与 Flash 版同时上线，后者最快 15 秒出结果，面向游戏资产生成的初始建模与生产前处理环节。来源为 TechNode 报道并引述 MyDrivers（中文），属二级媒体转述。",
+          "image": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1920%2C1280&ssl=1",
+          "sources": [
+            {
+              "name": "TechNode",
+              "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
+              "date": "2026-12-10",
+              "note": "引述 MyDrivers（中文），二级媒体转述"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】The Sandbox Studio 公测上线：AI 辅助生成 + 后端/发行/支付一体化，绕开应用商店",
+          "summary": "The Sandbox 12-10 向公众开放游戏创作平台 Studio，基于 TypeScript 引擎、面向 AI 辅助工作流，可用自然语言提示、模板或 Cursor/Claude Code/Codex/Gemini/Tripo/ElevenLabs 等工具创作；平台托管后端匹配、多人同步、资产与云服务器，并接入 Xsolla 覆盖 200+ 地区、1000+ 本地支付方式，游戏可直接发布到网页与 Telegram 小应用、绕开应用商店审核。5 个月封测中 100+ 创作者做了 230+ 款游戏、被玩 67 万+ 次。媒体验证稿，创作者佣金政策至 2027-02-28。",
+          "sources": [
+            {
+              "name": "IT Brief Asia",
+              "url": "https://itbrief.asia/story/the-sandbox-opens-game-creation-platform-to-public",
+              "date": "2026-12-10",
+              "note": "媒体稿"
+            }
+          ]
+        },
+        {
+          "title": "腾讯签署 4.48 亿欧元投资协议，增持 Ubisoft 旗下 Vantage Studios 至约 29.6%",
+          "summary": "腾讯 12-10 与育碧签署约束性协议，投资 4.48 亿欧元于育碧及其子公司 Vantage Studios（旗下含《刺客信条》《孤岛惊魂》《彩虹六号》系列），其中 1.75 亿欧元认购 Vantage 新股、1.75 亿欧元 Vantage 可转债、9800 万欧元育碧可转债；以 38 亿欧元投前估值计算，腾讯持股升至约 29.6%，Vantage 债券全部转股后约 32.5%。交易预计数月内完成、需监管批准。TechNode 报道并引述育碧官方公告。",
+          "sources": [
+            {
+              "name": "TechNode",
+              "url": "https://technode.com/2026/12/10/tencent-signs-e448-million-ubisoft-investment-deal-increasing-vantage-studios-stake/",
+              "date": "2026-12-10",
+              "note": "引述 Ubisoft 官方公告"
+            },
+            {
+              "name": "GlobeNewswire / Ubisoft（官方）",
+              "url": "https://www.globenewswire.com/news-release/2026/12/09/3418564/0/en/ubisoft-announces-a-c-450-million-investment-from-tencent-supporting-ubisoft-s-strategic-roadmap.html",
+              "date": "2026-12-09",
+              "note": "公司公告"
+            }
+          ]
+        },
+        {
+          "title": "Pocket Gamer 本周新游推荐（12-10）：Dispatch、Orna Classic 等 5 款上架 iOS/Android",
+          "summary": "Pocket Gamer 12-10 发布本周新游清单，含超级英雄调度叙事游戏《Dispatch》（前四章免费、已登 iOS/Android）、《Manifesto Capitalism Roguelike》、《Door Kickers 2: Task Force North》、《Orna Classic》（像素 GPS RPG 经典版登陆 iOS）与复古地牢 RPG《Dragon Ruins II》。面向欧美休闲手游选品与竞品观察的一手清单，均为已上架产品。",
+          "sources": [
+            {
+              "name": "Pocket Gamer",
+              "url": "https://www.pocketgamer.com/new-weekly-mobile-games/december-10th-2026/",
+              "date": "2026-12-10",
+              "note": "编辑选品清单"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "OpenAI 发布 GPT-6 Astra：首个跨越网络安全 Critical 阈值的模型，附官方 System Card",
+          "summary": "OpenAI 于 12-10（周四）发布旗舰模型 GPT-6 Astra，并在官方 Preparedness Framework 下披露：这是其首个在网络安全能力上达到 Critical（关键）阈值的模型，生物与化学类别达 High 级。官方称去除生产防护后 Astra 在 ExploitBench 上得 100%（前代 GPT-5.6 Sol 为 78.5%），对网络相关越狱拒绝率 91.5%（前代 59%）；最先进的进攻性安全能力仅通过 Daybreak 项目向获准防御者开放，日常编码与商业用途不受此限。关键结论有 OpenAI 官方 system card / 官方博客可核，非单源转述。",
+          "sources": [
+            {
+              "name": "OpenAI GPT-6 Astra System Card（官方）",
+              "url": "https://deploymentsafety.openai.com/gpt-6-astra",
+              "date": "2026-12-10",
+              "note": "一手技术披露"
+            },
+            {
+              "name": "OpenAI 官方博客 Path to Astra",
+              "url": "https://openai.com/index/path-to-astra/",
+              "date": "2026-12-10",
+              "note": "官方说明"
+            },
+            {
+              "name": "CSO Online",
+              "url": "https://www.csoonline.com/article/4218679/openai-launches-gpt-6-astra-its-first-model-to-cross-a-critical-cybersecurity-threshold.html",
+              "date": "2026-12-10",
+              "note": "媒体交叉"
+            }
+          ]
+        },
+        {
+          "title": "美国国会两党提出 AI 模型身份验证法案，前沿模型用户或需实名追溯",
+          "summary": "Neural Wire 12-10 报道，美国两党议员提出立法，要求对强大 AI 模型的用户进行身份验证，建立可追溯的模型使用框架，开源模型也可能被纳入要求。属提案阶段报道、尚未成法，具体条文与适用范围以官方文本为准，单源标注「单源待核」。",
+          "sources": [
+            {
+              "name": "Neural Wire",
+              "url": "https://neuralwire.co/articles/dec-10-morning-wire-up-us-ai-identity-laws-cyberattacks-and-more/",
+              "date": "2026-12-10",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "印度拟推分级 AI 义务、拒绝模型一刀切许可；帕金森 Stillwell 等科技政策议题并行",
+          "summary": "Moneycontrol 12-10 报道，印度电子和信息技术部（MeitY）正考虑对高风险与前沿 AI 模型提出额外安全保障，包括安全评估与风险评估，并倾向分级义务而非对模型实施全面许可制度。另 InsideAIPolicy 报道加州议员在会期开端提出严格 AI 监管法案。均为政策动议/媒体报道，尚未落地为正式规则。",
+          "sources": [
+            {
+              "name": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/artificial-intelligence/india-likely-to-propose-graded-ai-obligations-reject-blanket-licensing-of-models-article-14099999.html",
+              "date": "2026-12-10",
+              "note": "政策动议报道"
+            },
+            {
+              "name": "InsideAIPolicy",
+              "url": "https://insideaipolicy.com/ai-daily-news/california-lawmakers-introduce-strict-ai-regulatory-bills-begin-session",
+              "date": "2026-12-10",
+              "note": "提案报道"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】美联储 12-09 加息 25bp 至 4.00%-4.25%，2027 或再加息；科技巨头联合支持后量子加密迁移",
+          "summary": "美联储 12-09 以 12-0 一致投票将基准利率上调 25 个基点至 4.00%-4.25%，为年内第二次加息，并释放 2027 年再加息信号（median 4.6%）；通胀连续五年多高于 2% 目标。另 12-02 起 OpenAI、Anthropic、Google、微软、Meta、苹果、亚马逊、Cloudflare、Oracle 等罕见联合声明，支持美国加快采用 NIST 后量子密码标准、设定 2031 年高价值数据组织升级期限。科技线两则：货币政策收紧 + 安全合规成本抬升。",
+          "sources": [
+            {
+              "name": "Argus World Briefing",
+              "url": "https://argus.yeomniverse.com/en/archive/2026-12-10/",
+              "date": "2026-12-10",
+              "note": "Fed 决议聚合"
+            },
+            {
+              "name": "AP News",
+              "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf",
+              "date": "2026-12-10",
+              "note": "后量子联合声明报道"
+            },
+            {
+              "name": "OpenAI（官方）",
+              "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+              "date": "2026-12-02",
+              "note": "官方声明"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】黄金回落 0.78% 至 3802.61 美元、布伦特跌 0.54% 至 87.86 美元（12-10 05:00 UTC 快照）",
+          "summary": "Centrino Capital 12-10 市场简报（数据时点 12-10 约 05:00 UTC，现货/CFD 口径）：黄金 3802.61 美元/盎司、较上一观测 -0.78%（前日 12-08 为 3786.40，口径同为 CFD 快照），白银 45.97 -2.20%；布伦特原油 87.86 美元/桶、-0.54%，受美国原油库存增加 240 万桶（预期 130 万）与全球供给过剩预期压制。对比基准为上一交易日/上一观测周期、时点非交易所收盘结算价，属快照口径、非逐笔成交。",
+          "sources": [
+            {
+              "name": "Centrino Capital",
+              "url": "https://centrinocapital.com/insights/market-news-2026-12-10",
+              "date": "2026-12-10",
+              "note": "现货/CFD 快照，05:00 UTC"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】三大指数集体收涨：沪指 3652.71 +0.49%、深成指 +1.20%、创业板指 +1.52%，成交 1.68 万亿放量",
+          "summary": "12-10 为交易日且已收盘。新华财经/中新经纬/界面新闻三方口径一致：上证指数收 3652.71 点、涨 0.49%（沪市成交 8038 亿元）；深证成指收 10795.10 点、涨 1.20%（深市成交 8635 亿元）；创业板指收 2339.31 点、涨 1.52%（成交 4010 亿元）。沪深两市合计成交约 1.67-1.68 万亿元，较上一交易日放量约 2455 亿元；全市场逾 4600 只个股上涨、约 60 只涨停。板块两端：餐饮旅游、乳业、免税店、白酒、休闲食品、半导体、贵金属、地产涨幅居前；石油天然气、海运、电信领跌。主力/北向资金逐项净额本窗口未取到结构化数据，不硬编数字，列为缺口。",
+          "sources": [
+            {
+              "name": "新华财经 / 中国金融信息网",
+              "url": "https://www.cnfin.com/yw-lb/detail/20261210/4507238_1.html",
+              "date": "2026-12-10",
+              "note": "收评，点位与分市场成交额"
+            },
+            {
+              "name": "中新经纬 / 中新网",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746152.shtml",
+              "date": "2026-12-10",
+              "note": "收评，板块两端"
+            },
+            {
+              "name": "界面新闻",
+              "url": "https://m.jiemian.com/article/15431501.html",
+              "date": "2026-12-10",
+              "note": "收评，涨跌家数与成交额"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "美国政府停摆风险：众议院通过精简拨款案，参议院因伊朗战争资金争端受阻",
+          "summary": "12-09 至 12-10，众议院通过一项精简版临时拨款法案以避免周五午夜停摆，但参议院因民主党要求限制对伊朗战争资金而陷入僵局，广泛的一年期支出协议希望落空（Politico、Telegraph）。特朗普 12-09 拒绝从伊朗冲突撤军的要求，民主党试图在潜在协议中纳入削减进攻性军事行动资金条款（The Hill）。拨款最终走向未定。",
+          "sources": [
+            {
+              "name": "Politico",
+              "url": "https://www.politico.com/news/2026/12/09/shutdown-senate-iran-stalemate-01203676",
+              "date": "2026-12-09",
+              "note": "程序进展"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/",
+              "date": "2026-12-09",
+              "note": "伊朗政策"
+            }
+          ]
+        },
+        {
+          "title": "乌克兰战事简报：鲁比奥称泽连斯基对美国「忘恩负义」，和谈无近期出路",
+          "summary": "《卫报》12-10 战事简报：美国国务卿鲁比奥表示基辅须对美方支持展现「感激与感恩」，并称乌克兰危机无快速退出路径；同日奥地利投票决定在混合威胁下延长兵役制。另 Storyflo 报道鲁比奥称对伊朗经济封锁将无限期持续。均为媒体报道口径，战事与外交表态快速变动。",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/10/ukraine-war-briefing-rubio-zelenskyy-ungrateful-trump",
+              "date": "2026-12-10",
+              "note": "战事简报"
+            },
+            {
+              "name": "Anadolu",
+              "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-10-2026/4153846",
+              "date": "2026-12-10",
+              "note": "全球晨报"
+            }
+          ]
+        },
+        {
+          "title": "伊朗因经济封锁关闭政府办公室一日节油，美方海上封锁已逾百日",
+          "summary": "World Watch 12-10 综述：在美国对伊朗经济封锁超过 100 天背景下，德黑兰于 12-09 关闭公共办公室与商业机构一日以节省燃料，战争 Strain 能源供应、当局呼吁居民减少消费。属媒体综述，具体伤亡与封锁强度以官方/一手来源为准。",
+          "sources": [
+            {
+              "name": "World Watch",
+              "url": "https://worldwatch.media/en/digest/2026-12-10",
+              "date": "2026-12-10",
+              "note": "媒体综述"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-10 18:12 CST",
+    "scope": "覆盖 12-10 09:00—18:00（当日盘中至收盘），四主题共 13 条；【AI×游戏开发】2 条、财经按【AI&科技线】→【石油&黄金】→【A股行情】顺序、晚报 A股行情已刊。社区声音本期省略。",
+    "gaps": "本窗口未检索到更多可核实的欧美休闲手游大厂要闻/买量变现新数据，游戏条目以当日新游清单与两条 AI×游戏开发为主；GPT-6 Astra 有官方 System Card 与官方博客可核、非单源；金油为 05:00 UTC 现货/CFD 快照、非交易所结算；A股主力/北向资金逐项净额未取到结构化数据，不硬编；本地与公网 manifest 停留 2026-12-09 09:10，未见 12-09 晚报/12-10 早报落盘，本期不补旧期、如实披露断档。"
+  }
+}
