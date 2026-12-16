@@ -1,0 +1,379 @@
+{
+  "id": "2026-12-16-evening",
+  "type": "晚报",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16 17:04 CST",
+  "window": "2026-12-16 08:00 - 2026-12-16 17:00（衔接当日早报 08:04 后新进展；重点白天动态）",
+  "highlights": [
+    "A股 12-16 三大指数涨跌不一：沪指 -0.15%、深成指 +0.32%、创业板指 +1.29%，两市成交 1.40 万亿；CPO/人形机器人/能源金属领涨，旅游酒店与零售领跌。",
+    "火山引擎 FORCE 大会集中发布 Seedance 2.6 等新一代 GenMedia 模型；LightSpeed Studios 推出 AI 原生游戏创作平台 Kubee（含 ForgeAX 引擎与插件工作流）。",
+    "金价日内跌破 3700 美元至约 3665（约 -1%）、布油回升至约 83.7；吉林省委常委邱江接受审查调查，韩国总统李在明将于 12-18 会晤特朗普。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "name": "专业·游戏",
+      "items": [
+        {
+          "title": "Sensor Tower：《胜利女神：妮姬》全球累计收入突破 15 亿美元（单源待核）",
+          "summary": "Sensor Tower 12-16 报告称，SHIFT UP 开发、腾讯海外发行的二次元手游《Goddess of Victory: Nikke》截至本月初全球累计收入超 15 亿美元（约 2 万亿韩元），为首款凭自研 IP 达成该里程碑的韩国二次元手游。分地区日本占 47.2%、韩国 20.1%、美国 17%；今年四周年活动创 2024 年 1 月以来单日收入新高，位列 2026 年全球二次元手游收入第 5。报告称其漫迷用户占比高出均值 80%、三地用户中 PC 玩家占比最大，归因于与《尼尔：机械纪元》《剑星》等 PC/主机 IP 联动。仅 ChosunBiz 一家拿到报告完整数字、Sensor Tower 原报告无公开直链，标单源待核。",
+          "sources": [
+            {
+              "name": "ChosunBiz（英文，全文核实）",
+              "url": "https://biz.chosun.com/en/en-it/2026/12/16/2GKRVW3LCBCDTJRP3UW74JBGSQ",
+              "date": "2026-12-16",
+              "note": "转述 Sensor Tower 报告，单源"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】LightSpeed Studios 推出 AI 原生游戏创作平台 Kubee（含 ForgeAX 引擎与插件工作流）",
+          "summary": "LightSpeed Studios 于 12-16（北京 13:11）经 PR Newswire 发布 Kubee，桌面网页版 12-10 已全球上线，iOS/Android 后续推出。核心是自研 ForgeAX 引擎，基于标准 JavaScript/TypeScript 开放架构加自然语言，覆盖 100+ 类型，专攻叙事节奏、关卡布局、playtest 等实操设计环节，上线前由自动化 agent 做真实玩法模拟试玩。Kubee Plugin 提供三类可上手工具：预置 AI 设计流程 Skills、命令行 CLI 管理本地工程、MCP 桥接在线服务；可在同一流程自动生成标题/封面图/落地页、挂载云存档与排行榜、一键打包发布。这是从创意到可玩游戏的可复用设计与开发工具链，非通用 AI。官方一手全文并获媒体交叉，非单源；与早报 Ludo.ai、Unity Spark 为不同事件。",
+          "sources": [
+            {
+              "name": "PR Newswire（官方发布页全文核实）",
+              "url": "https://prnewswire.com/news-releases/lightspeed-studios-launches-kubee-an-ai-powered-platform-to-build-publish-and-remix-games-302968787.html",
+              "date": "2026-12-16",
+              "note": "官方主发布页"
+            },
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee",
+              "date": "2026-12-10",
+              "note": "交叉验证产品细节"
+            },
+            {
+              "name": "产品官网",
+              "url": "https://kubee.ai",
+              "date": "2026-12",
+              "note": "官方"
+            }
+          ]
+        },
+        {
+          "title": "Capcom 官方确认《Pragmata》全球销量突破 300 万",
+          "summary": "Capcom 12-16 在官网 IR 页与官方 X 同步确认，科幻冒险新 IP《Pragmata》全球累计销量突破 300 万份。该作 4-17 发售，两天内即破 100 万；官方将长卖归因于独特玩法、推广活动与免费《洛克人》联动 DLC。该作获日本游戏大奖 2026、PlayStation Partner Awards 2026 日本区、泰国游戏奖各 2 项；TGA 2026 仅获最佳游戏指导、最佳动作/冒险提名未获奖。官方 IR 页返回 HTTP 202 未取到正文、官方 X 未逐字核验，销量数字依赖媒体转述，标双源、媒体转述待核。",
+          "sources": [
+            {
+              "name": "Capcom IR 官方页",
+              "url": "https://www.capcom.co.jp/ir/news/html/261216.html",
+              "date": "2026-12-16",
+              "note": "官方发布页，HTTP 202 未取到正文"
+            },
+            {
+              "name": "官方 X @PRAGMATAgame",
+              "url": "https://x.com/PRAGMATAgame/status/2133022543002919334",
+              "date": "2026-12-16",
+              "note": "官方社媒，未逐字核验"
+            },
+            {
+              "name": "Ayar News（媒体转述）",
+              "url": "https://ayar.news/article/05138cf2-6372-4a7b-a81c-9d147b61a0aa",
+              "date": "2026-12-16",
+              "note": "引用上述官方源"
+            }
+          ]
+        },
+        {
+          "title": "单人开发 RTS《Defilade》抢先体验首日登顶 Steam 全球畅销榜（单源待核）",
+          "summary": "RBGames 军事即时战略游戏《Defilade》12-15 登陆 Steam 抢先体验，首日登顶 Steam 全球畅销榜，峰值同时在线 16,195 人，12-16 复查约 12,769 人。该作由一名开发者制作，发售前愿望单超 20 万，首发价 19 美元并提供免费试玩；发售初期约 1,100 条评价、83% 好评（特别好评）。核心卖点是智能 AI 士兵系统：士兵能自主利用建筑/车辆/倒木掩体、救治伤员、驻守建筑与屋顶、在战壕隧道作战。抢先体验计划约 8 个月，后续加入单人战役、地图编辑器并涨价。数据仅见小型媒体一家、未见 Steam 官方或大厂交叉，标单源待核。",
+          "sources": [
+            {
+              "name": "The Daily Scrum News",
+              "url": "https://thedailyscrumnews.com/defilade-tops-steam-global-sales-chart-on-early-access-launch-day-with-16195-peak-players",
+              "date": "2026-12-16",
+              "note": "全文核实，单源待核"
+            }
+          ]
+        },
+        {
+          "title": "Gumi 因区块链投资亏损约 8,500 万美元，宣布回归游戏开发（证据偏低，单源待核）",
+          "summary": "《最终幻想：勇气启示录》开发商 Gumi 在最新财报中报告约 8,500 万美元亏损，宣布重新聚焦游戏开发。据报道 Gumi 曾获 Square Enix 大额投资开发区块链游戏并参与其 NFT 推进，亏损主要与区块链/加密投资相关。消息由 GameBiz 首报、经 TheGamer 与 Kotaku 转述；本条载体为 NewsGenie 的 AI 聚合稿、自述无人工审校，证据强度偏低，标单源待核。",
+          "sources": [
+            {
+              "name": "Mobile Gaming（NewsGenie AI 聚合稿）",
+              "url": "https://mobilegaming.news/stores/gumi-refocuses-on-game-development-after-reporting-85-million-in-losses-521181",
+              "date": "2026-12-16",
+              "note": "转述稿，无人工审校"
+            },
+            {
+              "name": "Kotaku（原始源）",
+              "url": "https://kotaku.com/final-fantasy-brave-exvius-developer-comes-crawling-back-to-game-development-after-85-million-in-crypto-investing-losses-2001009392",
+              "date": "2026-12",
+              "note": "原文链接，未逐字核验"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "火山引擎 FORCE 大会集中发布 Seedance 2.6 等新一代 GenMedia 模型",
+          "summary": "12-16 火山引擎在上海 FORCE 原动力大会集中发布多款模型：视频生成模型 Seedance 2.6 分旗舰版与 Flash 版本周上线，在高动态画面、长镜头一致性、多模态编辑上较 2.5 提升，Seedance 3.0 计划明年初推出；世界模型 Seed-World 1.0 Preview 可由单张图片构建可交互世界，支持自然语言触发事件与跨视野状态记忆；3D 生成模型 Seed3D 3.0 支持最高 8K 纹理与五档几何精度；新一代语言模型 Seed 2.2 turbo 新增音频输入，面向游戏开发、3D 建模等多模态 Agent 任务。字节 CEO 梁汝波称 Seedance 生成无需 HBM、视频生成仅占字节推理 Token 总量的 1.4%，高性能算力几乎全投 LLM Scaling。官方摘要加多家媒体交叉，未取到官网原始发布页全文；非单源。",
+          "sources": [
+            {
+              "name": "AIBase",
+              "url": "https://news.aibase.com/zh/news/32934",
+              "date": "2026-12-16",
+              "note": "源自 FORCE 大会官方发布及高管表态"
+            },
+            {
+              "name": "每日经济新闻",
+              "url": "https://www.nbd.com.cn/articles/2026-12-16/4679729.html",
+              "date": "2026-12-16",
+              "note": "交叉印证"
+            },
+            {
+              "name": "证券时报",
+              "url": "https://www.stcn.com/article/detail/4383347.html",
+              "date": "2026-12-16",
+              "note": "交叉印证"
+            }
+          ]
+        },
+        {
+          "title": "BharatGen 开源 Param 2 Embedding 1B：覆盖 22 种印度语言与英语的跨语检索模型",
+          "summary": "印度 AI 公司 BharatGen 12-16（印度标准时间 10:00、北京 12:30）在 IIT Bombay Techfest 发布并开放 Param 2 Embedding 1B 权重。模型 14.2 亿参数、Apache 2.0 许可，输出 2048 维向量（可截 1024/512/256），单张 8GB 显存 GPU 可运行，支持 22 种印度宪定语言与英语的双向跨语言检索。官方自报在 MTEB(Indic, v1) 得 79.97 分、对照 12-12 榜单快照列 235 个模型第一，领先参数量最高达其 19 倍的开源模型；该成绩为官方自测、暂无第三方复核。Hugging Face 仓库为 bharatgenai/Param2-Embedding-1.4B。官方主域全文，基准分数单源自报待复核。",
+          "sources": [
+            {
+              "name": "BharatGen 官方模型页",
+              "url": "https://bharatgen.com/models/text/param-2-embedding/",
+              "date": "2026-12-16",
+              "note": "官方主域全文"
+            },
+            {
+              "name": "Hugging Face 官方模型卡",
+              "url": "https://huggingface.co/bharatgenai/Param2-Embedding-1.4B",
+              "date": "2026-12-16",
+              "note": "Apache-2.0 权重"
+            }
+          ]
+        },
+        {
+          "title": "G20 迈阿密峰会：特朗普称美对 AI 护栏态度取决于中国，拒绝全球监管机制",
+          "summary": "据 12-16 报道（讲话发生于 15 日峰会闭幕晚宴前），美国总统特朗普表示若中国推进 AI 护栏美国也会跟进，否则无法推进，同时完全拒绝建立全球性监管制度、主张由美中主导讨论。多国领导人施压要求更强保障：意大利总理梅洛尼呼吁政府与 AI 企业达成可共享、可核验的承诺，爱尔兰总理马丁称各国尚未真正理解 AI 可能超出人类理解的风险。峰会《多拉尔宣言》称各经济体将拥抱 AI 的快速发展和部署、未展开监管细节；美中早在 9 月已同意建立正式 AI 对话并设安全事故沟通线。媒体交叉加官方文件引用、非单源；与早报 OpenAI 拟设联邦 AI 监管机构为不同事件。",
+          "sources": [
+            {
+              "name": "Euronews（含 AP 供稿）",
+              "url": "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati",
+              "date": "2026-12-16",
+              "note": "媒体交叉"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+              "date": "2026-12-16",
+              "note": "引白宫宣言"
+            },
+            {
+              "name": "白宫 Doral declaration",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+              "date": "2026-12",
+              "note": "官方文件（经 Guardian 引用）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】英伟达被曝为甲骨文 157 亿美元设备融资提供资金（单源待核）",
+          "summary": "12-16 白天 Semafor 披露、路透转载：甲骨文本周在第二财季电话会公布的一笔 157 亿美元有担保设备融资，资金提供方为英伟达。甲骨文 CFO Hilary Maxson 称该融资固定利率 5.5%、期限 5 年、以所购设备抵押、公司无义务提用，当时未点名提供方。英伟达近年持续为客户购芯片提供融资，包括投资 OpenAI、向新兴云服务商承诺资金、为俄亥俄州数据中心园区提供最高 1,050 亿美元担保；上周财报另披露 320 亿美元云服务采购承诺，并将应收账款增加归因于给部分投资级客户延长账期。路透明确表示无法独立核实提供方为英伟达这一说法，英伟达未回应、甲骨文拒评，标单源待核。此为 AI 基建供芯片又配资金模式的新进展，非早报 Oracle Q2 的重复。",
+          "sources": [
+            {
+              "name": "Economic Times / Reuters",
+              "url": "https://m.economictimes.com/tech/artificial-intelligence/nvidia-provided-oracles-15-7-billion-equipment-financing-semafor-reports/amp_articleshow/136775838.cms",
+              "date": "2026-12-16",
+              "note": "媒体转载，明确无法独立核实"
+            },
+            {
+              "name": "Semafor（原始独家）",
+              "url": "https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow",
+              "date": "2026-12-15",
+              "note": "独家指认，单源待核"
+            },
+            {
+              "name": "新浪财经",
+              "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehqav1842597.shtml",
+              "date": "2026-12-16",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】瑞萨 850 亿日元收购夏普龟山第二工厂，改造为功率/AI 数据中心半导体基地",
+          "summary": "12-16 共同社报道，瑞萨电子 15 日宣布已签约，以 850 亿日元（约 170 亿新台币）收购夏普三重县龟山市龟山第二工厂的土地、厂房及配套设施。该厂 2006 年投产、原为液晶面板基地，10 月底停产；瑞萨将复用现有厂房基建改造为功率半导体（功率 MOSFET 等）基地，后续考虑生产面向 AI 数据中心的模拟半导体（内存接口芯片等），厂区可适配 300mm 晶圆前道至后道一体化产线。资产移交定于 2027 年 4 月，预计 2028—2029 年前后投产。瑞萨称此举是其混合制造战略一步，应对 AI 算力推高数据中心功耗、强化日本半导体供应链韧性；双方同步启动下一代技术研发合作可行性探讨。通讯社原发加媒体交叉、非单源。",
+          "sources": [
+            {
+              "name": "共同社中文网",
+              "url": "https://china.kyodonews.net/articles/-/19688",
+              "date": "2026-12-16",
+              "note": "通讯社原发"
+            },
+            {
+              "name": "集邦 TrendForce",
+              "url": "https://trendforce.cn/industry-news/semiconductors/20261216-10027.html",
+              "date": "2026-12-16",
+              "note": "交叉"
+            },
+            {
+              "name": "中央社",
+              "url": "https://cna.com.tw/news/afe/202612150261.aspx",
+              "date": "2026-12-15",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】金价日内跌破 3700 美元至约 3665，布油小幅回升至约 83.7",
+          "summary": "截至 12-16 17:00 前后（美东 3:59am），现货黄金约 3,666.20 美元/盎司、较前一日跌约 36.6 美元（约 -0.99%），日内区间 3,662.40–3,706.80（Kitco 现货口径）；TradingEconomics CFD 基准显示黄金约 3,664–3,666 美元，较前收盘约 3,704.02 跌约 1.0%–1.1%。对比早报记录的早间 CFD 约 3,692–3,695，金价日内进一步走低并失守 3,700 关口，主因美联储加息预期升温。原油方面 TradingEconomics CFD 显示布伦特约 83.75 美元/桶、较前一日 83.17 涨约 0.70%，WTI 约 76.38 美元/桶、涨约 0.39%；CNBC 期货口径布油 83.58 美元（0134 GMT、+0.49%）。对比早报布油约 83.16，日内小幅回升但仍处 8 月以来低位；市场关注霍尔木兹油流恢复及美国 API 原油库存意外减 143.2 万桶。口径为现货/CFD/期货混合，已在文内逐项标注；westockdata 结构化查询本次不可用（安装被 SHA256 清单校验阻断），价格全部来自 web_fetch 降级源。",
+          "sources": [
+            {
+              "name": "TradingEconomics（黄金 CFD）",
+              "url": "https://tradingeconomics.com/commodity/gold",
+              "date": "2026-12-16",
+              "note": "OTC/CFD 参考价，非官方基准"
+            },
+            {
+              "name": "Kitco（现货，含精确时点）",
+              "url": "https://kitco.com/price/precious-metals/gold?sitetype=-",
+              "date": "2026-12-16",
+              "note": "现货口径"
+            },
+            {
+              "name": "TradingEconomics（布伦特 CFD）",
+              "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+              "date": "2026-12-16",
+              "note": "OTC/CFD 参考价"
+            },
+            {
+              "name": "东方财富",
+              "url": "https://finance.eastmoney.com/a/202612163956226637.html",
+              "date": "2026-12-16",
+              "note": "现货金跌破 3700"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12-16 三大指数涨跌不一：沪指 -0.15%、创业板指 +1.29%，两市成交 1.40 万亿",
+          "summary": "12-16 为交易日，A股三大指数全天震荡、冲高回落。截至收盘，上证指数跌 0.15% 报 3,622.14 点，深证成指涨 0.32% 报 10,806.19 点，创业板指涨 1.29% 报 2,359.21 点，北证 50 涨 0.39%，科创 50 收平。沪深两市成交约 14,017 亿元（另一口径 14,108 亿元），较上一交易日 13,515 亿元放量约 502–503 亿元；全市场约 1,513 只个股上涨、3,944 只下跌。板块涨跌两端：能源金属、自动化设备、CPO、元件、通信设备涨幅居前（CPO/人形机器人活跃），旅游及酒店、影视院线、零售、燃气、乳业跌幅居前。以上仅为客观行情事实，不作涨跌归因、炒作判断或个股推荐；结构化数据源 westockdata 本次不可用，改用东方财富等公开源多源交叉。",
+          "sources": [
+            {
+              "name": "东方财富网（收评）",
+              "url": "https://finance.eastmoney.com/a/202612163956837137.html",
+              "date": "2026-12-16",
+              "note": "收盘数据"
+            },
+            {
+              "name": "澎湃新闻",
+              "url": "https://thepaper.cn/newsDetail_forward_34712164",
+              "date": "2026-12-16",
+              "note": "交叉，含成交额"
+            },
+            {
+              "name": "新浪财经",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeieyu1306763.shtml",
+              "date": "2026-12-16",
+              "note": "交叉，含板块两端"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "时政与全球大事",
+      "items": [
+        {
+          "title": "吉林省委常委、统战部部长邱江接受审查调查",
+          "summary": "新华社北京 12-16 11 时 05 分通稿：吉林省委常委、统战部部长邱江涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。属省部级干部落马，系当日白天发布，无更多细节披露。官方通讯社一手通稿，通常即唯一权威源。",
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://news.cn/20261216/a9e143f77b58474fa5b48de4bcd40088/c.html",
+              "date": "2026-12-16",
+              "note": "一手通稿，web_fetch 已核实全文"
+            }
+          ]
+        },
+        {
+          "title": "韩国总统李在明将于 12-18 赴海湖庄园与特朗普举行第 4 次峰会（预告）",
+          "summary": "韩国国家安保室长魏圣洛 15 日在迈阿密记者会宣布，李在明将于 18 日（韩国时间 19 日上午）在佛罗里达海湖庄园与特朗普会谈，为 2025 年 6 月就任以来第四次川李会。议程聚焦强化美韩同盟、核动力潜艇计划、铀浓缩与乏燃料后处理、对韩 15% 关税框架下投资及半岛和平。韩联社 14:54 发详讯，路透、财联社、8world 交叉印证。会晤尚未举行，为预告。多家权威通讯社交叉、非单源。",
+          "sources": [
+            {
+              "name": "韩联社",
+              "url": "https://cn.yna.co.kr/view/ACK20261216002000881",
+              "date": "2026-12-16",
+              "note": "详讯"
+            },
+            {
+              "name": "8world",
+              "url": "https://www.8world.com/world/lee-jae-myung-will-hold-a-summit-with-donald-trump-in-miami-3372106",
+              "date": "2026-12-16",
+              "note": "交叉"
+            },
+            {
+              "name": "财联社（东方财富转载）",
+              "url": "https://finance.eastmoney.com/a/202612163956437074.html",
+              "date": "2026-12-16",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "伊朗高官称正采取措施打破美国海上封锁，并称扣押第 3 艘美无人艇（伊方单方声明，待核实）",
+          "summary": "伊朗最高国家安全委员会秘书穆赫辛·雷扎伊在 X 称，在使封锁失效的同时，打破封锁的步骤已启动，武装部队已接到命令、后续按预定时间表执行。伊朗革命卫队海军同日称在霍尔木兹海峡扣押一艘美军 Corsair 无人水面艇，为伊方扣押的第三艘。美联社称美国正封锁伊朗港口阻止石油外运，伊朗则限制霍尔木兹海峡通行。核心为伊方官员单方表态、无美方即时回应，标伊方单方声明、待美方回应与独立核实。",
+          "sources": [
+            {
+              "name": "新华社（China Daily HK 转载）",
+              "url": "https://www.chinadailyhk.com/hk/article/644319",
+              "date": "2026-12-16",
+              "note": "转载"
+            },
+            {
+              "name": "半岛电视台直播",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
+              "date": "2026-12-16",
+              "note": "直播跟踪"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/iran-houthi-hormuz-saudi-december-16-2026-2b4e04d7bce759427ffc5a71d3d3d979",
+              "date": "2026-12-16",
+              "note": "交叉，含美方封锁背景"
+            }
+          ]
+        },
+        {
+          "title": "美国热议：特朗普 G20 记者会就度假村办峰会与 CNN 记者激烈争执",
+          "summary": "美联社 12-16 09:38（北京）报道，特朗普在 G20 闭幕记者会上被问及在自己佛罗里达 Doral 高尔夫度假村办峰会是否自利时动怒，称费用是每天花生钱、我没有从中赚钱也不需要，并称我没有任何腐败。CNN 记者 Kaitlan Collins 援引中期选举出口民调——约 90% 选民视腐败为重要议题、腐败位列选民关切首位——追问，特朗普反指其假新闻、你才是腐败的。白宫称峰会按成本价承办、不违反宪法馈赠条款；将于 1 月掌权的民主党已誓言调查。属美国人当前热议议题（腐败/自利）；与早报 G20 迈阿密峰会为相关但全新角度、非重复。AP 一手现场加媒体交叉、非单源。",
+          "sources": [
+            {
+              "name": "AP（Yahoo 转载）",
+              "url": "https://yahoo.com/news/politics/articles/trump-says-no-corruption-asked-013835666.html",
+              "date": "2026-12-16",
+              "note": "一手现场"
+            },
+            {
+              "name": "Hindustan Times",
+              "url": "https://hindustantimes.com/world-news/us-news/trump-clashes-with-cnns-kaitlan-collins-at-g20-press-conference-calls-her-corrupt-101797381157565.html",
+              "date": "2026-12-16",
+              "note": "交叉"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-16 17:04 CST（生成）；实际开工 17:00:00，目标 17:25 前交稿",
+    "scope": "窗口 2026-12-16 08:00 - 17:00（衔接当日早报 08:04 后新进展；重点白天动态）。检索范围：web_search 游戏/AI/财经/时政分批（偏 today），头条用 research/web_fetch 抓原文核实；共 16 条（games 5 / ai 3 / finance 4 / world 4）。games 含【AI×游戏开发】子模块 1 条（Kubee）；财经晚报含固定三子模块【AI&科技线】→【石油&黄金】→【A股行情】。",
+    "gaps": "①westockdata 结构化查询本次不可用（安装脚本 setup.cjs 报 SHA256.txt 清单校验失败、setup.ps1 编码损坏，环境无 bash），金价/油价/A股行情改用 web_fetch 抓 TradingEconomics/Kitco/CNBC/东方财富等公开源，口径为 CFD/OTC/现货/期货混合、非交易所官方基准，已在文内逐项标注；金价不同抓取时点有小幅差异（17:01 前后约 3664–3666、CNBC 早期时点现货 3686.46/期金 3708.20）。②NIKKE 15 亿美元仅 ChosunBiz 一家给出完整数字、Sensor Tower 原报告无公开直链；Defilade 榜首数据仅小型媒体一家；Gumi 亏损消息载体为 NewsGenie AI 聚合稿、无人工审校；英伟达为甲骨文融资提供方为 Semafor 独家、路透明确无法独立核实——上述均标单源待核。③Pragmata Capcom IR 官方页返回 HTTP 202 未取到正文、官方 X 未逐字核验，销量数字依赖媒体转述；Capcom 官方页存在但正文待核。④伊朗打破封锁与扣押无人艇为伊方单方声明、无美方即时回应，标待独立核实；李在明会晤为预告、尚未举行。⑤AI×游戏开发本窗口仅 Kubee 一条有官方发布页的可靠新工具（早报 Ludo.ai/Unity Spark 已含、不重复）；UE 5.9 新角度报道正文抓取失败、未采纳。⑥Reuters/AP/Guardian 官网部分触发 Cloudflare 或 401，正文以转载与检索摘要交叉，已逐条标注；x_search 本次未单独调用，美国人热议改用 AP 一手现场加媒体交叉取证。⑦本期未取到确证可用的新闻配图 URL，故不放图（禁编造）；社区声音（last30days）本次预算省略；本地 14B 草稿层本次未调用。⑧独立投资分析、选股与个股点评由另一流程负责，本任务不参与；财经仅写可核实客观事实。"
+  }
+}
