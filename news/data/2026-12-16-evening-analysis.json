@@ -1,0 +1,224 @@
+{
+  "issue": "2026-12-16-evening",
+  "reviewer": "Codex",
+  "basis": "news",
+  "cutoff": "2026-12-16 17:34",
+  "generatedAt": "2026-12-16 17:35",
+  "note": "今晚先看两笔容易混淆的账。游戏开发省下的制作费，能否抵过上线后的服务费？海外光芯片订单，又究竟落到了谁手里？国内按16日收盘，海外按当地最近收盘。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "美光财报前，普通内存和 AI 内存的价格走向分开了吗？",
+          "summary": "16日14:40，集邦跟踪的一款DDR5 16Gb现货均价下跌1.32%。18日清晨最值得听的是，美光能否靠AI服务器订单维持利润，同时让普通内存给电脑和游戏设备厂商留出议价空间。",
+          "chain": "云厂商为AI服务器采购高带宽内存，电脑厂商主要买普通内存。两类产品争用部分生产资源，但合约价各自谈，一天的现货跌幅不足以证明整机成本下降。",
+          "valuation": "按美光15日美股收盘743.26美元、2026财年每股收益74.33美元，市盈率约10倍。全年毛利率从上年的39.8%升至80.7%，若利润回落，同一股价对应的倍数会升高。",
+          "sentiment": "3月美光已披露为英伟达新平台量产高带宽内存，9月给出新一季指引。美光近五个交易日涨11.7%，15日成交量约为此前五日均量的1.02倍。财报前已有一轮反弹，单靠收入达标未必能再推动股价。",
+          "trigger": "北京时间18日05:30听财报会。先对照公司原先给出的600亿至630亿美元季度收入区间，再看下季毛利率指引、普通内存合约价和实际出货量。",
+          "invalid": "如果高带宽内存交付也放缓，且下一季毛利率预期下调，就要防范全行业降温。若普通内存合约价仍涨，游戏设备降本也要继续等。",
+          "sources": [
+            {
+              "name": "美光｜财报会日期与时区",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+            },
+            {
+              "name": "美光｜财年利润及下一季指引",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx"
+            },
+            {
+              "name": "集邦科技｜DDR5 现货报价",
+              "url": "https://www.trendforce.cn/price/dram/dram_spot"
+            },
+            {
+              "name": "英为财情｜美光历史行情",
+              "url": "https://www.investing.com/equities/micron-tech-historical-data"
+            },
+            {
+              "name": "美光｜高带宽内存量产公告",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-in-High-Volume-Production-of-HBM4-Designed-for-NVIDIA-Vera-Rubin-PCIe-Gen6-SSD-and-SOCAMM2-03-16-2026/default.aspx"
+            }
+          ],
+          "entities": [
+            {
+              "name": "美光科技",
+              "code": "纳斯达克 MU",
+              "product": "电脑用 DDR5 内存、英伟达 Vera Rubin 平台用 HBM4",
+              "business": "卖存储芯片。高带宽内存能让AI芯片更快读到数据。",
+              "impact": "若高带宽产品按期交货、售价坚挺，普通内存降价对整体利润的影响可能较小。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "美光产品说明",
+                  "url": "https://investors.micron.com/news/press-release/2026/Micron-in-High-Volume-Production-of-HBM4-Designed-for-NVIDIA-Vera-Rubin-PCIe-Gen6-SSD-and-SOCAMM2-03-16-2026/default.aspx"
+                },
+                {
+                  "name": "财报与业务结构",
+                  "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "AI 游戏卖出一份之后，玩家多玩一小时，谁还要付钱？",
+          "summary": "《星之低语》撤回了2月会持续开放的说法，宣布停服并接受退款申请。同期上架的《Defilade》披露，玩家游玩时没有AI生成内容。两款都用AI，持续服务的负担差别很大。",
+          "chain": "《星之低语》靠实时语音和文字对话推进剧情，玩家每次呼叫都要有服务支撑。《Defilade》把生成工具用在部分制作环节，玩家多玩一局不会因此多一次内容生成。",
+          "valuation": "《星之低语》Steam美区标价9.99美元。评估这类项目，先看每份扣掉退款、分成后留下多少钱，再对照玩家全程的语音和模型费用。两家公司均缺可核实的单款利润，暂不估值。",
+          "sentiment": "早报讨论了制作素材能快多少，今天增加了上线后的成本问题。Steam公告页标12月15日，未核到首发时区。开发商只说政策调整，现有证据无法把停服归因于算力成本。",
+          "trigger": "北京时间24日零时核对停服执行情况。未来一周看《Defilade》的评价是否集中在玩法和复玩性，再找实时对话产品披露的付费留存与每小时服务成本。",
+          "invalid": "若实时对话能带来持续续费，或在玩家设备上运行后成本明显下降，长时间游玩反而可能提高利润。缺少这些数据前，暂不外推到整个品类。",
+          "sources": [
+            {
+              "name": "Anuttacon｜停服及退款公告、2月旧公告",
+              "url": "https://steamcommunity.com/app/3730100/announcements/"
+            },
+            {
+              "name": "Steam｜星之低语的价格和实时对话",
+              "url": "https://store.steampowered.com/app/3730100/Whispers_from_the_Star/"
+            },
+            {
+              "name": "Steam｜Defilade 的开发者 AI 披露",
+              "url": "https://store.steampowered.com/app/5246700/Defilade/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "Anuttacon",
+              "code": "",
+              "product": "《星之低语》里的宇航员 Stella",
+              "business": "开发并发行互动叙事游戏，玩家用语音或文字帮宇航员脱险。",
+              "impact": "停服与退款直接影响这款游戏的后续收入，实际退款规模未披露。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "开发商公告",
+                  "url": "https://steamcommunity.com/app/3730100/announcements/"
+                },
+                {
+                  "name": "游戏商店页",
+                  "url": "https://store.steampowered.com/app/3730100/Whispers_from_the_Star/"
+                }
+              ]
+            },
+            {
+              "name": "RBGames",
+              "code": "",
+              "product": "即时战略游戏《Defilade》",
+              "business": "在Steam销售抢先体验版，开发时用AI辅助部分文本、场景与特效制作。",
+              "impact": "制作费能否节省要看返工量，销量能否延续取决于游戏体验。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "开发商披露",
+                  "url": "https://store.steampowered.com/app/5246700/Defilade/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "源杰科技收涨近12%，下午的海外大单签给了谁？",
+          "summary": "早报关注的17.80亿元订单迎来首个交易日，源杰上午已涨超8%。北京时间14:15，意法半导体另行公布与亚马逊云的激光器协议。两条消息都指向光通信需求，供货方却不同。",
+          "chain": "云厂商用激光器给传输数据的光模块提供光源。亚马逊云向意法采购，源杰公告只称客户A。海外协议也说明其他供应商正在争取这块市场。",
+          "valuation": "16日收盘市值约1,016亿元。按截至9月近四季归母净利润11.09亿元，市盈率从前收约82倍升至约92倍。即使按第三季度利润乘四也约61倍，维持这一盈利速度仍需验证。",
+          "sentiment": "11月客户B、12月客户A，两轮大额订单。16日收涨11.96%，近五日涨13.1%，成交量约为此前五日均量的1.53倍。中际旭创和新易盛也收涨超5%，热度已扩散。",
+          "trigger": "盘后17:11财联社披露，21日有15.96万股激励股份上市流通，约为现有股本的0.13%。先看届时板块强度，后续更重要的是实际交付、毛利和现金回款。",
+          "invalid": "若竞争加剧带来降价，或交货后应收款增长持续快于收入，即使行业订单增加，也要下调对利润增长的预期。",
+          "sources": [
+            {
+              "name": "源杰｜客户A订单",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81249507&gather=1&id=12763048"
+            },
+            {
+              "name": "源杰｜11月客户B订单",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671575.PDF"
+            },
+            {
+              "name": "意法半导体｜亚马逊云协议及发布时间",
+              "url": "https://rss.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html"
+            },
+            {
+              "name": "源杰｜2025年分季度利润",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12015059"
+            },
+            {
+              "name": "源杰｜2026年三季报",
+              "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/9f0688552dee407d977350cdc4c0533d.PDF#page=1"
+            },
+            {
+              "name": "金融界｜收盘与市值",
+              "url": "https://summary.jrj.com.cn/stock/sh/688498"
+            },
+            {
+              "name": "英为财情｜历史量价",
+              "url": "https://cn.investing.com/equities/yuanjie-semiconductor-tech-historical-data"
+            },
+            {
+              "name": "财联社｜盘后激励股份上市安排",
+              "url": "https://www.cls.cn/detail/2563863"
+            }
+          ],
+          "entities": [
+            {
+              "name": "源杰科技",
+              "code": "上交所科创板 688498",
+              "product": "数据中心高速光模块用激光器芯片",
+              "business": "生产发光芯片，给连接服务器的光模块提供光源。",
+              "impact": "客户A的采购能否变成利润取决于交货、产品良率和价格，买方身份未公开。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "源杰半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225527905.PDF#page=14"
+                },
+                {
+                  "name": "公司公告",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81249507&gather=1&id=12763048"
+                }
+              ]
+            },
+            {
+              "name": "意法半导体",
+              "code": "纽交所 STM",
+              "product": "云数据中心用磷化铟连续波激光器",
+              "business": "为亚马逊云开发和批量供应光互连所需的激光器。",
+              "impact": "多年协议提供供货机会，收入要看采购和交付进度。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "意法半导体新闻室",
+                  "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html"
+                }
+              ]
+            },
+            {
+              "name": "亚马逊云科技",
+              "code": "",
+              "product": "AWS 云服务器",
+              "business": "向企业出租计算资源，需要高速网络连接大批服务器。",
+              "impact": "扩大激光器供应有助于部署新设备，实际收益还取决于客户使用率。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "双方合作公告",
+                  "url": "https://rss.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
