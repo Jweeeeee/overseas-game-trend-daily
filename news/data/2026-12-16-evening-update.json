@@ -1,0 +1,95 @@
+{
+  "issue": "2026-12-16-evening",
+  "baseGeneratedAt": "2026-12-16 17:04 CST",
+  "cutoff": "2026-12-16 21:33",
+  "generatedAt": "2026-12-16 21:34",
+  "label": "夜间更新",
+  "note": "新增中兴与长鑫的认购安排、光通信盘后观点，补核两项 AI 技术的适用条件。对照海外开发者原帖、日韩游戏报道和模型厂商公告，未核到足以改变原三项投资判断的新证据。黄金和原油暂缺有力的基金流量或库存新证据，部分社交平台原帖无法核实。时间均为北京时间。",
+  "sections": [
+    {
+      "id": "horizon",
+      "title": "前沿大事",
+      "icon": "◎",
+      "items": [
+        {
+          "title": "游戏玩到第 20 分钟才卡关，Talos 怎么让 AI 自己复测？",
+          "summary": "16日18:37，日媒跟进此前已披露的 Talos 引擎。假设玩家在教程末尾卡住，同一版本从同一起点重放按键，就能复现故障。AI 改完代码，还能并行重跑多条路线，无需绘制画面。开发团队自测同类任务提速至原来的 2 至 3 倍。工作室要判断能省多少工时，得拿自己的关卡对比人工接管次数和修复后漏掉的错误。",
+          "sources": [
+            {
+              "name": "Talos 官网",
+              "url": "https://talosengine.ai/"
+            },
+            {
+              "name": "开发者 Sean Pinnock 原帖",
+              "url": "https://www.reddit.com/r/aigamedev/comments/1yllycc/we_built_a_game_engine_so_you_can_vibe_code_more/"
+            },
+            {
+              "name": "AUTOMATON 报道",
+              "url": "https://automaton-media.com/articles/newsjp/20261216-485343/"
+            }
+          ]
+        },
+        {
+          "title": "昇腾跑 DeepSeek 每秒生成 1,321 个词元，测的是什么？",
+          "summary": "15日已有报道，16日20:22国内媒体跟进。清程极智公布的复现步骤显示，8 张昇腾 950DT 加速卡同时服务一个请求，关闭思考模式，峰值用例要求背诵《滕王阁序》等四篇文章。若用在游戏角色对话里，多名玩家同时提问时，最慢那批人要等多久、每次有效回答花多少钱，都还需要实测。",
+          "sources": [
+            {
+              "name": "赤兔推理引擎复现说明",
+              "url": "https://github.com/thu-pacman/chitu/blob/public-main/docs/zh/LOW_LATENCY_INFER_ON_950.md"
+            },
+            {
+              "name": "15日方案报道",
+              "url": "https://m.api.aitntnews.com/newDetail.html?newId=32212"
+            },
+            {
+              "name": "IT之家跟进",
+              "url": "https://www.ithome.com/1/043/130.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "观点交锋",
+      "icon": "◌",
+      "items": [
+        {
+          "title": "光通信轮流领涨，热度能传到更多公司吗？",
+          "summary": "16日19:53，韭研公社作者「毅无反顾」在盘后复盘中注意到领涨股换人，把次日成交能否持续列为观察点。财联社统计，当天中际旭创、新易盛和天孚通信合计成交约 494 亿元，占通信行业的 42.6%。明天可把这三家剔除再看同行上涨比例。若成交仍高度集中、其余公司走弱，板块扩散的判断就站不住。成交额也无法说明资金净流入。",
+          "sources": [
+            {
+              "name": "毅无反顾｜16日盘后原帖",
+              "url": "https://www.jiuyangongshe.com/a/20fhd58t9k3"
+            },
+            {
+              "name": "财联社｜行业成交占比",
+              "url": "https://www.cls.cn/detail/2563849"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "晚间增量",
+      "icon": "＋",
+      "items": [
+        {
+          "title": "长鑫香港拟出资认购中兴新股，钱会用在哪？",
+          "summary": "16日20:41已有公开报道。中兴通讯董事会当日批准签订认购协议，长鑫存储技术（香港）有限公司拟以基准价的 95% 认购约 1.48 亿股新 H 股。中兴拟把募集净额全部用于算力产品研发。先看认购能否完成。若要判断长鑫能从中卖出多少存储芯片，还需另查采购合同和交付数量。",
+          "sources": [
+            {
+              "name": "中兴通讯｜董事会决议",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225730873.PDF"
+            },
+            {
+              "name": "财联社｜晚间披露",
+              "url": "https://www.cls.cn/detail/2564083"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
