@@ -1062,5 +1062,37 @@
   "newgrounds:1067803": {
     "title": "浣熊捣蛋鬼",
     "desc": ""
+  },
+  "crazygames:uno-online": {
+    "title": "四色",
+    "desc": ""
+  },
+  "crazygames:pixel-blast": {
+    "title": "像素爆破",
+    "desc": ""
+  },
+  "crazygames:cornerlet": {
+    "title": "Cornerlet",
+    "desc": ""
+  },
+  "crazygames:case-simulator-cars": {
+    "title": "案例模拟器：汽车",
+    "desc": ""
+  },
+  "crazygames:chess-online-multiplayer-game": {
+    "title": "在线多人象棋",
+    "desc": ""
+  },
+  "crazygames:state-connect": {
+    "title": "州际连接",
+    "desc": ""
+  },
+  "crazygames:desert-to-forest": {
+    "title": "沙漠到森林",
+    "desc": ""
+  },
+  "crazygames:toll-road-empire": {
+    "title": "收费公路帝国",
+    "desc": ""
   }
 }
