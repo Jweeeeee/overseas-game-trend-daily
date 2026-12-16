@@ -1,0 +1,220 @@
+{
+  "issue": "2026-12-16-morning",
+  "reviewer": "Codex",
+  "basis": "independent",
+  "cutoff": "2026-12-16 08:40",
+  "generatedAt": "2026-12-16 08:41",
+  "note": "今天先看游戏玩家是否愿意付费，再看光芯片订单能否及时交付，两条线都要把热度和收入分开。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "巨人网络｜新时装能让玩家多花钱吗？",
+          "summary": "昨晚讨论的是 AI 能否省推广费，今天可以先跟踪更直接的收入线索。《超自然行动组》已预告17日开圣诞活动、18日零点上架莫娜新时装，日程已知，玩家会不会付费还未知。",
+          "chain": "游戏产业年会16日报到、17至18日开会，能带来讨论。真正影响巨人收入的是玩家愿不愿意买新外观，以及扣掉渠道分成后能留下多少。",
+          "valuation": "按15日收盘19.05元、约19.01亿股算，市值约362亿元。除以截至9月的近四季归母利润32.24亿元，约11.2倍市盈率，换成去年全年17.55亿元利润就有20.6倍，低估值依赖爆款持续赚钱。",
+          "sentiment": "按最终收盘修正上期数据，15日跌3.05%，成交量较前日少约四成，近五个交易日涨1.11%。暑期《鬼吹灯》联动曾让游戏重回苹果畅销榜前五，普通节庆未必能复制。",
+          "trigger": "16日先记中国区苹果游戏畅销榜位置，18、19日同一时点再比。若连续两天排名优于活动前，且游戏板块也有更多公司走强，才值得上调关注。",
+          "invalid": "若只有下载排名上升，畅销排名不动或隔日回落，就缺少持续付费证据。榜单也不能直接换算成利润。",
+          "sources": [
+            {
+              "name": "游戏产业年会日程",
+              "url": "https://www.oga.org.cn/newsinfo/9317593.html"
+            },
+            {
+              "name": "《超自然行动组》官方动态",
+              "url": "https://www.taptap.cn/app/714123/topic?type=official"
+            },
+            {
+              "name": "巨人网络半年报·产品表现",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225514014.PDF#page=10"
+            },
+            {
+              "name": "巨人网络2025年报摘要",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-27/1225190388.PDF#page=7"
+            },
+            {
+              "name": "巨人网络三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645387.PDF#page=2"
+            },
+            {
+              "name": "巨人网络历史行情",
+              "url": "https://cn.investing.com/equities/giant-network-historical-data"
+            },
+            {
+              "name": "中财网·股本",
+              "url": "https://quotewh.cfi.cn/quote.aspx?client=pc&lm=ggyl&stockid=11596"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "深交所 002558",
+              "product": "《超自然行动组》、莫娜·苍羽谣时装",
+              "business": "运营多人组队探险游戏，玩家可以为角色外观等内容付费。",
+              "impact": "老玩家回流并愿意持续付费，才可能延长这款游戏的收入高峰。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "《超自然行动组》官方动态",
+                  "url": "https://www.taptap.cn/app/714123/topic?type=official"
+                },
+                {
+                  "name": "巨人网络半年报·产品表现",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225514014.PDF#page=10"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "AI 做游戏广告更快了，找到付费玩家会更便宜吗？",
+          "summary": "北京时间15日22:05，Liftoff 发布分析玩家偏好的广告工具。16日02:00，谷歌官方订阅源又披露 Flow 新预览，可生成最长60秒的多镜头视频，两家公司分别解决选创意和做素材的问题。",
+          "chain": "游戏发行商花钱投广告，可以先找出玩家爱看什么，再低成本多做几版视频测试。两款工具各自发布，尚无证据显示双方合作或国内厂商已经采用。",
+          "valuation": "用发布前14日收盘27.91美元和约1.69亿股估算，Liftoff 市值约47.3亿美元。相当于近四季营收8.57亿美元的5.5倍，按公司全年指引中值9.10亿美元仍约5.2倍，不能把工具发布单独算成一笔新收入。",
+          "sentiment": "Liftoff 从7日至14日已涨约12.7%，14日成交量较11日少约12%。这段上涨发生在新品发布之前，15日完整收盘数据未核实，尚不能判断市场给新品多少溢价。",
+          "trigger": "先看同一款游戏、同样预算下，每获得一名七天内付费的玩家要花多少钱。若成本下降且发行商继续追加投放，广告平台才有持续增收的依据。",
+          "invalid": "如果只是更快做出广告，点击变多但玩家不付费，或者生成视频的费用吃掉节省的成本，就不能推断游戏公司利润改善。",
+          "sources": [
+            {
+              "name": "Google 官方·Flow 新功能预览",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+            },
+            {
+              "name": "Liftoff 产品公告",
+              "url": "https://www.globenewswire.com/news-release/2026/12/15/3421676/0/en/liftoff-s-gamerefinery-launches-creative-intelligence-to-close-the-gap-between-user-motivations-and-ad-strategy.html"
+            },
+            {
+              "name": "GamesBeat 采访",
+              "url": "https://gamesbeat.com/liftoff-launches-ai-based-creative-intelligence-to-close-gap-between-user-motivations-and-ad-strategy/"
+            },
+            {
+              "name": "Liftoff 三季报·收入结构",
+              "url": "https://www.sec.gov/Archives/edgar/data/1850351/000162828026073522/lfto-20260930.htm"
+            },
+            {
+              "name": "Liftoff 全年营收指引",
+              "url": "https://www.globenewswire.com/news-release/2026/11/12/3402161/0/en/liftoff-mobile-announces-third-quarter-2026-financial-results.html"
+            },
+            {
+              "name": "Liftoff 股本与收入",
+              "url": "https://stockanalysis.com/stocks/lfto/"
+            },
+            {
+              "name": "Liftoff 历史行情",
+              "url": "https://ph.investing.com/equities/liftoff-mobile-inc-historical-data"
+            }
+          ],
+          "entities": [
+            {
+              "name": "Liftoff",
+              "code": "LFTO",
+              "product": "GameRefinery 创意分析、Accelerate 广告投放",
+              "business": "帮手游厂商分析玩家喜好，再把广告投给可能感兴趣的人。",
+              "impact": "主要收入来自广告业务，客户实测有效并增加投放才有增量。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Liftoff 产品公告",
+                  "url": "https://www.globenewswire.com/news-release/2026/12/15/3421676/0/en/liftoff-s-gamerefinery-launches-creative-intelligence-to-close-the-gap-between-user-motivations-and-ad-strategy.html"
+                },
+                {
+                  "name": "Liftoff 三季报·收入结构",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1850351/000162828026073522/lfto-20260930.htm"
+                }
+              ]
+            },
+            {
+              "name": "谷歌",
+              "code": "",
+              "product": "Google Flow 视频创作工具",
+              "business": "帮助创作者规划、生成和剪辑多镜头视频，此次先向符合条件的桌面端 Ultra 用户开放预览。",
+              "impact": "若创作者反复生成视频，可能增加生成额度消耗，预览开放本身不代表新增收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Google 官方·Flow 新功能预览",
+                  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "源杰科技｜再签17.80亿元，股价已经要求多快的交付？",
+          "summary": "11月已有客户B的17.44亿元合同。15日17:05已能查到客户A的17.80亿元新合同，公告落款16日，两笔均不含税。新增的是另一位客户的需求，交付和回款仍待验证。",
+          "chain": "数据中心用光模块传输数据，需要激光器芯片提供光源。客户向源杰采购芯片，源杰要按约交货才能逐步兑现收入，客户身份和具体型号不能靠猜。",
+          "valuation": "按15日收盘市值约907亿元、截至9月近四季归母利润11.09亿元算，市盈率约82倍。即便把第三季度利润4.17亿元直接乘四，仍约54倍，这个对照只说明市场期待高增长。",
+          "sentiment": "15日涨0.85%，近五个交易日跌3.36%，成交量约为此前五日均量的81%。这段行情在公告前，不能据此说新订单已兑现或尚未定价，16日才有第一轮盘面反馈。",
+          "trigger": "16日若早盘成交放大，先看能否延续到收盘。后续再看财报里交付增加时，经营现金流能否一起改善。",
+          "invalid": "若交付延期、产能爬坡慢，或收入增长却长期收不回货款，合同金额就不足以支撑当前估值。",
+          "sources": [
+            {
+              "name": "源杰科技·客户A合同原文",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81249507&gather=1&id=12763048"
+            },
+            {
+              "name": "源杰科技·客户B合同",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-14/1225671575.PDF"
+            },
+            {
+              "name": "源杰科技半年报·激光器芯片",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225527905.PDF#page=14"
+            },
+            {
+              "name": "源杰科技2025年报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-03-25/1225028587.PDF#page=9"
+            },
+            {
+              "name": "源杰科技三季报",
+              "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/9f0688552dee407d977350cdc4c0533d.PDF#page=1"
+            },
+            {
+              "name": "源杰科技历史行情",
+              "url": "https://cn.investing.com/equities/yuanjie-semiconductor-tech-historical-data"
+            },
+            {
+              "name": "金融界·股本与市值",
+              "url": "https://summary.jrj.com.cn/stock/sh/688498"
+            },
+            {
+              "name": "新浪财经·15日盘后快讯",
+              "url": "https://wap.cj.sina.cn/pc/7x24/5281851"
+            }
+          ],
+          "entities": [
+            {
+              "name": "源杰科技",
+              "code": "上交所科创板 688498",
+              "product": "数据中心光模块用大功率连续波激光器芯片",
+              "business": "给高速光通信设备提供持续发光的芯片，让服务器之间用光传数据。",
+              "impact": "公司是供货方，交货节奏和生产合格率决定订单能贡献多少利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "源杰科技·客户A合同原文",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81249507&gather=1&id=12763048"
+                },
+                {
+                  "name": "源杰科技半年报·激光器芯片",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225527905.PDF#page=14"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
