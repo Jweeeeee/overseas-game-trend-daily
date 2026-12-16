@@ -1,0 +1,189 @@
+{
+  "id": "2026-12-16-morning",
+  "type": "早报",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16 08:04 CST",
+  "window": "2026-12-15 18:00 - 2026-12-16 08:00（重点隔夜欧美；前夜增补已读至 12-15 23:39）",
+  "highlights": [
+    "隔夜美股三大指数收跌，道指 -1.62% 年内转负、英伟达跌超 3%；11 月核心 PPI 超预期加剧加息担忧。",
+    "英伟达据报暂停向中国出货多款符合出口规定的 AI 芯片（Reuters 匿名源，单源待核）；Google 与 NVIDIA 同日推出「决策模型」。",
+    "俄乌在白俄罗斯启动迄今最大规模换俘（首日双方各释 500 人）；金价 CFD 约 3692-3695 美元、布油约 83.16 美元双双回落。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "nWay 宣布关闭，运营 15 年、《Power Rangers》两作年底关服",
+          "summary": "GamesIndustry.biz 与 VGC 12-15 报道：旧金山工作室 nWay（2011 年由 Realtime Worlds 老将 Taehoon Kim、Dave Jones、Tony Harman 创立）宣布停业，CEO Steve Kuroki 在 LinkedIn 称「15 年后，nWay 要关门了」。年末最后两款游戏《Power Rangers: Legacy Wars》与《Battle for the Grid》将随之关闭在线服务。nWay 2020 年被 Animoca Brands 收购后大幅转向 Web3/NFT，做过 2022 奥运 P2E NFT 游戏与区块链格斗《Wreck League》。Web3 转型是否影响其前景尚不清楚。多家专业媒体一致引用 CEO 原文，非单源。",
+          "sources": [
+            { "name": "GamesIndustry.biz", "url": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure", "date": "2026-12-15", "note": "窗口内首发" },
+            { "name": "VGC", "url": "https://www.videogameschronicle.com/news/as-power-rangers-battle-for-the-grid-prepares-to-be-delisted-its-studio-is-closing-down/", "date": "2026-12-15", "note": "交叉" },
+            { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/", "date": "2026-12-14", "note": "全文取证，含 CEO 引语（略早于窗口，仅作细节补充）" }
+          ]
+        },
+        {
+          "title": "《Splitgate》开发商 1047 Games 裁员至约 25 人，彻底退出 live-service",
+          "summary": "GamesBeat 12-15（22:40 UTC）报道：1047 Games 联合创始人 Ian Proulx 与 Nicholas Bagamian 发布长篇复盘，承认多年开发失误并宣布彻底放弃 live-service 游戏。团队从峰值近 200 人缩减至约 25 人（裁员约 90%），创始人称曾「认真考虑过关掉公司」。公司将恢复《Splitgate》及 Arena 匹配系统（预计 1 月下旬），并让《Empulse》于 2027-03-16 转为免费，同时跨多个品类原型化新项目。复盘直指追逐新玩家、偏离核心粉丝。PC Gamer、GamesRadar+ 多源一致转述官方复盘帖，非单源。",
+          "sources": [
+            { "name": "GamesBeat", "url": "https://gamesbeat.com/spligate-maker-1047-games-talks-about-mistakes-it-made-over-the-years-and-how-theyre-fixing-them/", "date": "2026-12-15", "note": "窗口内首发" },
+            { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/", "date": "2026-12-15", "note": "全文取证" },
+            { "name": "GamesRadar+", "url": "https://www.gamesradar.com/games/fps/splitgate-co-founders-explain-their-four-failed-fps-launches-and-why-theyve-laid-off-90-percent-of-their-studio-we-are-really-proud-of-the-things-our-team-built-but-we-also-made-a-lot-of-mistakes/", "date": "2026-12-15", "note": "交叉" }
+          ]
+        },
+        {
+          "title": "Liftoff 推 GameRefinery「Creative Intelligence」与 MCP Server，素材产出从 6 周压到 1-2 天",
+          "summary": "GamesBeat 12-15 报道：纳斯达克上市的移动买量与变现公司 Liftoff Mobile 发布两项广告增强功能。Creative Intelligence 基于其十年移动游戏数据集，用「三层动机框架」找出广告素材与游戏实际卖点之间的错位，再由 GenAI 自动生成创意 brief 并直接在平台内比测；官方称素材从构想到可投放由通常的 6 周-3 个月缩短至 1-2 天，跑在 Cortex 预测引擎驱动的 Accelerate 平台上。MCP Server 让 Claude、ChatGPT 等助手可用自然语言查询 GameRefinery 的玩法机制、活动与变现情报。高管 Christie Crable 强调目标是让素材「更差异化」而非制造 AI 同质化垃圾。官方新闻稿主域本环境返回 Access Denied，细节以 GamesBeat 全文为准。",
+          "sources": [
+            { "name": "GamesBeat", "url": "https://gamesbeat.com/liftoff-launches-ai-based-creative-intelligence-to-close-gap-between-user-motivations-and-ad-strategy/", "date": "2026-12-15", "note": "全文取证，含引语与数字" },
+            { "name": "Liftoff 官方新闻稿", "url": "https://liftoff.gcs-web.com/news-releases/news-release-details/liftoffs-gamerefinery-launches-creative-intelligence-close-gap", "date": "2026-12-15", "note": "主域 Access Denied，仅检索摘要" },
+            { "name": "Liftoff 官方博客（MCP Server）", "url": "http://liftoff.ai/blog/introducing-the-gamerefinery-mcp-server-game-intelligence-on-demand/", "date": "2026-12-15", "note": "经 GamesBeat 文内链接引用" }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Unity 公布 Unity Spark 内部 game jam 五款作品，展示「对话即生成」完整工作流",
+          "summary": "Unity 官方博客 12-15 披露其内部 Spark game jam 的五个获奖项目，展示封闭测试中的 AI 游戏创建工具 Unity Spark 的落地流程：用户用聊天描述游戏，工具生成 3D 模型与游戏逻辑，可在真实 Web 编辑器中继续打磨。可复用经验包括：设计师先让 AI 生成参考图再让 Spark 沿用它做关卡以保证风格一致；工程师用提示生成音效与排行榜，核心机制约 10 分钟成型、打磨需 10-12 小时；有人先用 AI 访谈产出完整 GDD，再把 GDD 粘贴进 Spark 逐条迭代出地下城游戏；资深技术美术强调前两天先用灰盒调物理与潜行尺度。五款游戏均可在线试玩，工具目前封闭测试（18+、部分地区）。官方一手全文。",
+          "sources": [
+            { "name": "Unity 官方博客（英文）", "url": "https://unity.com/blog/unity-spark-internal-game-jam-2026", "date": "2026-12-15", "note": "官方主域全文取证" },
+            { "name": "Unity 官方博客（中文镜像）", "url": "https://unity.com/cn/blog/unity-spark-internal-game-jam-2026", "date": "2026-12-16", "note": "日期标注与英文版差一天，按英文版 12-15 采用" }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Ludo.ai 实测「一个角色、全套资产」：41 次生成、118.1 积分打通概念图到关卡",
+          "summary": "Ludo.ai 12-15 官方博客公开可复用案例：以同一只「青蛙骑士 Sir Tadwick」为起点，串起概念图、侧视精灵、三套 36 帧动画、3D 模型、角色语音、音效配乐与关卡背景，全流程共 41 次生成、花费 118.1 Ludo 积分，其中动画占 62%（精灵表 72.7 积分）。文中给出具体踩坑与解法：突刺动画 36 帧中 10 帧剑尖出框，把 Animation Margin 改为 Manual 并加水平余量解决；三张精灵表尺寸相差最多 28%，需用免费 sprite pack 工具统一。作者划清边界——场景布局与代码由人完成，41 次结果中人否决了 15 次。官方自述案例、数字为其自报，单源待核。",
+          "sources": [
+            { "name": "Ludo.ai 官方博客", "url": "https://ludo.ai/blog/one-character-every-game-asset", "date": "2026-12-15", "note": "官方主域全文，单源自报，待核" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Google 发布 Gemini Decision 2，决策模型登顶 Artificial Analysis 决策指数",
+          "summary": "Google 官方博客 12-15（21:00 UTC，北京时间 12-16 05:00）发布 Gemini Decision 2，定位「决策模型」而非聊天模型：给定状态、问题与选项，一次性返回每个选项概率。官方称其在 Artificial Analysis Decision Index 得分 79、与榜首并列，较上一代提升 13 分；原生支持文本/图像/音频/视频/PDF，256K 上下文，单次可处理 1-1000 个结构化问题。端到端 API 延迟降至 120-170 ms，价格维持 0.10 美元/百万输入 tokens、输出免费。已在 Google AI Studio 上线，Gemini for business 开启公开预览；Google 称 YouTube 与 Google Shopping 已内部采用。官方主域全文 + 媒体交叉。",
+          "sources": [
+            { "name": "Google 官方博客", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/", "date": "2026-12-15", "note": "官方主域全文，含分数/延迟/价格原文" },
+            { "name": "Crypto Briefing", "url": "https://cryptobriefing.com/google-launches-gemini-decision-2/", "date": "2026-12-15", "note": "交叉" },
+            { "name": "CellCog", "url": "https://cellcog.ai/blog/gemini-decision-2", "date": "2026-12-15", "note": "交叉" }
+          ]
+        },
+        {
+          "title": "NVIDIA 发布首个决策模型 Nemotron 3.5 Decision（开放权重 8B）",
+          "summary": "NVIDIA 官方开发者博客 12-15 发布 Nemotron 3.5 Decision，为其首个「决策模型」，也是可自定义的开放权重 8B 模型；Hugging Face 提供 NVFP4（推荐）与 BF16 权重，并上架 OpenRouter、SageMaker JumpStart、Google Cloud、Microsoft Foundry 等。官方引 OpenRouter 数据称决策类模型在 9 月中至 10 月底已占其请求量 20% 以上。性能：单张 RTX PRO 6000 中位延迟约 18 ms/决策，为 5B-10B 区间最快；SAP 在发票到付款工作流 4062 个留出决策上正确率 98.7%、重复发票近乎 100% 检出。CrowdStrike、DocuSign、ServiceNow 等为早期合作方，CrowdStrike 微调后准确率相对提升 15%、算力约五分之一。官方全文 + TechCrunch 交叉。",
+          "sources": [
+            { "name": "NVIDIA 开发者博客", "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/", "date": "2026-12-15", "note": "官方主域全文" },
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/", "date": "2026-12-15", "note": "交叉，给出精确时间" },
+            { "name": "NVIDIA Newsroom", "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries", "date": "2026-12-15", "note": "官方摘要" }
+          ]
+        },
+        {
+          "title": "Google 发布 Lyria 4 音乐模型：先「规划歌曲」再生成，支持音频参考与 stem 编辑",
+          "summary": "Google 官方博客 12-15（18:00 UTC，北京时间 12-16 02:00）发布音乐生成模型 Lyria 4，官方称其为「音乐版的 Nano Banana」。核心能力：先生成带时间戳的「歌曲计划」（识别乐器、转场、BPM、风格与歌词），再做段落编辑、stem 编辑、曲风替换与保留旋律的歌词翻译；可上传自唱/自奏音频作参考、把哼唱旋律变成乐器。每条生成音轨均带不可感知的 SynthID 水印。已上线 Google Flow Music、Google AI Studio、Gemini API，Gemini App 对 Google AI Ultra 订阅者早期预览，YouTube Dream Track 已在 Shorts 推出。官方承认密集混音中的极短局部修改、复杂拍号与部分语言歌词发音仍在改进。官方主域双篇全文 + 媒体交叉。",
+          "sources": [
+            { "name": "Google Labs 官方博客", "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/", "date": "2026-12-15", "note": "官方主域全文" },
+            { "name": "Google DeepMind 官方博客", "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/", "date": "2026-12-15", "note": "官方主域全文，含能力与局限" },
+            { "name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio", "date": "2026-12-15", "note": "交叉" }
+          ]
+        },
+        {
+          "title": "OpenAI 拟推动设立联邦 AI 监管机构及配套国际机构（提案阶段）",
+          "summary": "据 Axios 12-15 独家，OpenAI CEO Sam Altman 与总裁 Greg Brockman 当日向国会及特朗普政府提议设立新的联邦 AI 监管机构并配套国际机构；AP、CNBC、Politico、Nextgov 同日交叉报道。OpenAI 全球事务主管 Chris Lehane 称双重使命为保护公众免受严重伤害、确保全球共享 AI 收益；拟对最强系统设定能力边界、要求开发者推进前通过安全检查。Altman 在 12-14 G20 峰会期间已向多国领导人提出国际机构构想。官方页检索摘要含「推动强制性国家 AI 安全要求、愿与国会合作」，但官方页与 Axios/AP 正文均被 Cloudflare 拦截，未取到全文。状态为拟提议、尚未立法或落地。",
+          "sources": [
+            { "name": "Axios 独家", "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies", "date": "2026-12-15", "note": "首发，正文被 Cloudflare 拦截，仅检索摘要" },
+            { "name": "AP", "url": "https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a", "date": "2026-12-15", "note": "交叉" },
+            { "name": "CNBC", "url": "http://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html", "date": "2026-12-15", "note": "交叉，引 OpenAI 发言人" },
+            { "name": "Proactive Investors", "url": "https://www.proactiveinvestors.com/companies/news/1103594/openai-to-pitch-new-federal-ai-agency-to-congress-1103594.html", "date": "2026-12-16", "note": "转述 Axios，全文取证" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】英伟达据报暂停向中国出货多款符合出口规定的 AI 芯片（单源待核）",
+          "summary": "12-15 Reuters 援引两名匿名知情人士称，英伟达已通知中国客户，暂停向中国出货多款符合美国出口管制规定的 AI 芯片，涉及 L20、RTX Pro 5000、RTX Pro 6000D 四款产品，主要用于 AI 推理及小型模型训练；同时取消原定 12 月对新款 RTX Pro 5500 的小规模出货。此前字节跳动、阿里巴巴、腾讯据报已订购超 300 万张、标价合计超 350 亿美元，原计划 2027 年 Q1 商业交付。截至 10-25 季度，英伟达来自中国内地与香港客户营收升至 110.5 亿美元（去年同期 29.7 亿美元）。背景是公司面临美国两党对其商业行为及 AI 芯片疑似转移的审查，美商务部长 Lutnick 将于 12-17 就对华出口作证。英伟达未立即回应，消息源为匿名人士，同源多源交叉、标单源待核。Reuters 原文 401，经 CNBC 全文转载核实。",
+          "sources": [
+            { "name": "Reuters（原文 401）", "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/", "date": "2026-12-15", "note": "原始报道，原文未取到" },
+            { "name": "CNBC（全文转载）", "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html", "date": "2026-12-15", "note": "全文核实" },
+            { "name": "MLQ.ai", "url": "https://mlq.ai/news/nvidia-halts-china-shipments-of-us-compliant-ai-chips-and-cancels-december-rtx-pro-5500-deliveries-report-says/", "date": "2026-12-15", "note": "二次转述交叉" }
+          ]
+        },
+        {
+          "title": "【AI&科技线】隔夜美股收跌，道指 -1.62% 年内转负、英伟达跌超 3%",
+          "summary": "12-15 美股收盘（北京时间 12-16 凌晨）：道指跌 786.04 点（-1.62%）报 47,713.51，标普 500 跌 91.12 点（-1.30%）报 6,893.46，纳指跌 202.32 点（-0.87%）报 23,106.43，罗素 2000 跌 1.3%。道指、纳指年内涨幅转负，标普 500 年内仅涨约 0.7%；VIX 升约 3.2% 至 25.4，超 80% 标普成分股下跌。科技/AI 股分化：英伟达跌超 3%，较 10 月高点回落超 50%、创年内新低；甲骨文涨近 10%（财报后市场反应，财报本身前期已收录不重复）；Anthropic 涨近 5% 创新高。触发因素为 11 月核心 PPI 环比 0.4%、同比 4.9%（约预期两倍），加剧对美联储 2027 年继续加息的担忧；油价下跌拖累能源股。AP、Reuters、财联社、每日经济新闻多源独立交叉，证据等级高。",
+          "sources": [
+            { "name": "AP", "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc", "date": "2026-12-15", "note": "收盘数据" },
+            { "name": "USA Today / Reuters", "url": "https://usatoday.com/story/business/2026/12/15/sp-500-wobbles-as-bank-healthcare-losses-offset-ai-gains-oracle-up/93244136007", "date": "2026-12-15", "note": "收盘与成因" },
+            { "name": "财联社", "url": "https://cls.cn/detail/2563186", "date": "2026-12-16", "note": "中文收盘交叉" },
+            { "name": "每日经济新闻", "url": "https://nbd.com.cn/articles/2026-12-16/4679309.html", "date": "2026-12-16", "note": "中文收盘交叉" }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-16 早间金价 CFD 约 3692-3695 美元、布油约 83.16 美元，双双回落（CFD 口径，单源待核）",
+          "summary": "口径说明：westockdata 结构化查询本次不可用（安装失败），改用 web_fetch 抓 TradingEconomics，其报价为场外 OTC/CFD 跟踪基准参考价、非交易所官方基准价。黄金：TradingEconomics 显示 12-16 早间现货金（CFD）约 3,692-3,695 美元/金衡盎司，较前一交易日基准约 3,663.79 上涨约 0.78%-0.86%，低于上一观测周期已收录的 3,704.53/+1.11%。辅助口径：CNBC COMEX 黄金期货（2027 年 2 月合约 @GC.1）报 3,719.10、跌 19.00（-0.51%），前收 3,738.10，时点美东 12-15 18:51（延迟数据）；WSJ 称 COMEX 结算跌 1.43% 至 3,722.20，合约/口径不同未完全对齐。原油：布伦特（CFD）12-16 早间约 83.16-83.17 美元/桶，较前一交易日约 84.78 下跌约 1.90%-1.91%，低于已收录的布油 85.23；WTI 约 75.94、跌约 2.04%。驱动：霍尔木兹海峡流量改善、海湾产油国降价、供应过剩预期压制油价。对比基准为上一交易日收盘、时点 12-16 早间、口径 CFD/OTC。",
+          "sources": [
+            { "name": "TradingEconomics · Gold", "url": "https://tradingeconomics.com/commodity/gold", "date": "2026-12-16", "note": "CFD/OTC 口径，单源为主" },
+            { "name": "TradingEconomics · Brent", "url": "https://tradingeconomics.com/commodity/brent-crude-oil", "date": "2026-12-16", "note": "CFD/OTC 口径" },
+            { "name": "CNBC @GC.1", "url": "https://www.cnbc.com/quotes/@GC.1", "date": "2026-12-15", "note": "COMEX 期货、延迟，交叉参考" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "俄乌在白俄罗斯启动迄今最大规模换俘，首日双方各释 500 人",
+          "summary": "新华社明斯克 12-15 电：俄乌当天在白俄罗斯戈梅利州「新古塔」检查站启动冲突以来最大规模换俘，历时两天。俄国防部通报首日共交换 1000 名被俘军人、双方各移交 500 人；泽连斯基傍晚确认首批 500 名乌军人员获释回国。此前特朗普 12-11 称与普京通话 45 分钟后敲定安排，双方将各释放 1702 人、总计 3404 人，阿联酋与美国任人道主义调解方。俄方称换俘结束后公布准确人数。俄乌另确认三段停火（12/24-26、12/31-1/2、1/6-8）。新华社一手 + Reuters/Le Monde 交叉。",
+          "sources": [
+            { "name": "新华网（一手）", "url": "https://www.news.cn/20261216/413955bce7ed41ffbfcd10cd60e8ecd9/c.html", "date": "2026-12-16", "note": "官方通讯社一手" },
+            { "name": "Reuters / ThePrint", "url": "https://theprint.in/world/ukraine-and-russia-swap-500-pows-each-in-first-day-of-major-exchange/3127670", "date": "2026-12-15", "note": "交叉" },
+            { "name": "Le Monde", "url": "https://lemonde.fr/en/international/article/2026/12/15/russia-and-ukraine-begin-largest-prisoner-swap_6804514_4.html", "date": "2026-12-15", "note": "交叉" }
+          ]
+        },
+        {
+          "title": "委内瑞拉代总统签署大赦令，141 名政治犯获释（人数单源待核）",
+          "summary": "代总统德尔西·罗德里格斯 12-14 晚签署赦免令，覆盖逾 1000 人，另约 200 人经司法措施获宽大，总计约 1200 人。人权组织 Foro Penal 主席 Alfredo Romero 确认截至 12-15 凌晨已有 141 名政治犯获释，包括反对派领袖马查多法律顾问 Perkins Rocha（被押 535 天）。罗德里格斯称数百人仍在押，Foro Penal 估此前尚有 319-321 人在押。美国务卿鲁比奥称此举是「迈向持久和平的重要一步」。背景：今年 1 月 3 日美军行动推翻马杜罗、罗德里格斯 1 月 5 日就任代总统。「141 人」「319 人在押」系 Foro Penal 单一机构统计、政府未公布完整名单，数字单源待核。AP/AFP/Al Jazeera 多源交叉。",
+          "sources": [
+            { "name": "AP", "url": "https://apnews.com/article/venezuela-delcy-rodriguez-pardon-prisoners-6a31c9dd274ade7b7fa1b005322f10f4", "date": "2026-12-15", "note": "原文" },
+            { "name": "Clarín（汇总 AP/AFP/Al Jazeera）", "url": "https://www.clarin.com/us-news/did-they-release-political-prisoners-in-venezuela-over-140-freed-after-delcy-rodriguez-pardons-1200_0_3utyCtfW2o.html", "date": "2026-12-15", "note": "多源汇总" }
+          ]
+        },
+        {
+          "title": "美国众院搁浅 1.14 万亿美元国防授权法案（NDAA）",
+          "summary": "Breaking Defense 12-15（17:20 ET）报道：众议院以 212 票对 216 票否决了用于提交 2027 财年 NDAA 辩论的程序规则，4 名共和党人与民主党人一起反对，因法案未含限制对伊朗军事行动条款。该法案授权创纪录的 1.14 万亿美元国防经费，此前一周内已第二次被挡下程序门槛。参议院多数党领袖图恩称若众院通过则「有望」接手，但未说明失败后方案；议员本周末起休会，年内通过前景黯淡。Breaking Defense、Politico、US News 多源交叉，非单源。",
+          "sources": [
+            { "name": "Breaking Defense", "url": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/", "date": "2026-12-15", "note": "窗口内首发" },
+            { "name": "Politico", "url": "https://www.politico.com/news/2026/12/15/pentagon-ndaa-fail-01212915", "date": "2026-12-15", "note": "交叉" },
+            { "name": "US News", "url": "https://www.usnews.com/news/politics/articles/2026-12-15/prospects-for-us-defense-bill-in-doubt-after-it-fails-to-advance-in-house", "date": "2026-12-15", "note": "交叉" }
+          ]
+        },
+        {
+          "title": "也门胡塞武装称对沙特境内发动 6 次袭击，沙特称拦截（战果单方声明待核）",
+          "summary": "新华社 12-15 消息：胡塞武装军事发言人叶海亚·萨雷亚称当天对沙特发动 6 次袭击，目标含利雅得费萨利亚塔、吉达港及多处能源/港口设施，宣称两处「命中目标」并致炼油厂与石化设施起火，另称贾赞地区军事基地有人员伤亡。沙特-led 联军称当天拦截一枚弹道导弹及多架无人机（联盟发言人 al-Malki）。双方说法不一：胡塞称「命中/起火/伤亡」，沙特仅确认拦截、未证实损失——胡塞战果属单方声明，待回应。新华社一手转述 + AP 交叉。",
+          "sources": [
+            { "name": "新华网（一手转述）", "url": "https://www.news.cn/world/20261216/7b5aa1d3d85e4396aaf2c82f8d89f3aa/c.html", "date": "2026-12-16", "note": "官方通讯社转述胡塞声明" },
+            { "name": "AP", "url": "https://apnews.com/article/saudi-arabia-yemen-houthis-strait-hormuz-december-15-2026-eb82c77adf0e1bda46ce251a1779ed60", "date": "2026-12-15", "note": "交叉" },
+            { "name": "Khaleej Times", "url": "https://khaleejtimes.com/world/gulf/saudi-arabia-houthi-missile-drone-attacks-december-15", "date": "2026-12-15", "note": "交叉" }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-16 08:04 CST（生成）；实际开工 08:00:18，目标 08:25 前交稿",
+    "scope": "窗口 2026-12-15 18:00 - 2026-12-16 08:00（重点隔夜欧美）；前夜增补文件 2026-12-15-evening-update.json 已读取（cutoff 12-15 23:39）并去重，仅收录其后新进展。检索范围：web_search 游戏/AI/财经/时政分批（偏 overnight / past 24 hours），头条用 research/web_fetch 抓原文核实；共 16 条（games 5 / ai 4 / finance 3 / world 4）。财经早报按契约不含【A股行情】子模块。",
+    "gaps": "①westockdata 结构化查询本次不可用（安装失败：脚本 UTF-8 编码乱码、node SHA256 清单校验不匹配、环境无 bash），金价/油价改用 TradingEconomics，口径为 CFD/OTC 参考价、非交易所官方基准；COMEX 黄金具体价口径不一（CNBC 3,719.10/-0.51% vs WSJ 3,722.20/-1.43%），未完全对齐。②英伟达暂停对华出货为 Reuters 匿名消息源、英伟达未回应，同源多源交叉，标单源待核；Ludo.ai 案例数字为官方自报，单源待核；委内瑞拉 141 人/319 人在押为 Foro Penal 单一机构统计；胡塞袭击战果为单方声明、沙特仅确认拦截，标待核。③Reuters/AP/Politico/WSJ 官网多次触发 Cloudflare 验证或 401，正文未直取，以转载与检索摘要交叉，已逐条标注。④x_search 本次不可用（X 不可达），美国人热议改用 web_search 间接取证。⑤新游发布/上榜未检索到可信候选（仅自动化榜单站，按纪律未采纳）。⑥本期未取到确证可用的新闻配图 URL，故不放图（禁编造）；社区声音（last30days）本次预算省略；本地 14B 草稿层本次未调用。⑦独立投资分析、选股与个股点评由 Codex 流程负责，本任务不参与。"
+  }
+}
