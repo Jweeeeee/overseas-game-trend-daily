@@ -1,0 +1,419 @@
+{
+  "id": "2026-12-17-evening",
+  "type": "晚报",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17 17:08 CST",
+  "window": "2026-12-17 08:00 - 2026-12-17 17:00（衔接当日早报 08:04 后新进展；重点白天动态）",
+  "highlights": [
+    "A股 12-17 收盘：沪指 -0.17% 报 3616.04、深成指 +0.07%、创业板指 +0.31%，两市成交 1.36 万亿缩量 503 亿；12-17 白天现货黄金反弹约 0.5%、原油期货涨约 2%。",
+    "腾讯混元 Hy Image 3.5 正式版发布（可直出透明 PNG、深度/法线图与一致性角色组图），Roblox Luau 资产创建 API 转正让 AI Agent 可直发 Creator Store；今日游戏大要无可信新增，三条刷屏 M&A 经原文核实均为旧闻重发。",
+    "特朗普否决《爱泼斯坦档案透明法案 II》、众议院启动推翻表决；俄乌完成战争史上最大规模换俘；Cohere 发布企业主权编程平台 North Code。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】腾讯混元 Hy Image 3.5 正式版发布：可直出透明 PNG、深度/法线图与一致性角色组图",
+          "summary": "腾讯混元 12-17 正式发布 Hy Image 3.5（正式版，非 9 月预览版），定位支持 Agentic 创作的专业级图像生成模型。内部盲测称整体能力较上一代预览版提升 30% 以上；支持文生图/图生图、单次最多 5 张参考图、最高 2K 分辨率、基于历史上下文连续创作编辑。新增三项能力：透明图生成（带 alpha 通道、可抠背景）、图像组生成（同一角色不同表情/姿态保持一致）、视觉指向（框选/箭头/草图指定修改区域）。对游戏美术最实用的是可把成图拆为深度图、法线图、物体遮罩与透明图，并将角色插画/分镜拆为角色、道具、场景、线稿图层，显著减少抠图与重绘。腾讯云 API 国内 ¥0.20/张 2K 图、海外 US$0.032/张，仅对输出图计费。官方称整体处国内第一梯队、约与 Seedream 5.5 持平，与 GPT-Image-2.6 仍有差距（厂商自测、无第三方复现）。官方主域 + 多源交叉，非单源；与早报去重名单无冲突。",
+          "sources": [
+            {
+              "name": "腾讯混元官方研究页",
+              "url": "https://hy.tencent.com/research/hy-image35",
+              "date": "2026-12-17",
+              "note": "一手发布页（正文动态渲染，细节以多源交叉确认）"
+            },
+            {
+              "name": "PANews English",
+              "url": "https://panews.io/articles/01a28203-b9ec-7368-a7f2-02fa12cef861",
+              "date": "2026-12-17",
+              "note": "引官方公众号原文，含 30%/5 图/2K/¥0.20 等数字与模型对比"
+            },
+            {
+              "name": "Gamedev AI Tools",
+              "url": "https://gamedevaitools.com/new/",
+              "date": "2026-12-17",
+              "note": "游戏化解读：透明图/深度法线图/图层拆分/角色组图/视觉指向，海外定价 US$0.032"
+            },
+            {
+              "name": "Minutes of AI",
+              "url": "https://minutesofai.com/story/tencent-launches-hy-image-35-at-rmb-020-per-2k-image-through-its-cloud-a-09b03b",
+              "date": "2026-12-17",
+              "note": "标 Confirmed，2 源（@TencentHunyuan on X + TechNode）"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Roblox Luau 资产创建 API 转正：MCP/AI Agent 可直接向 Creator Store 发布资产",
+          "summary": "Roblox 12-17（布里斯班时间）在开发者论坛宣布 Luau 资产创建 API 正式版（out of beta），面向 Creator Store 插件、Studio MCP 与 Assistant。CreateAssetAsync、CreateAssetVersionAsync 转正，并新增统一方法 AssetService:CreatePlatformContentAsync（一次调用同时处理新资产与新版本），支持 Model、Plugin、Animation、EditableMesh、EditableImage 及 Studio 专用 Audio。三个 API 均会自动上传模型引用的未发布嵌套内容（EditableMesh、EditableImage、union、SurfaceAppearance、贴图包、wrap deformer）。对 AI×游戏开发的意义：通过 Studio MCP 接入的 AI coding agent 在获得游戏 Publish and manage assets（asset:write）权限后可直接发布资产（默认 Balanced 预设已含此权限）；本地插件需在 File > Studio Settings > Advanced 开启 Allow Local Plugins To Create Assets（默认关闭）。官方强调创作者对代其上传的资产负责，API 仅供创作者工具、不可在游戏内使用。已知问题：Open Cloud Luau 任务中 UpdateTarget 报 UnsupportedContext，CI/CD 版本更新暂继续用 CreateAssetVersionAsync。官方一手 + 多源交叉，高；对 AI Agent 参与游戏资产生产流水线是可复用案例。",
+          "sources": [
+            {
+              "name": "Roblox Developer Forum（官方公告）",
+              "url": "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325",
+              "date": "2026-12-17",
+              "note": "一手来源，细节经二手逐段引用官方原文确认"
+            },
+            {
+              "name": "Gamedev AI Tools",
+              "url": "https://gamedevaitools.com/new/",
+              "date": "2026-12-17",
+              "note": "逐条引用官方论坛原文（权限设置、嵌套上传、已知问题）"
+            },
+            {
+              "name": "TOP OF GAMES",
+              "url": "https://topofgames.org/news/roblox-releases-full-luau-asset-creation-apis-for-plugins-mcp-and-open-cloud",
+              "date": "2026-12-16",
+              "note": "交叉确认"
+            },
+            {
+              "name": "RobloxNow（日文）",
+              "url": "https://sakuraai.co/ja/robloxnow/news/20261217-luau-asset-creation-apis-full-release-2026-12/",
+              "date": "2026-12-17",
+              "note": "交叉确认"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Cohere 发布企业级主权编程平台 North Code：内置安全审查 agent、模型无关、全审计",
+          "summary": "Cohere 12-17 在官方博客宣布 North Code（页面标注 Product Launch）——面向企业/主权场景的 AI 编程平台。它把编程 agent 的组合与代码评审搬到 Cohere 专属基础设施上，每个 PR 可选由 Cohere 自研 cyber-capable 模型驱动的安全审查，并做集中治理：分层策略、每次模型调用的审计日志、预算上限、SSO。平台模型无关，可接 Cohere Model Vault、NVIDIA Nemotron、AWS Bedrock、Azure、Vertex；基于开源 OpenCode、T3 Code，并建立在 11 月收购的 cubic.dev 之上。今日起在 Cohere 专属基础设施可用，2027 年支持客户自有云账户与本地部署。厂商自测：内部周活近乎三倍、四周后近九成仍活跃、token 用量超此前主力工具 3 倍（口径不含自动代码审查与服务号）——均为厂商自测、无第三方复核。官方主域全文，最高证据级；窗口内（12-17）开发工具/工作流发布，最契合本分区。",
+          "sources": [
+            {
+              "name": "Cohere 官方博客",
+              "url": "https://cohere.com/blog/introducing-north-code",
+              "date": "2026-12-17",
+              "note": "官方主域全文，页面标注 Dec 17, 2026；一手来源"
+            }
+          ]
+        },
+        {
+          "title": "美国 AI 监管集中发力：Kelly 三法案设联邦审查员与紧急刹车、民主党《人工智能权利法案》、四州起诉八大 AI 实验室",
+          "summary": "美东 12-16（北京 12-17 凌晨，窗口内有跟进）美国 AI 监管密集出手。①参议员 Mark Kelly 提三法案——《AI 风险评估与安全法》（NIST + 能源部建统一评估框架）、《独立 AI 审查员法》（联邦审查员进驻前沿 AI 公司，24 小时内报安全事件/漏洞，紧急刹车可暂停模型训练或内部使用，商务部长 72 小时内签批、超 14 天需法院批准，阻挠或谎报日罚最高 1000 万美元或年营收 1%）、《国防 AI 问责法》（军方高风险 AI 使用前须安全审查）；系提案非法律。②候任众议院议长 Hakeem Jeffries 发布民主党《人工智能权利法案》框架，十大支柱含所有 AI 系统须可人工关闭、部署前审查与独立第三方评估、就业住房信贷教育医疗等重大决定须告知并可要求人工决策者、数据中心须社区同意、K-12 限制屏幕时间。③新墨西哥/罗德岛/肯塔基/新罕布什尔四州总检察长起诉 OpenAI、Anthropic、Google、Meta、SpaceX、阿里、DeepSeek、月之暗面，指控极端危险活动/过失/公共妨害并寻求全国禁令——属新颖法律理论、结果不确定。另 Welch/Bennet 致 OpenAI 信提出 AI Regulator Act。法案/框架/信件为官方一手，四州诉讼为媒体转述；原始发布多在北京 12-17 凌晨（窗前沿），窗口内有跟进，时效已如实标注。",
+          "sources": [
+            {
+              "name": "Kelly 参议员官方新闻稿",
+              "url": "https://kelly.senate.gov/newsroom/press-releases/Kelly-Pushes-to-Protect-Americans-from-Most-Advanced-AI-Models-with-New-Legislation",
+              "date": "2026-12-16",
+              "note": "官方一手，条文细节"
+            },
+            {
+              "name": "Benzinga",
+              "url": "https://benzinga.com/markets/tech/26/12/64236689/mark-kelly-unveils-sweeping-ai-safety-plan-seeks-federal-examiners-inside-ai-companies",
+              "date": "2026-12-17",
+              "note": "窗口内跟进（北京 16:41）"
+            },
+            {
+              "name": "财联社",
+              "url": "https://www.cls.cn/detail/2564387",
+              "date": "2026-12-17",
+              "note": "权利法案，窗口内 08:09"
+            },
+            {
+              "name": "Democratic Leader 政策 PDF",
+              "url": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf",
+              "date": "2026-12-16",
+              "note": "官方框架原文"
+            },
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+              "date": "2026-12-16",
+              "note": "四州诉讼为媒体转述"
+            }
+          ]
+        },
+        {
+          "title": "赛力斯物理 AI 品牌 AIROB 首款消费级四足机器人 Brio 在火山引擎 FORCE 大会发布",
+          "summary": "12-17，赛力斯在 2026 火山引擎 FORCE 原动力大会发布物理 AI 品牌 AIROB（品牌名由 AI 与 ROBOT 缩合、12-14 公布）的首款消费级四足机器人 Brio。这是赛力斯面向普通消费者的首款机器人；此前其工业人形机器人已进入超级工厂参与整车总装的外观/底盘检测，服务机器人在用户中心，四轮足做厂区巡逻。公司已完成双足人形、四足、轮式、轮足多形态研发测试，设有独立机器人组装产线，人形机器人年设计产能 6000 台、核心部件国产化率 75%；子公司凤凰技术与字节火山引擎 2025 年 10 月签具身智能合作。发布前产品名/参数/价格均未披露，是否预售期货、核心部件自研还是外采是主要观察点。属具身智能/物理 AI 产品，非资本财经内容；多主流媒体交叉、较高证据级，产品细节以官方后续披露为准。",
+          "sources": [
+            {
+              "name": "证券日报网",
+              "url": "http://zqrb.cn/auto/qichedongtai/2026-12-17/A1797439497627.html",
+              "date": "2026-12-17",
+              "note": "主流财经媒体，多源交叉"
+            },
+            {
+              "name": "21 世纪经济报道",
+              "url": "https://m.21jingji.com/article/20261217/herald/1cea263bdfb6019e34c6bd77ab6a9e86.html",
+              "date": "2026-12-17",
+              "note": "主流财经媒体"
+            },
+            {
+              "name": "网易",
+              "url": "https://163.com/dy/article/LEBN24V805317SYF.html",
+              "date": "2026-12-17",
+              "note": "含产能/国产化率细节"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】三星将对美国德州芯片投资由 370 亿美元上调至 1330 亿美元，新增 3 座 2nm 晶圆厂",
+          "summary": "12-17（AFP 首尔 17 日电 / 三星美国官网声明），三星电子宣布把此前承诺的美国德州芯片制造投资从 370 亿美元提高到 1330 亿美元以上，规模超原计划 3 倍、追加约 960 亿美元。其中约 750 亿美元用于在德州泰勒市再建 3 座先进晶圆厂（该基地晶圆厂总数增至 5 座），采用 2 纳米及更小制程，涵盖用作下一代 HBM 基础裸片（base die）的逻辑芯片；其余资金用于升级美国现有设施。三星称目标是「将美国业务发展为先进晶片研发与生产的完整枢纽」。宣布时点为韩美峰会（12-18 海湖庄园）前夕，背景是台积电宣布在德州建厂；三星受 AI 需求带动先进半导体获利大增。多源一致 + 三星官方声明，高证据级；个别英文源标 12-16（美东）/12-17（首尔）属时区差，以 12-17 为准。仅陈述投资事实，不含估值或炒作判断。",
+          "sources": [
+            {
+              "name": "Korea JoongAng Daily",
+              "url": "https://koreajoongangdaily.com/business/samsung-commits-133-billion-to-texas-chip-expansion-as-tsmc-tesla-ramp-up-competition/13027722",
+              "date": "2026-12-17",
+              "note": "细节：+960 亿、750 亿建 3 厂、2nm/HBM base die"
+            },
+            {
+              "name": "RFI 法广中文",
+              "url": "https://rfi.fr/cn/財經快訊/20261217-三星德州晶片投資增至1330億美元-超出原計畫3倍",
+              "date": "2026-12-17",
+              "note": "AFP，17 日声明"
+            },
+            {
+              "name": "Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/business/samsung-triples-planned-us-investment-to-133-billion-to-build-three-more-chip-plants-in-texas/articleshow/136809295.cms",
+              "date": "2026-12-17",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】摩根士丹利预计美光 HBM 长约重谈后售价明年或近翻倍（机构预测，非既成事实）",
+          "summary": "摩根士丹利 12-16 研报预计，美光与长期客户的 HBM 合同明年初重谈后价格涨幅或接近 100%，视为下一财年业绩核心驱动（增长靠涨价而非放量）；并预测 2027 年 2 月起 DRAM 综合 ASP 环比涨 8%。美光美东 12-16 收涨 7.87% 报 801.79 美元。美光将于美东 12-17 美股盘后公布 2027 财年 Q1 业绩（截稿时未出）。注意与早报「苹果-美光 85 亿美元协议」为不同角度，此为存储定价/财报预期。证据等级中高，均为机构「预计」、需按预测口径理解，非既成事实。",
+          "sources": [
+            {
+              "name": "华尔街见闻",
+              "url": "https://wallstreetcn.com/articles/3788266",
+              "date": "2026-12-16",
+              "note": "机构预测"
+            },
+            {
+              "name": "财联社",
+              "url": "https://cls.cn/detail/2563535",
+              "date": "2026-12-16",
+              "note": "交叉"
+            },
+            {
+              "name": "21 财经",
+              "url": "https://m.21jingji.com/article/20261217/herald/525e093d31bd296392186cb27ce09af0.html",
+              "date": "2026-12-17",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-17 白天现货黄金反弹约 0.5%、原油期货涨约 2%（盘中报价，非交易所官方结算）",
+          "summary": "口径说明：westockdata 结构化查询本次不可用，以下为公开报价并逐项标注口径/时点，交易所 12-17 官方结算（COMEX/ICE，以美东盘后为准）截稿时未出。黄金（现货 XAU/USD，对比基准为前一交易日收盘约 3658.3–3658.45 美元/盎司）：北京时间 12-17 16:59 现货黄金约 3678.25 美元/盎司、日内 +0.55%，盘中区间 3652.91–3686.73（云金网）；CNBC XAU= 报价 3679.44、+20.99/+0.57%、前收 3658.45（对应北京时间 16:01）。早报收录的 COMEX 12 月黄金期货结算 3617.80（-2.65%）为 12-16 值、不同口径，勿混用。原油（期货，对比基准为前一日收盘/结算）：北京时间 12-17 9:20 WTI 期货 78.87 美元/桶（+0.68%）、布伦特 86.84（+0.77%）；每经 11:35 WTI 79.50（+2%）、布伦特 87.91（+2%）；FT 截至 12-17 08:15 GMT WTI 79.95（+2.06%）、布伦特 87.89（+1.98%）。12-16 收盘基准为布伦特结算 86.18、WTI 约 78.34。驱动事实（仅陈述）：海湾多艘油轮遇袭、美国上周 EIA 原油库存降 207 万桶（预期增 228.475 万桶）。多源交叉、中高；各源时点不同、按上列时点引用，不做涨跌归因。",
+          "sources": [
+            {
+              "name": "云金网",
+              "url": "https://jinrijinjia.cn/gjjj/20261217",
+              "date": "2026-12-17",
+              "note": "现货黄金，含精确时点与日内区间"
+            },
+            {
+              "name": "CNBC（XAU= 报价）",
+              "url": "https://quote.cnbc.com/quote-html-webservice/quote.htm?symbols=XAU%3D",
+              "date": "2026-12-17",
+              "note": "现货口径，北京 16:01"
+            },
+            {
+              "name": "东方财富",
+              "url": "https://finance.eastmoney.com/a/202612173957777345.html",
+              "date": "2026-12-17",
+              "note": "WTI/布伦特盘中 9:20"
+            },
+            {
+              "name": "FT Markets",
+              "url": "https://markets.ft.com/data/commodities/wti-crude-oil",
+              "date": "2026-12-17",
+              "note": "WTI/布伦特，08:15 GMT"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12-17 收盘：沪指 -0.17%、创业板指 +0.31%，两市成交 1.36 万亿缩量 503 亿",
+          "summary": "12-17 为交易日，以当日收盘为锚：上证指数收报 3616.04 点、跌 0.17%；深证成指收报 10813.23 点、涨 0.07%；创业板指收报 2366.47 点、涨 0.31%；科创 50 收跌。沪深京三市成交额 1.36 万亿元，较前一日缩量 503 亿元。板块两端：涨幅居前为消费电子、通信设备、贵金属、软件开发、计算机设备；跌幅居前为核力发电、房屋建设、基础建设、光伏设备。资金面：行业资金净流入前列为通信设备（+35.57 亿）、元件、消费电子；净流出前列为半导体（-13.01 亿）、IT 服务、电池。概念面：机器人（首开股份 4 连板、鸣志电器 2 连板）、网络安全（二六三 8 天 6 板）、可控核聚变（百利电气、兰石重装涨停）活跃。以上仅为客观行情事实，不作涨跌归因、炒作判断或个股推荐。结构化源 westockdata 本次不可用，改用新华财经/东方财富 Choice/中新网多源交叉，点位完全一致；同日涨跌家数口径矛盾（中新经纬称超 2600 只下跌，东财/新华财经称超 2700 只上涨），故回避涨跌家数、只用板块与资金数据；未取到全市场主力净流与北向资金确切数字，仅有行业级资金流。",
+          "sources": [
+            {
+              "name": "新华财经/中国金融信息网",
+              "url": "https://www.cnfin.com/yw-lb/detail/20261217/4510397_1.html",
+              "date": "2026-12-17",
+              "note": "指数点位、成交额、板块"
+            },
+            {
+              "name": "东方财富 Choice 数据",
+              "url": "https://finance.eastmoney.com/a/202612173957884169.html",
+              "date": "2026-12-17",
+              "note": "点位 + 行业资金净流数字，15:00"
+            },
+            {
+              "name": "中新网/中新经纬",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750339.shtml",
+              "date": "2026-12-17",
+              "note": "交叉，15:19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "【美国人热议】特朗普否决《爱泼斯坦档案透明法案 II》，众议院启动推翻表决",
+          "summary": "美国总统特朗普于美东 16 日深夜（北京 17 日约 13:26）在法案将自动生效前不到一小时否决 H.R.185《爱泼斯坦档案透明法案 II》，为其第二任期第三次否决。该法案由共和党众议员 Thomas Massie 等发起，12-02 以 419 票对 4 票通过众议院、参议院一致通过，旨在允许爱泼斯坦受害者、州与地方检察官及国会议员就司法部扣压或删节记录提起诉讼。白宫称法案违宪、危及受害者隐私；特朗普称爱泼斯坦是「民主党的问题」、档案是「旧闻」。参议院民主党领袖舒默称其为史上最可悲的总统否决之一，共和党参议员 Tom Cotton 罕见公开反对并要求推翻。众议院定于美东 17 日 9 时（北京 22 时，窗口外）表决，需两院三分之二多数；截至北京 17 日 17 时结果未出。属美国当前跨党派热议议题（MAGA 内部分裂、国会对抗）。权威媒体多源交叉 + 白宫否决文告，高。",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+              "date": "2026-12-17",
+              "note": "全文核实，含白宫表态与表决安排"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+              "date": "2026-12-17",
+              "note": "含白宫否决文告链接"
+            },
+            {
+              "name": "RTÉ",
+              "url": "https://rte.ie/news/us/2026/1217/1603194-trump-epstein",
+              "date": "2026-12-17",
+              "note": "419-4 票数、舒默/Cotton 表态"
+            },
+            {
+              "name": "UPI",
+              "url": "https://upi.com/Top_News/US/2026/12/17/Trump-vetos-Jeffrey-Epstein-bill/3151797485893",
+              "date": "2026-12-17",
+              "note": "否决时间线"
+            }
+          ]
+        },
+        {
+          "title": "俄乌完成战争史上最大规模换俘，泽连斯基指责特朗普「站在俄罗斯一边」",
+          "summary": "12-16，俄乌在白俄罗斯边境交换战俘，双方各释放 502 人，为连续第二日交换；美特使 Steve Witkoff 与 Jared Kushner 首次公开赴白俄现场监督，称其为建立信任的关键一步。按三阶段协议，到本月底获释军人总数将超 3400 人，为近五年战争最大规模。泽连斯基当地时间 16 日深夜在 X 转发访谈称，特朗普所说「普京想结束战争、乌克兰不想」是胡说八道、「这表明他站在俄罗斯一边」；他 17 日在布鲁塞尔会见欧盟领导人。同期俄军空袭致乌方 5 死近 60 伤：哈尔科夫及州域过去 24 小时 4 死 36 伤、扎波罗热 1 死 23 伤（含 2 名儿童），俄方称打击了第聂伯河上两座桥梁、否认蓄意针对平民。权威媒体多源交叉 + 双方官方通报，高；伤亡为乌方单方通报，需注明。",
+          "sources": [
+            {
+              "name": "RTÉ（AFP/Reuters）",
+              "url": "https://www.rte.ie/news/2026/1217/1603201-ukraine-russia",
+              "date": "2026-12-17",
+              "note": "全文核实，含泽连斯基 X 帖文与伤亡数字"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/17/ukraine-war-briefing-us-envoys-witkoff-and-kushner-travel-to-belarus-to-witness-prisoner-exchange",
+              "date": "2026-12-17",
+              "note": "502 人/侧、三阶段协议"
+            },
+            {
+              "name": "PBS（AP）",
+              "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch",
+              "date": "2026-12-17",
+              "note": "两日累计逾 2000 人"
+            }
+          ]
+        },
+        {
+          "title": "联合国安理会第 11 次未能选出古特雷斯继任者，或现 1961 年来首次领导真空",
+          "summary": "安理会 15 国于周三（12-16）第 11 次秘密意向投票仍无结果，古特雷斯 12-31 卸任，安理会圣诞休会前最后工作日为 12-18。候选需获至少 9 票鼓励且五常无一反对：哥斯达黎加的联合国贸易负责人 Rebeca Grynspan 得 10 票鼓励但遭两个常任理事国反对；阿联酋 Lana Nusseibeh 得 8 票、仅 1 票反对；阿根廷国际原子能机构总干事 Rafael Grossi 得 8 票、3 票反对。七名在选候选均未获五常一致支持。原定周五投票推迟至周三、寄望 G20 期间五常领导人妥协但无果。古特雷斯在告别记者会上称若无协议，安理会与联大很可能于 1 月 1 日选出看守秘书长；若成真将是联合国 81 年历史上第二次无正式秘书长，上次为 1961 年哈马舍尔德空难后。权威媒体多源交叉 + 联合国官员具名表态，高。",
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
+              "date": "2026-12-17",
+              "note": "完整票数与候选名单"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general",
+              "date": "2026-12-17",
+              "note": "1961 年对比、Nusseibeh 苏丹争议"
+            },
+            {
+              "name": "The Hindu",
+              "url": "https://thehindu.com/news/international/with-time-running-out-un-fails-to-agree-on-successor-to-antonio-guterres-for-the-11th-time/article71826054.ece",
+              "date": "2026-12-17",
+              "note": "交叉验证"
+            }
+          ]
+        },
+        {
+          "title": "中东多线告急：沙特拦截胡塞两枚弹道导弹、霍尔木兹油轮遇袭、吉布提外海油轮沉没 7 人失踪",
+          "summary": "AP 12-17 报道（北京 17 日 15:14–16:20）。沙特联军发言人 Turki al-Maliki 称 17 日拦截两枚射向沙特东部的胡塞弹道导弹、未披露细节；前一日胡塞袭击西南部吉赞省电厂仅致局部停电、无人受伤，另有一枚射向利雅得的巡航导弹被击落。英国海事贸易行动办公室（UKMTO）称一艘油轮周三晚在霍尔木兹海峡遭不明弹体击中、船员安全、责任方未明——该水道和平时期承担全球五分之一油气贸易。另，多米尼克籍油轮 Lilac 在吉布提东北约 61 公里处被击中起火沉没，船上 26 人（23 名船员 + 3 名安保）中 19 人获救、2 人受伤，吉布提总统府称 7 人失踪，但 Vanguard Tech 与印度航运部称 4 人失踪（含 2 名印度籍）；该船在吉布提卸完原油后驶往阿联酋富查伊拉，由沙特 Bakri 集团控制的迪拜公司运营。起火与袭击原因未确认。AP 单一通讯社但含 UKMTO、吉布提总统府、沙特官方通报，中高；责任方待回应，失踪人数两口径。",
+          "sources": [
+            {
+              "name": "AP（via Audacy/KDKA）",
+              "url": "https://www.audacy.com/kdkaradio/news/world/saudi-arabia-houthi-yemen-iran-hormuz-december-17-2026-fe52ff71767eec4d6bbf1ddc672993aa",
+              "date": "2026-12-17",
+              "note": "全文核实，沙特拦截 + 霍尔木兹油轮"
+            },
+            {
+              "name": "AP（via Audacy/KDKA）",
+              "url": "https://www.audacy.com/kdkaradio/news/business/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc",
+              "date": "2026-12-17",
+              "note": "全文核实，Lilac 沉没、26 人/19 获救/7 失踪"
+            }
+          ]
+        },
+        {
+          "title": "欧盟与印度签署「所有协议之母」自贸协定",
+          "summary": "印度总理莫迪 12-17 在布鲁塞尔与欧盟签署自由贸易协定，被官方与媒体称为 mother of all deals。莫迪在 X 称该协定是我们共同繁荣的蓝图，将使印度对欧盟出口的 99.5% 获得优惠市场准入；印度对欧洲葡萄酒的关税将从 140% 降至不超过 30%，橄榄油最高 40% 的关税将取消。这是莫迪四国访问的最后一站，此前数日已与加拿大达成协定、与美国达成临时贸易协议。他在布鲁塞尔会见欧洲理事会主席 António Costa 与欧盟委员会主席冯德莱恩并出席双方 CEO 圆桌会。印度外交部称协定稳健、公平；欧盟议员称 2026 年是印度-欧盟年。官方主域（印度总理办公室）+ 权威媒体交叉，高。",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+              "date": "2026-12-17",
+              "note": "99.5% 优惠准入、关税细节"
+            },
+            {
+              "name": "印度总理办公室（官方）",
+              "url": "https://www.narendramodi.in/list-of-outcomes-visit-of-the-prime-minister-to-brussels-eu-17th-december-twenty-twenty-six",
+              "date": "2026-12-17",
+              "note": "官方主域，访问成果清单"
+            },
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/pm-modi-belgium-visit-live-updates-india-eu-fta-trade-meeting-eu-leaders-king-philippe/liveblog/136774719.cms",
+              "date": "2026-12-17",
+              "note": "签署现场直播"
+            }
+          ]
+        },
+        {
+          "title": "【早报事件新进展】印度 Asansol 煤矿爆炸死亡升至 33 人（早报 18 人后）",
+          "summary": "北京时间 17 日 16:13（美东 17 日 03:13），西孟加拉邦 Chinakuri No.3 煤矿爆炸死亡人数升至 33 人，较此前通报的 18 人新增 15 具遗体。矿主 Eastern Coalfields 发言人称新发现遗体分布在不同深度、尚未运出地面；至少 17 人仍被困，30 余支救援队（含陆军工程兵、医疗人员、特种部队与国家灾害响应队）继续搜救，澳大利亚救援专家 Arnold Dix 协助。救援队夜间已恢复矿井内 1.8 公里通风并延伸通信与新鲜空气链路。警方 17 日逮捕第三名嫌疑人，案件共列名 7 人（含私营运营方老板）。一名幸存者称爆炸前一天曾警告主管瓦斯积聚却被忽视。口径冲突：路透社同日稿仍称 18 死、约 60 人失踪，一氧化碳超限 40 倍；死亡数据截至北京 17 日 16:13 仍在变动。以 AP 最新数为准并注明分歧与时点，中高。",
+          "sources": [
+            {
+              "name": "AP（via Audacy/KDKA）",
+              "url": "https://www.audacy.com/kdkaradio/news/business/india-coal-mine-workers-trapped-west-bengal-caad8496470761ed5377c892d8fa0ab6",
+              "date": "2026-12-17",
+              "note": "全文核实，33 死/17 被困/第三名嫌疑人"
+            },
+            {
+              "name": "Reuters（via Yahoo）",
+              "url": "https://news.yahoo.com/india-coal-mine-rescue-hampered-031439267.html",
+              "date": "2026-12-17",
+              "note": "18 死/约 60 失踪，口径与 AP 冲突"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-17 17:08 CST（生成）；实际开工 17:00，目标 17:25 前交稿",
+    "scope": "窗口 2026-12-17 08:00 - 17:00（衔接当日早报 08:04 后新进展；重点白天动态）。检索范围：web_search 游戏/AI/财经/时政分批（偏 today），头条用 research/web_fetch 抓原文核实；共 15 条（games 2 / ai 3 / finance 4 / world 6）。games 含【AI×游戏开发】子模块 2 条（Hy Image 3.5、Roblox Luau 资产 API，均标题带前缀）；财经晚报含固定三子模块【AI&科技线】→【石油&黄金】→【A股行情】。今日【专业·游戏】大要方向窗口内无可信新增，故未收录刷屏的三条旧闻重发 M&A，仅保留 AI×游戏开发子模块。",
+    "gaps": "①westockdata 结构化查询本次不可用（No module named westockdata，指定 python.exe 已验证），金油/A股行情全部改用公开源并逐项标注口径/时点：金为现货 XAU/USD、油为期货盘中报价、非 COMEX/ICE 官方结算（12-17 结算以美东盘后为准、截稿未出）；财经纪律仅写客观事实，不做涨跌归因、个股推荐或独立投资分析。②【专业·游戏】大要窗口内无可信新增：今日刷屏的 Unity 收购谈判（原始 2026-11-05）、EQT 等完成收购 Keywords（2024-10-24）、Scopely 收购 Niantic 游戏业务（2025-03-12）经原文核实均为旧闻重发，未作为今日新闻收录；Meta Muse Video 2/Image 2、Runway Agent 3D、Hyper3D Rodin Max 等 AI 工具因窗口边缘（美东 12-16/单源待核/非游戏专属）未纳入，仅取证据最实的两条。③证据边界：Hy Image 3.5 性能与模型对比为厂商自测；Cohere North Code 内部周活/token 数据为厂商自测、无第三方复核；美光 HBM 涨价为摩根士丹利「预计」、非既成事实，且美光 12-17 盘后财报截稿未出；赛力斯 Brio 价格/参数未披露；美国 AI 监管多项原始发布在北京 12-17 凌晨（窗前沿）、四州诉讼为媒体转述且法律理论新颖；印度煤矿死亡 33 人（AP）与路透 18 人/约 60 失踪口径冲突，已按 AP 最新数并注明；中东油轮失踪人数两口径（7 vs 4）、袭击责任方待回应。④A股同日涨跌家数口径矛盾（中新经纬超 2600 只下跌 vs 东财/新华财经超 2700 只上涨），故回避涨跌家数、只用板块与资金数据；未取到全市场主力净流/北向资金确切数字，仅有行业级资金流。⑤AP/Reuters/部分官网触发 Cloudflare 或 401，正文以转载与检索摘要交叉，已逐条标注；x_search 因上游不可达未单独调用，美国人热议改用权威媒体一手 + 多源交叉取证。⑥本期未取到确证可用新闻配图 URL，故不放图（禁编造）；社区声音（last30days）本次预算省略；本地 14B 草稿层本次未调用。⑦早报 UNDOF 维和人员遇袭、Alex Pretti 案等在本窗口内的新进展（尼泊尔要求调查、探员全国通缉）因证据等级/单源待核未单列，印度矿难升级为唯一采纳的早报新进展。"
+  }
+}
