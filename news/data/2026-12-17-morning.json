@@ -1,0 +1,163 @@
+{
+  "id": "2026-12-17-morning",
+  "type": "早报",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17 08:04 CST",
+  "window": "2026-12-16 17:00 - 2026-12-17 08:00（重点隔夜欧美；前夜增补已读至 12-16 21:34）",
+  "highlights": [
+    "隔夜金价重挫、油价大涨：COMEX 黄金 12-16 结算 3617.80 美元跌 2.65%，现货金收跌约 1.2%；WTI 结算 78.34 美元涨 2.97%、布伦特 86.18 美元涨 3.62%，驱动为霍尔木兹油轮遇袭与美原油意外去库。",
+    "沙特 PIF 宣布将 EA 并入新设 Savvy Entertainment，Andrew Wilson 任 CEO；苹果与美光签约 85 亿美元美国本土存储芯片协议。",
+    "Google 发布网络安全前沿模型 Gemini Titanium 与全双工语音模型 Gemini Live 1/Duplex 1；以色列炮击叙利亚 UNDOF 哨所，4 名尼泊尔维和人员死亡。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】Talos Engine：为 AI Agent 设计的「vibe coding」引擎，官方称任务提速 2-3 倍",
+          "summary": "日媒 AUTOMATON 12-16 19:37（北京时间，窗口内）跟进报道：开发者 Sean Pinnock 公布 Talos Engine——用 Rust 编写、从零为 AI agent 设计的游戏引擎，内置 MCP server，几乎每个编辑器动作都是 AI 可调用工具；通过确定性模拟让 agent 精确重放输入以复现与重测 bug，支持逐帧 profile、replay 点截图、headless 并行跑多实例。官网称 agent 完成任务快 2-3 倍、token 用量降至 1/2-1/3，编辑器 warm cache 启动 <1 秒。当前为邀请制早期 beta（0.8.3）、暂非商用，2027 年 3 月起超额收 150 美元/月，仅支持 Windows。时间边界：原始发布为 Pinnock 12-15 17:19 UTC（北京 12-16 01:19，窗口外），窗口内仅为日媒跟进，非单源（官网+媒体交叉）。",
+          "sources": [
+            { "name": "AUTOMATON", "url": "https://automaton-media.com/articles/newsjp/20261216-485343", "date": "2026-12-16", "note": "窗口内跟进，19:37 北京时间" },
+            { "name": "Talos 官网", "url": "https://talosengine.ai", "date": "2026-12-16", "note": "官方主域，含 beta 与定价说明" },
+            { "name": "Sean Pinnock 原帖", "url": "https://x.com/SeanPinnock/status/2132888284900606079", "date": "2026-12-15", "note": "原始发布，窗口外，仅作溯源" }
+          ]
+        },
+        {
+          "title": "沙特 PIF 将 EA 并入新设 Savvy Entertainment，Andrew Wilson 出任 CEO",
+          "summary": "沙特公共投资基金（PIF）12-16 利雅得公告（13:48 UTC＝北京 21:48，窗口内）：成立 Savvy Entertainment 作为 Savvy Games Group 的演进，拟将 Electronic Arts 纳入独立投资组合公司，与 Scopely、ESL FACEIT Group 并列。EA CEO Andrew Wilson 兼任 Savvy CEO，EA CFO Stuart Canfield 兼任 Savvy CFO。涉及 IP 含 MONOPOLY GO!、Pokémon GO、EA SPORTS FC、Madden NFL、The Sims、Battlefield。交易需监管批准，EA 继续作为独立公司/品牌运营、保留创意与运营自主。背景：PIF 今年 8 月以 550 亿美元杠杆收购 EA（史上最大 LBO）、持股 93% 以上。PIF 官方新闻稿一手 + Variety、Game Developer 多媒体交叉，非单源。",
+          "sources": [
+            { "name": "PIF 官方公告", "url": "https://pif.gov.sa/en/news-and-insights/press-releases/2026/pif-announces-savvy-entertainment-with-andrew-wilson-named-chief-executive-officer", "date": "2026-12-16", "note": "官方主域一手" },
+            { "name": "Variety", "url": "https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095", "date": "2026-12-16", "note": "交叉" },
+            { "name": "Game Developer", "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts", "date": "2026-12-16", "note": "交叉" }
+          ]
+        },
+        {
+          "title": "PocketGamer.biz 年度趋势：上半年手游下载降 12%、广告支出升 8%，D2C 与 AI 成主线（高管口径）",
+          "summary": "PocketGamer.biz 12-16 刊出 Mobile Mavens 年度趋势 Part 1，汇集 King、Zynga、FunPlus、Nordcurrent 等高管观点。受访高管称 2026 上半年手游下载同比 -12%、IAP 收入 -2%、广告支出 +8%；截至 10 月行业裁员近 1.1 万人、较 2025 全年多近 20%；10 月 Steam 新品节 demo 超 7000 个、同比翻倍。变现方面 D2C 网页商店常占成熟游戏收入 30% 以上，部分已超总移动 IAP 的 20%；Google Play 佣金在 3 月 Epic 和解后降至 20%。另有高管估计 AI 把手游做到变现测试的成本从 150 万-200 万美元降至 15 万-20 万美元，新 App Store 上架数上半年翻倍而下载仅增 2%。二级域行业媒体汇编，上述数字均为受访者主张/估计、非第三方审计，宜按「高管称」理解。",
+          "sources": [
+            { "name": "PocketGamer.biz", "url": "https://www.pocketgamer.biz/mobile-mavens-biggest-games-industry-trends-of-2026-part-1/", "date": "2026-12-16", "note": "二级域全文，数字为高管口径，单源汇编" }
+          ]
+        },
+        {
+          "title": "Gamefam 报告：Roblox 2026 年 DAU 超 1.38 亿，64% 品牌激活来自回归品牌（单源转述）",
+          "summary": "PocketGamer.biz 12-16 转述 Gamefam《State of Brands on Roblox & UGC Gaming》年度报告：2026 年 Roblox 平台品牌激活超 300 次，其中 64% 来自此前已激活过的品牌，约 200 个独立品牌参与；五大品牌活动合计超 50 亿次游玩，Sony《GOAT》电影项目达 25 亿次访问。Roblox 2026 年 DAU 超 1.38 亿、三年增长 102%；用户日均使用 2.7 小时，高于 TikTok 的 2.2 小时、YouTube 的 1.2 小时。Gamefam 的 FIFA 世界杯活动 8 周触达 6900 万独立玩家、3.14 亿次游玩。报告全文未直接核验，主要依赖 PocketGamer 转述，标单源待核。",
+          "sources": [
+            { "name": "PocketGamer.biz", "url": "https://www.pocketgamer.biz/gamefam-report-64-of-roblox-brand-activations-came-from-returning-brands/", "date": "2026-12-16", "note": "媒体转述，单源待核" },
+            { "name": "Gamefam 官方报告页", "url": "https://gamefam.com/news/report-finds-brands-returned-to-roblox-to-fuel-fandom-in-2026", "date": "2026-12-16", "note": "报告方链接，全文未直接核验" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Google 发布前沿网络安全模型 Gemini Titanium，经 Fairwind Beacon 向获批伙伴开放",
+          "summary": "Google 官方博客 12-16 发布（page metadata datePublished 2026-12-16T16:00:00Z＝北京 12-17 00:00，窗口内；CNBC、Wiz 官方博客、CyberScoop 同刻交叉）Gemini Titanium，定位前沿网络安全模型，经新的 Fairwind Beacon 层级向获批伙伴开放。官方自测：SEC-bench Pro pass@1 92.2%，ExploitBench PLUS Chrome ACE 63.5%，WebExploitBench v1.2 较 Gemini 4 Neon 高 14.6 个百分点，SRE-Bench 99.2%。配合 Chrome/CodeMender 发现 140 个未知漏洞、已验证漏洞数为同类模型 5 倍；Wiz Red Agent 单次 15 分钟完成从线索到绕过（此前 370+ agent-hours 零关键发现）；Mandiant 在 37 漏洞/9 机网络 2 小时内达成所有提权路径。官方主域全文 + 多源交叉，但所有基准数字为 Google/Wiz 自测、未经第三方复现，按「厂商自测」理解。",
+          "sources": [
+            { "name": "Google 官方博客", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/", "date": "2026-12-16", "note": "官方主域全文，datePublished 16:00Z 确认窗内" }
+          ]
+        },
+        {
+          "title": "Google 发布Gemini Live 1 与 Live Duplex 1 全双工语音模型，覆盖 70+ 语言",
+          "summary": "Google 官方博客 12-16 发布（datePublished 2026-12-16T20:00:00Z＝北京 12-17 04:00，窗口内；9to5Google、The New Stack、DeepMind model card 交叉）两款实时音视频对话模型。Duplex 1 为首个可同时看/听/说的全双工模型，主攻英语、支持 2000+ 声音；Live 1 为生产级模型，覆盖 70+ 语言、2000+ 声音。Artificial Analysis Speech-to-Speech Index 上 Duplex 1 第 1、Live 1 第 3；Full-Duplex-Bench v1.5 平均 88.4%；Tau-Bench 3.0 Voice 任务完成率 88.0%（前代 79.2%）。新增 LiveAV-Bench 基准；隐式上下文缓存对缓存输入 token 给 95% 折扣；全部音频带 SynthID 水印。已在 AI Studio / Live Interactions API 开放。官方主域全文，基准为官方自测。",
+          "sources": [
+            { "name": "Google 官方博客", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/", "date": "2026-12-16", "note": "官方主域全文，datePublished 20:00Z 确认窗内" }
+          ]
+        },
+        {
+          "title": "清程极智公布昇腾 950DT + 赤兔引擎复现 1321 Token/s 推理方案（发布方自报）",
+          "summary": "清程极智发布基于单台 8 卡昇腾 950DT 服务器、单用户单请求的文本生成方案：DeepSeek-V4.1-Flash 峰值 1321 Token/s，AgentX 场景平均 843 Token/s；相比 DeepInfer 加速 2.6 倍、相比 vLLM-Ascend 加速 5.3 倍。方案由昇腾 950DT + 自研赤兔推理引擎 + DeepSeek-V4.1-Flash 组成，提供二进制镜像，按 GitHub 仓库 thu-pacman/chitu 文档复现，AgentX Harness 1.0.7 + semianalysis_cc_traces_weka_062126 数据集、concurrency=1、acceptance rate=0.502。凤凰科技转 IT之家 12-16 20:31（北京，窗口内）跟进，新浪财经、ai123 同日交叉。三家媒体交叉 + 公开 GitHub 复现文档，工程可验证性较强；但 1321 Token/s 等性能数字为发布方自报、无第三方复测。",
+          "sources": [
+            { "name": "凤凰科技（转 IT之家）", "url": "https://tech.ifeng.com/c/8yuS2ZaQ4nM", "date": "2026-12-16", "note": "窗口内跟进，20:31 北京" },
+            { "name": "新浪财经", "url": "https://cj.sina.com.cn/articles/view/3996876140/ee3b7d6c001018bf2", "date": "2026-12-16", "note": "交叉" },
+            { "name": "赤兔引擎复现文档（GitHub）", "url": "https://github.com/thu-pacman/chitu/blob/public-main/docs/zh/LOW_LATENCY_INFER_ON_950.md", "date": "2026-12-16", "note": "公开复现步骤，性能为发布方自报" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】苹果与美光签署约 85 亿美元美国本土存储芯片协议",
+          "summary": "2026-12-16，苹果（NASDAQ:AAPL）与美光（NASDAQ:MU）宣布一组战略协议，含约 85 亿美元直接财务承诺，用于采购美光弗吉尼亚州 Manassas 工厂的存储产品。核心是为苹果自研 5G 基带开发存储方案，采用美光 1α（1-alpha）工艺，为美国本土首次量产 LPDDR5X；预计 2028 年开始生产并延续至 2030 年后。美光将投超 10 亿美元扩建 Manassas 产能，其在弗州累计投资超 35 亿美元、支持逾 3100 个就业岗位，属苹果 6000 亿美元在美承诺（AMP）的最新一环。仅陈述合作与金额等客观事实，不含估值或炒作判断。Apple Newsroom 官方一手 + CNBC、Reuters/Investing.com 交叉，非单源。",
+          "sources": [
+            { "name": "Apple Newsroom（官方）", "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/", "date": "2026-12-16", "note": "官方主域一手" },
+            { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html", "date": "2026-12-16", "note": "交叉" },
+            { "name": "Investing.com（转 Reuters）", "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289", "date": "2026-12-16", "note": "交叉" }
+          ]
+        },
+        {
+          "title": "【AI&科技线】意法半导体与亚马逊达成数十亿美元 AI 数据中心激光芯片协议并收购 Almae",
+          "summary": "2026-12-16，欧洲芯片厂商意法半导体（STMicroelectronics）宣布与亚马逊云计算（AWS）达成数十亿美元激光芯片供货协议，为两年内与亚马逊的第三笔交易。ST 向亚马逊授予可按约 5.55 亿美元增持 1.5% 股份的认股权证，连同 2 月权证，亚马逊潜在持股升至 ST 流通股约 4.3%。为进入激光市场，ST 同意收购法国 Almae Technologies 的磷化铟激光技术与产能（金额未披露），并将在未来数年于法国图尔工厂投资超 2.5 亿美元；相关光学技术统一以「ST Lumiere」品牌运营。消息后 ST 股价早期交易涨 5.1% 至 39.27 欧元。仅陈述交易客观事实。Reuters（经 AOL）+ ST 官方新闻稿互证，非单源。",
+          "sources": [
+            { "name": "Reuters（经 AOL）", "url": "https://www.aol.com/articles/stmicro-buy-almae-laser-chip-060859000.html", "date": "2026-12-16", "note": "原文转载，08:24 UTC" },
+            { "name": "意法半导体官方稿（GlobeNewswire）", "url": "https://www.globenewswire.com/news-release/2026/12/16/3422336/0/en/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-the-industry-s-most-comprehensive-semiconductor-technology-platform-to-tackle-the-ai-infrastructure.html", "date": "2026-12-16", "note": "官方稿，抓取受限，链接真实" }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-16 金价结算重挫、油价大涨：COMEX 黄金 3617.80 美元跌 2.65%，WTI 78.34 涨 2.97%、布伦特 86.18 涨 3.62%",
+          "summary": "口径说明：westockdata 结构化查询本次不可用，改用交易所官方结算价（Dow Jones Market Data/FactSet、NYMEX/ICE）并辅以 CFD/现货报价交叉，两类口径不可直接混用。黄金：COMEX 近月（12 月交割）12-16 结算 3617.80 美元/盎司，较前一交易日跌 98.30 美元或 2.65%，为 2026-11-20 以来最大单日美元及百分比跌幅（结算时点美东 13:49＝北京 12-17 01:49，Dow Jones/FactSet）；现货金（XAU/USD）Kitco 美盘尾段报 3659.00 美元、跌 43.80 或 1.18%（约美东 17:01＝北京 12-17 05:01），FXNX 现货 CFD 日线收 3658.64、较前收 3703.09 跌 1.20%。原油：WTI（1 月交割）12-16 NYMEX 结算 78.34 美元/桶、涨 2.26 或 2.97%；布伦特（2 月交割）ICE 结算 86.18 美元、涨 3.01 或 3.62%。驱动为美国 EIA 原油库存意外减少 207.4 万桶（市场预期增约 90 万桶）及霍尔木兹海峡油轮遇袭、伊朗强硬表态。对比基准为前一交易日结算/收盘，时点 12-16 收盘至隔夜；晚报所报金 3665、布油 83.7 为 12-16 17:00 盘中值，本条为收盘结算最新值，非重复。",
+          "sources": [
+            { "name": "Morningstar（转 Dow Jones/FactSet）", "url": "https://www.morningstar.com/news/dow-jones/202612166701/comex-gold-settles-265-lower-at-361780-data-talk", "date": "2026-12-16", "note": "COMEX 官方结算价" },
+            { "name": "Kitco NewsWire", "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street", "date": "2026-12-16", "note": "现货金与油价盘中参考" },
+            { "name": "新华社英文", "url": "https://english.news.cn/20261217/a6fd82de2f294fe6bcadee07de2025f9/c.html", "date": "2026-12-17", "note": "油价结算与驱动交叉，北京 04:15" },
+            { "name": "Newsquawk", "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-226-higher-at-usd-7834bbl-brent-g7-settles-usd-301-higher-at-usd-8618bbl", "date": "2026-12-16", "note": "WTI/布伦特 NYMEX/ICE 结算价" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "以色列炮击叙利亚 UNDOF 哨所，4 名尼泊尔维和人员死亡",
+          "summary": "联合国驻戈兰高地脱离部队（UNDOF）一处固定哨位 12-16 遭以色列炮火直接命中，造成 4 名尼泊尔籍维和人员死亡、15 人受伤。古特雷斯先通报 2 死 12 伤，后升至 4 死。联合国副秘书长 Lacroix 称炮弹本应越哨位落入空地却提前落下；以军称系预备炮兵旅炮弹偏离目标的「误击」，下令调查，叙外交部强烈谴责。UNDOF 约 950 人中尼泊尔占 247 人。安理会拟 12-17 投票续期该部队 6 个月。死亡数字随通报时间变动（2→3→4），以最新 4 死为准，部分媒体仍报 3 死；「误击」为以方单方说法。联合国/以军/叙外交部表态 + 半岛电视台、BBC、CNA 多源交叉。",
+          "sources": [
+            { "name": "半岛电视台", "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know", "date": "2026-12-16", "note": "多源汇总" },
+            { "name": "BBC", "url": "https://www.bbc.com/news/articles/c6j9mkke711no", "date": "2026-12-16", "note": "交叉" },
+            { "name": "Channel NewsAsia", "url": "https://www.channelnewsasia.com/world/israel-un-post-syria-hit-four-peacekeepers-killed-nepal-6721311", "date": "2026-12-16", "note": "交叉" }
+          ]
+        },
+        {
+          "title": "印度西孟加拉邦 Asansol 煤矿爆炸，死亡升至 18 人",
+          "summary": "印度西孟加拉邦 Asansol 一处煤矿 12-16 发生爆炸，死亡人数升至 18 人，仍有数十矿工被困。周日 1 死、周二周三发现 17 具遗体。官员称最初约 50-60 人被困，矿下一氧化碳浓度超容许值约 40 倍，搜救仅覆盖约 50% 区域。印度军队投入 85 人并邀澳大利亚专家协助。初步调查指采煤时甲烷积聚引发爆炸并破坏通风系统，或成二十年来印度最严重矿难。死亡与被困人数仍在动态上升，需持续更新。Reuters（经雅虎）、德国之声、法新社、AP 多源交叉。",
+          "sources": [
+            { "name": "Reuters（经 Yahoo News）", "url": "https://news.yahoo.com/india-coal-mine-blast-death-020431268.html", "date": "2026-12-16", "note": "原文转载" },
+            { "name": "德国之声（DW）", "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556", "date": "2026-12-16", "note": "实时更新，交叉" }
+          ]
+        },
+        {
+          "title": "联大通过朝鲜人权决议，美国 11 年来首次弃权",
+          "summary": "联大 12-16 在纽约全体会议通过《朝鲜民主主义人民共和国人权状况》决议，为 11 年来首次付诸表决，结果 95 赞成、13 反对、63 弃权。该议题连续第 22 年通过，但 2016 年起连续 10 年协商一致、不表决。美国 2005 年来首次不再共同提案并弃权，反对决议中「安理会可考虑将朝局势提交国际刑事法院」表述；韩国连续 5 年共同提案，中俄伊反对，朝驻联合国大使金松会上批评。部分韩媒报「95/14/58」属第三委员会阶段，全体会议为 95/13/63，本条采用全体会议数字。韩联社（华盛顿 12-16 电）全文 + SBS、Asiae 交叉。",
+          "sources": [
+            { "name": "韩联社（英文）", "url": "https://en.yna.co.kr/view/AEN20261217000451315", "date": "2026-12-17", "note": "官方通讯社全文" },
+            { "name": "SBS（英文）", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008896742", "date": "2026-12-17", "note": "交叉" }
+          ]
+        },
+        {
+          "title": "【美国人热议】明尼苏达边界巡逻探员被控谋杀示威者 Alex Pretti",
+          "summary": "明尼苏达州 Hennepin 县检察官 Mary Moriarty 12-16 对 44 岁联邦边界巡逻探员 Jesus Ochoa 提起二级故意谋杀与二级非故意谋杀指控，涉及其 1-24 枪杀示威者 Alex Pretti。起诉书称 Pretti 当时已被缴械、跪地且手持手机与眼镜，Ochoa 约 5 秒内连开 10 枪、其中 8 枪由其射出，且未佩执法记录仪。案件或移交联邦法院，探员尚未自首。该案持续点燃美国社会对移民执法与使用武力的争论，属当前美方热议议题；另据 Quinnipiac 12-16 民调，腐败 23% 居关切首位、生活成本与经济各 18%、特朗普支持率 37%。是否移交联邦法院、自首时间未定。ABC News、AP、PBS 多源交叉（AP 主域被拦，用检索摘要交叉）。",
+          "sources": [
+            { "name": "ABC News", "url": "https://abcnews.com/US/murder-charges-filed-agent-allegedly-shot-alex-pretti/story?id=138947056", "date": "2026-12-16", "note": "原文" },
+            { "name": "AP", "url": "https://apnews.com/article/immigration-minnesota-alex-pretti-shooting-ochoa-2a70a338427a301266a969fabf0edb7a", "date": "2026-12-16", "note": "主域被拦，检索摘要交叉" }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-17 08:04 CST（生成）；实际开工 08:00:01，目标 08:25 前交稿",
+    "scope": "窗口 2026-12-16 17:00 - 2026-12-17 08:00（重点隔夜欧美）；前夜增补文件 2026-12-16-evening-update.json 已读取（cutoff 12-16 21:34）并去重，仅收录其后新进展。检索范围：web_search 游戏/AI/财经/时政分批（偏 overnight / past 24 hours），头条用 web_fetch 抓原文核实，财经价格用交易所官方结算价；共 14 条（games 4 / ai 3 / finance 3 / world 4）。财经早报按契约不含【A股行情】子模块。",
+    "gaps": "①westockdata 结构化查询本次不可用（No module named westockdata；发布源 SHA256 校验不符安装失败），金价油价改用交易所官方结算价（Dow Jones/FactSet、NYMEX/ICE）并辅以 TradingEconomics/现货 CFD 交叉，两类口径不可混用；现货金与 COMEX 结算跌幅不同（约 -1.2% vs -2.65%）系合约与口径差异。②证据边界：Talos 原始发布在窗口外（北京 12-16 01:19），窗口内仅日媒跟进，已注明时间边界；清程极智 1321 Token/s 为发布方自报、无第三方复测；PocketGamer 趋势数字为受访高管主张/估计、非第三方审计；Gamefam Roblox 数据依赖 PocketGamer 转述、单源待核；Gemini Titanium/Live 1 基准均为厂商自测；UNDOF 伤亡数字 2→3→4 动态更新、以最新 4 死为准且「误击」为以方单方说法；印度矿难死亡与被困人数仍在上升；朝鲜人权决议全体会议 95/13/63、部分韩媒所报 95/14/58 为第三委员会阶段。③AP/Reuters/GlobeNewswire/OpenAI 官网多次触发 Cloudflare 验证或 401/Access Denied，正文未直取，以转载与检索摘要交叉，已逐条标注。④x_search 本次未调用（X 不可达风险），美国人热议改用 web_search 间接取证（Alex Pretti 案 + Quinnipiac 民调）。⑤本期未取到确证可用新闻配图 URL，故不放图（禁编造）；社区声音（last30days）本次预算省略；本地 14B 草稿层本次未调用。⑥前夜增补中「光通信领涨」「长鑫认购中兴」等含投资判断色彩，按纪律未采纳为独立条目。⑦独立投资分析、选股与个股点评由另一流程负责，本任务不参与。"
+  }
+}
