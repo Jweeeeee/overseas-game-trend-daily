@@ -1,0 +1,240 @@
+{
+  "issue": "2026-12-17-evening",
+  "reviewer": "Codex",
+  "basis": "news",
+  "cutoff": "2026-12-17 17:39",
+  "generatedAt": "2026-12-17 17:40",
+  "note": "今晚关注三件事。消费内存有没有人补货，游戏美术能否省下返工时间，机器狗亮相后谁拿到订单。股价与成交量截至12月17日A股收盘，时间均为北京时间。简单年化仅供对照，不代表盈利预测。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "兆易创新有股东增持，明早还要听美光说哪句话？",
+          "summary": "最有用的是客户有没有重新补库存。17日11时，DDR4 8Gb 3200内存颗粒的现货均价下跌1.11%。即使AI服务器的高带宽内存涨价，也不能直接上调电视、投影仪用内存的利润预期。",
+          "chain": "兆易创新靠向设备厂商卖芯片赚钱，半年报确认DDR4已量产。股东在二级市场买股，钱付给卖家。要让公司多赚钱，仍须看到客户下单和实际售价企稳。",
+          "valuation": "17日收盘226.95元。前三季每股收益15.83元，简单按全年折算约21.11元，对应10.8倍市盈率。若全年盈利能力比这个假设低三成，同一价格就相当于15.4倍。这是敏感性测算，现货价也不能代替公司合同价。",
+          "sentiment": "7月公布计划、14日首次增持、16日晚披露三天累计增持172.08万股，同一计划只算一次。17日涨1.78%，近5个交易日仍跌0.05%，成交量约为此前5日均量的1.05倍，量能只略高于均值，无法据此判断资金流向。",
+          "trigger": "18日北京时间05:30听美光财报会，把手机和电脑客户的库存、采购量与服务器需求分开。接下来五个交易日，再看普通内存现货止跌后，国内客户是否也开始补货。",
+          "invalid": "如果只有服务器需求强，手机和电脑厂还在消化库存，或兆易披露的出货与售价转弱，就放弃消费端同步回暖的假设。",
+          "sources": [
+            {
+              "name": "兆易创新｜股东权益变动公告",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12765716&stockid=603986"
+            },
+            {
+              "name": "每日经济新闻｜原增持计划与本次进展",
+              "url": "https://www.nbd.com.cn/articles/2026-12-16/4679934.html"
+            },
+            {
+              "name": "兆易创新半年报｜DDR4产品和客户用途",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-19/1225480384.PDF#page=10"
+            },
+            {
+              "name": "兆易创新三季报｜每股收益与量价变化",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641959.PDF"
+            },
+            {
+              "name": "全球半导体观察｜国际DRAM颗粒现货报价",
+              "url": "https://www.dramx.com/Price/"
+            },
+            {
+              "name": "美光｜财报会时间",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+            },
+            {
+              "name": "美光｜上季分业务业绩及本季指引",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx"
+            },
+            {
+              "name": "证券时报｜兆易创新行情",
+              "url": "https://www.stcn.com/quotes/index.html?stock_code=sh603986"
+            }
+          ],
+          "entities": [
+            {
+              "name": "兆易创新",
+              "code": "603986.SH",
+              "product": "电视、投影仪和网络设备里的DDR4内存",
+              "business": "给设备厂商提供内存和保存程序的闪存等芯片。",
+              "impact": "若客户补货，销量有望回升。不同容量、规格的议价差异很大，仍要核对公司的实际成交价。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "兆易创新半年报｜DDR4产品和客户用途",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-19/1225480384.PDF#page=10"
+                },
+                {
+                  "name": "兆易创新三季报｜每股收益与量价变化",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641959.PDF"
+                }
+              ]
+            },
+            {
+              "name": "美光科技",
+              "code": "NASDAQ: MU",
+              "product": "手机内存、电脑内存和云服务器内存",
+              "business": "分别披露移动与客户端、云内存等业务的收入和毛利率。",
+              "impact": "用不同业务的表现观察需求是否扩散。两家产品结构不同，美光的财报只能作为交叉验证。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "美光｜上季分业务业绩及本季指引",
+                  "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "游戏道具免抠图，多付一角钱能省下多少工时？",
+          "summary": "今天11:06的报道确认腾讯混元 Hy Image 3.5 正式版上线。做背包里的药瓶、武器图标，透明底图能直接叠到游戏界面上。按美术每小时60元假设，每张省下6秒抠图时间就能抵掉差价。",
+          "chain": "游戏团队按生成次数付费，腾讯云收推理费。另一端，Roblox开放了让插件创建游戏素材的正式接口，方便把图放进项目。两项进展各自独立，未核实双方有合作。",
+          "valuation": "按腾讯云2K输出标价，每张标准图0.20元、透明图0.30元。假设一次过审，千张多花100元。若透明图平均要生成三次才合格，单件光出图就要0.90元。缺付费量和毛利数据，暂无法估计对腾讯利润的贡献。",
+          "sentiment": "10月已有预览版，今天只计一次正式发布。尚未核实有多少在运营游戏批量采用，也没有能单独归因于这项功能的股价和成交量证据，先观察。",
+          "trigger": "建议用同一批图标、同一验收标准，比较两种做法每百件合格品的出图费、返工工时和入库时间。再看团队是否连续两个版本付费复用。",
+          "invalid": "如果边缘仍要人工修、画风不统一导致重抽，或节约的时间没有减少外包费和排期，降本预期就要打折。",
+          "sources": [
+            {
+              "name": "腾讯云｜TokenHub 图像模型计价",
+              "url": "https://cloud.tencent.com/product/tokenhub"
+            },
+            {
+              "name": "IT之家｜12月17日正式版上线报道",
+              "url": "https://www.ithome.com/1/043/296.htm"
+            },
+            {
+              "name": "腾讯云｜10月预览版公告",
+              "url": "https://cloud.tencent.com/announce/detail/2537"
+            },
+            {
+              "name": "Roblox 开发者论坛｜素材创建接口正式开放",
+              "url": "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325"
+            }
+          ],
+          "entities": [
+            {
+              "name": "腾讯云",
+              "code": "",
+              "product": "TokenHub 的2K透明背景图片生成服务",
+              "business": "向开发团队提供按用量付费的图像生成服务。",
+              "impact": "批量生产能带来重复调用。若价格下降快于推理成本下降，调用量增长也未必能带来更多利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "腾讯云｜TokenHub 图像模型计价",
+                  "url": "https://cloud.tencent.com/product/tokenhub"
+                }
+              ]
+            },
+            {
+              "name": "Roblox",
+              "code": "",
+              "product": "Roblox Studio 游戏创作工具和素材创建接口",
+              "business": "让开发者制作游戏、管理素材并在平台上发布作品。",
+              "impact": "插件有望减少素材导入步骤，商业价值还要看创作者能否持续产出玩家愿意付费的内容。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "Roblox 开发者论坛｜素材创建接口正式开放",
+                  "url": "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "Brio亮相，福达前三季减速器收入占比仅0.49%",
+          "summary": "早报追问能否下单、何时交付、谁供货。17日16:27的报道确认赛力斯机器狗Brio首次亮相，三个问题仍待证。16:27是报道时间，不能用这篇盘后报道解释全天股价。",
+          "chain": "赛力斯要把演示变成用户付费订单。做汽车曲轴的福达向机器人关节减速器拓展，已披露耐久测试进展。通过测试离指定机型批量采购还有距离，多家客户的意向量不能记到Brio名下。",
+          "valuation": "福达前三季精密齿轮减速器收入768.04万元，约占同期营收15.56亿元的0.49%，涵盖全部客户。收盘13.80元，按前三季每股收益0.36元简单年化约28.8倍市盈率。赛力斯同期扣非亏损，以季末每股净资产21.80元计，43.22元约为1.98倍市净率。",
+          "sentiment": "14日品牌发布，15日赛力斯涨停。今天赛力斯跌2.17%、福达涨3.68%，近5个交易日分别涨5.67%、13.77%，今日成交量分别约为此前5日均量的0.90倍、1.00倍。同板块鸣志电器涨10.01%，强势没有扩散到整机股赛力斯。福达股价已先于Brio订单证据上涨。",
+          "trigger": "先查官方售价、付费预订和交期。再等福达或整机厂明确机型、供货份额与交付数量，才有依据估算单台价值和新增利润。",
+          "invalid": "若发布后仍无可付费订单、量产推迟或选用其他供应商，就撤掉Brio带动福达放量的假设。",
+          "sources": [
+            {
+              "name": "赛力斯｜AIROB品牌发布",
+              "url": "https://www.seres.cn/company-news/1529.html"
+            },
+            {
+              "name": "IT之家｜17日16:27首秀报道",
+              "url": "https://www.ithome.com/1/043/534.htm"
+            },
+            {
+              "name": "福达股份｜问询回复第42至43页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225693351.PDF#page=43"
+            },
+            {
+              "name": "福达股份｜三季报",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12681868&stockid=603166"
+            },
+            {
+              "name": "赛力斯｜三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649690.PDF"
+            },
+            {
+              "name": "腾讯证券｜赛力斯行情",
+              "url": "https://gu.qq.com/sh601127"
+            },
+            {
+              "name": "腾讯证券｜福达股份行情",
+              "url": "https://gu.qq.com/sh603166"
+            },
+            {
+              "name": "腾讯证券｜鸣志电器行情",
+              "url": "https://gu.qq.com/sh603728"
+            }
+          ],
+          "entities": [
+            {
+              "name": "赛力斯",
+              "code": "601127.SH",
+              "product": "问界汽车、AIROB机器狗Brio",
+              "business": "原有业务以汽车为主，这次将智能产品拓展到家庭机器人。",
+              "impact": "消费者愿意付钱且能够按期交货，才有新增产品收入。汽车主业仍直接影响估值。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "赛力斯｜AIROB品牌发布",
+                  "url": "https://www.seres.cn/company-news/1529.html"
+                },
+                {
+                  "name": "赛力斯｜三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649690.PDF"
+                }
+              ]
+            },
+            {
+              "name": "福达股份",
+              "code": "603166.SH",
+              "product": "汽车发动机曲轴、机器人关节用精密减速器",
+              "business": "从汽车传动部件拓展到能让机器人关节降低转速、提高扭力的零件。",
+              "impact": "若获量产订单可增加零件收入，目前未核实是Brio的量产供应商。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "福达股份｜问询回复第42至43页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225693351.PDF#page=43"
+                },
+                {
+                  "name": "福达股份｜三季报",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12681868&stockid=603166"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
