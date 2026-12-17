@@ -1,0 +1,202 @@
+{
+  "issue": "2026-12-17-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "cutoff": "2026-12-17 08:33",
+  "generatedAt": "2026-12-17 08:34",
+  "note": "今天先看赛力斯有没有给出能下单的价格和交付日期，明早再看美光利润能否跟上股价。游戏语音按公开单价做情景测算。行情截至各市场12月16日收盘，时间均为北京时间。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "苹果和美光的85亿美元协议，明早财报能看到多少？",
+          "summary": "北京时间16日22:15，美光披露了苹果自研5G基带所用内存的长期安排。美国工厂预计2028年才开始生产这款内存。眼下更有用的信号，是明早美光能否靠现有产品维持高利润。",
+          "chain": "苹果锁定低功耗内存供应，美光要先拿出逾10亿美元扩厂。这笔合作增加了未来订单的可见度，但无法据此给本季收入加上85亿美元，也不能推断国内同行拿到了订单。",
+          "valuation": "按16日美股收盘801.79美元和美光2026财年摊薄每股收益74.33美元算，市盈率约10.8倍。全年毛利率已从上财年的39.8%升至80.7%。若每股利润回落三成，股价不变，倍数就升至15.4倍。",
+          "sentiment": "9月公司已给出高增长预期。16日美光涨7.87%，同期半导体基金SMH涨5.54%。美光近5个交易日涨8.48%，当天成交量约为此前5日均量的0.96倍。芯片股普涨，不能把涨幅全归给苹果。",
+          "trigger": "北京时间18日05:30听财报会。先对照本季收入600亿至630亿美元、毛利率约85.95%的原指引（美国会计准则），再听下季普通内存和AI服务器内存各自的售价、出货及利润趋势。",
+          "invalid": "若本季达标但下季毛利率指引明显回落，或客户提前囤货透支了需求，就要下调对高利润持续时间的预期。",
+          "sources": [
+            {
+              "name": "美光｜双方联合公告及发稿时间",
+              "url": "https://www.globenewswire.com/news-release/2026/12/16/3422694/0/en/micron-and-apple-expand-partnership-with-american-made-memory.html"
+            },
+            {
+              "name": "苹果｜协议覆盖的产品与投产年份",
+              "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+            },
+            {
+              "name": "美光｜全年财报与下一季指引",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx"
+            },
+            {
+              "name": "美光｜财报会时间",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+            },
+            {
+              "name": "美光｜美股日线",
+              "url": "https://stockanalysis.com/stocks/mu/history/"
+            },
+            {
+              "name": "半导体基金SMH｜同期行情",
+              "url": "https://stockanalysis.com/etf/smh/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "美光科技",
+              "code": "NASDAQ: MU",
+              "product": "手机5G基带用的低功耗内存LPDDR5X",
+              "business": "向设备厂商出售内存，帮手机在有限电量下快速读写数据。",
+              "impact": "扩厂后若按时投产、合格品比例足够高，长期采购才能转化为利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "美光｜双方联合公告及发稿时间",
+                  "url": "https://www.globenewswire.com/news-release/2026/12/16/3422694/0/en/micron-and-apple-expand-partnership-with-american-made-memory.html"
+                }
+              ]
+            },
+            {
+              "name": "苹果",
+              "code": "NASDAQ: AAPL",
+              "product": "连接移动网络的自研5G基带",
+              "business": "设计手机等消费电子产品，基带负责与移动网络通信。",
+              "impact": "本土供货有望降低断供风险，合同未披露单价，尚不能判断每部手机能省多少钱。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "苹果｜协议覆盖的产品与投产年份",
+                  "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "让游戏角色陪聊十分钟，光是等玩家开口要花多少钱？",
+          "summary": "北京时间17日凌晨，谷歌开放了能边听边说、还能看画面的Gemini Live Duplex 1。游戏策划可以先试一个短场景，比如玩家画图、角色边看边猜。最值得测的是玩家沉默时还要花多少钱。",
+          "chain": "按付费版纯语音每分钟0.09美元算，连线10分钟要0.90美元。即使有8分钟没人说话，这8分钟也收0.72美元，后台推理另算。更低的待机价还没生效。",
+          "valuation": "假设每天有1万次这样的对话，持续连接10分钟的日账单为9,000美元。若每次只连2分钟，每天约1,800美元。两种方案相差7,200美元，长连接多带来的收入扣掉渠道分成等成本后，要能填上这个差额。",
+          "sentiment": "昨晚看的Talos解决开发期间的复测，这次改变了游戏上线后的开销。两次演示都吸睛，但还没核实哪款在营游戏已用上这项新服务，暂不据此调高游戏公司的估值。",
+          "trigger": "找同一任务的两组玩家，一组全程连线，一组只在关键对白时连接。比较每千名玩家的实际账单、任务完成率、次日回访和付费增量。",
+          "invalid": "若关掉空闲连接后玩家体验几乎不变，全天候陪伴就缺少付费理由。模型目前主要针对英语优化，中文打断和接话效果也要另测。",
+          "sources": [
+            {
+              "name": "谷歌｜全双工演示及开发者开放范围",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+            },
+            {
+              "name": "谷歌开发者文档｜实时语音计价与待机规则",
+              "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-live-duplex-1"
+            },
+            {
+              "name": "AUTOMATON｜对照昨晚的游戏开发工具",
+              "url": "https://automaton-media.com/articles/newsjp/20261216-485343/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "谷歌",
+              "code": "",
+              "product": "Gemini Live Duplex 1 实时语音与画面接口",
+              "business": "向开发者提供能听、说、看并同时回应的模型服务。",
+              "impact": "付费客户连接越久，计时收入越高。若工作室只在少数环节启用，每名玩家带来的收入就会更低。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "谷歌｜全双工演示及开发者开放范围",
+                  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+                },
+                {
+                  "name": "谷歌开发者文档｜实时语音计价与待机规则",
+                  "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-live-duplex-1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "赛力斯计划今天发布机器狗，哪一步才值得重算供应商收入？",
+          "summary": "赛力斯14日就公布了17日的发布计划。今天再看到机器狗登台，新增信息有限。最有用的细节是售价、消费者什么时候能拿到货，以及哪些零件由外部厂商生产。",
+          "chain": "消费者付钱买机器狗，整机厂才有持续补货的动力。福达11月披露精密齿轮减速器通过了赛力斯耐久测试。约77万套意向量涉及多家客户，无法据此确认这款机器狗用了福达的零件。",
+          "valuation": "按赛力斯三季度末归母净资产和总股本算，每股净资产约21.80元。以同一分母算，市净率从12月9日的1.84倍升至16日的2.03倍。前三季扣除非经常性损益后亏损37.44亿元，机器人还缺销量和单台利润。",
+          "sentiment": "15日赛力斯涨停，16日跌2.64%至44.18元，成交量仍是此前5日均量的1.95倍，近5日涨10.31%。16日双环传动、雷赛智能、鸣志电器均涨停。板块热度已经扩散，三只参照股的涨停无法证明供货关系。",
+          "trigger": "17日先看能否付款、何时发货，再查整机厂或零件厂是否披露具体机型和采购数量。后续用实际交付和退订情况检验预售热度。",
+          "invalid": "若只能登记兴趣，或零件由赛力斯自制，就不能把关注量折成外部厂商收入。即便有订单，低价销售和售后费用也可能吃掉利润。",
+          "sources": [
+            {
+              "name": "赛力斯｜14日品牌公告和产品日程",
+              "url": "https://www.seres.cn/company-news/1529.html"
+            },
+            {
+              "name": "赛力斯｜三季报、归母净资产与总股本",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649690.PDF"
+            },
+            {
+              "name": "福达股份｜问询回复第42至43页",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225693351.PDF#page=43"
+            },
+            {
+              "name": "金融界｜赛力斯16日收盘",
+              "url": "https://summary.jrj.com.cn/stock/sh/601127"
+            },
+            {
+              "name": "准上市｜赛力斯历史量价",
+              "url": "https://www.zhunshangshi.com/hq/detail.php?ts_code=601127.SH"
+            },
+            {
+              "name": "16日收盘｜机器人板块表现",
+              "url": "https://finance.upstairs.cn/daily/2026%E5%B9%B412%E6%9C%8816%E6%97%A5%E6%94%B6%E8%AF%84"
+            }
+          ],
+          "entities": [
+            {
+              "name": "赛力斯",
+              "code": "601127.SH",
+              "product": "问界汽车、AIROB消费级四足机器人",
+              "business": "把造车积累的感知、控制和整机制造能力用到机器人上。",
+              "impact": "消费者持续付费且交付后仍有毛利，才可能形成汽车之外的新收入来源。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "赛力斯｜14日品牌公告和产品日程",
+                  "url": "https://www.seres.cn/company-news/1529.html"
+                },
+                {
+                  "name": "赛力斯｜三季报、归母净资产与总股本",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649690.PDF"
+                }
+              ]
+            },
+            {
+              "name": "福达股份",
+              "code": "603166.SH",
+              "product": "汽车齿轮、让机器人关节减速增力的精密减速器",
+              "business": "从汽车传动零件延伸到机器人关节，前三季度精密齿轮减速器收入768.04万元。",
+              "impact": "已有其他客户的批量销售。仍要核对赛力斯是否为这款产品正式采购，不能将测试通过当作量产供货。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "福达股份｜问询回复第42至43页",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225693351.PDF#page=43"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
