@@ -1,0 +1,194 @@
+{
+  "issue": "2026-12-18-evening",
+  "reviewer": "Codex",
+  "basis": "independent",
+  "cutoff": "2026-12-18 17:34",
+  "note": "下周先看玩家会不会为第二件作品再花钱。配电设备等合同，触觉传感器等验收。A股用12月18日收盘，美股用当地17日收盘。五日涨跌按收盘价算，成交量对比此前五个交易日均量。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "《逆水寒》让玩家免费用 AI 拼豆，网易靠哪一步赚钱？",
+          "summary": "早报看 AI 帮开发者省工时，这次看玩家会不会反复创作。17日21:31，网易游戏助理公布了25日新玩法的消耗规则。玩家可上传宠物照，生成随身佩饰图案，生成和预览各送10次，用完后每天各有5次免费额度。",
+          "chain": "AI 免费次数用完后，1个浣星彩丝可换1次生成。玩家做一块豆板要消耗2至4个轻容染，特殊烫法还要1个玉华染。最值得跟的是做完第一件后，有多少人愿意再做第二件并花钱补材料。用掉背包里的旧道具不会直接增加收入。",
+          "valuation": "网易三季度游戏及相关服务净收入229亿元，去年同期233亿元。美股每份存托股收106.09美元，约为过去一年每份盈利的14.2倍。即使年盈利提高一成，同价也只是降至12.9倍，一款免费玩法撑不起这样的盈利假设。",
+          "sentiment": "目前能核实的是一次版本预告。网易美股当日跌0.93%，五日跌0.80%，成交量为均量的0.81倍。尚无交易拥挤的明显迹象，也没有证据表明市场已给这项玩法单独定价。",
+          "trigger": "12月25日新版本上线后，先核对正式服规则。首个周末看同一玩家是否晒出第二件作品，再对照此前更新周末的畅销排名和材料获取方式。同期有新剧情，不能把整款游戏的排名变化都归给拼豆。",
+          "invalid": "若免费赠送和背包库存足够，或新作品只替代了原有时装染色消费，即使分享量很高，也撤回新增付费假设。",
+          "sources": [
+            {
+              "name": "网易游戏助理｜图案生成次数与道具消耗",
+              "url": "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3769660665462784"
+            },
+            {
+              "name": "网易逆水寒｜12月25日玩法预告",
+              "url": "https://jingxuan.douyin.com/m/video/7720272781778275620"
+            },
+            {
+              "name": "网易投资者关系｜2026年第三季度业绩",
+              "url": "https://ir.netease.com/news-releases/news-release-details/netease-announces-third-quarter-2026-unaudited-financial-results"
+            },
+            {
+              "name": "Stock Analysis｜网易滚动盈利与估值",
+              "url": "https://stockanalysis.com/stocks/ntes/statistics/"
+            },
+            {
+              "name": "Stock Analysis｜网易美股历史成交",
+              "url": "https://stockanalysis.com/stocks/ntes/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "网易",
+              "code": "NASDAQ:NTES",
+              "product": "《逆水寒》手游、伏羲 AI 自动拼豆",
+              "business": "运营游戏，通过玩家购买外观和游戏内道具等获得收入。",
+              "impact": "自动填色降低首次创作难度。重复制作能带来额外付费，才可能增加游戏收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "网易游戏助理｜图案生成次数与道具消耗",
+                  "url": "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3769660665462784"
+                },
+                {
+                  "name": "网易逆水寒｜12月25日玩法预告",
+                  "url": "https://jingxuan.douyin.com/m/video/7720272781778275620"
+                },
+                {
+                  "name": "网易投资者关系｜2026年第三季度业绩",
+                  "url": "https://ir.netease.com/news-releases/news-release-details/netease-announces-third-quarter-2026-unaudited-financial-results"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "海兴电力拿到2.06亿元中标通知，利润能跟上吗？",
+          "summary": "18日15:48已有公开报道，公司公告落款19日。两家全资子公司收到国家电网今年第二次联合采购的中标通知，金额相当于去年营收的4.32%。各地此前已陆续公布结果，这次公司汇总确认，正式合同尚未签。",
+          "chain": "国家电网为配电线路采购环网箱和断路器，用于分配电力、隔离故障。各地电网还要确定实际交货安排，海兴按合同供货、验收，扣除制造和交付成本后才有利润。",
+          "valuation": "海兴前三季每股赚0.84元，去年同期调整后为1.52元。把两期盈利分别按九个月简单年化，20.70元收盘价对应18.5倍和10.2倍。毛利率下降、汇兑收益减少，沿用去年的利润会高估便宜程度。",
+          "sentiment": "6月首批中标3.12亿元，本次少约34%，两批的地区和产品组合有差异。18日收涨0.88%，五日跌2.59%，成交量为均量的0.56倍。收盘早于汇总报道，不能把这一天的涨幅算成市场对公告的反应。",
+          "trigger": "12月21日开盘后先看前一周的缩量是否延续。随后五个交易日查正式合同、交货批次和同类设备成交价，下一份财报再看毛利率。公司未给出签约日。",
+          "invalid": "如果框架采购迟迟没有实际交货，或降价幅度超过成本降幅，新增收入也未必能修复利润。",
+          "sources": [
+            {
+              "name": "海兴电力｜第二次联合采购中标公告，落款12月19日",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-19/1225733093.PDF"
+            },
+            {
+              "name": "新浪财经｜12月18日15:48已报道",
+              "url": "https://wap.cj.sina.cn/pc/7x24/5289214"
+            },
+            {
+              "name": "海兴电力｜6月第一次联合采购中标公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-06-18/1225376760.PDF"
+            },
+            {
+              "name": "海兴电力｜三季报及可比期调整",
+              "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/3aec8cab3d754f3383de120c22e15645.PDF"
+            },
+            {
+              "name": "上交所｜海兴电力行情，动态更新",
+              "url": "https://yunhq.sse.com.cn:32042/v1/sh1/snap/603556?select=name,date,time,prev_close,open,high,low,last,volume,amount"
+            }
+          ],
+          "entities": [
+            {
+              "name": "海兴电力",
+              "code": "603556.SH",
+              "product": "配电环网箱、环网柜和柱上断路器",
+              "business": "旗下南京海兴、宁波恒力达为电网提供配电设备。",
+              "impact": "中标让两家公司获得供货机会，实际利润取决于订单执行量、设备售价和交付成本。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "海兴电力｜第二次联合采购中标公告，落款12月19日",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-12-19/1225733093.PDF"
+                },
+                {
+                  "name": "海兴电力｜三季报及可比期调整",
+                  "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/3aec8cab3d754f3383de120c22e15645.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "福莱新材跌了9.69%，触觉传感器的预期消化完了吗？",
+          "summary": "还看不出已经消化完。18日08:47，九部门发布人形机器人标准体系建设指南。标准有助于统一测试要求，但文件没有指定福莱供货。公司11月已提示柔性传感器收入占比极低，12月10日也未确认完成年度目标。",
+          "chain": "福莱靠广告喷墨和标签等涂布材料起家。机器人客户若要让灵巧手感知接触力度，需要传感器在不同批次都测得准。只有通过客户测试、批量交付并复购，技术进展才有机会变成持续利润。",
+          "valuation": "前三季每股收益0.19元，按九个月简单年化，49.96元约为年化盈利的197倍。即使盈利翻倍，同价仍约99倍。第三季度归母利润仅约412万元，不能把传感器销售目标直接加进利润。",
+          "sentiment": "15日收涨10%，18日收跌9.69%，当天成交量为均量的0.95倍。五日还涨2.08%，近60个交易日按未复权收盘价算仍涨65.81%。短期热度已经回落，长一点看，股价仍提前反映了很高的增长预期。",
+          "trigger": "下周先查有无客户验收或重复采购。年后重点看专项审计的不含税销售额。3000万元只是部分员工期权考核的可选条件之一，单看期权能否行权，无法判断传感器卖了多少。",
+          "invalid": "若客户持续复购，传感器销售额和利润贡献都能独立核实，就重新评估预期过高的判断。仅有扩产规划或行业标准，仍不足以推翻它。",
+          "sources": [
+            {
+              "name": "工信部｜九部门正式印发标准体系建设指南",
+              "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_776d86618fbe4ee7a7965e5df7793a4c.html"
+            },
+            {
+              "name": "福莱新材｜半年报第9页，涂布材料与柔性触觉",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501447.PDF#page=9"
+            },
+            {
+              "name": "福莱新材｜11月12日业务风险提示",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-12/1225667222.PDF"
+            },
+            {
+              "name": "福莱新材｜12月10日业绩说明会",
+              "url": "https://pdf.dfcfw.com/pdf/H22_AN202612101832576315_1.pdf"
+            },
+            {
+              "name": "福莱新材｜期权授予登记与两类考核标准",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-11/1225465681.PDF#page=5"
+            },
+            {
+              "name": "福莱新材｜三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225635522.PDF"
+            },
+            {
+              "name": "上交所｜福莱新材行情，动态更新",
+              "url": "https://yunhq.sse.com.cn:32042/v1/sh1/snap/605488?select=name,date,time,prev_close,open,high,low,last,volume,amount"
+            }
+          ],
+          "entities": [
+            {
+              "name": "福莱新材",
+              "code": "605488.SH",
+              "product": "广告喷墨打印材料、柔性触觉传感器",
+              "business": "把薄膜加工成有特定性能的材料，并把涂布工艺延伸到柔性传感器。",
+              "impact": "客户需要稳定的传感性能。批次一致性和量产良率决定大订单能否带来利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "福莱新材｜半年报第9页，涂布材料与柔性触觉",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225501447.PDF#page=9"
+                },
+                {
+                  "name": "福莱新材｜12月10日业绩说明会",
+                  "url": "https://pdf.dfcfw.com/pdf/H22_AN202612101832576315_1.pdf"
+                },
+                {
+                  "name": "福莱新材｜11月12日业务风险提示",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-11-12/1225667222.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-18 17:34"
+}
