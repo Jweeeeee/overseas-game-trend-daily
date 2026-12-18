@@ -1,0 +1,163 @@
+{
+  "id": "2026-12-18-morning",
+  "type": "早报",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18 08:05 CST",
+  "window": "2026-12-17 17:00 - 2026-12-18 08:00（重点隔夜欧美；前夜增补已读至 12-17 21:31）",
+  "highlights": [
+    "美光 2027 财年 Q1 营收 636.1 亿美元创纪录、调整后 EPS 39.93 美元均超预期，Q2 指引约 680 亿美元；公司称 2027 自然年 HBM 产能已售罄、价格锁定，盘后股价一度跌逾 7%。",
+    "金价重弹：COMEX 近月黄金 12-17 结算 3714.30 美元涨 2.67%，WTI 81.51 美元涨 4.05%、布伦特 89.66 美元涨 4.04%，驱动为伊朗 24 小时内袭击至少 8 艘油轮。",
+    "美国国会两院以罕见压倒性票数推翻特朗普对《爱泼斯坦档案透明法案 II》的否决，法案正式成法；Anthropic 发布 Claude Conjectures 并用数千智能体产出数百条生物学猜想，配套最高 1 亿美元资助。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "Sensor Tower 年度回顾：2026 年手游上新 13.3 万款创纪录，但收入反降、下载同比降 10%",
+          "summary": "Sensor Tower 12 月发布《Gaming Reloaded 2026》年度回顾，Game World Observer 12-17 转述核心数据。2026 年至 12 月初，App Store 与 Google Play 合计上架超 13.3 万款手游，远高于 2025 全年 8.89 万款、2024 年 7.92 万款，Sensor Tower 将激增归因于 AI 制作管线。但上新未转化为收入：1 月 1 日至 12 月 6 日全球手游玩家支出 720 亿美元，低于 2025 全年 817.5 亿美元；分地区北美同比降 11.3%、亚洲降 5.2%，欧洲升 4%、中东升 5.6%、拉美升 5.8%。下载量同比降 10%，派对游戏与益智逆势增 17% 与 3%。截至 12 月 7 日年内 IAP 收入前三为《王者荣耀》19.2 亿、《Gossip Harbor》15.5 亿、《Whiteout Survival》15.2 亿美元；美国市场 11.1% 收入来自网页商店、15.7% 来自广告。第三方数据+媒体转述，GWO 页面标 12-17 16:29（未标时区），属隔夜发布；与前期已收录的「下载降 12%」为不同来源口径，非重复。",
+          "sources": [
+            { "name": "Game World Observer", "url": "https://gameworldobserver.com/2026/12/17/in-2026-mobile-games-are-being-released-much-more-frequently-than-before-but-they-are-earning-less-according-to-analytics", "date": "2026-12-17", "note": "转述 Sensor Tower 数据，含上新数量、地区支出变化、IAP 榜单" },
+            { "name": "Sensor Tower 官方博客", "url": "https://sensortower.com/blog/gaming-reloaded-2026-a-look-back-on-the-year-in-gaming", "date": "2026-12", "note": "原始年度报告，720 亿美元支出/13.3 万款新游/网页商店占比" }
+          ]
+        },
+        {
+          "title": "韩国 NC 以 1.26 亿美元收购意大利奖励广告平台 Scrambly 70% 股权，加码欧美休闲手游买量变现",
+          "summary": "韩国游戏厂商 NC Corp. 12-17 宣布，全资子公司 VeroPlay 以 1.26 亿美元现金收购意大利米兰奖励广告平台 Scrambly S.r.l. 70% 股权，资金由母公司提供，预计下月完成交割。Scrambly 成立于 2022 年，运营同名奖励 App：用户通过试玩手游、填问卷、测应用、记录步数赚小额返现，已在美国快速扩张并延伸至医疗与金融科技。NC 披露其 2025 年营收 2600 万美元、营业利润约 270 万美元，预计今年营收增至三倍、利润增至六倍。此前 NC 已战略投资柏林休闲厂商 JustPlay、越南工作室 Lihuhu，此次意在打通自研、买量与变现链条。时间边界：报道为首尔时间 12-17 15:39–16:19（约北京 14:39–15:19，早于本期窗口起点 17:00 约 1.5–2 小时），属隔夜前序动态、窗口外，仅作市场背景。韩联社/韩国财经媒体援引 NC 公告，含厂商披露财务与自述增长预测。",
+          "sources": [
+            { "name": "韩联社（英文）", "url": "https://en.yna.co.kr/view/AEN20261217009600320", "date": "2026-12-17", "note": "援引 NC 公告，含收购金额、股权比例与 Scrambly 财务" },
+            { "name": "The Asia Business Daily", "url": "https://www.asiae.co.kr/en/article/2026121716481374697", "date": "2026-12-17", "note": "经 VeroPlay 取得 70%、与 JustPlay 协同" }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Unity 推出 Pipeline 封闭测试：AI Agent 不开 Editor 即可改项目、验资源、触发构建，接入 60+ AI 素材生成器",
+          "summary": "Unity 官方博客 12-17 发布「在你工作的地方与你相遇」更新，重点介绍 Unity Pipeline（封闭测试、beta 期免费、计划 2027 年公开）。这套设置 API 与工具让开发者选定的 AI Agent 无需打开 Editor 即可访问 Unity 项目和 Editor 功能，可在过程中验证资产、修复问题、保存版本、触发构建，并直连现有代码仓库（支持 GitHub 与 Unity Version Control），无需迁移。配套 Unity CLI（已 GA）让 Agent 从终端控制 Editor；官方插件新增支持 Claude Code、Codex、Grok、Google Antigravity，Agent 改动按 Unity 最佳实践执行、经 Pipeline 验证后发团队在浏览器审阅，反馈可钉在具体游戏/资源位置。Unity 还把 CLI 接入 Asset Store 与 60 多个 AI 资源生成器：Agent 可用自然语言只下载单个所需资源（而非整个 GB 级资源包），资源缺失时可生成 sprites、3D 模型、音效，支持背景移除/放大、报价前置与来源记录。厂商自述，功能分别处于封闭测试/开放测试状态。",
+          "sources": [
+            { "name": "Unity 官方博客", "url": "https://unity.com/blog/unity-pipeline-meet-you-where-you-work", "date": "2026-12-17", "note": "官方发布，含工具状态表（Pipeline 封闭测试、CLI GA、AI 资源生成器开放测试）" },
+            { "name": "Unity 中文站", "url": "https://unity.com/cn/blog/unity-pipeline-meet-you-where-you-work", "date": "2026-12-17", "note": "机器翻译版，内容同上" }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】前 Epic/Guerrilla 老兵展示 AI 引擎 IMMENS 端到端建世界流程：设计师定布局，Agent 铺上千 mesh",
+          "summary": "AI 引擎 IMMENS（pre-alpha，由前 Epic/Guerrilla 资深人士打造）12-17 发布博客，CPO Sjoerd De Jong（27 年关卡设计经验）首次展示「Agent 做机械劳动、设计师掌控创意」的端到端世界搭建流程。核心是自研 world semantic layer 与配套工具/规则集，让 Claude Opus 5.5（medium 档、订阅制）理解环境与项目，直接调用项目内模块 mesh 搭建世界主体；设计师负责地点/布局/尺寸等关键基础与后期打磨（构图、色彩、景深、特效）。示例数据（厂商自测）：阳台场景 2391 个 mesh/940 万三角形/26 灯光；古代遗迹 13156 个 mesh/181 灯光/33 亿三角形；穹顶场景 7112 个 mesh/283 灯光/130 亿+三角形、110GB 资产、编辑器 2 秒加载且稳定 60FPS，其中大部分 mesh 放置由 Opus 在约 2–3 小时内完成。团队称圣诞后将深入拆解 agentic 工作流。厂商官方博客+自测数据（pre-alpha，非第三方验证）。",
+          "sources": [
+            { "name": "IMMENS 官方博客", "url": "https://www.immens.dev/news/2026/1216-initial-worlds-built/", "date": "2026-12-17", "note": "「Building Game Worlds with AI Agents: A First Look at an End-to-End Workflow」，作者 Sjoerd De Jong" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Anthropic 发布 Claude Conjectures：数千智能体批量产出数百条生物学猜想，配套最高 1 亿美元资助",
+          "summary": "Anthropic 12-17（美东，北京 12-18 凌晨）发布 Claude Conjectures——其分子生物学团队用数千个 Claude 智能体、历时两个月分析公开基因组与蛋白结构数据，产出「数万条」候选发现，精选「数百条」编成开放目录（conjectures.claude.com）。资助总额最高 1 亿美元；每个入选项目首期 12 万美元现金（含至多 2 万美元间接费用）＋10 万美元 Claude 额度，1 月初开始评审；「genome gazing」方法最多喂入 64000 个 DNA 字母；团队已在内部实验室对 4 条猜想取得初步证据。猜想含「八字母遗传密码」「鲨鱼新嗅觉受体家族」「天然基因编辑器」等，均未经实验验证。官方页 Published Dec 17，Wire 报道 17:00Z（北京 12-18 01:00）、Anadolu 22:49Z（北京 12-18 06:49），落在窗口内。Anthropic 官方发布页+技术论文+Nature/Axios/Wired 多源交叉；但「数万/数百条」及 4 条初步证据为厂商自述、未经同行评审，按厂商自测理解。",
+          "sources": [
+            { "name": "Anthropic 官方发布页", "url": "https://www.anthropic.com/conjectures", "date": "2026-12-17", "note": "一手来源，含目录、资助细则与技术论文链接" },
+            { "name": "Nature 新闻", "url": "https://www.nature.com/articles/d41586-026-04156-y", "date": "2026-12-17", "note": "独立媒体交叉验证 270 条候选与 1 亿美元资助" },
+            { "name": "Axios", "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science", "date": "2026-12-17", "note": "报道 270 条研究候选、两个月分析" }
+          ]
+        },
+        {
+          "title": "Anthropic 为 Claude 上线 quick write 跨应用语音听写，语音模式从 15 种语言扩至 50 种并新增实时翻译",
+          "summary": "Anthropic 12-17（美东白天，北京 12-18 凌晨）推出 quick write（Beta）：在 macOS/Windows/Linux(X11) 上按住快捷键即可对着「几乎任何应用或网站」说话，文字直接落到光标处；语音模式从「主要用于对话」升级为可下达任务，用户能在 Claude 生成 PPT、更新表格、写文档时持续口述。关键数字：语音模式语言 15→50 种，听写语言 23→60 种，新增实时翻译（Beta，iOS/Android，Pro/Max/Ultra）。开放范围：免费用户及 Pro/Max/Ultra，Team/Enterprise 暂未开放。CNBC 12-17 13:00 EST＝北京 12-18 02:00，落在窗口内。claude.com 官方 changelog+CNBC/TechCrunch/The Verge/Engadget 多源交叉；功能可用性以官方说明为准，非英语为 Beta。",
+          "sources": [
+            { "name": "Anthropic 官方 changelog", "url": "https://claude.com/changelog/dictate-with-quick-write", "date": "2026-12-17", "note": "一手来源，Beta 上线说明" },
+            { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html", "date": "2026-12-17", "note": "含 50 语言、开放用户范围" },
+            { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation", "date": "2026-12-17", "note": "实时翻译 Beta 与 60 种听写语言" }
+          ]
+        },
+        {
+          "title": "美国新泽西州州长 Sherrill 发布前沿 AI 安全框架，主张「紧急关停程序」与厂商财务责任",
+          "summary": "美国新泽西州州长 Mikie Sherrill（联合参议长 Scutari、众议长 Coughlin）12-17（美东，北京 12-18 凌晨）公布五项 AI 安全原则：①州政府须掌握迫近风险并具备紧急「kill procedures」；②大厂造成损害须担责；③人类须保持对高级 AI（含递归自我改进 RSI）的控制；④厂商出资、独立且持续的安全测试；⑤强化关键基础设施网络安全。州议会同日通过 6 项 AI 消费者保护法案；A5090 AI 问责法案拟每次违规最高 500 万美元罚款；A4732 对 AI 伴侣平台设 5 年儿童玩具禁令。背景为近期 AI 驱动网络攻击波及全美超三分之一州。NJ.gov 12/17 发布、Jersey Vindicator 21:52Z（北京 12-18 05:52），在窗口内。州长办公室官方新闻稿一手+州议会法案页交叉。去重说明：前期已收录的「四州起诉八大实验室」为 12-16 事件，此处仅作背景、不重复计条。",
+          "sources": [
+            { "name": "新泽西州州长办公室新闻稿", "url": "https://nj.gov/governor/news/2026/approved/20261217a.shtml", "date": "2026-12-17", "note": "官方一手，五项原则原文" },
+            { "name": "Jersey Vindicator", "url": "https://jerseyvindicator.org/2026/12/17/sherrill-proposes-ai-safety-regulations-as-other-states-move-to-rein-in-tech-companies", "date": "2026-12-17", "note": "含 A5090 500 万美元/次、六项法案细节" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】美光 2027 财年 Q1 营收 636.1 亿美元创纪录，调整后 EPS 39.93 美元超预期，Q2 指引约 680 亿美元",
+          "summary": "美光科技（Micron）美东 12-17 发布 2027 财年第一季度（截至 12 月 3 日）财报：营收 636.1 亿美元，同比约增 366%、环比增 17%，连续第七个季度创纪录，高于 LSEG 预期的 621.2 亿美元；调整后每股收益 39.93 美元（预期 38.34 美元）；毛利率 86.7%（上年同期 56%），净利润 472 亿美元。DRAM 营收 465 亿美元（占 73%，同比 +330%），NAND 166 亿美元（占 26%，同比 +505%）；云内存与核心数据中心业务各 209 亿美元、各占 33%，数据中心 SSD 近 130 亿美元。Q2 指引：营收约 680 亿美元、EPS 43.15 美元，均高于 LSEG 预期（676.4 亿/42.33 美元）。HBM：公司称 2027 自然年 HBM 产能已全部售罄、价格与数量锁定，HBM 行业 TAM 预计 2027 年同比增至接近 2000 亿美元；HBM4E 已向多家客户送样、定价于 2027-01-01 重置且显著高于 2026 年；判断 DRAM/NAND 供需在 2027、2028 自然年保持紧张。同日宣布在纽约 Marcy 投资 250 亿美元建 HBM 先进封装厂。股价年内涨约 200%，财报后盘后一度跌逾 7%。仅陈述客观财务与经营事实，不含估值或炒作判断。CNBC 全文+Micron 官方新闻稿+电话会记录交叉，官方稿直连受 Cloudflare 拦截、标题与数据经多源确认。",
+          "sources": [
+            { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html", "date": "2026-12-17", "note": "营收/EPS/毛利率/分部收入/Q2 指引，对照 LSEG 预期" },
+            { "name": "Micron Investor Relations", "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx", "date": "2026-12-17", "note": "官方新闻稿，直连受 Cloudflare 拦截、标题经检索引擎确认" },
+            { "name": "StockAnalysis 电话会记录", "url": "https://stockanalysis.com/stocks/mu/transcripts/832670-q1-2027/", "date": "2026-12-17", "note": "HBM 售罄、TAM 近 2000 亿、HBM4E 送样、Marcy 250 亿美元封装厂" }
+          ]
+        },
+        {
+          "title": "【AI&科技线】美国商务部拟要求芯片厂商对走私入华的受限芯片远程「变砖」",
+          "summary": "在 12-17 美国参议院银行、住房与城市事务委员会听证会上，商务部长 Howard Lutnick 表示，商务部正起草规则，要求芯片厂商在受出口管制芯片的软件中加入类似「GPS」的定位功能，若芯片进入中国即自动失效（bricks and shuts down）。他称该规则预计「未来一个月内」出台，并在发言中点名 Nvidia 等公司应承担相关软件限制，理由是中国走私正在发生、商务部执法资源有限，需把更多责任交给企业。报道指出，该方案比 Nvidia 现行措施更强：Nvidia 上月已要求非美国 neocloud 服务商使用其 Fleet Intelligence 软件追踪硬件位置，但仍依赖政府审计；新规拟以自动技术替代政府执法。该规则面向所有芯片厂商，Intel、AMD 等同样销售受出口管制芯片。背景：此前美方曾允许 H200 对华出口，后撤销许可。TechCrunch 引述参议院听证会证词原文，单源报道、规则尚未正式出台，按拟议规则理解。",
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/", "date": "2026-12-17", "note": "参议院听证会证词引述，含规则出台时间预期与 Fleet Intelligence 对比" }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-17 结算价：COMEX 黄金涨 2.67% 至 3714.30 美元，WTI 涨 4.05% 至 81.51 美元，布伦特涨 4.04% 至 89.66 美元",
+          "summary": "口径说明：westockdata 结构化查询本次不可用，改用交易所官方结算价（Dow Jones Market Data/FactSet、NYMEX/ICE）并辅以现货报价交叉，不同合约与口径不混用。黄金：COMEX 12 月近月黄金期货 12-17 结算 3714.30 美元/金衡盎司，较前一结算价涨 96.50 美元或 2.67%，为 2026-11-27 以来最大单日涨幅（美东 12-17 13:52＝北京 12-18 02:52，Dow Jones/FactSet）；现货金 XAU/USD 韩国时间 12-18 04:02（北京 03:02）报 3706.70 美元、较前一交易日涨 1.3%（Newspim 援引路透）。注：Newspim 另引 COMEX 2 月黄金 3734.60 美元涨 2.6%，属不同合约，勿与近月结算价混用。原油：NYMEX 1 月 WTI 12-17 结算 81.51 美元/桶，涨 3.17 美元或 4.05%，为 12-1 以来最大单日涨幅（美东 12-17 15:14＝北京 12-18 04:14）；ICE 2 月布伦特结算 89.66 美元，涨 3.48 美元或 4.04%。驱动：伊朗 24 小时内袭击至少 8 艘油轮（其中 6 艘载原油）、革命卫队宣布霍尔木兹海峡管理进入「新阶段」；黄金反弹还得益于美元走弱与空头回补，但受美联储进一步加息预期压制（CME FedWatch 显示 1 月加息概率 85%）。对比基准为前一交易日结算，时点 12-17 收盘至隔夜。差异提示：Newsquawk 标题给出 WTI 结算 80.91 美元涨 2.97 美元，与 Dow Jones/路透口径（81.51/+3.17）不一致，本条采用后者并标注分歧。",
+          "sources": [
+            { "name": "Morningstar（转 Dow Jones/FactSet）", "url": "https://www.morningstar.com/news/dow-jones/202612177397/comex-gold-settles-267-higher-at-371430-data-talk", "date": "2026-12-17", "note": "COMEX 近月黄金官方结算价" },
+            { "name": "Morningstar（转 Dow Jones）", "url": "https://www.morningstar.com/news/dow-jones/202612177792/front-month-nymex-crude-rose-405-to-settle-at-8151-data-talk", "date": "2026-12-17", "note": "NYMEX 1 月 WTI 官方结算价" },
+            { "name": "Newspim（援引路透）", "url": "https://global.newspim.com/news/view/20261218000063", "date": "2026-12-18", "note": "布伦特结算价、现货金报价时点与上涨驱动" },
+            { "name": "Newsquawk", "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-g7-settles-usd-297-higher-at-usd-8091bbl-brent-g7-settles-usd-348-higher-at-usd-8966bbl", "date": "2026-12-17", "note": "WTI 数字与 Dow Jones/路透有出入，作差异提示" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "【美国人热议】美国国会推翻特朗普对《爱泼斯坦档案透明法案 II》的否决，法案正式成法",
+          "summary": "美东 12-17 上午（北京 12-17 深夜至 12-18 凌晨），共和党控制的国会两院以罕见压倒性票数推翻特朗普否决：众议院 415 票赞成、5 票反对（众议院书记官文件为美东 10:46 表决），参议院 98 票赞成、1 票反对，均远超三分之二门槛，法案随即成为法律。这是自 1913 年众议院席位增至 435 以来最悬殊的覆议票，也是自 2020 年 12 月推翻 NDAA 否决以来首次成功覆议。法案允许受害者、州检察官、授权官员及国会议员就司法部不合规提起诉讼。特朗普称其「违宪」并扬言再次否决，但宪法第一条第七款规定两院三分之二覆议后法案自动生效。反对票 5 名众议员为 Ogles、McClintock、Rutherford、Edwards、Higgins（均共和党），参议院唯一反对者 Tuberville（共和党）。此为去重清单中「特朗普否决＋众议院将表决」的实质结果更新。官方计票记录+NBC/The Hill 多源交叉。",
+          "sources": [
+            { "name": "众议院书记官（Roll Call 379 官方计票）", "url": "https://clerk.house.gov/votes/2026379", "date": "2026-12-17", "note": "官方记录，Vote Type 2/3 Yea-And-Nay，Status Passed，10:46 AM" },
+            { "name": "NBC News", "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136", "date": "2026-12-17", "note": "主报道，含 415-5/98-1、反对者名单" },
+            { "name": "The Hill", "url": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/", "date": "2026-12-17", "note": "直取 403，仅经检索摘要确认第二次覆议使法案成法" }
+          ]
+        },
+        {
+          "title": "欧盟对 TikTok 开出创纪录 19.1 亿欧元罚款，勒令拆除「成瘾式设计」",
+          "summary": "欧盟委员会 12-17（布鲁塞尔时间中午，北京 12-17 晚间）依据《数字服务法》(DSA) 对 TikTok 罚款 19.1 亿欧元，为该法实施以来最大罚单、是此前最高罚款的三倍多。其中因违反第 34 条（风险评估义务）罚 3.17 亿欧元，因违反第 35 条（缓解措施义务）罚 15.9 亿欧元。委员会认定 TikTok 忽视成瘾式设计对 1.89 亿欧盟用户（尤其未成年人）身心健康的危害，要求其取消无限滚动、自动播放、短视频和高度个性化推荐等核心功能，并禁止儿童夜间使用——委员会称约 15% 儿童每天使用超 4 小时。TikTok 须在三个月内缴款、2027 年 5 月底前提交整改方案，否则可被处最高相当于日均全球营业额 5% 的追加罚款。TikTok 表示「强烈不同意」并将诉诸欧盟法院，指该决定「基于政治理由而非客观证据」。欧委会官方新闻稿+Euronews 交叉，被告方回应已引述。",
+          "sources": [
+            { "name": "欧盟委员会", "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act", "date": "2026-12-17", "note": "一手官方新闻稿" },
+            { "name": "Euronews", "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features", "date": "2026-12-17", "note": "含条款罚款拆分、用户数、整改期限与 TikTok 回应" }
+          ]
+        },
+        {
+          "title": "泽连斯基访布鲁塞尔：匈斯解除入盟否决，欧盟正式出台第 22 轮对俄制裁",
+          "summary": "乌克兰总统泽连斯基 12-17 在布鲁塞尔与欧盟领导人会谈，匈牙利和斯洛伐克解除对最后两个入盟谈判集群的否决，为相关章节首次正式入盟谈判扫清障碍（Euronews 称谈判「明日」启动）。泽连斯基此行争取尚未到位的 450 亿欧元财政援助并寻求加强防空，欧盟同日正式落实第 22 轮对俄制裁，包括禁止俄罗斯运动员参加欧盟境内体育赛事、追加制裁 115 个实体和个人。北约秘书长吕特称支持乌克兰「仍是首要任务」；泽连斯基称主要挑战是防御俄弹道导弹，乌方官员称「乌克兰的欧洲选择已不可逆」。此前特朗普在 G20 峰会上指责泽连斯基，欧盟领导人此番公开显示团结。泽连斯基还会见了印度总理莫迪（印度—欧盟峰会场边）。Euronews+Guardian 实时报道+AP 摘要多源交叉；AP 正文直取被 Cloudflare 拦截，部分表述依检索摘要。",
+          "sources": [
+            { "name": "Euronews", "url": "https://www.euronews.com/2026/12/17/europe-tonight-kyiv-clears-crucial-eu-accession-hurdle-as-brussels-hits-tiktok-with-record", "date": "2026-12-17", "note": "含 450 亿欧元、否决解除、入盟谈判启动" },
+            { "name": "The Guardian", "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates", "date": "2026-12-17", "note": "含禁止俄运动员、追加 115 个实体个人、吕特与泽连斯基表态" }
+          ]
+        },
+        {
+          "title": "塞尔维亚炸药厂爆炸灾难：14 死、逾 1700 人伤，欧盟承诺 6000 万欧元援助",
+          "summary": "塞尔维亚 Baric 镇 Prva Iskra 炸药厂爆炸已造成 14 人死亡、数千人无家可归。伤者数字存在分歧：AP 称「逾 1700 人受伤」，Euronews 称「逾 1800 人受伤」，以最新通报为准。欧盟委员会主席冯德莱恩 12-17 灾后首次访问塞尔维亚（该国 10 月政治动荡后），宣布欧盟将调动约 6000 万欧元用于清理受影响地区、重建受损基础设施、援助工人与家庭，此系常规对塞援助之外的追加。她由扩员专员 Marta Kos 陪同，慰问灾民并会见意大利、罗马尼亚、斯洛文尼亚民防队。Baric 镇人口约 6600 人。灾难发生五天后工厂明火已扑灭，检方已开始勘查现场调查起因。Euronews 正文+AP 摘要交叉；伤者数字两源有分歧，已标注。",
+          "sources": [
+            { "name": "Euronews", "url": "https://www.euronews.com/2026/12/17/eu-offers-serbia-60-million-in-emergency-support-after-explosives-factory-disaster", "date": "2026-12-17", "note": "含 14 死/逾 1800 伤、6000 万欧元、Baric 人口" },
+            { "name": "AP", "url": "https://apnews.com/article/serbia-blast-eu-commission-president-visit-3cbd850d590add34ecbff9b72fc24f65", "date": "2026-12-17", "note": "仅摘要可用，称逾 1700 人受伤" }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-18 08:05 CST（生成）；实际开工 08:00:01，目标 08:25 前交稿",
+    "scope": "窗口 2026-12-17 17:00 - 2026-12-18 08:00（重点隔夜欧美）；前夜增补文件 2026-12-17-evening-update.json 已读取（cutoff 12-17 21:31），其内容为独立投资流程产物，按纪律未采纳为独立条目，仅作隔夜事实参考。检索范围：web_search 游戏/AI/财经/时政分批（偏 overnight / past 24 hours），头条用 research/web_fetch 抓原文核实，财经价格用交易所官方结算价；共 14 条（games 4 / ai 3 / finance 3 / world 4）。财经早报按契约不含【A股行情】子模块。",
+    "gaps": "①westockdata 结构化查询本次不可用（No module named westockdata），金价油价改用交易所官方结算价（Dow Jones/FactSet、NYMEX/ICE）并辅以现货 CFD 交叉，不同合约/口径不混用；现货金（约 +1.3%）与 COMEX 近月结算（+2.67%）涨幅不同系合约与口径差异；WTI 结算价 Dow Jones/路透（81.51/+3.17）与 Newsquawk（80.91/+2.97）不一致，采用前者并标注。②证据边界：Sensor Tower 13.3 万款/720 亿美元为第三方数据+媒体转述；NC 收购 Scrambly 的营收三倍/利润六倍为厂商自述预测、报道时间早于窗口起点约 1.5-2 小时（窗口外背景）；Unity Pipeline/IMMENS 功能与性能为厂商自测、pre-alpha/封闭测试态；Claude Conjectures「数万/数百条」及 4 条初步证据、quick write 语言数均为厂商自述、未经同行评审；美光 HBM「2027 售罄/TAM 近 2000 亿」为公司口径；美商务部芯片远程「变砖」为拟议规则、单源报道；TikTok 罚款被告方已表示将诉诸欧盟法院；塞尔维亚伤者数字两源分歧（1700/1800）；爱泼斯坦覆议票 415-5/98-1 以官方计票为准。③AP/Reuters/Micron 官网/GlobeNewswire/The Hill 多次触发 Cloudflare 验证或 403/Access Denied，正文未直取，以转载与检索摘要交叉，已逐条标注。④x_search 本次未调用（X 不可达风险），美国人热议改用 web_search 间接取证（爱泼斯坦覆议 + 卢特尼克听证）。⑤本期未取到确证可用新闻配图 URL，故不放图（禁编造）；社区声音（last30days）本次预算省略；本地 14B 草稿层本次未调用。⑥严格意义的「全新基座大模型」本窗口内未检索到可信发布，AI 子模块以产品/工作流/研究动态补位并如实标注。⑦独立投资分析、选股与个股点评由另一流程负责，本任务不参与。"
+  }
+}

@@ -1,8 +1,15 @@
 {
   "title": "新闻日报",
   "subtitle": "游戏 · AI · 财经 · 时政与全球大事",
-  "updatedAt": "2026-12-17 17:08 CST",
+  "updatedAt": "2026-12-18 08:05 CST",
   "issues": [
+    {
+      "id": "2026-12-18-morning",
+      "type": "早报",
+      "date": "2026-12-18",
+      "file": "2026-12-18-morning.json",
+      "generatedAt": "2026-12-18 08:05 CST"
+    },
     {
       "id": "2026-12-17-evening",
       "type": "晚报",
