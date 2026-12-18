@@ -1,0 +1,425 @@
+{
+  "id": "2026-12-18-evening",
+  "type": "晚报",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18 17:06 CST",
+  "window": "2026-12-18 08:00 - 2026-12-18 17:00（衔接当日早报 08:05 后新进展；重点白天动态）",
+  "highlights": [
+    "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》：到2028年建成产业标准体系、完成至少100项关键标准、参与企事业单位超200家。",
+    "A股12-18收盘：沪指 +0.10% 报3619.74点、深成指 -0.84%、创业板指 -1.19%，两市成交约1.35万亿元缩量，超3700只个股下跌。",
+    "Thinking Machines Lab 开放实时交互模型 Inkling Interaction 公开预览（约4100亿总参数、开口延迟约0.55秒）；卢特尼克英伟达芯片流向中国丑闻当日持续发酵。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "Netflix 在安卓端小范围测试「即点即玩」休闲小游戏，对标 YouTube Playables",
+          "summary": "Netflix 向部分美国用户测试 App 内即时可玩的休闲小游戏，目前仅 Android、约 6 款，包括 Stickman Hook、Blocky Out、Count Control Legends、Family Sort、Hexcellent、Match Arena，其中至少 5 款与 Poki 免费网页游戏同名。Netflix 向媒体确认「这是测试」；Stickman Hook 自 2018 年上线、在 Poki 累计超 800 万投票。对照：YouTube Playables 2024 年 5 月以 75+ 款休闲游戏起步，现已覆盖 50+ 市场；Netflix 称其月活玩家自去年 10 月扩张以来增长 11 倍。媒体独家披露并获 Netflix 直接确认；页面时间 12-17 13:38 未标时区（推测美东），折算约北京 12-18 02:38，落在窗口内。",
+          "sources": [
+            {
+              "name": "What's on Netflix",
+              "url": "https://whats-on-netflix.com/news/netflix-is-testing-instantly-playable-mini-games-on-android/",
+              "date": "2026-12-17",
+              "note": "独家披露并获 Netflix 直接确认，含游戏清单与月活增长"
+            }
+          ]
+        },
+        {
+          "title": "AppMagic：巴士解谜接棒停车题材，《Bus Traffic Fever!》10 月 IAP 约 700 万美元、环比 +30%",
+          "summary": "AppMagic 分析显示，Parking Jam 3D 带火的停车解谜已转向巴士主题：2026 年 10 月有 8 款相关产品进入 Hybridcasual 收入榜前 50，GOODROID 的《Bus Traffic Fever!》升至第 3、10 月 IAP 约 700 万美元、环比 +30%，仅次于《Pixel Flow!》（840 万）与《Colony Flow!》。2026 年名称含 bus 的新增超休闲/混合休闲解谜达 84 款（10 月 21 款、11 月 18 款）。变现细节：其美国区约 13% 下载来自关键词 bus、6.7% 来自 traffic；$10 Small Bundle 占 6 个月 IAP 收入 17.5%，失败关卡后弹出的 $5.99 报价占比由 6 月 5.3% 升至 10 月 14.3%。对照 Lumi 的《Bus Fever Party!》走轻变现+规模路线，10 月下载超 1500 万居混合休闲解谜第一，但 IAP 仅第 26。AppMagic 官方数据+媒体转述，窗口内。",
+          "sources": [
+            {
+              "name": "Mobidictum",
+              "url": "https://mobidictum.com/parking-jam-bus-traffic-fever-7m-october/",
+              "date": "2026-12-17",
+              "note": "基于 AppMagic 数据的编译，含 IAP 与变现细节"
+            },
+            {
+              "name": "AppMagic 原报告",
+              "url": "https://appmagic.rocks/blog/bus-puzzle-trend-2026",
+              "date": "2026-12",
+              "note": "数据分析原文"
+            }
+          ]
+        },
+        {
+          "title": "tinyBuild《Potion Craft》手游版上线 iOS/Android：前两章免费、买断 $9.99",
+          "summary": "tinyBuild 与 niceplay games 宣布《Potion Craft: Alchemist Simulator》登陆 iOS 与 Android，前两章免费、完整版一次性付费 9.99 美元。移动端重做 UI 与触控以适配小屏，官方称保留原版内容；该作 2021 年抢先体验、2022 年正式发行，已在 Steam/Epic/GOG 及 PS/Xbox/Switch 上线。同期 Pocket Gamer 本周新游推荐还收录塔防 Roguelike《Monster Must Die》等。发行商公告+行业媒体交叉，Pocket Gamer 稿件 12-17 17:42 UTC 折算北京 12-18 01:42，落在窗口内。",
+          "sources": [
+            {
+              "name": "Sirus Gaming",
+              "url": "https://sirusgaming.com/potion-craft-mobile-ios-android-launch/",
+              "date": "2026-12-17",
+              "note": "转述发行商公告"
+            },
+            {
+              "name": "Pocket Gamer",
+              "url": "https://www.pocketgamer.com/potion-craft/ios-and-android-out-now/",
+              "date": "2026-12-17",
+              "note": "行业媒体确认上线与定价"
+            }
+          ]
+        },
+        {
+          "title": "Circana：GTA 6 与《时之笛》重制版推动美国 11 月游戏支出同比 +31% 至 71.4 亿美元创纪录",
+          "summary": "Circana 数据显示，受 GTA 6 与《塞尔达传说：时之笛》重制版推动，美国 11 月游戏支出同比增长 31% 至 71.4 亿美元，创历史纪录；主机数字高级下载（premium download）销售额同比增加约 15 亿美元。属窗口内消费数据，媒体交叉取证；稿件时间 12-17 14:00 推测美东，折算约北京 12-18 03:00，落在窗口内。仅作市场背景，非厂商官方公告。",
+          "sources": [
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+              "date": "2026-12-17",
+              "note": "Circana 数据媒体转述，含支出与下载销售变化"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Google Labs 将 Nano Banana 3 接入 Pillowfort，2D/3D 游戏生成美术质量升级",
+          "summary": "Google Labs 把 Nano Banana 3 接入浏览器端 AI 游戏创作画布 Pillowfort，官方称生成的精灵图、纹理、UI 图标、背景与 3D 贴图质量与一致性全面提升。Nano Banana 3 新增原生 RGBA 透明通道、每张图 3–6 个可编辑图层与 8K 输出，角色/道具在多次编辑间保持一致。Pillowfort 可用文字描述、上传草图或社区项目生成可玩 2D/3D 游戏，暂停后圈选元素并用自然语言描述即可修改，无需改源码；对 18+ 用户免费，支持导出分享链接或 ZIP，直发 Google Playground 稍后上线（官方 about 页称覆盖 63 个地区、媒体报道为 7 个首发国家，口径不一）。Google Labs 官方帖 12-17 17:19 UTC 折算北京 12-18 01:19，窗口内。",
+          "sources": [
+            {
+              "name": "Deepmind Nano Banana 3 官方页",
+              "url": "https://deepmind.google/models/nano-banana/nano-banana-3/",
+              "date": "2026-12-17",
+              "note": "官方一手，含能力说明"
+            },
+            {
+              "name": "Google Labs 官方 X 帖",
+              "url": "https://x.com/GoogleLabs/status/2133613101031550990",
+              "date": "2026-12-17",
+              "note": "官方发布，17:19 UTC"
+            },
+            {
+              "name": "Pillowfort 官方 about",
+              "url": "https://labs.google.com/pillowfort/about",
+              "date": "2026-12",
+              "note": "官方产品页，含地区覆盖口径"
+            },
+            {
+              "name": "AlphaSignal",
+              "url": "https://alphasignal.ai/news/google-labs-powers-pillowfort-game-builder-with-nano-banana-3",
+              "date": "2026-12-17",
+              "note": "媒体转述交叉"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Google AI 公开「40 行 spec + 一次 /goal」端到端生成 16 位视差游戏完整工作流",
+          "summary": "Google AI 在 DEV Community 发布案例：用一份 40 行 plan.md 加一条 /goal 指令，驱动 Antigravity 在约 25 分钟（24 分 40 秒）内自主生成并验证单文件 WebGL2 游戏 Parallax Retro Dino。流程为 Nano Banana 3 的 SVG_LAYERING 生成 4K 多层视差全景（天空/山峦/地下各拆出 4/4/2 层）、TRANSPARENT 模式生成透明主角层与精灵表、Python 预乘 alpha 缩放+2 倍回文无缝拼接导出 18 张 WebP 与 11 张 RGBA PNG、再生成 2118 行单文件 index.html（fwidth 像素采样、固定 1/120s 物理步长、动态天气、Web Audio）。验证：60/120/144Hz 各模拟 6 分钟均 0 崩溃且最终分数一致（8820），浏览器 31/31 资源 200、0 控制台错误。文中也记录失败点（地下层被合并、恐龙动画帧僵硬）及用 --only 定向再生成修复。官方团队技术博客，含可复现脚本与测试数据；单一官方来源，站点仅标 Dec 17，折算约北京 12-18 上午，窗口内。",
+          "sources": [
+            {
+              "name": "DEV Community / Google AI",
+              "url": "https://dev.to/googleai/how-to-generate-a-parallax-game-with-gemini-nano-banana-and-antigravity-5djg",
+              "date": "2026-12-17",
+              "note": "官方团队技术博客，含可复现流程与验证数据"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Thinking Machines Lab 限量开放实时交互模型 Inkling Interaction 公开预览",
+          "summary": "Mira Murati 创办的 Thinking Machines Lab 于美国时间 12-17 开放 Inkling Interaction 公开预览（TechCrunch 发布时刻 12-17 17:32 PST＝北京 12-18 09:32）。模型属 Inkling 2 家族，约 4100 亿总参数、约 116 亿激活参数，可同时听、看、说并按上下文决定插话或沉默，还能分叉后台子任务并行执行（工具调用、搜索、建图表）。公司自测 Speech-to-Speech Index 达 86.9（配后端模型 87.4），略高于 Gemini 4 Live 的 86.6；据 TechCrunch 其开口延迟约 0.55 秒。目前仅美国 18 岁以上用户可免费用网页版，每天最多 15 次、每次 6 分钟，视频每秒仅采样 1 帧；API 处于设计伙伴预览阶段。属实时交互模型公开预览，非全新通用基座模型（严格意义全新基座本窗口无可信首发，已在 footer 说明）。官方博客＋TechCrunch 一手＋多家交叉。",
+          "sources": [
+            {
+              "name": "Thinking Machines Lab 官方博客",
+              "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+              "date": "2026-12-17",
+              "note": "官方一手，含架构/参数/基准/限制"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+              "date": "2026-12-17",
+              "note": "一手采访，含发布时刻与延迟数据"
+            },
+            {
+              "name": "The AI Insider",
+              "url": "https://theaiinsider.tech/2026/12/18/mira-muratis-thinking-machines-lab-opens-a-public-preview-of-its-real-time-ai-model-inkling-interaction/",
+              "date": "2026-12-18",
+              "note": "媒体交叉转述"
+            }
+          ]
+        },
+        {
+          "title": "Perplexity 推出编程智能体 Perplexity for Engineering，对标 Claude Code / Cursor",
+          "summary": "Perplexity 于美国时间 12-17 发布 Perplexity for Engineering（官方博客标 12-17；SiliconANGLE 更新于 12-17 21:54 EST＝北京 12-18 10:54）。该编程智能体跨本地开发环境、远程机器与云端，可在同一 harness（Code Mode）内中途切换不同厂商前沿模型，甚至双模型配对（一个写代码、一个审查）；核心 Connected Devices 可把笔记本、工作站、远程 Linux/GPU 服务器接入 Mac 应用与 CLI，并可导入既有 SSH 配置。常驻智能体 Teammates 在合上笔记本后仍持续跑长任务，可从 web/Slack/iOS/Android 监控。官方基准中 Perplexity CLI 在 Artificial Analysis Coding Agent Index v2.1 排第一、得 60.2（Gemini 4 Carbon 写代码＋Claude Opus 5.5 审查）。即日起面向订阅者在 Mac 应用与 macOS/Linux CLI 开放（官方写 Pro/Max、媒体写含 Enterprise，口径差异）。CEO 内部数据（80% PR 由该工具创建、合并 PR 增 3.7 倍等）均为公司自述。官方博客＋官方推文＋SiliconANGLE 交叉。",
+          "sources": [
+            {
+              "name": "Perplexity 官方博客",
+              "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+              "date": "2026-12-17",
+              "note": "官方一手，含基准与迁移说明"
+            },
+            {
+              "name": "Perplexity 官方发布推文",
+              "url": "https://x.com/perplexity_ai/status/2133618005741645871",
+              "date": "2026-12-17",
+              "note": "官方社交首发布"
+            },
+            {
+              "name": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+              "date": "2026-12-17",
+              "note": "媒体交叉，含 CEO 自述数据"
+            }
+          ]
+        },
+        {
+          "title": "韩国科技信息通信部公布 AI 基本法修订方案：高影响 AI 拟强制披露",
+          "summary": "韩国科学技术信息通信部 12-18 在首尔举行公听会，公布「AI 基本法制度改进研究组」方案（自 3 月起、49 名专家、共 49 轮讨论），报道时刻 12-18 14:00 KST＝北京 13:00。方案新设「运营者(operator)」身份，对使用高影响 AI 者（医疗诊断、贷款审查、招聘等 10 个领域）强制披露 AI 使用并确保人工监管；强化深度伪造治理，要求开发者嵌入机器可读标记、发布者加可见水印、平台自动检测标注；高性能 AI 开发者须向政府报告重大安全事故。对最高 3000 万韩元罚款是否明年立即适用尚未定论（此前暂缓一年多）；拟设 AI 支持中心、标准合同与高影响 AI 试点豁免，计划明年上半年推动修正法案。政府部门公告＋多家韩媒交叉，未直接抓到政府原始文件；窗口内。",
+          "sources": [
+            {
+              "name": "CHOSUNBIZ（朝鲜日报英文版）",
+              "url": "https://biz.chosun.com/en/en-it/2026/12/18/74H3A674QRHG7FHEXUGWXVPAI4/",
+              "date": "2026-12-18",
+              "note": "当日报道，含研究组规模与公听会细节"
+            },
+            {
+              "name": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/business/2026/12/18/korea-to-require-disclosure-when-ai-is-used-in-hiring-loan",
+              "date": "2026-12-18",
+              "note": "交叉印证"
+            }
+          ]
+        },
+        {
+          "title": "香港通讯管理局就电视广播中的 AI 使用提出监管咨询",
+          "summary": "香港通讯管理局（CA）于 12-18 发布咨询文件，检视电视广播业务守则、拟规管节目中的 AI 使用（HKFP 报道时刻 12-18 13:50 HKT＝北京 13:50）。提案称 AI 采用为「全球趋势」但需防范误导信息，要求持牌机构建立内部治理框架；禁止全流程无人工监督的 AI 自动化（关键节点须有意义人工介入）；AI 生成或修改、可能误导的内容须加免责声明；拟禁止在新闻、时事、纪实纪录片中把 AI 合成/篡改内容呈现为真实事件，并拟禁止真实人物深度伪造。属初步提案，或分阶段实施。监管咨询文件＋HKFP 报道，窗口内。",
+          "sources": [
+            {
+              "name": "Hong Kong Free Press",
+              "url": "https://hongkongfp.com/2026/12/18/hong-kong-media-watchdog-proposes-ban-on-unsupervised-ai-automation-deepfakes-in-tv-broadcasts/",
+              "date": "2026-12-18",
+              "note": "当日报道"
+            },
+            {
+              "name": "香港通讯管理局官方咨询文件",
+              "url": "https://www.coms-auth.hk/en/policies_regulations/consultations/inprogress/review_of_television_codes_of_practice_2026/index.html",
+              "date": "2026-12-18",
+              "note": "监管机构一手文件"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
+          "summary": "工信部等九部门（中央网信办、国家发改委、民政部、交通运输部、文旅部、国家卫健委、市场监管总局、国家数据局）于 12 月 18 日 08:47 公开发布该指南（工信部联科〔2026〕285 号，成文日期 12 月 10 日）。指南提出到 2028 年建成系统科学、协调配套的人形机器人产业标准体系，完成至少 100 项关键标准制定，开展标准宣贯和实施推广的企事业单位超过 200 家；文件明确人形机器人涵盖「大脑」「小脑」、关节与灵巧手、传感器、智算系统、数据等细分领域。属当日发布的国内科技产业政策，与早报已收录的美光财报、芯片变砖规则无重复。官方一手原文已抓取核实，窗口内。",
+          "sources": [
+            {
+              "name": "工业和信息化部官网原文",
+              "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html",
+              "date": "2026-12-18",
+              "note": "一手原文，含发文机关/文号/成文与发布日期"
+            },
+            {
+              "name": "中新网",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750785.shtml",
+              "date": "2026-12-18",
+              "note": "转述工信部发布消息"
+            },
+            {
+              "name": "央视网新闻",
+              "url": "https://news.cctv.com/2026/12/18/ARTIGWxAS8QPBJ6WHifMp70u261218.shtml",
+              "date": "2026-12-18",
+              "note": "官方媒体转述"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】阿里、腾讯、字节跳动寻求缩减/重谈韩系存储芯片多年期采购订单",
+          "summary": "据 The Information 报道（援引参与谈判人士），阿里巴巴、字节跳动、腾讯正试图与三星电子、SK 海力士重新谈判多年期存储芯片供应协议，意在缩减采购量；报道给出的背景是美国对 AI 处理器的限制削弱了中国需求，以及本土芯片成本下降。韩联社于 12 月 18 日 09:23 发稿，金十数据 11:05 的「每日存储市场要闻速递」亦将其列为首条；KED Global 17:26 的跟进稿复述同一消息并提到谈判涉及 DRAM 与 NAND 长期合同。注意：KED Global 该篇发布时间 17:26 略超窗口，窗口内可核实锚点是韩联社 09:23 与金十 11:05；SK 海力士 CEO 当日回应称合约价格尚未松动。原始 The Information 为付费墙未直接核实，按 B 级转述理解。",
+          "sources": [
+            {
+              "name": "韩联社",
+              "url": "https://www.yna.co.kr/view/AKR20261218040800009",
+              "date": "2026-12-18",
+              "note": "韩文稿，窗口内首发锚点"
+            },
+            {
+              "name": "金十数据速递",
+              "url": "https://flash.jin10.com/detail/20261218110514485800",
+              "date": "2026-12-18",
+              "note": "窗口内快讯，含该条及 SK 海力士回应"
+            },
+            {
+              "name": "KED Global",
+              "url": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612180003",
+              "date": "2026-12-18",
+              "note": "英文原文已抓取，转引 The Information；17:26 略超窗口仅作核实"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-18 亚欧盘金油双双回落，CFD 口径较昨日结算价下跌",
+          "summary": "口径说明：以下为 Trading Economics 页面展示的场外（OTC）/差价合约（CFD）跟踪价，非交易所官方结算价，抓取时点约北京时间 12-18 17:00。原油方面，该源给出的「上一日」基准与早报已收录的 12-17 结算价一致（WTI 81.51、布伦特 89.66），涨跌幅可直接对比该基准；黄金方面该源 CFD 前收为 3693.84 美元/盎司，与早报 COMEX 12-17 结算价 3714.30 口径不同，故同时列自身前收基准与跨口径提示、不做混算。黄金（现货/CFD）：约 3665–3668 美元/盎司，较该源前收 3693.84 跌约 0.7%–0.8%，页面称金价维持 3700 下方、连续第二周下跌。WTI（CFD/近月）：约 80.6–80.8 美元/桶，较 12-17 结算价 81.51 跌约 0.9%–1.1%。布伦特（CFD）：约 88.7–88.8 美元/桶，较 89.66 跌约 1.0%–1.1%，页面称布油连涨两日后在 89 美元附近企稳、周线仍涨约 5%。GoldBroker 巴黎时间 09:41 报价 3668.36 美元、24 小时 -0.71% 仅作方向印证。",
+          "sources": [
+            {
+              "name": "Trading Economics – Brent Crude Oil",
+              "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+              "date": "2026-12-18",
+              "note": "已抓原文，含原油与布伦特当日表及前值 89.66"
+            },
+            {
+              "name": "Trading Economics – Gold",
+              "url": "https://tradingeconomics.com/commodity/gold",
+              "date": "2026-12-18",
+              "note": "已抓原文，含黄金 CFD 当日值/前值 3693.84"
+            },
+            {
+              "name": "GoldBroker",
+              "url": "https://goldbroker.com/charts/gold-price",
+              "date": "2026-12-18",
+              "note": "搜索摘要，报价 3668.36 美元 -0.71%，仅作方向印证"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12-18 收盘：沪指微涨 0.10%、深成指与创业板指下跌，两市缩量至约 1.35 万亿元",
+          "summary": "截至 12 月 18 日收盘，上证指数涨 0.10% 报 3619.74 点；深证成指跌 0.84% 报 10722.55 点；创业板指跌 1.19% 报 2338.39 点；北证 50 跌 1.88%、科创 50 涨 0.28%（后两者来自格隆汇收评，仅作补充）。成交额口径不一均如实标注：财联社称沪深两市 1.35 万亿元、较上一交易日缩量 47 亿元；界面新闻称约 13466.43 亿元、缩量约 47.74 亿元；新华财经（经新浪财经转载）称沪深京三市 1.36 万亿元、缩量 40 亿元。全市场超 3700 只个股下跌。板块两端：涨幅居前为海南自贸（海马汽车 5 天 3 板，双成药业、康芝药业、海汽集团、海南发展等涨停）、旅游酒店（峨眉山 A、西安饮食、凯撒旅业涨停）、电力（大连热电 6 天 4 板）、可控核聚变；跌幅居前为房地产（绿地控股、金科股份跌停）、机器人/物理 AI（北特科技跌停）、CPO/光通信/光芯片、电子元器件、贵金属、传媒。仅罗列行情事实，不作涨跌归因或个股推荐。三大指数点位/涨跌幅经新华财经、财联社、中新经纬三家交叉一致。",
+          "sources": [
+            {
+              "name": "新华财经（经新浪财经转载）",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepxnk5968261.shtml",
+              "date": "2026-12-18",
+              "note": "已抓原文，三大指数点位/涨跌幅、沪深京 1.36 万亿口径"
+            },
+            {
+              "name": "财联社《每日收评》",
+              "url": "https://www.cls.cn/detail/2566156",
+              "date": "2026-12-18",
+              "note": "已抓原文，沪深两市 1.35 万亿、缩量 47 亿、板块两端"
+            },
+            {
+              "name": "中新经纬",
+              "url": "https://www.jwview.com/jingwei/html/12-18/701173.shtml",
+              "date": "2026-12-18",
+              "note": "已抓原文，板块涨跌列表与 1.36 万亿表述"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "印度西孟加拉邦阿散索尔煤矿爆炸：死亡升至 42 人，救援仍在进行",
+          "summary": "12 月 13 日晚发生的奇纳库里 3 号矿（Chinakuri No.3）甲烷爆炸，12 月 18 日进入第 6 天，死亡人数升至 42 人，已找到 23 具遗体、约 20 人仍困井下，距爆炸已逾 111 小时。有毒易燃气体、塌方与通风中断严重阻碍救援，27 支救援队轮班作业。莫迪总理 12 月 18 日出访归国后在英迪拉·甘地机场主持救援评估会，内政部长沙阿等与会；此前已宣布每名遇难者家属 20 万卢比抚恤。官方煤业公司通报＋AP/The Hindu/ANI 多源一致，12 月 18 日当天持续更新、最新进展落在窗口内。",
+          "sources": [
+            {
+              "name": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
+              "date": "2026-12-18",
+              "note": "实时更新，42 人/23 具遗体/20 人被困"
+            },
+            {
+              "name": "AP（经 Yahoo 转载）",
+              "url": "https://news.yahoo.com/death-toll-explosion-hit-coal-072434991.html",
+              "date": "2026-12-18",
+              "note": "矿方证实 42 人"
+            },
+            {
+              "name": "ANI",
+              "url": "https://aninews.in/news/national/general-news/asansol-coal-mine-tragedy-death-toll-rises-to-42-as-six-more-bodies-located20261218104539",
+              "date": "2026-12-18",
+              "note": "死亡升至 42 人"
+            }
+          ]
+        },
+        {
+          "title": "【美国人热议】卢特尼克英伟达芯片流向中国丑闻持续发酵，两党议员施压",
+          "summary": "商务部长霍华德·卢特尼克就先进英伟达 AI 芯片流向中国接受参议院银行委员会逾 3 小时质询（12 月 17 日），两党议员追问为何迟迟未将涉转运公司 Megaspeed 列入黑名单。卢特尼克把责任推给财政部长贝森特和贸易代表格里尔，并称预期涉事高管 Alice Huang「很快」被起诉；参议员肯尼迪当面指其「正在伤害总统、伤害国家」，新泽西州参议员 Andy Kim 要求其辞职。特朗普则称卢特尼克「自我辩护得很好」。相关争论 12 月 18 日仍在美媒广泛发酵（另有报道指国会或传唤英伟达董事会、纽约州检方已介入调查）。核心听证会为 12 月 17 日，12 月 18 日大量后续报道与政治反应落在窗口内；多家主流交叉，细节以官方听证会/AP 为准。x_search 直连 X 不可达，改用 web_search 间接取证。",
+          "sources": [
+            {
+              "name": "CBC",
+              "url": "https://cbc.ca/news/world/analysis-lutnick-republicans-committee-hearing-nvidia-china-chips-9.7466600",
+              "date": "2026-12-18",
+              "note": "分析共和党倒戈，08:53 北京"
+            },
+            {
+              "name": "RTÉ",
+              "url": "https://rte.ie/news/business/2026/1218/1603338-lutnick-deflects-blame-for-nvidia-scandal",
+              "date": "2026-12-18",
+              "note": "卢特尼克推责/肯尼迪斥责，16:14 北京"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia",
+              "date": "2026-12-17",
+              "note": "六点梳理"
+            }
+          ]
+        },
+        {
+          "title": "韩国批准向得州「Project Star」AI 电厂支付第二笔 76 亿美元",
+          "summary": "韩国财政经济部 12 月 18 日宣布，在韩美战略投资公司（KUIC）指导委员会会议上批准向美国得州「Project Star」支付第二笔 76 亿美元，计划于 12 月 22 日截止日前完成。这是继今年年初首笔 24 亿美元后的追加付款，源于美方资本催缴。该项目总规模 223 亿美元，拟建 6472 兆瓦燃气联合循环电厂，为 AI 数据中心供电，属韩美 3500 亿美元对美投资计划首个项目。韩国官方通讯社引财政部声明＋SCMP 交叉，Reuters 正文 401 拦截仅作佐证；12 月 18 日 10:22 北京时间发布，窗口内。",
+          "sources": [
+            {
+              "name": "韩联社英文",
+              "url": "https://en.yna.co.kr/view/AEN20261218006100320",
+              "date": "2026-12-18",
+              "note": "引韩财政部，10:22 北京"
+            },
+            {
+              "name": "南华早报",
+              "url": "https://scmp.com/news/asia/east-asia/article/3378559/south-korea-approves-us76-billion-texas-power-plant-ahead-trump-talks",
+              "date": "2026-12-18",
+              "note": "交叉印证"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/south-korea-approves-76-billion-us-investment-project-texas-2026-12-18/",
+              "date": "2026-12-18",
+              "note": "标题佐证，正文 401 拦截"
+            }
+          ]
+        },
+        {
+          "title": "美国主导「和平委员会」与埃及签协议，训练加沙新警察部队",
+          "summary": "美国主导的「和平委员会」（Board of Peace）与加沙国家行政委员会（NCAG）12 月 17 日在开罗与埃及签署谅解备忘录，由埃及内政部训练加沙新民政警察部队，属特朗普加沙和平计划（联合国安理会第 2803 号决议认可）一环。据纽约时报引述官员，约 400 名巴勒斯坦人将于 1 月参加为期 10 周的培训，课程含社区警务、人权、问责与去升级，并培训女警；部队部署时间未定。以方新任防长利伯曼定于周五（12 月 18 日）与委员会加沙高级代表姆拉德诺夫会面。半岛/新华社/以色列时报交叉，均为声明转述；签署仪式为 12 月 17 日，12 月 18 日发布报道及周五会面落在窗口内。",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training",
+              "date": "2026-12-18",
+              "note": "引委员会声明"
+            },
+            {
+              "name": "新华社英文",
+              "url": "https://english.news.cn/20261218/b62a4a109c8f42deaa0b3a542050827d/c.html",
+              "date": "2026-12-17",
+              "note": "开罗，引和平委员会声明"
+            },
+            {
+              "name": "The Times of Israel",
+              "url": "https://timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza",
+              "date": "2026-12-17",
+              "note": "400 人/1 月中旬启动"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-18 17:06 CST（生成）；实际开工 17:00:00，目标 17:25 前交稿",
+    "scope": "窗口 2026-12-18 08:00 - 2026-12-18 17:00（衔接当日早报 08:05 后新进展，重点白天动态）。前夜增补文件 2026-12-17-evening-update.json（cutoff 12-17 21:31）已识别，属独立投资流程产物，按纪律未采纳为独立条目。检索：web_search 游戏/AI/财经/时政分批（偏 today），头条 web_fetch 抓原文核实，财经价格用商业数据商 CFD 报价（westockdata CLI 本机不可用已注明）。共 18 条（games 6 / ai 4 / finance 4 / world 4）。财经早报不含【A股行情】，晚报含且仅写客观行情事实。",
+    "gaps": "①westockdata CLI 本机不可用（westock 无法识别），财经价格与 A股数据改用 web_search/web_fetch 并标注；【石油&黄金】为 Trading Economics 场外 CFD 跟踪价、非交易所官方结算价，黄金 CFD 前收 3693.84 与早报 COMEX 结算价 3714.30 口径不同、未混算，WTI/布油对比基准为 12-17 结算价。②A股成交额口径不一（沪深 1.35 万亿/财联社，沪深京 1.36 万亿/新华财经，13466.43 亿/界面），已逐条标注；北证 50/科创 50 来自格隆汇搜索摘要未抓原文。③证据边界：Netflix 小游戏为媒体独家+当事方确认但页面未标时区；AppMagic 巴士趋势为官方数据+媒体转述；Google Nano Banana 3/Pillowfort 覆盖地区口径不一（63 地区 vs 7 国）；Google AI 视差游戏工作流为单一官方来源；Thinking Machines/Perplexity 性能与 CEO 内部数据为厂商自述；韩国 AI 基本法未直接抓政府原始文件；香港 AI 咨询为初步提案；存储芯片缩减订单原始 The Information 为付费墙未核、按转述理解且 KED 跟进稿 17:26 略超窗口仅作核实；卢特尼克听证会本体在 12-17、12-18 为后续反应；加沙警察部队签署在 12-17、12-18 为报道/会面；Reuters 正文 401 拦截。④严格意义「全新基座大模型」本窗口内未检索到可信发布（Gemini Live/Mistral 5/Perplexity Hydra/Meta Muse 均在窗口外），AI 以产品/工作流/监管动态补位并如实标注。⑤x_search 直连 X 不可达，美国人热议改用 web_search 间接取证（CBC/RTÉ/Guardian）。⑥本期未取到确证可用新闻配图 URL，故不放图（禁编造）；社区声音（last30days）本次预算省略；本地 14B 草稿层本次未调用。⑦休闲大厂（Supercell/King/Scopely）官方重大公告本窗口内未检索到可信更新。⑧独立投资分析、选股与个股点评由另一流程负责，本任务不参与。"
+  }
+}
