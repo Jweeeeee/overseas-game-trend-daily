@@ -1,0 +1,230 @@
+{
+  "issue": "2026-12-18-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "cutoff": "2026-12-18 08:37",
+  "generatedAt": "2026-12-18 08:39",
+  "note": "美光明年的高带宽内存已订满，普通内存能否提价还要看下游订单。游戏看实际工时，世界模型看车企付费。行情截至各市场12月17日收盘，近五日从10日收盘算起，成交量对比此前五个交易日均量。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "美光明年高带宽内存已订满，兆易创新能跟着提价吗？",
+          "summary": "昨晚等的答案只来了一半。北京时间18日05:30美光财报会披露，2027年高带宽内存的价格和数量已锁定。云内存业务收入环比增长28.4%，移动与客户端业务只增长2.8%，美光仍预计明年手机和电脑销量下降。",
+          "chain": "服务器客户锁定高端产能，可能挤压普通内存供应。兆易创新给电视、投影仪和网络设备供货，只有这些客户接受更高报价或增加订单，利润才有望跟上。",
+          "valuation": "兆易收226.95元，约为过去12个月每股收益的13.7倍。若未来一年每股收益比过去一年低三成，同价约19.6倍。上半年内存量价齐升，不能假定高利润一直持续。",
+          "sentiment": "股东增持披露后，兆易17日涨1.78%，近五日仍跌0.05%，成交量为均量的1.05倍。涨幅尚小，但17日18:10的DDR4 8Gb 3200颗粒现货均价仍跌1.11%，尚缺提价证据。",
+          "trigger": "18日先查同一规格的现货报价，未来五个交易日看能否连续两次止跌，再找电视或网通客户补库、供应商提高合同价的证据。现货止跌只能把它列为复查对象。",
+          "invalid": "如果只有服务器内存涨价，普通内存现货继续走低，或客户削减采购抵消供给收缩，就撤回涨价传导假设。",
+          "sources": [
+            {
+              "name": "美光｜2027财年第一季度财报",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+            },
+            {
+              "name": "美光｜财报会发言稿第3至4页",
+              "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+            },
+            {
+              "name": "兆易创新｜半年报的产品与应用",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-19/1225480384.PDF#page=10"
+            },
+            {
+              "name": "兆易创新｜三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641959.PDF"
+            },
+            {
+              "name": "全球半导体观察｜内存颗粒现货",
+              "url": "https://www.dramx.com/Price/DSD.html"
+            },
+            {
+              "name": "兆易创新｜增持进展",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12765716&stockid=603986"
+            }
+          ],
+          "entities": [
+            {
+              "name": "美光科技",
+              "code": "NASDAQ:MU",
+              "product": "AI加速卡旁的高带宽内存 HBM4",
+              "business": "把能快速输送数据的内存卖给服务器产业链客户。",
+              "impact": "2027年供货已有约定，收入仍取决于实际产量、验收和交货。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "美光｜财报会发言稿第3至4页",
+                  "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+                },
+                {
+                  "name": "美光｜2027财年第一季度财报",
+                  "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+                }
+              ]
+            },
+            {
+              "name": "兆易创新",
+              "code": "603986.SH",
+              "product": "智能电视、投影仪使用的DDR4内存",
+              "business": "向设备厂销售内存、闪存和控制芯片。",
+              "impact": "普通内存供应收紧、下游愿意补货才可能受益。美光的订单不能算给兆易。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "兆易创新｜半年报的产品与应用",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-19/1225480384.PDF#page=10"
+                },
+                {
+                  "name": "兆易创新｜三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641959.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "Unity 能让 AI 自己验素材，游戏团队还要花多少时间返工？",
+          "summary": "11月17日推出的工具能驱动本地运行的编辑器。12月17日公布的新用法允许智能体不打开编辑器就检查素材、修问题、打包游戏。目前封闭测试免费，明年才计划公开。",
+          "chain": "例如道具打包后才发现贴图丢失，美术和策划就得反复返工。若自动检查能提前拦截，先省钱的是开发团队，团队愿意续订或加购后，Unity 才能多收钱。",
+          "valuation": "按美股收盘47.37美元和截至10月28日的股数估算，市值约210亿美元。按三季度收入年化约8.4倍市销率，按前三季度年化约9.4倍。三季度开发工具业务收入只增长8%，以广告为主的业务增长44%。",
+          "sentiment": "Unity近五个交易日跌9.75%，17日回升2.02%，成交量约为均量的0.97倍。工具连续两次更新，尚未见股价持续抢跑，也没有新功能带动付费的独立数据。",
+          "trigger": "下一轮封测看同一团队导入100件道具，比较自动检查前后直到真机验收通过的总工时、漏检数和生成费用。再看明年公开时是否收费。",
+          "invalid": "若机器验过仍须美术逐件重做，或节约的工时抵不过生成费，就不能按演示速度上调项目利润。",
+          "sources": [
+            {
+              "name": "Unity｜12月17日封闭测试说明",
+              "url": "https://unity.com/blog/unity-pipeline-meet-you-where-you-work"
+            },
+            {
+              "name": "Unity｜11月17日命令行工具发布",
+              "url": "https://unity.com/cn/the-unity-cli-1.0-is-here"
+            },
+            {
+              "name": "Unity｜第三季度财报",
+              "url": "https://investors.unity.com/news/news-details/2026/Unity-Reports-Third-Quarter-2026-Financial-Results/default.aspx"
+            },
+            {
+              "name": "美国证监会｜Unity 季报与股数",
+              "url": "https://www.sec.gov/Archives/edgar/data/1810806/000181080626000055/unity-20260930.htm"
+            },
+            {
+              "name": "Stock Analysis｜Unity 交易记录",
+              "url": "https://stockanalysis.com/stocks/u/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "Unity Software",
+              "code": "NYSE:U",
+              "product": "Unity 编辑器、Pipeline 素材检查与游戏打包工具",
+              "business": "向开发团队出售工具订阅，也帮手游发行商投放广告和变现。",
+              "impact": "开发工具可能提升续订率，但封测免费，广告收入不会随检查次数同步增加。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Unity｜12月17日封闭测试说明",
+                  "url": "https://unity.com/blog/unity-pipeline-meet-you-where-you-work"
+                },
+                {
+                  "name": "Unity｜第三季度财报",
+                  "url": "https://investors.unity.com/news/news-details/2026/Unity-Reports-Third-Quarter-2026-Financial-Results/default.aspx"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "JEPA概念连涨两天，千里科技哪套智驾技术真的上了车？",
+          "summary": "千里科技半年报披露，千里浩瀚 G-ASD 4.0 已搭载16款车型。17日晚公司明确，用来预测路况并规划驾驶动作的 WA-JEPA 仍在研究，尚未装车或商业化。",
+          "chain": "车企选定具体车型、约定费用并批量装车，技术才有机会变成收入。思特奇有对考拉悠然的股权投资，但未核实此次研究给思特奇带来订单，其公告也提示炒作风险。",
+          "valuation": "千里科技收7.46元，按过去12个月利润约313倍市盈率。前三季归母利润约7653万元，扣除非经常性损益只剩约679万元。思特奇前三季亏损约1.61亿元，不能靠正市盈率比较谁便宜。",
+          "sentiment": "千里科技与思特奇16日、17日连续涨停。千里近五日涨30.19%，17日全天只有一个成交价，成交量仅为均量的0.29倍，排队未必能成交。思特奇五日涨38.12%，成交量为均量的1.81倍。",
+          "trigger": "18日09:25看竞价，09:30后若打开涨停，观察能否持续成交。即使情绪延续，仍要等车企披露采用这项技术的车型、交付时间和付费安排。",
+          "invalid": "若后续公布的只是原有辅助驾驶系统装车量，不能计入这条新路线。若有明确采用 WA-JEPA的付费量产合同，再重新评估收入。",
+          "sources": [
+            {
+              "name": "千里科技｜异动公告全文",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80115598&gather=1&id=12768761"
+            },
+            {
+              "name": "千里科技｜半年报的辅助驾驶业务",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225500347.PDF#page=9"
+            },
+            {
+              "name": "千里科技｜三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225650817.PDF"
+            },
+            {
+              "name": "思特奇｜异动公告全文",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80196915&gather=1&id=12769135"
+            },
+            {
+              "name": "思特奇｜年报的长期股权投资",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225104066.PDF"
+            },
+            {
+              "name": "财联社｜12月17日午间题材归类",
+              "url": "https://m.cls.cn/detail/2564613"
+            },
+            {
+              "name": "财联社｜17日18:50披露要点",
+              "url": "https://api3.cls.cn/share/article/2565208?app=&os=android&sv=815"
+            }
+          ],
+          "entities": [
+            {
+              "name": "千里科技",
+              "code": "601777.SH",
+              "product": "极氪、领克等车型搭载的千里浩瀚 G-ASD 4.0",
+              "business": "向车企提供辅助驾驶方案，也经营汽车和摩托车业务。",
+              "impact": "现有方案已有客户，尚无证据表明这16款车采用了WA-JEPA。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "千里科技｜异动公告全文",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80115598&gather=1&id=12768761"
+                },
+                {
+                  "name": "千里科技｜半年报的辅助驾驶业务",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225500347.PDF#page=9"
+                }
+              ]
+            },
+            {
+              "name": "思特奇",
+              "code": "300608.SZ",
+              "product": "手机运营商用来算话费、出账单的计费系统",
+              "business": "为运营商提供业务支撑软件，另有对考拉悠然的股权投资。",
+              "impact": "需核实被投企业是否取得付费业务及对上市公司利润的贡献，不能把题材热度当成软件订单。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "思特奇｜运营商计费业务",
+                  "url": "https://static.cninfo.com.cn/finalpage/2025-04-16/1223103284.PDF#page=21"
+                },
+                {
+                  "name": "思特奇｜年报的长期股权投资",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225104066.PDF"
+                },
+                {
+                  "name": "思特奇｜异动公告全文",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80196915&gather=1&id=12769135"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
