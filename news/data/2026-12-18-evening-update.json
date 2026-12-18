@@ -1,0 +1,144 @@
+{
+  "issue": "2026-12-18-evening",
+  "baseGeneratedAt": "2026-12-18 17:06 CST",
+  "cutoff": "2026-12-18 21:36",
+  "generatedAt": "2026-12-18 21:37",
+  "label": "夜间更新 · 小艺接入新模型，服务器合同收齐货款",
+  "sections": [
+    {
+      "id": "horizon",
+      "title": "AI 与游戏｜谁在用，谁愿意付费",
+      "items": [
+        {
+          "title": "小艺 Work 接入 DeepSeek 新版，做完一个 3D 场景要花多少积分？",
+          "summary": "19:59，金十报道小艺 Work 已接入 DeepSeek V4.1 Flash 1214 版。模型在14日就已更新，接口价格没变。今晚补上的是应用落地。华为列出的体验版只能自动选模型，标准版连续包月49元、每月1000积分，可自选模型。拿同一份场景需求试两遍，比较交付用时、返工次数和累计积分，才知道用户有没有理由升级。暂未见独立实测或付费转化数据。",
+          "sources": [
+            {
+              "name": "金十｜18日接入报道",
+              "url": "https://flash.jin10.com/detail/20261218195923848800"
+            },
+            {
+              "name": "DeepSeek｜14日更新记录",
+              "url": "https://api-docs.deepseek.com/updates/"
+            },
+            {
+              "name": "华为｜小艺会员价格与模型选择",
+              "url": "https://consumer.huawei.com/cn/support/content/zh-cn16124803/"
+            }
+          ]
+        },
+        {
+          "title": "《群星》发行商要求团队拿出 AI 使用计划，玩家能看到什么？",
+          "summary": "补录17日外媒报道。Vertical Slice 依据内部演示材料和员工采访，称 Paradox 要求使用生成式 AI。公司向媒体解释，团队有选择用法的空间，但要有计划。写测试脚本和把生成的美术放进付费扩展包，玩家反应可能完全不同。下一款扩展包要对照开发说明、延期情况和玩家差评原因，目前无法据此判断节省了多少成本。",
+          "sources": [
+            {
+              "name": "Vertical Slice｜会议材料与采访",
+              "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
+            },
+            {
+              "name": "PC Gamer｜公司回应及玩家反馈",
+              "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/"
+            }
+          ]
+        },
+        {
+          "title": "小程序游戏增长逾三成，靠内购还是看广告？",
+          "summary": "补录18日下午发布的《中国游戏产业报告》。小程序游戏全年收入720.12亿元，增长34.51%。其中玩家内购489.77亿元，占68.01%，与上年占比接近。另一项统计里，移动休闲游戏的广告收入反而下降7.30%。两个口径不能相加。要判断 AI 批量做素材有没有用，值得跟踪每获得一名付费玩家的成本，以及这批玩家一个月后还花多少钱。",
+          "sources": [
+            {
+              "name": "GameRes｜产业报告摘要与分项数据",
+              "url": "https://www.gameres.com/901203950.html"
+            },
+            {
+              "name": "第一财经｜18日年会现场",
+              "url": "https://www.yicai.com/news/103496983.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区观点｜拿盘前假设对照开盘结果",
+      "items": [
+        {
+          "title": "国光电器要跟着千里科技走吗？三只股票开盘就分了岔",
+          "summary": "淘股吧作者 Sunriseinsin 在18日00:20的预案中，把国光电器的强弱与千里科技能否封板联系起来。财联社09:28记录，国光电器竞价涨停，千里科技高开7.37%，思特奇高开1.40%。至少在开盘这一刻，国光更强。下个交易日若仍各走各的，就要削弱“跟随同一龙头”的解释。这里仅复核竞价，未取得原帖的盘前存档，不能据此认定作者提前命中或三家公司有共同订单。",
+          "sources": [
+            {
+              "name": "淘股吧｜Sunriseinsin 盘前预案与跟帖",
+              "url": "https://www.tgb.cn/a/2xBTX1SoikY"
+            },
+            {
+              "name": "财联社｜18日竞价记录",
+              "url": "https://www.cls.cn/detail/2565638"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "算力与金油｜核对交付和实物变化",
+      "items": [
+        {
+          "title": "行云科技4.7亿元服务器合同，客户已验收并付清",
+          "summary": "18日盘后补录。对照签约和进展两份公告，同一笔服务器销售已完成交付，客户通电检查和最终验收都通过，货款全部收回。此前三年双方没有同类交易。4.7亿元是含税合同额，公告没有给出采购成本和毛利。下一步看年报能否分辨这类业务的利润，以及这位客户是否再次采购。",
+          "sources": [
+            {
+              "name": "行云科技｜合同履行进展公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-18/1225733426.PDF"
+            },
+            {
+              "name": "行云科技｜原销售合同公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225730584.PDF"
+            }
+          ]
+        },
+        {
+          "title": "华为能交付多少 AI 芯片，还要看高速内存能否配齐",
+          "summary": "补录日间线索。路透18日引述知情人士称，华为明年拟出货逾200万颗 AI 芯片，部分客户被要求自行筹措高带宽内存（HBM）。华为未向路透确认。晚报提到的云厂商重谈存储采购，与特定型号的高速内存短缺可能同时发生。先查具体规格、能供货的数量和服务器交付，再判断瓶颈能否缓解。",
+          "sources": [
+            {
+              "name": "路透｜出货目标与供应限制",
+              "url": "https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266"
+            },
+            {
+              "name": "联合早报｜同源中文报道，14:43已见",
+              "url": "https://www.zaobao.com.sg/news/china/story20261218-10173926"
+            }
+          ]
+        },
+        {
+          "title": "越南炼厂据报急找替代原油，能否赶在月底到港？",
+          "summary": "18:47，金十援引知情人士称，越南宜山炼厂因油轮遇袭寻找替代货源，要求12月31日前到港。招标和成交仍待核实。炼厂今年1月已披露，成功加工了首批非科威特原油，因此还有其他选择。接下来看船能否如期到港、炼厂是否减产。若及时补上，主要压力可能落在加急采购和运费上。",
+          "sources": [
+            {
+              "name": "金十｜临时采购线索",
+              "url": "https://flash.jin10.com/detail/20261218184715874800"
+            },
+            {
+              "name": "宜山炼厂｜1月14日替代原料加工记录",
+              "url": "https://www.nsrp.vn/releases-article/14193/"
+            }
+          ]
+        },
+        {
+          "title": "俄罗斯黄金储备较上月少约10万盎司，能说明什么？",
+          "summary": "21:00，金十转述俄罗斯央行数据，12月1日黄金储备为7240万金衡盎司。央行月报列出的10月底数量为7250万盎司。按披露精度，两期相差约0.14%。这是一个月的存量差，无法确定交易日期，也不能用来解释今晚金价波动。下一步等央行月报复核数量。",
+          "sources": [
+            {
+              "name": "金十｜12月1日储备数量",
+              "url": "https://flash.jin10.com/detail/20261218210041034800"
+            },
+            {
+              "name": "俄罗斯央行｜11月统计公报表1.8",
+              "url": "https://www.cbr.ru/collection/collection/file/64630/bbs2611e.pdf#page=19"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "17:34的三项投资判断沿用原稿。时间均为北京时间，日间补录和海外原报道另标。已查中、美、日、韩公开资料，部分海外订阅及微博等平台原帖未能核实。社区观点仅作对照。"
+}
