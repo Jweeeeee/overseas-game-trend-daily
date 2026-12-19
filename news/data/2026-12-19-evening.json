@@ -1,0 +1,269 @@
+{
+  "id": "2026-12-19-evening",
+  "type": "晚报",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19 18:08 CST",
+  "window": "2026-12-19 08:00 - 17:00（衔接当日早报 08:06 后白天动态；隔夜欧美补充至 12-18 20:00。本期实际 17:00 开工，中途 interrupted，18:07 恢复后完成）",
+  "highlights": [
+    "【AI×游戏开发】Roblox 收购 Customuse 与 Flowstate，AI 3D 资产工作流将接入 Studio/Build；开源 Spiffy Asset Studio 打通 AI 生成到游戏资产全管线；Google Research 发布自动微调 Agent Model Specializer。",
+    "布伦特 2 月期货结算 90.01 美元涨约 0.4%、WTI 结算 81.25 美元跌 0.32%；现货金口径冲突（3657 vs 3853）未采用单一数字；A股周六休市，复盘 12-18 沪指微涨 0.10% 报 3619.74 点。",
+    "古特雷斯任期将满、安理会仍未就继任者达成一致拟周一商临时人选；美联邦法官令能源部恢复逾 70 亿美元拨款；联合国安理会通过决议逐步撤出 UNIFIL。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】Roblox 收购 Customuse 与 Flowstate，AI 3D 资产工作流将接入 Studio 与 Build",
+          "summary": "Roblox 于 2026-12-18 宣布收购 AI 3D 内容平台 Customuse 与 AI 视频智能层 Flowstate。Customuse 主打让创作者无需复杂建模工具即可生成 3D 内容，其智能体式创建/编辑工作流将「很快」接入 Roblox Studio 与 Build，并连通 Studio MCP 服务器，使编码智能体可直接创建、编辑游戏可用资产；Flowstate 团队并入 Roblox Foundation AI 组织，用于评估并提升 AI 创作工具质量。Roblox 称其 Top 100 游戏中超过 80% 的创作者已使用 AI 工具，10 月单日资产上传量增至三倍；相关 Studio/Build 工作流目前尚未上线。官方公告链接存在但本次未直接抓取成功，80%／三倍等细节来自专业聚合站转述，单源待核。",
+          "sources": [
+            {
+              "name": "Roblox Newsroom（官方新闻稿）",
+              "url": "https://corp.roblox.com/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate",
+              "date": "2026-12-18",
+              "note": "官方主域，本次未直接抓取，细节据聚合站转述"
+            },
+            {
+              "name": "Gamedev AI Tools（专业聚合站）",
+              "url": "https://gamedevaitools.com/new/",
+              "date": "2026-12-18",
+              "note": "转述官方公告并给出 80%／三倍数字，单源待核"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】开源 Spiffy Asset Studio 打通 AI 生成到游戏资产全管线，集成 127 个 MCP 工具",
+          "summary": "据 2026-12-19 报道，GitHub 开源项目 Spiffy Asset Studio（Community 1.3.2 Beta，约 461 star）把独立开发者制作 2D 游戏角色所需的原画、抠图、动作设计、序列帧、贴图、音效与引擎导入整合进一个本地 AI 工具。其核心包括 AI 角色与道具生成、支持 4/8 方向角色动画、Wan 2.2 动画生成工作流、精灵图与序列帧处理、47 瓦片自动地形系统与 2D 法线等；报道强调其以本地工具形态串联从 AI 生成到可直接入引擎资产的完整链路。仅取得检索摘要、未抓取原文，所有数字以摘要为准，单源待核。",
+          "sources": [
+            {
+              "name": "AGI Hunt（聚合报道）",
+              "url": "https://agihunt.info/p/1a28b652658d066c13109491085",
+              "date": "2026-12-19",
+              "note": "仅据检索摘要，未抓原文，单源待核"
+            }
+          ]
+        },
+        {
+          "title": "Potion Craft: Alchemist Simulator 登陆 Android 与 iOS，前两章免费、9.99 美元解锁全作",
+          "summary": "发行商 tinyBuild 与开发商 niceplay games 于 2026-12-18 将中世纪炼金模拟游戏 Potion Craft: Alchemist Simulator 正式带上 Android 与 iOS。移动版针对触屏适配了研磨、调配与店铺经营等交互，并保留 PC/主机版内容；玩家可免费试玩前两章，一次性支付 9.99 美元解锁完整内容。该作采用买断制而非订阅内购，在休闲手游市场中较为少见。来源为媒体转述发布公告，单源待核。",
+          "sources": [
+            {
+              "name": "Gameforce Mobile（媒体转述）",
+              "url": "https://gameforcemobile.com/news/6331-potion-craft-brings-medieval-alchemy-and-questionable-business-ethics-to-android-and-ios",
+              "date": "2026-12-18",
+              "note": "标注 tinyBuild 与 niceplay games 发布公告，单源待核"
+            }
+          ]
+        },
+        {
+          "title": "韩国周度榜单：Fate/Grand Order 登顶日本 iOS 收入榜，原神登顶中国，Pokémon TCG Pocket 日区第 2、美区第 9",
+          "summary": "据 2026-12-18 韩国游戏媒体一周盘点，开启圣诞活动的 Fate/Grand Order 登上日本 App Store 收入榜首，新增角色与剧情的原神在中国区登顶；推出新扩展包的 Pokémon TCG Pocket 位列日本第 2、美国第 9。报道称长线 IP 手游在本周榜单中整体走强，日本、中国与美国的头部位置多由成熟 IP 占据。仅据检索摘要、未抓取原文，单源待核，属周度回顾而非当日突发。",
+          "sources": [
+            {
+              "name": "Game Donga（韩国游戏媒体）",
+              "url": "https://game.donga.com/125670/",
+              "date": "2026-12-18",
+              "note": "仅据检索摘要，未抓原文，单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Google Research 发布 Model Specializer：自动微调 Agent，约 5 轮对话定制模型",
+          "summary": "Google Research 于 2026-12-18 发布实验性自主智能体系统 Model Specializer，让领域专家用自有数据自动完成数据检查、提示词优化与监督微调（SFT）/自动提示优化（APO）路由。模拟评测中端到端流程约 5 轮对话、平均不到 1.5 小时（部分任务约 45 分钟）；覆盖 13 个数据集，98% 的情况下正确定义问题、准备数据并推荐建模策略，76% 的运行实现性能提升，开放权重模型平均 +11.7 个百分点、API 模型平均 +7.5 个百分点。系统由 Processor/Researcher/Coder/Auditor 多智能体组成，Auditor 独立核验以防自评偏差；150 次压力测试将失败率从 14.7% 降至 5.3%。论文见 arXiv:2612.25603，已开放早期访问报名。官方博客全文+论文双源，证据等级最高；发布约在北京 12-19，属窗口边缘衔接早报。",
+          "sources": [
+            {
+              "name": "Google Research Blog",
+              "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+              "date": "2026-12-18",
+              "note": "官方原文，已抓取全文"
+            },
+            {
+              "name": "arXiv 论文",
+              "url": "https://arxiv.org/abs/2612.25603",
+              "date": "2026-12-18",
+              "note": "官方论文，博客内链接"
+            }
+          ]
+        },
+        {
+          "title": "美团重启 Flash 系列，上线 LongCat-2.6-Flash-Preview 预览版",
+          "summary": "美团 LongCat 团队 2026-12-19 上线预览版模型 LongCat-2.6-Flash-Preview，官方 API 平台与网页聊天同步开放，提前放出用于收集开发者反馈。新模型支持 100 万 Token 上下文、最长 256K Token 输出，可输入文本/图片/视频并支持思考模式开关；接口同时兼容 OpenAI 与 Anthropic 格式，适配 Claude Code、Codex、OpenCode 等编程 Agent。此前下单用户每天获赠 500 万免费 Token（零点重置、不结转、命中缓存不计入消耗），现有 Token 资源包调用该模型按 0.5 倍折算。美团今年 5 月底曾下线 6 款初代 Flash 模型，时隔近 7 个月把轻量档带回 2.x 序列。媒体转述+官方 X 原文链接，官方原文本次未直接抓取，数字来自媒体，单源待核。",
+          "sources": [
+            {
+              "name": "BlockBeats 快讯",
+              "url": "https://www.theblockbeats.info/flash/383721",
+              "date": "2026-12-19",
+              "note": "媒体转述，含指向官方 X 的原文链接"
+            },
+            {
+              "name": "Meituan LongCat 官方 X",
+              "url": "https://x.com/Meituan_LongCat/status/2133955644055298389",
+              "date": "2026-12-19",
+              "note": "官方社媒原始发布链接，未直接抓取原文"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI 预告全员额度重置，北京时间 12 月 20 日早 8 点前完成",
+          "summary": "BlockBeats 2026-12-19 快讯显示，OpenAI 预告将对全员额度进行重置，计划在北京时间 12 月 20 日早 8 点前完成。属产品服务运营类动态调整，未查到官方公告原文佐证。仅见快讯标题、无正文、无官方原文，单源待核，请以官方公告为准。",
+          "sources": [
+            {
+              "name": "BlockBeats 快讯",
+              "url": "https://www.theblockbeats.info/flash/383735",
+              "date": "2026-12-19",
+              "note": "单源待核，仅快讯标题，无官方原文"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】地平线星空 Starry 6P 舱驾融合芯片量产落地，奇瑞风云 T9L 全球首搭",
+          "summary": "12 月 18 日第二届地平线技术生态大会（Horizon Together 2026）在深圳开幕，地平线创始人兼 CEO 余凯与奇瑞汽车副总裁胡伟龙共同宣布，全新风云 T9L 将成为全球首款量产搭载地平线星空 Starry 6P 舱驾融合芯片与咖咖虾 KKClaw 整车智能体操作系统的车型。官方称星空 6P 打破传统分立式架构，可同时支持座舱数字 AI 与高阶辅助驾驶大模型部署；同场披露地平线车规芯片累计出货 1700 万、覆盖超 40 个品牌近 500 款车型、赋能超 1000 万车主，并宣布征程 7P 芯片将于 2027 年推向市场、瞄准 L4 级自动驾驶。（去重说明：美光 FY2027Q1 财报——营收 636.13 亿美元、毛利率 86.7%——与 12-19 早报『美光 HBM 售罄＋股价跌 6.22%』为同一公司，仅作行业背景不展开。）事件本体为 12-18 白天、经 12-19 凌晨转载，非本窗口首发；来源为新浪聚合芯片热点小时报（引 IT之家/四川在线），单源待核。",
+          "sources": [
+            {
+              "name": "新浪芯片热点小时报（引 IT之家、四川在线）",
+              "url": "https://k.sina.cn/article_7857201856_1d45362c001908xh63.html",
+              "date": "2026-12-19",
+              "note": "地平线星空6P量产、出货1700万、征程7P，单源待核"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-18 美盘收盘：布伦特 2 月期货结算 90.01 美元涨约 0.4%、WTI 结算 81.25 美元跌 0.32%；现货金口径冲突未采用单一数字",
+          "summary": "原油（期货结算价口径，对比基准为前一交易日）：2026 年 12 月 18 日（周五）伦敦布伦特 2027 年 2 月期货结算价 90.01 美元/桶，较前一日涨约 0.4%；纽约 WTI 2027 年 1 月期货结算价 81.25 美元/桶，跌 0.32%；同月 WTI 报 80.69 美元/桶，布伦特对同月 WTI 溢价扩大至 9.32 美元。按周计布伦特 +6.2%、WTI +5.2%。与上期差异：早报为布伦特 90.60 美元涨 0.64%（CFD 跟踪价），本条为交易所周五结算价 90.01 美元涨约 0.4%，口径与时点不同、非同一数值，不混算。黄金（口径冲突、不硬定）：PANews 报现货金收跌约 0.88% 至 3853.06 美元/盎司，早报为现货金 3657 美元跌 1%，COMEX Micro Gold 期货显示 3659.10（前收 3714.30），现货口径存在冲突（3657 vs 3853），未采用单一数字；仅可确证纽约期金连续报价回吐前一日约六成涨幅。",
+          "sources": [
+            {
+              "name": "Goodman宏观·12月19日大宗专题",
+              "url": "https://www.goodman-macro.com/articles/20261219-commodities/",
+              "date": "2026-12-19",
+              "note": "布伦特90.01/WTI81.25结算价、溢价9.32、周涨幅"
+            },
+            {
+              "name": "老虎证券·全球大宗商品综述（引道琼斯）",
+              "url": "https://www.itiger.com/hant/news/1101252886",
+              "date": "2026-12-19",
+              "note": "WTI81.25跌0.3%、布伦特90.02涨0.4%、周涨5.2%/6.2%"
+            },
+            {
+              "name": "PANews·华尔街早报",
+              "url": "https://www.panewslab.com/zh/articles/01a1e7f6-77e9-717c-b2b2-b2197ffa9bde",
+              "date": "2026-12-19",
+              "note": "现货金3853.06跌0.88%，与早报3657口径冲突，仅列不采信单一值"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12-18 收盘复盘：沪指微涨 0.10% 报 3619.74 点、深成指与创业板指下跌，两市缩量约 1.35 万亿元；12-19 周六休市（下一交易日 12-21 周一）",
+          "summary": "休市说明：12-19 为周六、12-20 为周日，A股休市，本条为上一交易日 12-18（周五）收盘复盘 + 下一交易日前瞻（按日历为 12-21 周一，任务原文『12-22 周一』与日历不符，已更正）。指数（12-18 收盘）：上证指数涨 0.10% 报 3619.74 点，深证成指跌 0.84% 报 10722.55 点，创业板指跌 1.19% 报 2338.39 点；北证 50 跌 1.88%、科创 50 涨 0.28%（格隆汇收评，仅作补充、未抓原文）。成交额口径不一均如实标注：财联社称沪深两市 1.35 万亿元、缩量 47 亿元；界面新闻称约 13466.43 亿元、缩量约 47.74 亿元；新华财经称沪深京三市 1.36 万亿元、缩量 40 亿元；全市场超 3700 只个股下跌。板块两端：涨幅居前为海南自贸（海马汽车 5 天 3 板，双成药业、康芝药业、海汽集团、海南发展等涨停）、旅游酒店（峨眉山 A、西安饮食、凯撒旅业涨停）、电力（大连热电 6 天 4 板）、可控核聚变；跌幅居前为房地产（绿地控股、金科股份跌停）、机器人/物理 AI（北特科技跌停）、CPO/光通信/光芯片、电子元器件、贵金属、传媒。三大指数点位/涨跌幅经新华财经、财联社、中新经纬三家交叉一致。仅列客观行情事实，不作涨跌归因或个股推荐。",
+          "sources": [
+            {
+              "name": "新华财经（经新浪财经转载）",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepxnk5968261.shtml",
+              "date": "2026-12-18",
+              "note": "三大指数点位/涨跌幅、沪深京1.36万亿口径，已抓原文"
+            },
+            {
+              "name": "财联社《每日收评》",
+              "url": "https://www.cls.cn/detail/2566156",
+              "date": "2026-12-18",
+              "note": "沪深两市1.35万亿、缩量47亿、板块涨跌两端，已抓原文"
+            },
+            {
+              "name": "中新经纬",
+              "url": "https://www.jwview.com/jingwei/html/12-18/701173.shtml",
+              "date": "2026-12-18",
+              "note": "板块涨跌列表与1.36万亿表述，已抓原文"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "古特雷斯任期将满，安理会仍未就秘书长继任者达成一致，拟周一商临时人选",
+          "summary": "联合国秘书长安东尼奥·古特雷斯的任期将于 2026-12-31 结束，但安理会历时约一年、经过至少 11 轮意向投票仍未就继任者达成一致。德国之声报道，阿联酋候选人拉娜·努塞贝与阿根廷候选人拉斐尔·格罗西均获 8 票支持，但分别遭 1 个和 3 个常任理事国反对。阿纳多卢通讯社 12-19 报道，巴拿马驻联合国大使称安理会计划周一（12-21）开会，寻求就临时秘书长人选达成一致；候选人听证会也定于 21 日起举行。中国外交部发言人郭嘉昆表示，中方将继续以负责任和建设性态度参与选举进程。多源交叉，证据等级最高。",
+          "sources": [
+            {
+              "name": "Deutsche Welle（德国之声）",
+              "url": "https://www.dw.com/en/why-uns-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026",
+              "date": "2026-12-18",
+              "note": "各候选人得票与常任理事国反对情况"
+            },
+            {
+              "name": "Security Council Report",
+              "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/eleventh-security-council-straw-poll-on-un-secretary-general-candidates.php",
+              "date": "2026-12-15",
+              "note": "第11轮意向投票"
+            },
+            {
+              "name": "Anadolu Agency（阿纳多卢通讯社）",
+              "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-19-2026/4164362",
+              "date": "2026-12-19",
+              "note": "周一将在会商临时秘书长人选"
+            }
+          ]
+        },
+        {
+          "title": "美国联邦法官下令能源部恢复逾 70 亿美元被取消拨款",
+          "summary": "据《纽约时报》12-19 报道，一名联邦法官于周五下令美国能源部恢复逾 70 亿美元此前被取消的拨款，这些拨款因资助特定项目而被取消。报道原文在检索摘要中截断，未显示完整理由与涉事州细节。属美国国内政治与司法议题，目前仅见该一家媒体报道，单源待核。",
+          "sources": [
+            {
+              "name": "The New York Times（纽约时报）",
+              "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+              "date": "2026-12-19",
+              "note": "单源待核，法官周五下令恢复逾70亿美元被取消拨款"
+            }
+          ]
+        },
+        {
+          "title": "联合国安理会通过决议，逐步撤出驻黎巴嫩临时部队（UNIFIL）",
+          "summary": "据土耳其阿纳多卢通讯社 12-19 报道，联合国安理会以 13 票赞成通过一项决议，要求逐步撤出联合国驻黎巴嫩临时部队（UNIFIL），俄罗斯与中国投弃权票。报道未提及撤出时间表与具体表决日期；交叉核实未完成，仅见该一家媒体报道，单源待核。",
+          "sources": [
+            {
+              "name": "Anadolu Agency（阿纳多卢通讯社）",
+              "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-19-2026/4164362",
+              "date": "2026-12-19",
+              "note": "单源待核，13票赞成、俄中弃权"
+            }
+          ]
+        },
+        {
+          "title": "法国在全国部署 7 万名警察宪兵应对周六示威",
+          "summary": "据土耳其阿纳多卢通讯社 12-19 报道，法国将在周六全国性示威前于全境部署 7 万名警察和宪兵，并表示对骚乱「绝不手软」。报道未展开示威的具体诉求与规模。仅见该一家媒体报道，单源待核。",
+          "sources": [
+            {
+              "name": "Anadolu Agency（阿纳多卢通讯社）",
+              "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-19-2026/4164362",
+              "date": "2026-12-19",
+              "note": "单源待核，7万名警察和宪兵、周六全国示威"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-19 18:08 CST（生成）；实际开工 17:00:28，中途 interrupted，18:07 恢复后完成，晚于 17:25 目标（如实记录）",
+    "scope": "窗口 2026-12-19 08:00 - 17:00（衔接当日早报 08:06 后白天动态）。共 14 条（games 4 / ai 3 / finance 3 / world 4）。财经三子模块顺序【AI&科技线】→【石油&黄金】→【A股行情】，标题带前缀，仅写客观行情事实；12-19 周六休市，【A股行情】取 12-18 收盘复盘+12-21（周一）前瞻。财经早报不含【A股行情】，晚报含。games 含【AI×游戏开发】2 条。",
+    "gaps": "①本期大量条目为检索摘要或媒体转述、未抓到原文，逐条标注『单源待核』：Roblox 收购、Spiffy Asset Studio、Potion Craft、韩国周度榜单、美团 LongCat Flash、OpenAI 额度重置（仅快讯标题、无官方原文）、美法官能源部拨款、UNIFIL 撤出、法国 7 万警力；请以后续官方核实为准，未编造数字。②黄金口径冲突：现货金 3657（早报）vs 3853.06（PANews）vs COMEX Micro 期货 3659.10，未采用单一数字、不硬定；石油为期货结算价（布伦特 2027年2月/WTI 2027年1月），与早报 CFD 跟踪价口径不同、未混算。③【AI&科技线】美光财报与早报 HBM 条目同公司重复，按去重纪律未单列，改用「地平线星空 6P 量产」独立事件。④【A股行情】数据取自本地 12-18 晚报已核实存档（非本窗口新发生），三大指数经新华财经/财联社/中新经纬交叉；成交额口径不一已逐条标注；westockdata CLI 本机不可用，未硬编数字。⑤去重排除：早报已发的 Minecraft Dungeons、Angry Birds、Hill Climb Racing 3、沙特 550 亿 EA+D2C、Epic Control Rig 教程、Neural4D Coala Code、Gemini Helium、Muse Glimmer 1.5、Littlebird v2、FAIR Act、北海道地震、特朗普韩撤军、俄乌停火、美参议院农业法案等均未重复；民主党《AI 权利法案》线索日期未核实、未纳入。⑥AI 严格意义全新基座本窗口无可信首发；x_search 直连 X 不可达、未冒充热榜；严格社区声音（last30days）本次预算省略；本地 14B 草稿层未调用。⑦本期未取到确证可用新闻配图 URL，故不放图（禁编造）。⑧独立投资分析、选股与个股点评由另一流程负责，本任务不参与。"
+  }
+}
