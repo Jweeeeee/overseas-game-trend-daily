@@ -1218,5 +1218,77 @@
   "crazygames:final-checkpoint-kpv": {
     "title": "最终检查点",
     "desc": ""
+  },
+  "crazygames:timber-trek-idle-lumberjack": {
+    "title": "伐木之旅：闲置伐木工",
+    "desc": ""
+  },
+  "newgrounds:1068587": {
+    "title": "挖掘者的黎明",
+    "desc": ""
+  },
+  "newgrounds:1068456": {
+    "title": "每个人都讨厌本2",
+    "desc": ""
+  },
+  "crazygames:salt-sulfur": {
+    "title": "盐与硫磺",
+    "desc": ""
+  },
+  "crazygames:blocky-league": {
+    "title": "方块联盟",
+    "desc": ""
+  },
+  "gamejolt:238916": {
+    "title": "太空藤壶",
+    "desc": "🎮 你的飞船：被击落... 你的父亲：已故。 你的任务：复仇。 寻找能够摧毁敌人并为父亲报仇所需的技术。摧毁反应堆。你是否会发现..."
+  },
+  "crazygames:steez-gag": {
+    "title": "Steez",
+    "desc": ""
+  },
+  "crazygames:swat-ops-body-camera": {
+    "title": "SWAT OPS: 身体摄像头",
+    "desc": ""
+  },
+  "crazygames:ninja-swipe-strike": {
+    "title": "忍者滑击",
+    "desc": "《忍者滑击》是一款快节奏的3D街机挑战游戏，你将通过快速的关卡和精准的投掷技巧释放内心的忍者。你将站在不断变化的平台上，滑动以发射致命的手里剑，并掌握长滑动技巧，创造出能够斩杀整个敌人群体的巨大刀刃。"
+  },
+  "crazygames:grand-survival-cfk": {
+    "title": "大逃亡",
+    "desc": ""
+  },
+  "crazygames:don-t-drop-the-cargo-fvh": {
+    "title": "别掉下货物！",
+    "desc": ""
+  },
+  "kongregate:/en/games/Monumental/little-alchemist-remastered": {
+    "title": "小炼金术师：重制版",
+    "desc": ""
+  },
+  "kongregate:/en/games/ClarityGameDev/endless-warband-idle-tower-defense": {
+    "title": "无尽战争闲暇城堡防御",
+    "desc": ""
+  },
+  "crazygames:sniper-shot-bullet-time": {
+    "title": "狙击时刻：子弹时间",
+    "desc": ""
+  },
+  "kongregate:/en/games/JOakko/destination-trappist-1e": {
+    "title": "目的地：TRAPPIST-1e",
+    "desc": ""
+  },
+  "crazygames:blocklands-smash-sandbox": {
+    "title": "Blocklands Smash Sandbox",
+    "desc": ""
+  },
+  "crazygames:ferry-empire-tycoon": {
+    "title": "渡轮帝国大亨",
+    "desc": ""
+  },
+  "crazygames:bloxorz": {
+    "title": "Bloxorz",
+    "desc": "Bloxorz是一款考验你逻辑技能和脑力的棘手解谜游戏。目标是将方块送入正方形的洞中，并避免掉下边缘。"
   }
 }
