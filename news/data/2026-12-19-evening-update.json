@@ -1,0 +1,197 @@
+{
+  "issue": "2026-12-19-evening",
+  "baseGeneratedAt": "2026-12-19 18:08 CST",
+  "cutoff": "2026-12-19 21:39",
+  "label": "夜间更新 · 《逆水寒》预告双人编舞，铠侠要接手硬盘组装",
+  "note": "核对至北京时间21:39。海外公告沿用当地日期。补核三条游戏和模型消息，保留原有三项投资分析。暂未查到足以改变油运判断的租船成交或可比的黄金基金流量。口罩哥、奥特之父、MR Dang、史诗级韭菜及微博部分原帖今天未能核实。",
+  "sections": [
+    {
+      "id": "horizon",
+      "title": "游戏和 AI｜新功能有没有人反复用？",
+      "icon": "🎮",
+      "items": [
+        {
+          "title": "《逆水寒》要让两个人用一句话编舞，分享后还有哪一步？",
+          "summary": "19日20:47，IT之家报道手游4.2.3版计划加入双人动作定制。玩家输入描述，看过预览后可邀请好友合演，还能把动作卡发给别人学。和昨天的拼豆相比，这次还可以追踪好友之间的传播。收卡的人会不会学会后再找第三个人合演？先等正式服核对使用限制和收费规则，暂时没有新增收入证据。",
+          "sources": [
+            {
+              "name": "IT之家｜版本预告与操作流程，单一报道",
+              "url": "https://www.ithome.com/1/044/601.htm"
+            }
+          ]
+        },
+        {
+          "title": "一个试玩版怎么用两枚 Steam 成就找到劝退点？",
+          "summary": "补录19日17:44，日本媒体 AUTOMATON 转述《Mailed It!》开发者的复盘。试玩时长中位数从75分钟掉到39分钟，两枚成就的解锁率相差很大。那一段分拣邮件突然变难，自动化设备又太贵。团队给设备降价并修复漏洞，后来中位数回到47分钟。两项改动同时发生，无法单独归功于降价。下个版本可以分批改价，比较同一批玩家从第一枚走到第二枚的比例。",
+          "sources": [
+            {
+              "name": "AUTOMATON｜开发者复盘及数据口径",
+              "url": "https://automaton-media.com/articles/newsjp/20261219-486120/"
+            },
+            {
+              "name": "Steam｜试玩版、开发团队和成就功能",
+              "url": "https://store.steampowered.com/app/5364530/Mailed_It_Demo/"
+            }
+          ]
+        },
+        {
+          "title": "下一代 Claude Opus 会限制哪些研究任务？",
+          "summary": "补录 Anthropic 18日公告。下一代 Opus 将拦截研究如何从头训练大语言模型的请求。普通编程和训练推荐系统等其他模型不在目标范围内。公司承认可能误判，并承诺让用户看见拦截提示。游戏团队可以据此区分推荐算法开发和大模型训练，具体边界仍要等新版实测。",
+          "sources": [
+            {
+              "name": "Anthropic｜限制范围和实施时间",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区分歧｜周一看谁能带动同行",
+      "icon": "💬",
+      "items": [
+        {
+          "title": "海南热度能延续到周一吗？",
+          "summary": "19日18:31，淘股吧作者 harry0755 认为，海南股可能只剩少数领涨股维持强势。移民管理局公告确认18日起新增20国适用海南入境免签，周五旅游、交通和医药相关股已有反应。周一对照这些分支，若多数周五涨停股回落、只有一两只继续涨，就支持他的判断。政策落地还不能证明新增游客已经消费。",
+          "sources": [
+            {
+              "name": "harry0755｜周六复盘原帖",
+              "url": "https://tgb.cn/a/2xEOOrJLRgD"
+            },
+            {
+              "name": "国家移民管理局｜适用国家及生效日",
+              "url": "https://www.nia.gov.cn/n741440/n741542/c1832135/content.html"
+            },
+            {
+              "name": "财联社｜周五盘面",
+              "url": "https://www.cls.cn/detail/2566156"
+            }
+          ]
+        },
+        {
+          "title": "算力股能从几家大公司扩散到同行吗？",
+          "summary": "19日14:20，淘股吧作者林洁熙1认为，若前期领涨公司稳住，算力和半导体内部仍有轮动空间。周五光通信相关板块走弱，给这个判断留了道难题。周一若只有几只大公司反弹、同行多数继续回落，就不支持行情扩散。原帖资金榜的统计方法未独立核实，不据此判断资金去向。",
+          "sources": [
+            {
+              "name": "林洁熙1｜周末观察原帖",
+              "url": "https://www.tgb.cn/a/2xEwSlE4wj8"
+            },
+            {
+              "name": "凤凰网转载｜12月18日收盘板块分化",
+              "url": "https://finance.ifeng.com/c/8yxpcROR8qL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "产业与前沿｜供应、产量和实验条件",
+      "icon": "🔍",
+      "items": [
+        {
+          "title": "铠侠要接手固态硬盘组装，东芝这座厂之前在给谁供货？",
+          "summary": "补核18日双方公告。东芝2018年转让存储业务后，菲律宾工厂一直在替铠侠组装固态硬盘。这次东芝将拆出这部分业务，铠侠计划在2027年11月取得新公司全部股权。直接变化是铠侠能自己安排数据中心硬盘的组装。要证明需求扩张，还需新增产线或出货量，不能把原有代工量再算一次。",
+          "sources": [
+            {
+              "name": "铠侠｜合同与预计交割时间",
+              "url": "https://www.kioxia.com/ja-jp/about/news/2026/20261218-1.html"
+            },
+            {
+              "name": "东芝｜菲律宾代工关系的由来",
+              "url": "https://www.global.toshiba/jp/news/corporate/2026/12/news-20261218-01.html"
+            }
+          ]
+        },
+        {
+          "title": "俄南部炼厂传出遇袭消息，停了多少产能？",
+          "summary": "乌克兰媒体19日转述了前一晚发布的视频，21:25金十又转述乌军对伊尔斯基炼厂的打击声明。两条线索可能指向同一件事。目前未核实受损装置、停工时间和实际加工量。炼厂停工可能减少当地原油采购，同时收紧成品油供应，不能把两者当成同一个油价信号。",
+          "sources": [
+            {
+              "name": "NV｜视频来源与时间",
+              "url": "https://english.nv.ua/russian-war/ilsky-oil-refinery-in-russia-s-krasnodar-krai-attacked-again-video-published-50669469.html"
+            },
+            {
+              "name": "金十｜21:25乌方声明转述",
+              "url": "https://flash.jin10.com/detail/20261219212521190800"
+            }
+          ]
+        },
+        {
+          "title": "接近室温时电阻开始下降，什么时候才降到零？",
+          "summary": "补录16日发表于《自然》、17日中科院物理所解读的实验。该组镧钪氢样品最高在约零下6摄氏度开始转变，测得零电阻的最高温度约为零下30摄氏度。实验还要极高压力，文中一组曲线在约243万个标准大气压下测得。两个实验室长期复测了同一样品，下一关是能否大幅降低压力并保持效果。",
+          "sources": [
+            {
+              "name": "中科院物理所｜起始温度、零电阻与246吉帕实验",
+              "url": "https://www.iop.cas.cn/xwzx/kydt/202612/t20261217_8326281.html"
+            },
+            {
+              "name": "Nature｜论文页面",
+              "url": "https://www.nature.com/articles/s41586-026-11367-w"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "match": "【AI×游戏开发】Roblox 收购 Customuse 与 Flowstate，AI 3D 资产工作流将接入 Studio 与 Build",
+      "item": {
+        "title": "Roblox 买下 Customuse，还收购了 Flowstate 的哪些技术？",
+        "summary": "夜间核对公司原文。12月18日公告明确，Customuse 的三维素材制作功能将接入 Studio 和 Build，Flowstate 的技术及部分团队将帮助评测视频与创作工具。按游玩时长排名前100的游戏中，超过八成团队使用 AI，10月每日素材上传量增至原来的三倍。这两项数据在11月13日已经公布，不能用来衡量本次收购效果。",
+        "sources": [
+          {
+            "name": "Roblox｜12月18日收购公告",
+            "url": "https://about.roblox.com/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate"
+          },
+          {
+            "name": "Roblox｜11月13日创作数据",
+            "url": "https://about.roblox.com/newsroom/2026/11/building-the-next-era-of-creation-on-roblox"
+          }
+        ]
+      }
+    },
+    {
+      "match": "【AI×游戏开发】开源 Spiffy Asset Studio 打通 AI 生成到游戏资产全管线，集成 127 个 MCP 工具",
+      "item": {
+        "title": "Spiffy 的127个工具能把角色送进引擎，商用前还要核什么？",
+        "summary": "19日夜间查到开发者仓库列出了社区测试版1.3.2，支持在本地制作角色、动画和地形，导入 Godot 4 或 Unity，并提供127个可由智能助手调用的工具。项目说明里把软件和模型的许可分开了。例如代码使用 MIT 许可，作者特别提醒可选的 TangoFlux 音效模型限非商业研究。没有实测节省多少工时。",
+        "sources": [
+          {
+            "name": "开发者仓库｜版本、功能及商业使用说明",
+            "url": "https://github.com/JaySpiffy/GameAssetStudio"
+          },
+          {
+            "name": "项目文档｜工具清单",
+            "url": "https://github.com/JaySpiffy/GameAssetStudio/blob/main/studio_mcp/README.md"
+          }
+        ]
+      }
+    },
+    {
+      "match": "美团重启 Flash 系列，上线 LongCat-2.6-Flash-Preview 预览版",
+      "item": {
+        "title": "美团 LongCat 2.6 Flash 进入预览，长文档上限和2.5相同",
+        "summary": "夜间核对官方更新日志，版本日期为12月18日，19日已有中文报道。官方文档列出的上下文容量为100万词元，单次输出上限256K，这两项与2.5相同。新版强调响应速度，支持接入 Claude Code 和 Codex。要比较游戏策划案的处理成本，还得把漏项、重试和人工校对时间都算进去，暂不采用未经核实的优惠数字。",
+        "sources": [
+          {
+            "name": "美团｜版本日期及工具支持",
+            "url": "https://longcat.chat/platform/docs/ChangeLog.html"
+          },
+          {
+            "name": "美团｜模型规格对照",
+            "url": "https://longcat.chat/platform/docs/"
+          }
+        ]
+      }
+    }
+  ],
+  "highlights": [
+    "《逆水寒》预告双人动作定制，Roblox 披露收购范围。玩家收到好友分享的作品后，会不会再创作一次？",
+    "铠侠计划收回原有硬盘组装业务。油轮遇险后，周一先对照西非与中东两条航线的运费。",
+    "两篇周末复盘分别关注海南和算力。周一看领涨股还能带动多少同行。"
+  ],
+  "generatedAt": "2026-12-19 21:40"
+}
