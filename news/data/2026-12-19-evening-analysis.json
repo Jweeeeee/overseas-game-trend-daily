@@ -1,0 +1,196 @@
+{
+  "issue": "2026-12-19-evening",
+  "reviewer": "Codex",
+  "basis": "independent",
+  "cutoff": "2026-12-19 17:36",
+  "note": "周一先看西非到宁波的运费，判断中东受阻后有没有人去更远的地方买油。游戏看两笔账，老玩家愿不愿续费，创作者多做的道具能否卖出去。文中时间均为北京时间，海外公告按当地日期。周六休市，股价取各市场12月18日收盘，五日涨跌从11日收盘算，成交量对比此前五个交易日均量。简单年化只用于比较。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "油轮又遇险，中远海能能否多赚一程运费？",
+          "summary": "19日15:53，伊朗媒体转述军方说法，称又有两艘油轮触雷起火。17日伊方已有类似通报。两艘船的身份和损失尚待独立核实，未见中远海能船只涉事的证据。周一先查替代航线有没有涨价。",
+          "chain": "炼厂换到西非买油，航程变长，同一艘船被占用更久，船东才有提价机会。中远海能三季报给了一个反例，二季度虽然绕得更远，但海湾少运出的货更多，运价反而回落。",
+          "valuation": "中远海能收16.30元。按三季度每股赚0.5198元简单年化，市盈率约7.8倍，按前三季每股1.3514元年化约9.0倍。看起来最便宜的算法，恰好要求高运价持续一整年。",
+          "sentiment": "周五股价涨0.31%，五日跌1.51%，成交量为均量的0.67倍。当天中东和西非到宁波的每吨运费都下跌。两组数据都早于周六通报，不能据此认定市场已经消化新消息。",
+          "trigger": "按上海航交所常规日程，12月21日17时，先看西非至宁波运费能否从周五每吨86.33美元回升，再对照中东至宁波的138.38美元。随后两天查西非新增租船成交，确认有货主愿意付更高运费。",
+          "invalid": "若只有中东报价因危险上升，西非没新增成交，或船东多收的运费被保险和等泊费用吃掉，就撤回利润改善假设。",
+          "sources": [
+            {
+              "name": "Press TV｜伊方12月19日说法，07:53 GMT",
+              "url": "https://www.presstv.co.uk/Detail/2026/12/19/783534/irgc-navy-two-more-trespassing-oil-tankers-hit-naval-mines-in-strait-of-hormuz-go-up-in-flames"
+            },
+            {
+              "name": "新华社｜伊方17日另一次通报",
+              "url": "https://www.news.cn/20261218/4d761322112e443e8ed8e1cbc82f22d1/c.html"
+            },
+            {
+              "name": "上海航运交易所｜选12月18日查看中东及西非到宁波运价",
+              "url": "https://www.sse.net.cn/index/singleIndex?indexType=ctfi"
+            },
+            {
+              "name": "上海航运交易所｜原油运价发布时间",
+              "url": "https://www1.sse.net.cn/index/faqnew.jsp"
+            },
+            {
+              "name": "中远海能三季报｜航线变化、油运毛利与每股收益",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12670085&stockid=600026"
+            },
+            {
+              "name": "上交所｜中远海能最新交易日行情",
+              "url": "https://yunhq.sse.com.cn:32042/v1/sh1/snap/600026?select=name,date,time,prev_close,open,high,low,last,volume,amount"
+            },
+            {
+              "name": "历史行情｜中远海能12月11日至17日量价",
+              "url": "https://hk.finance.yahoo.com/quote/600026.SS/history/"
+            },
+            {
+              "name": "央视新闻转引｜19日两艘油轮报道",
+              "url": "https://finance.eastmoney.com/a/202612193959752249.html"
+            }
+          ],
+          "entities": [
+            {
+              "name": "中远海能",
+              "code": "600026.SH",
+              "product": "超大型油轮，负责把原油从海外运到国内炼厂",
+              "business": "向货主收运费，前三季油轮运输毛利91.39亿元，其中外贸油运贡献80.83亿元。",
+              "impact": "能接到更长且运价更高的航次才可能获益。两条航线的市场报价不能直接当作公司的成交价。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中远海能三季报｜航线变化、油运毛利与每股收益",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12670085&stockid=600026"
+                },
+                {
+                  "name": "上海航运交易所｜选12月18日查看中东及西非到宁波运价",
+                  "url": "https://www.sse.net.cn/index/singleIndex?indexType=ctfi"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "网易重做十八年《天下》，68元能留下多少老玩家？",
+          "summary": "网易18日公布重制计划，19日媒体跟进，官网已开放测试招募。官网把两套规则分开了，12月先测的大战场主打90天养成，明年1月才测的轻享服列出68元赛季通行证。正式上线计划在2028年。",
+          "chain": "玩家花68元拿齐核心基础装备，可能更愿意拉朋友回来，也可能少买养成道具。假设每位付费玩家少花两成，付费人数就得增加25%才能保持同样流水，尚未计入重做美术的开销。",
+          "valuation": "网易三季度游戏及相关服务收入229亿元，同比降1.7%。按美股收盘107.13美元和当季每份存托股基本盈利1.96美元年化，市盈率约13.7倍，改用二季度的1.63美元则约16.4倍。不能把两年后的项目收入算进今天。",
+          "sentiment": "两天的报道来自同一项计划。网易美股周五涨0.98%，五日跌2.82%，成交量为均量的1.51倍，单日放量还无法归因于新作。官网说准备了价值超过3亿元的算力，未披露向谁采购、实际支出多少。",
+          "trigger": "12月大战场首测先看普通玩家落后几天后还能否参加核心团战。明年1月再核轻享服的付费规则，重点看第二赛季有多少人愿意回来续费，首轮预约量回答不了这个问题。",
+          "invalid": "如果老玩家只是从原有服务器搬过来，或首季尝鲜后不再续费，即使预约火热，也很难给网易带来新增收入。",
+          "sources": [
+            {
+              "name": "网易《天下：无限》｜两套养成规则、算力计划与测试时间",
+              "url": "https://tx26.163.com/2028/"
+            },
+            {
+              "name": "网易｜三季度游戏收入及每份存托股盈利",
+              "url": "https://ir.netease.com/news-releases/news-release-details/netease-announces-third-quarter-2026-unaudited-financial-results"
+            },
+            {
+              "name": "IT之家｜19日跟进18日公布的重制计划",
+              "url": "https://www.ithome.com/1/044/509.htm"
+            },
+            {
+              "name": "Stock Analysis｜网易美股逐日收盘与成交量",
+              "url": "https://stockanalysis.com/stocks/ntes/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "网易",
+              "code": "NASDAQ: NTES",
+              "product": "《天下：无限》《梦幻西游》《逆水寒》",
+              "business": "开发和长期运营多人游戏，玩家为赛季权益、外观等内容付费。",
+              "impact": "若低门槛让更多人回归并跨赛季付费，才有机会抵消单人消费下降和重制成本。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "网易《天下：无限》｜两套养成规则、算力计划与测试时间",
+                  "url": "https://tx26.163.com/2028/"
+                },
+                {
+                  "name": "网易｜三季度游戏收入及每份存托股盈利",
+                  "url": "https://ir.netease.com/news-releases/news-release-details/netease-announces-third-quarter-2026-unaudited-financial-results"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "Roblox 一个月涨了52%，AI 多做的道具有多少人买？",
+          "summary": "11月13日，Roblox 已披露按游玩时长排名的前100款游戏中，超过八成的创作者团队使用AI。12月18日的新进展是收购3D制作工具Customuse和Flowstate的视频技术，接入创作工具仍需时间。",
+          "chain": "玩家买虚拟币，再用它买服饰、道具和游戏权益。AI 能让一件外套更快上架，但如果玩家只把原来的预算分给更多作者，平台收的钱不会增加。",
+          "valuation": "三季度收入15.72亿美元，归属普通股股东净亏损2.27亿美元。按季末股数和同一季度收入年化估算，11月18日至12月18日，股价对应的市销率从5.4倍升到8.2倍，市场已为同一份收入付出更高价格。",
+          "sentiment": "美股从47.33涨到71.85美元，一个月涨51.8%，其中最近五日只涨0.38%，周五成交量为均量的0.93倍。大部分涨幅发生在收购披露前，不能算作收购的效果。",
+          "trigger": "先看新工具何时能在 Studio 里用，再看下一份财报的 Bookings。它比财报收入更贴近玩家当期花的钱，因为收入还包含以前的销售分期确认。三季度 Bookings 从上年同期19.22亿美元降至16.97亿美元，同比少了11.7%。",
+          "invalid": "若素材上传量继续增加，付费用户和当期销售却没有改善，就不支持靠这笔收购提高平台收入的推断。",
+          "sources": [
+            {
+              "name": "Roblox｜12月18日收购范围及接入计划",
+              "url": "https://about.roblox.com/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate"
+            },
+            {
+              "name": "Roblox｜11月13日已披露的创作者使用情况",
+              "url": "https://about.roblox.com/newsroom/2026/11/building-the-next-era-of-creation-on-roblox"
+            },
+            {
+              "name": "美国证交会｜Roblox三季报第33页及财务报表",
+              "url": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026068253/rblx-20260930.htm"
+            },
+            {
+              "name": "Stock Analysis｜Roblox逐日收盘与成交量",
+              "url": "https://stockanalysis.com/stocks/rblx/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "Roblox",
+              "code": "NYSE: RBLX",
+              "product": "Roblox Studio 创作工具、Robux 虚拟币",
+              "business": "让开发者做游戏和虚拟商品，向玩家出售虚拟币，并向符合条件的创作者分成。",
+              "impact": "同样的开发时间能做更多内容，平台仍需证明这些内容能带来新增消费。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Roblox｜12月18日收购范围及接入计划",
+                  "url": "https://about.roblox.com/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate"
+                },
+                {
+                  "name": "美国证交会｜Roblox三季报第33页及财务报表",
+                  "url": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026068253/rblx-20260930.htm"
+                }
+              ]
+            },
+            {
+              "name": "Customuse",
+              "code": "",
+              "product": "用文字生成和修改游戏服装、配饰和3D道具",
+              "business": "为创作者提供省去部分手工建模步骤的工具。",
+              "impact": "接入Roblox Studio后能缩短制作流程，仍要看成品返工率和实际销量。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Roblox｜12月18日收购范围及接入计划",
+                  "url": "https://about.roblox.com/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-19 17:36"
+}
