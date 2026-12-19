@@ -1,0 +1,311 @@
+{
+  "id": "2026-12-19-morning",
+  "type": "早报",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19 08:06 CST",
+  "window": "2026-12-18 17:00 - 2026-12-19 08:00（重点隔夜欧美；前夜增补已读至 12-18 21:36）",
+  "highlights": [
+    "Google 发布轻量高效模型 Gemini Helium（并行子代理/编码成本降 20–30%）、Meta 发布本地代理模型 Muse Glimmer 1.5 并开源推理包；严格意义全新前沿基座本窗口无首发。",
+    "美光 CEO 称 HBM 已售罄至 2027 年且定价敲定、股价周五跌 6.22%；现货金跌约 1% 至 3657 美元、布伦特反弹 0.64% 至 90.60 美元。",
+    "日本北海道东部近海发生 7.2 级地震（无海啸、暂无伤亡）；特朗普威胁从韩国撤军并称明年会晤金正恩；美国参议院 88-9 通过 1.4 万亿美元农业法案。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "新游上架盘点：Minecraft Dungeons 登陆 iOS、Angry Birds: Egg Wars 进入 Fortnite、Hill Climb Racing 3 扩至多国",
+          "summary": "PocketGamer.biz 12-18 新游盘点：①《Minecraft Dungeons》本周登 App Store，含本体+6 个 DLC，售价 6.99 美元，12-16 已悄然上线 iOS；②《Angry Birds: Egg Wars》落地 Fortnite，玩法为 4 队×3 人守巢弹射；③《Warframe: Tau》全平台大更新含移动端；④Fingersoft《Hill Climb Racing 3》从 Google Play 软启动扩至 App Store 芬兰/德国/挪威/瑞典/英国，主打 3D+实时 PVP+道具；⑤Naphora Games Group《Skate or Sink》上线 Google Play。mobilegamer.biz 同日 digest 交叉确认 Minecraft Dungeons 12-16 iOS 6.99 美元。行业媒体主域+多源交叉，原页标 December 18 2026（exa 标 18:36 UTC＝北京 12-19 02:36，时区为推测），落在窗口内。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/new-release-roundup-silver-palace-minecraft-dungeons-angry-birds-egg-wars-and-more/",
+              "date": "2026-12-18",
+              "note": "行业媒体主域，新游盘点全文，web_fetch 核实"
+            },
+            {
+              "name": "mobilegamer.biz",
+              "url": "https://www.mobilegamer.biz/",
+              "date": "2026-12-18",
+              "note": "同日 digest 交叉确认 Minecraft Dungeons iOS 定价"
+            }
+          ]
+        },
+        {
+          "title": "【2026 年度盘点】沙特 550 亿美元 EA 交易领衔移动游戏变局，D2C 分成占比升至 40–47%",
+          "summary": "Game Dev Wire 12-18 年度盘点：①沙特 PIF 以 550 亿美元完成对 EA 收购并入 Savvy Games Group，Andrew Wilson 领导 Savvy Entertainment；②Scopely 2/19 以 10 亿美元估值收购土耳其 Loom Games 多数股权；③D2C（直面消费者商店）占收入比：Playtika Q3 为 40.8%、MTG 42%、Stillfront 47%，Appcharge 估 D2C 市场约 170 亿美元；④AppLovin CEO 称移动游戏年广告支出约 500 亿美元；⑤AppMagic 截至 12/17 有四家中国厂商进全球收入 Top10，Microfun《Gossip Harbour》2026 玩家支出 8.04 亿美元；⑥土耳其 Grand Games 完成 7000 万美元 B 轮；⑦Miniclip AdSurge、Voodoo Helix、Hungry Studio Hungry Exchange 等发行商转做广告网络。PocketGamer.biz 同日趋势文交叉确认 D2C 数据。属全年回顾（发布于窗口内的 12-18 21:53 北京），非隔夜新发生事件，仅作行业背景，媒体分析+原始报道交叉转述。",
+          "sources": [
+            {
+              "name": "Game Dev Wire",
+              "url": "https://gamedevwire.com/articles/55bn-saudi-ea-deal-caps-a-that-reshaped-mobile-games",
+              "date": "2026-12-18",
+              "note": "年度盘点全文，web_fetch 核实"
+            },
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/the-mobile-games-industry-trends-that-shaped-2026/",
+              "date": "2026-12-18",
+              "note": "同日趋势文，交叉确认 D2C 占比"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Epic 官方教程：用 AI agent 把 Blender 汽车自动转成 UE Control Rig 载具",
+          "summary": "Epic Developer Community 12-18 发布教程《UE AI Workflow: Building the Control Rig Vehicle Builder with AI agents》，作者 Aunmar Mohammed：用 AI agents 构建实验性 Unreal Editor 插件 + Blender 扩展，把 Blender 汽车资产自动转成 Control Rig 载具，形成可复用工作流；配套 CRVB 1.4 Experimental，在 UE5.9 测试，依赖 Beta 阶段的 Control Rig Physics，非 Epic QA 工具。Epic 开发者论坛同日发同主题帖（2026-12-18 18:47 UTC＝北京 12-19 02:47）。官方二级域+论坛交叉，教程正文抓取受限（web_fetch 仅回标题，细节来自搜索摘要，部分待全文核实），落在窗口内。",
+          "sources": [
+            {
+              "name": "Epic Developer Community",
+              "url": "https://dev.epicgames.com/community/learning/tutorials/KJObp/unreal-engine-ue-ai-workflow-building-the-control-rig-vehicle-builder-with-ai-agents",
+              "date": "2026-12-18",
+              "note": "官方学习社区教程页，细节部分待全文核实"
+            },
+            {
+              "name": "Unreal Engine 论坛",
+              "url": "https://forums.unrealengine.com/t/tutorial-ue-ai-workflow-building-the-control-rig-vehicle-builder-with-ai-agents/2884667",
+              "date": "2026-12-18",
+              "note": "官方论坛同主题帖，18:47 UTC，web_fetch 核实标题"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Neural4D 推出 Coala Code：一句 prompt 生成可玩 3D 网页/小游戏，源码可下载自托管",
+          "summary": "Neural4D Inc. 12-18（13:15 GMT＝北京 12-18 21:15）发布 Coala Code：把 prompt 转成可交互 3D 网页/小游戏，Preview/Code 并排、对话式增量修改、一键下载完整源码+资源可自托管。示例含三关镜像解谜（单 HTML 文件）、方向键弹珠迷宫、穿环飞行游戏、可漫游 3D 房间、爱丽丝故事书；已上线 Neuro4D Studio，按 N4D credits 计费，CEO Feihu Zhang。公司自述「ByteDance 年合同超 100 万美元」。官方新闻稿（企业自述、媒体发布平台），单源待核，落在窗口内。",
+          "sources": [
+            {
+              "name": "EIN Presswire / Neural4D 新闻稿",
+              "url": "https://www.einpresswire.com/article/963458365/n4d-launches-coala-code-turn-a-prompt-into-interactive-3d",
+              "date": "2026-12-18",
+              "note": "公司新闻稿，web_fetch 全文核实，含免责声明"
+            },
+            {
+              "name": "Neural4D 产品页",
+              "url": "https://www.neural4d.com/features/coala-code",
+              "date": "2026-12-18",
+              "note": "官方产品功能页"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Google 发布 Gemini Helium：面向高并发/并行子代理的轻量高效模型（效率变体，非全新前沿基座）",
+          "summary": "Google 12-18 发布 Gemini Helium，定位 high-volume 工作流、并行 subagents 与日常任务，替换一个月前的 Gemini Hydrogen。官方数据：默认思考档匹配 Hydrogen 最高智能分且输出 token 减少 40%+；内部 live coding 测试中 medium 档预估成本降 20%–30%，xhigh 档编码轮次最快提速 2 倍；Artificial Analysis Intelligence Index v5.1 得 55（Hydrogen 为 50）；Zapier AutomationBench v1.5 得 52.0%。定价 1.50 美元/百万输入 token、7.50 美元/百万输出 token，100 万 token 上下文，已在 Gemini API、AI Studio、Antigravity 等全量上线。官方示例含「25 个并行 Helium 测试代理在 3D WebGL2 游戏中找 bug」「实时 AI Game Director 向游戏注入 SVG 陷阱/追逐者」「一句话生成 3 个可玩 3D 天空岛竞技场，构建时间比 Hydrogen 少 36.1%」，对游戏策划 AI 辅助工作流有直接参考。属效率变体、非全新前沿基座。官方主域+多源交叉，官方页仅标 12-18（exa 索引约北京 12-19 00:00），媒体跟进在北京 12-19 01:00–04:00，落在窗口内。",
+          "sources": [
+            {
+              "name": "Google 官方博客",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+              "date": "2026-12-18",
+              "note": "官方主域，含完整基准表与 model card"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/",
+              "date": "2026-12-18",
+              "note": "媒体跟进交叉，17:12 UTC"
+            }
+          ]
+        },
+        {
+          "title": "Meta 发布 Muse Glimmer 1.5 本地代理模型 + 开源推理包 muse-inference",
+          "summary": "Meta 12-18 发布 Muse Glimmer 1.5，300 亿参数 dense 多模态模型，主打「单张消费级 GPU 或 Mac 上最佳代理/编码性能」，与 1.0 同架构但智能与 token 效率大幅提升。原生支持图像/视频输入、low→xhigh 可控推理；发布 INT4/NVFP4 两个量化版（4-bit KV cache 下 32GB 内存可跑 100 万 token 上下文，权重+KV 缓存约 21.8–22.1 GiB，质量损失 1.3%–2.0%）；同步开源推理引擎 muse-inference（基于 PyTorch/ExecuTorch/Helion），支持 llama.cpp、vLLM、SGLang 等。官方基准多项领先同类（DeepSWE v1.1 74.1、Terminal-Bench 4.1 34.9、OSWorld v2.1 32.1、AA Intelligence Index 34）。与前期已发「Meta Muse」为不同版本、属实质新进展。官方主域，The New Stack 报道 12-18 21:00 UTC（北京 12-19 05:00，时区为推测），落在窗口内。",
+          "sources": [
+            {
+              "name": "Meta AI Research 博客",
+              "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+              "date": "2026-12-18",
+              "note": "官方主域，含参数/基准/量化细节"
+            },
+            {
+              "name": "The New Stack",
+              "url": "https://thenewstack.io/",
+              "date": "2026-12-18",
+              "note": "媒体交叉，报道时间约 21:00 UTC"
+            }
+          ]
+        },
+        {
+          "title": "Littlebird v2：会议中实时查答案并执行任务的 AI 工作流助手",
+          "summary": "Littlebird 12-18 发布 v2（自称最大一次更新），新增 Meeting Assist：付费版在 Mac/Windows 上于会议进行中即时从历史会议、邮件、文件中给出带来源链接的答案；新增 Feed 供用户审核/批准 AI 代拟的回复与文档；新增 Notetaker（可加入 Zoom/Google Meet/Teams）；iMessage/WhatsApp 取文件与通知；Custom agents（跟踪项目截止日、标记延误、起草周报）；Power/Pro 档支持 Browser Use 与 Computer Use；任意 Mac 应用听写。公司 2026-03 完成 1100 万美元种子轮。发布稿为北京时间 12-19 02:24，落在窗口内；功能细节为公司自述、无第三方实测，单源待核。",
+          "sources": [
+            {
+              "name": "PR Newswire / Littlebird 新闻稿",
+              "url": "https://www.prnewswire.com/news-releases/littlebird-launches-v2-with-ai-that-automatically-finds-answers-during-live-meetings-302971998.html",
+              "date": "2026-12-18",
+              "note": "公司官方发布稿，14:24 ET＝北京 12-19 02:24，功能为公司自述"
+            }
+          ]
+        },
+        {
+          "title": "美国「联邦 AI 监管机构」构想升温：FAIR Act 与 Altman 华盛顿游说（政策梳理/分析）",
+          "summary": "Quartz 12-18 发文梳理美国联邦 AI 监管走向。据 CNBC，OpenAI CEO Altman 与总裁 Brockman 12-15 在华盛顿会见国会议员与政府官员，主张强制安全标准并设联邦 AI 机构；众议员 Greg Landsman 计划 12-17 提出 FAIR Act，拟设类似 FDA 的独立委员会（5 名成员、总统任命参议院确认），可对通用 AI 模型发放/吊销许可、对开发者罚款最高 1000 万美元、30 日内报告自主越权或网络攻击及模型重大变更。因本届国会 2027-01-03 结束，法案需下届重提；民主党 2026 中期选举后将于 2027-01 控制国会并把 AI 监管列为优先。参议员 Warner 对短期落地持怀疑。核心事件（会面 12-15、法案拟提出 12-17）在窗口外，本文为窗口内发布的政策梳理与分析，落在窗口内；法案能否落地属未定，标单源待核/待回应。",
+          "sources": [
+            {
+              "name": "Quartz",
+              "url": "https://qz.com/what-a-federal-ai-agency-could-look-like",
+              "date": "2026-12-18",
+              "note": "媒体分析，援引 CNBC 等；更新约北京 12-19 01:32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】美光 CEO 称 HBM 已售罄至 2027 年、定价敲定，股价周五跌 6.22%；美股当日三连涨",
+          "summary": "美光（Micron）CEO Sanjay Mehrotra 在 12-18（美东 07:00＝北京 20:00）CNBC 访谈中称「看不到供给何时追上需求」，HBM 已售罄至 2027 年、全部定价已敲定，数据中心 DRAM 需求高于上季预期，已超过消费市场疲软及出口管制影响；NAND 因消费疲软走弱；下一代定制 HBM5 已有首个「大客户」签约。财报超预期但指引未达市场抬高后预期，股价周五跌约 6.22%。同日美股三大指数收涨：道指 +1.23% 至 49574.63、标普 500 +1.46% 至 7301.33、纳指 +1.92% 至 24888.18，标普 11 个一级板块全涨；网络安全股走强（CrowdStrike、Zscaler 各涨超 5%），美光拖累芯片股。周线标普 +3.33%、纳指 +5.51%。CNBC 一手访谈+新华社/Reuters 交叉，落在窗口内（北京 12-18 20:00 / 12-19 07:07）。",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+              "date": "2026-12-18",
+              "note": "CEO 访谈+财报电话会，原文抓取核实"
+            },
+            {
+              "name": "新华社英文",
+              "url": "https://english.news.cn/20261219/84292d9fba21461e8f48890fb3e0636c/c.html",
+              "date": "2026-12-19",
+              "note": "美股收盘指数交叉，北京 07:07"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】现货金跌约 1% 至 3657 美元、COMEX 金期货结算跌 1.5%；布伦特报 90.60 美元（+0.64%）",
+          "summary": "黄金（现货口径，对比基准：前一交易日收盘）：现货金报 3657.16 美元/盎司、跌约 1%，时点为美东 12-18 14:03（北京 12-19 03:03）；本周累计跌超 2%、连续第二周下跌。COMEX 2027 年 2 月黄金期货结算价 3677.90 美元/盎司、跌 1.5%。客观驱动：美元走强、10 年期美债收益率上行、美联储偏鹰，CME FedWatch 显示 1 月加息概率 85%。同期现货银跌 1.2% 至 42.89 美元。石油（CFD/最近成交价口径，对比基准：前收盘）：布伦特 90.60 美元/桶、+0.58 美元/+0.64%（GMT 12-18 22:59＝北京 12-19 06:59，FT/LSEG 延迟≥10 分钟）；WTI 81.25 美元/桶、0.00%。与上期「12-18 金油回落」为不同观测点，布伦特方向已转为上涨。Reuters+FT/LSEG 二级域交叉，落在窗口内；westockdata 本机不可用、改用 web_fetch 取证已注明。",
+          "sources": [
+            {
+              "name": "Reuters via Livemint",
+              "url": "https://www.livemint.com/market/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/amp-11797621747403.html",
+              "date": "2026-12-19",
+              "note": "黄金现货数据，原文抓取核实"
+            },
+            {
+              "name": "FT Markets – Brent Crude Oil",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=Brent+Crude+Oil",
+              "date": "2026-12-18",
+              "note": "LSEG 数据，布油 90.60 美元 +0.64%"
+            },
+            {
+              "name": "FT Markets – COMEX Gold",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=COMEX+Gold",
+              "date": "2026-12-18",
+              "note": "不同合约/结算快照口径，仅作交叉参考"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "日本北海道东部近海发生 7.2 级地震，无海啸风险、暂无伤亡",
+          "summary": "日本气象厅（JMA）通报，当地时间 12-18 21:55（JST，折算北京 20:55，时区为推测）北海道东部近海发生初步测定 M7.2 地震，震源深度约 40 公里，震中北纬 43.7 度、东经 147.0 度。北海道别海町观测到最大震度 5 强，根室/中标津/知床/钏路等地明显震动；中标津町役场天井部分脱落，JR 花咲线、钏网线一度停运，北海道设立灾害对策联络本部。JMA 称无海啸风险；截至发稿无人员伤亡报告，核设施无异常。JMA 官方通报+新华社/北海道新闻/产经新闻/AP 多源交叉，落在窗口内（北京 12-18 20:55，报道 21:36）。",
+          "sources": [
+            {
+              "name": "新华社英文",
+              "url": "https://english.news.cn/20261218/0d956e7523ad414caf05db95cd7b640e/c.html",
+              "date": "2026-12-18",
+              "note": "引述 JMA 官方通报"
+            },
+            {
+              "name": "北海道新聞",
+              "url": "https://www.hokkaido-np.co.jp/article/1429640/?ref=top",
+              "date": "2026-12-18",
+              "note": "震度与海啸提示"
+            },
+            {
+              "name": "ABC News/AP",
+              "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+              "date": "2026-12-18",
+              "note": "通讯社交叉"
+            }
+          ]
+        },
+        {
+          "title": "特朗普威胁从韩国撤军（除非达成贸易/军费协议），并称明年将会晤金正恩",
+          "summary": "据 AP，特朗普 12-18（当地时间）在佛州海湖庄园与韩国总统李在明会晤时对记者称，若未能达成贸易协议、韩方不增加军费分担，可能从韩半岛撤出美军。他说「我们有 45000 名士兵驻扎在那里，却什么都得不到」，重提此前每年约 30 亿美元防务费用分担协议；韩国今年已按 2030 年到期的费用分担协议支付 1.52 万亿韩元。他还表示计划明年与朝鲜领导人金正恩会面。AP 一手+多家韩美英媒体交叉，落在窗口内（约北京 12-19 05:34–06:33）。X 直连不可达，「美国人热议」判断据 web_search 间接取证（NPR/PBS/Politico 版面），非 X 直接热榜。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/trump-north-korea-kim-jong-un-55b3f6798eb92913e829684806f891f6",
+              "date": "2026-12-18",
+              "note": "通讯社一手，21:34 UTC＝北京 12-19 05:34"
+            },
+            {
+              "name": "PBS NewsHour/AP",
+              "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+              "date": "2026-12-18",
+              "note": "交叉，17:33 EST"
+            },
+            {
+              "name": "The Korea Times",
+              "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-threatens-to-pull-us-troops-from-south-korea-if-no-trade-deal-is-reached",
+              "date": "2026-12-19",
+              "note": "韩媒交叉"
+            }
+          ]
+        },
+        {
+          "title": "泽连斯基称俄乌圣诞/新年分段停火已达成，拟新年后在阿布扎比复谈（俄方待回应）",
+          "summary": "乌国家通讯社 Ukrinform 报道，泽连斯基 12-18 对记者表示，已就 12-24、12-31、1-6 分段停火达成协议，称停火应覆盖包括黑海水域在内的全部领土；乌方支持 12-24 至 2027-01-08 连续停火方案，已由维特科夫转达俄方，但尚未收到俄方积极信号，俄方态度「拭目以待」。他另称新一轮乌美俄和谈可能在新年假期后于阿联酋阿布扎比举行，希望在停火期间再进行一次战俘交换。乌国家通讯社直接引述总统+多国媒体交叉；停火「达成」为乌方表述、俄方尚未确认（待回应），细节仍待军方磋商。落在窗口内（约北京 12-19 00:21–00:38）。",
+          "sources": [
+            {
+              "name": "Ukrinform",
+              "url": "https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html",
+              "date": "2026-12-18",
+              "note": "乌国家通讯社，直接引述总统"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-new-round-of-ukraine-peace-talks-in-abu-dhabi-possible-after-new-year/4164141",
+              "date": "2026-12-18",
+              "note": "多国媒体交叉"
+            }
+          ]
+        },
+        {
+          "title": "美国参议院以 88-9 通过五年期农业法案（1.4 万亿美元），送特朗普签署",
+          "summary": "据 OAN 等，美参议院 12-18 以 88 票对 9 票压倒性通过《2026 年农业、食品与国家安全法案》（Farm, Food, and National Security Act of 2026, H.R.7567），为 2018 年以来首次全面重新授权，资金覆盖至 2031 年；此前众议院以 376-43 通过。核心包括：强化农民贷款/信贷与灾害援助、恢复牛肉强制原产地标签、允许 E15 乙醇汽油全年全国销售、将 SNAP（食品券）相关增支推迟两年。特朗普表示将签署。多媒体交叉+国会官方法案编号佐证，落在窗口内（约北京 12-19 01:40）。",
+          "sources": [
+            {
+              "name": "One America News",
+              "url": "https://www.oann.com/newsroom/senate-passes-5-year-farm-bill-sending-measure-to-trumps-desk/",
+              "date": "2026-12-18",
+              "note": "参议院通过报道"
+            },
+            {
+              "name": "Congress.gov",
+              "url": "https://www.congress.gov/bill/119th-congress/house-bill/7567",
+              "date": "2026-12-18",
+              "note": "官方法案页，H.R.7567"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/politics/politics-news/trump-snap-cut-delay-congress-farm-bill-how-impact-americans-rcna614747",
+              "date": "2026-12-18",
+              "note": "SNAP 推迟条款交叉"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "2026-12-19 08:06 CST（生成）；实际开工 08:00:03，目标 08:25 前交稿",
+    "scope": "窗口 2026-12-18 17:00 - 2026-12-19 08:00（重点隔夜欧美；衔接 12-18 晚报 17:06 后新进展）。前夜增补文件 2026-12-18-evening-update.json（cutoff 12-18 21:36）已读取：其中小艺接入 DeepSeek、Paradox AI 使用要求、小程序游戏收入、行云科技合同、华为芯片 HBM、越南炼厂、俄罗斯黄金储备等条目属独立投资流程产物，按纪律未采纳为独立条目，仅用于隔夜增量补核。共 14 条（games 4 / ai 4 / finance 2 / world 4）。财经早报不含【A股行情】，晚报含。",
+    "gaps": "①westockdata 本机不可用（westock CLI 未安装；setup.ps1 因 PowerShell 编码错误、setup.cjs 因 SHA256 清单校验不符拒绝安装），结构化指数/汇率/金油行情改用 web_fetch/web_search 取证并标注口径，未硬编数字；美元/人民币汇率与美债收益率具体数值本窗口未取到结构化数据，仅得定性表述。②证据边界：Gemini Helium/Muse Glimmer 官方页仅标日期、时区为推测；Littlebird v2 为公司自述、单源待核；FAIR Act 核心事件在窗口外、本文为政策梳理；Epic Control Rig 教程正文抓取受限、部分细节待全文核实；Neural4D Coala Code 为新闻稿自述、单源待核；俄乌停火「达成」为乌方表述、俄方待回应；X 直连不可达，美国人热议改用 web_search 间接取证。③游戏条目 NC 收购 Scrambly 与 12-18 早报重复，按去重纪律排除；游戏年度盘点属全年回顾、仅作行业背景。④严格意义「全新基座大模型」本窗口内未检索到可信首发，AI 以效率变体/产品/工作流/监管动态补位并如实标注。⑤本期未取到确证可用新闻配图 URL，故不放图（禁编造）；社区声音（last30days）本次预算省略；本地 14B 草稿层本次未调用。⑥独立投资分析、选股与个股点评由另一流程负责，本任务不参与。"
+  }
+}
