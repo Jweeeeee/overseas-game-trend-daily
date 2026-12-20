@@ -1,0 +1,252 @@
+{
+  "issue": "2026-12-20-morning",
+  "reviewer": "Codex",
+  "basis": "independent",
+  "cutoff": "2026-12-20 08:42",
+  "generatedAt": "2026-12-20 08:42",
+  "note": "周日早报｜周一最早能验证的是红海风险有没有影响原油交货。宇树还缺复购证据，广告并购已反映大半报价。行情截至12月18日各市场收盘。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "周一先看延布港，沙特少装油了吗？",
+          "summary": "12月11日和14日，胡塞武装已两次点名吉达。20日凌晨传出的威胁覆盖沙特红海沿岸各港，澳媒北京时间03:28报道。还没核到延布原油装船中断。",
+          "chain": "延布北码头有四个原油装船泊位。若装船受阻且别处补不上，炼厂可能加价抢替代原油，中国海油才有机会卖得更贵。若只是船险涨价，多花的钱未必到产油商手里。",
+          "valuation": "12月18日收盘，按过去12个月利润算，中国海油约10.1倍市盈率，中国石油约12.2倍。海油前三季实际卖油均价同比涨26.4%，归母净利增16.8%，低倍数已受高油价支撑，油价回落会削弱这层优势。",
+          "sentiment": "截至18日，布伦特原油一周涨6.19%。中国海油A股同期涨3.37%，周五收29.79元，成交量仅为此前五日均量的47%。油价已有风险溢价的迹象，周五收盘还反映不了周末的新威胁。",
+          "trigger": "按ICE常规时段，北京时间12月21日07:00布伦特原油期货开市。先看2月合约能否守住上周结算价90.02美元，09:15前再核对港口通知、船期和替代出口量。",
+          "invalid": "若延布装船照常或别处能补足缺口，撤回供应收紧假设。只有油价跳涨，仍缺少装船减少的证据。",
+          "sources": [
+            {
+              "name": "英国海事贸易行动办公室｜12月17日风险通报",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf?rev=e11b71789b504eff8a04b20eba691455"
+            },
+            {
+              "name": "澳大利亚广播公司｜红海港口警告",
+              "url": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660"
+            },
+            {
+              "name": "ICE｜布伦特合约及周日开市时间",
+              "url": "https://www.ice.com/products/219/Brent-Crude-Futures"
+            },
+            {
+              "name": "财联社｜周涨幅与合约结算价",
+              "url": "https://finance.eastmoney.com/a/202612193959729040.html"
+            },
+            {
+              "name": "中国海油A股｜日线与成交量",
+              "url": "https://stockanalysis.com/quote/sha/600938/history/"
+            },
+            {
+              "name": "中国海油A股｜滚动估值",
+              "url": "https://stockanalysis.com/quote/sha/600938/"
+            },
+            {
+              "name": "中国石油A股｜滚动估值",
+              "url": "https://stockanalysis.com/quote/sha/601857/"
+            },
+            {
+              "name": "中国海油｜2026年三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649273.PDF#page=6"
+            }
+          ],
+          "entities": [
+            {
+              "name": "沙特阿美",
+              "code": "",
+              "product": "延布北原油码头",
+              "business": "油轮在这里装载原油，经红海运往买家。",
+              "impact": "重点核对原油泊位，吉达港的消息不能代替延布实况。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "沙特阿美｜延布原油码头",
+                  "url": "https://www.aramco.com/-/media/downloads/working-with-us/ports-and-terminals-july-2025/full-book-compressed.pdf#page=277"
+                }
+              ]
+            },
+            {
+              "name": "中国海油",
+              "code": "600938.SH",
+              "product": "渤海垦利10-2油田",
+              "business": "开采油气卖给下游客户。垦利10-2是今年前三季国内增产来源之一。",
+              "impact": "若替代油需求推高多批次实际售价，且销量稳定，利润才有增量。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "中国海油｜2026年三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649273.PDF#page=6"
+                }
+              ]
+            },
+            {
+              "name": "中国石油",
+              "code": "601857.SH",
+              "product": "自产原油、汽柴油",
+              "business": "既生产原油，也把原油加工成汽柴油销售。",
+              "impact": "高油价可能增加采油收益，若成品油提价跟不上，炼油利润会受到挤压。两家估值不能直接等同。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "中国石油｜2026年三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637500.PDF#page=6"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "宇树从10项技能增至13项，能多卖机器吗？",
+          "summary": "12月11日19:21已有开源报道，当时是8类任务、10项技能。到本期官方列出10类、13项，但整套卧室整理还待真机验证，演示也剪掉了部分等待时间。",
+          "chain": "实验室可以直接试用叠衣服的程序，省下从头开发的时间。若旧机器已经够用，下载再多也没有硬件收入。最值得找的是试用后自费再买一批的客户。",
+          "valuation": "12月18日市值约2,887亿元，约为9月底归母净资产的32.4倍。按同一份净资产折算，8月发行价150.80元对应约6.8倍。三季度收入同比增70%，扣除非经常性损益后净利润却降17%，回落后仍难说便宜。",
+          "sentiment": "11日收盘至18日，宇树跌3.02%，18日成交量为此前五日均量的0.96倍。同期机器人零部件股绿的谐波跌2.37%，两只样本未见持续共涨，也不能据此认定两家公司有供货关系。",
+          "trigger": "12月21日起一周，看官方是否补齐全流程真机测试，公开不剪辑的耗时和失败次数，再找客户复购或付费验收记录。",
+          "invalid": "如果仍要人频繁接手，或客户只给存量设备更新软件，就不把技能增加计入新机销量。",
+          "sources": [
+            {
+              "name": "IT之家｜12月11日首批技能记录",
+              "url": "https://www.ithome.com/1/040/732.htm"
+            },
+            {
+              "name": "宇树官方｜技能清单、视频与验证说明",
+              "url": "https://github.com/unitreerobotics/unitree_robotskills"
+            },
+            {
+              "name": "上交所｜宇树科技三季报",
+              "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-29/688836_20261029_WMU8.pdf#page=1"
+            },
+            {
+              "name": "宇树上市公告｜发行价与股本",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225478658.PDF#page=13"
+            },
+            {
+              "name": "宇树科技｜历史行情",
+              "url": "https://stockanalysis.com/quote/sha/688836/history/"
+            },
+            {
+              "name": "宇树科技｜市值与股本",
+              "url": "https://stockanalysis.com/quote/sha/688836/"
+            },
+            {
+              "name": "绿的谐波｜业务说明",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225513912.PDF#page=8"
+            },
+            {
+              "name": "绿的谐波｜同期行情",
+              "url": "https://stockanalysis.com/quote/sha/688017/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "宇树科技",
+              "code": "688836.SH",
+              "product": "G1-D双臂机器人、RobotSkills开源技能库",
+              "business": "面向科研与商业客户销售机器人。G1-D可以拿来试着叠衣服、下五子棋。",
+              "impact": "开发门槛下降可能吸引新客户，能否扩大采购取决于连续运行时间和人工接管成本。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "宇树科技｜G1-D双臂操作平台",
+                  "url": "https://www.unitree.com/cn/mobile/G1-D/"
+                },
+                {
+                  "name": "宇树官方｜技能清单、视频与验证说明",
+                  "url": "https://github.com/unitreerobotics/unitree_robotskills"
+                },
+                {
+                  "name": "上交所｜宇树科技三季报",
+                  "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-29/688836_20261029_WMU8.pdf#page=1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "AppLovin报价溢价55%，为何只剩约4%价差？",
+          "summary": "55%是与收购传闻前、截至7月2日的30日成交量加权均价相比。按12月16日公布的每股27.50美元现金报价，较公告前一天收盘只高9.8%，较18日收盘26.45美元高4.0%，还要承担交易失败和等待风险。",
+          "chain": "AppLovin已卖掉自营手游业务，这次看中的是Criteo约1.7万家效果广告客户。若欧洲商家用它的算法投广告，游戏里的广告位才可能多一批竞价者，开发商每千次展示收入才有上升空间。",
+          "valuation": "Criteo三季度收入同比降11%，净利润从4,000万美元降至600万美元。约15亿美元股权报价包含了对客户价值的预期，单季利润还看不出复苏，不能把收购溢价套到游戏公司身上。",
+          "sentiment": "美股12月16日Criteo涨5.91%，成交量为此前五日均量的16.1倍，18日成交量已降至16日的6.2%。15日至18日AppLovin涨13.68%、Criteo涨5.63%，两者都已反应，不能把涨幅全归给收购。",
+          "trigger": "按美国证券披露，迁册美国最早要到2027年1月1日。接下来核对迁册、法国员工代表咨询和正式协议，游戏端另看欧洲广告位实际出价。",
+          "invalid": "即使并购完成，若商家预算只留在电商网站，手游广告位没有新增竞价，游戏开发商受益的推断就落空。",
+          "sources": [
+            {
+              "name": "AppLovin｜12月16日报价与成交条件",
+              "url": "https://investors.applovin.com/news/news-details/2026/AppLovin-Submits-Binding-Offer-to-Acquire-Criteo-for-27-50-Per-Share-in-Cash-to-Accelerate-Growth-of-Consumer-Advertising-Business/default.aspx"
+            },
+            {
+              "name": "美国证券交易委员会｜签约先决条件与迁册时间",
+              "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/d169843d8k.htm"
+            },
+            {
+              "name": "AppLovin｜出售自营手游业务",
+              "url": "https://investors.applovin.com/news/news-details/2025/AppLovin-Completes-Sale-of-Mobile-Gaming-Business-to-Tripledot-Studios/default.aspx"
+            },
+            {
+              "name": "Criteo｜三季度业绩与客户业务",
+              "url": "https://criteo.investorroom.com/2026-11-04-CRITEO-REPORTS-THIRD-QUARTER-2026-RESULTS"
+            },
+            {
+              "name": "Criteo｜历史行情",
+              "url": "https://stockanalysis.com/stocks/crto/history/"
+            },
+            {
+              "name": "AppLovin｜历史行情",
+              "url": "https://stockanalysis.com/stocks/app/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "Criteo",
+              "code": "NASDAQ: CRTO",
+              "product": "电商平台内的商品推广广告",
+              "business": "帮品牌把商品展示给更可能下单的消费者，向广告客户收取费用。",
+              "impact": "报价给出了有条件的收购价格，正式协议和交割仍有变数。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "AppLovin｜12月16日报价与成交条件",
+                  "url": "https://investors.applovin.com/news/news-details/2026/AppLovin-Submits-Binding-Offer-to-Acquire-Criteo-for-27-50-Per-Share-in-Cash-to-Accelerate-Growth-of-Consumer-Advertising-Business/default.aspx"
+                },
+                {
+                  "name": "Criteo｜三季度业绩与客户业务",
+                  "url": "https://criteo.investorroom.com/2026-11-04-CRITEO-REPORTS-THIRD-QUARTER-2026-RESULTS"
+                }
+              ]
+            },
+            {
+              "name": "AppLovin",
+              "code": "NASDAQ: APP",
+              "product": "AppLovin Ads自助投放平台、Axon广告算法",
+              "business": "让商家按购买、注册等目标投广告，靠广告投放服务赚钱。",
+              "impact": "若欧洲客户带来新增广告预算，收购才可能扩大收入。客户重叠会削弱增量。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "AppLovin｜12月16日报价与成交条件",
+                  "url": "https://investors.applovin.com/news/news-details/2026/AppLovin-Submits-Binding-Offer-to-Acquire-Criteo-for-27-50-Per-Share-in-Cash-to-Accelerate-Growth-of-Consumer-Advertising-Business/default.aspx"
+                },
+                {
+                  "name": "AppLovin｜出售自营手游业务",
+                  "url": "https://investors.applovin.com/news/news-details/2025/AppLovin-Completes-Sale-of-Mobile-Gaming-Business-to-Tripledot-Studios/default.aspx"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
