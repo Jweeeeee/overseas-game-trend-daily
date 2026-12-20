@@ -1,0 +1,175 @@
+{
+  "issue": "2026-12-20-evening",
+  "baseGeneratedAt": "2026-12-20 17:06 CST",
+  "label": "夜间更新",
+  "note": "本次补充端侧模型、游戏压缩、融资和机器人实测，订正三条旧闻。没有改变原判断的新证据，保留17:37的三条研判。黄金未核到周末新增的央行购金或基金申赎数据。微博等平台检索不完整，未核到口罩哥、奥特之父、Mr Dang、史诗级韭菜今天可直接引用的相关原帖。下文社区观点仅代表作者本人。",
+  "highlights": [
+    "任天堂想让小模型把游戏塞进更小的卡带。专利申请已公开，能否省钱要看真机解压速度和游戏最终体积。",
+    "优必选披露一项机器人抓放测试，成功率从6%升至44%。换个任务，结果就不能直接比较。",
+    "有媒体称部分贷款方要求缩短对OpenAI的融资期限，尚未见签约条款。巴士拉油轮遇袭消息也缺少船名，暂不追加受损船数。",
+    "时间核对｜Plarium去年已经交割，Claude Opus 5.5和Meta开放权重的消息分别可追溯到9月和10月。"
+  ],
+  "sections": [
+    {
+      "id": "horizon",
+      "title": "前沿大事",
+      "items": [
+        {
+          "title": "AI × 游戏｜卡带能不能省下一档容量？",
+          "summary": "补录12月18日外媒报道。任天堂在2025年6月申请的专利里，尝试用微型神经网络预测游戏数据，再记录预测偏差，解压后逐字节还原。只有压缩后能换用更小的卡带、读盘又够快，发行商才可能省钱。尚未确认哪款游戏采用。",
+          "sources": [
+            {
+              "name": "Tom’s Hardware · 专利解读",
+              "url": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/044/781.htm"
+            }
+          ]
+        },
+        {
+          "title": "优必选的机器人能边做边纠错，抓放仍有一半以上失败",
+          "summary": "12月20日18:02，IT之家转述厂商测试。Walker C1 加入任务调度和在线纠错，抓放成功率从6%升至44%。另一款机器人完成了20次导航与放置测试中的17次。机型和任务都不同，不能把后一个数字当成抓放成功率。下一步看陌生物件和连续作业测试。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/044/790.htm"
+            }
+          ]
+        },
+        {
+          "title": "AMD把一张135GB的表放进固态盘，电脑就能跑大模型吗？",
+          "summary": "补录AMD在12月18日公布的初测。DeepSeek V4.1 Flash 的低精度版本把一部分常用信息放在硬盘里查，仍需显卡能调用超过170GB内存。厂商在192GB统一内存、Linux环境下测得最高每秒生成32个词元，普通游戏电脑不能照搬这个速度。",
+          "sources": [
+            {
+              "name": "AMD · 测试配置",
+              "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "视野精选",
+      "items": [
+        {
+          "title": "OpenAI融资谈判传出新条件，贷款方想更早收回本金",
+          "summary": "12月20日19:12，财联社援引知情人士称，部分贷款方在讨论芯片抵押融资时，要求把通常五年的期限缩至三年。若本金相同且条件落地，OpenAI将更早面对还款或再融资。尚无最终合同可核，也没有据此认定算力订单取消的依据。",
+          "sources": [
+            {
+              "name": "财联社",
+              "url": "https://m.cls.cn/detail/2567059"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/044/808.htm"
+            }
+          ]
+        },
+        {
+          "title": "内存现货降了，主机厂能立刻拿到低价吗？",
+          "summary": "12月20日补录。IT之家转述韩媒报道，SK海力士负责人12月17日称，尽管内存和闪存现货回落，公司长期供货合同价格基本未动。临时采购和大客户长约的价格可能不同，判断主机厂成本要等下一轮合同报价。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/044/779.htm"
+            }
+          ]
+        },
+        {
+          "title": "巴士拉又传两艘油轮遇袭，暂不累加",
+          "summary": "12月20日21:03的消息称两艘油轮在伊拉克巴士拉港转运区遇袭。12月16日已有巴士拉港外两船遭袭报道，今晚的快讯没有列出船名或事发时间。等港方或船东核实是否另一起事件，再看装船是否中断。",
+          "sources": [
+            {
+              "name": "金十 · 20日晚快讯",
+              "url": "https://flash.jin10.com/detail/20261220210309850800"
+            },
+            {
+              "name": "民视 · 16日报道",
+              "url": "https://www.ftvnews.com.tw/news/detail/2026C16W0671"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区观点",
+      "items": [
+        {
+          "title": "周一看半导体能否从少数个股扩散",
+          "summary": "韭研公社作者三时三岛在12月20日21:06复盘，认为周五机器人转弱后，市场关注点部分转向半导体。验证办法是对比周一早盘和午后的板块上涨家数与成交占比。若只剩少数大公司上涨，这个判断就要打折。",
+          "sources": [
+            {
+              "name": "韭研公社原帖",
+              "url": "https://www.jiuyangongshe.com/a/3ybln8d8pft"
+            }
+          ]
+        },
+        {
+          "title": "美股走强，能带动A股多久？",
+          "summary": "韭研公社作者金牛座偏爱打野在12月20日20:29提出，海外涨跌近期更容易影响开盘，未必改变全天方向。周一可以对照科技板块开盘和收盘相对大盘的表现。若连续几天高开后仍走强，就要重新评估这一看法。",
+          "sources": [
+            {
+              "name": "韭研公社原帖",
+              "url": "https://www.jiuyangongshe.com/a/2zdnaj7h0t3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "match": "Aristocrat 8.2 亿美元出售 Plarium 给 MTG，加码休闲/中度游戏",
+      "item": {
+        "title": "更正｜MTG去年已买下《RAID》开发商，8.2亿美元是上限",
+        "summary": "MTG于2024年11月11日宣布交易，2025年2月12日完成交割。基础价6.2亿美元，另有两笔与2025年游戏收入、2028年公司收入挂钩的条件付款，合计最多2亿美元。今晚没有新增收购。",
+        "sources": [
+          {
+            "name": "MTG · 交割日期",
+            "url": "https://www.mtg.com/playamp/plarium/"
+          },
+          {
+            "name": "MTG · 付款条件",
+            "url": "https://www.mtg.com/plarium-acquisition-2024/"
+          }
+        ]
+      }
+    },
+    {
+      "match": "Anthropic 推出更经济的 Claude Opus 5.5",
+      "item": {
+        "title": "更正｜Claude Opus 5.5 的价格在9月已公布",
+        "summary": "Anthropic于2026年9月22日公布，每百万词元输入4美元、输出20美元，比Opus 5对应单价低20%。这是发布时的报价，不能再算一次周末降价。",
+        "sources": [
+          {
+            "name": "Anthropic · 发布说明",
+            "url": "https://www.anthropic.com/claude-opus-5-5"
+          }
+        ]
+      }
+    },
+    {
+      "match": "Meta 开放 Muse Spark Open 权重，双 M5 Ultra Mac Studio 可桌面跑 8160 亿参数模型",
+      "item": {
+        "title": "更正｜Meta的Muse Spark Open在10月已有公开权重",
+        "summary": "Hugging Face在2026年10月15日已介绍该模型。模型卡列明总计8160亿参数，每次计算动用约420亿。两台电脑运行的说法还缺完整配置和可重现实测，不能据此判断普通桌面设备的运行成本。",
+        "sources": [
+          {
+            "name": "Hugging Face · 发布记录",
+            "url": "https://huggingface.co/blog/meta-muse-spark-open"
+          },
+          {
+            "name": "Meta · 模型卡",
+            "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
+          }
+        ]
+      }
+    }
+  ],
+  "cutoff": "2026-12-20 21:39",
+  "generatedAt": "2026-12-20 21:39"
+}
