@@ -1,0 +1,224 @@
+{
+  "issue": "2026-12-20-evening",
+  "reviewer": "Codex",
+  "basis": "independent",
+  "cutoff": "2026-12-20 17:37",
+  "generatedAt": "2026-12-20 17:37",
+  "note": "周日休市，行情截至12月18日。下周先看《异环》玩家是否再次付费，协创则等客户验收。Plarium并购已于2025年交割，Opus 5.5官方首发在今年9月22日，两条都不作周末新催化。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "完美世界｜《异环》新角色能带动第二次付费吗？",
+          "summary": "12月20日14:54刊出的采访谈到用AI审代码、做测试，15日公司已有同样披露。更近的检验是17日推出妮夏后，23日玩家还愿不愿为她买新衣服。",
+          "chain": "玩家抽到角色，再买外观，才有机会增加同一玩家的消费。公司自营国内及大部分海外发行，截至10月28日，官方电脑端和安卓端合计占全球累计流水近六成，只盯苹果畅销榜会漏掉大头。",
+          "valuation": "按12月18日市值除以今年前三季扣除一次性损益后的归母净利润，完美世界约69倍，三七互娱约26倍，均未年化。完美世界第三季度单季扣非净利4.71亿元，超过前三季合计2.61亿元，当前估值很依赖新品持续赚钱。",
+          "sentiment": "12月11日至18日，完美世界跌4.54%，三七互娱跌0.98%。完美世界18日收9.05元，按公开日线计算，成交量约为前五日均量的六成。版本上线后未见持续放量，回调也没消除估值差距。",
+          "trigger": "北京时间12月23日06:30，妮夏时装「雪停的夜」按公告以1,680异晶上架。对比上架前后各两天同地区畅销排名，看能否出现第二波回升，再等公司披露全渠道流水和推广费用。",
+          "invalid": "若只是消耗已有游戏币，或者排名仅短暂反弹，不能认定新增充值。即使流水抬升，若广告投入涨得更快，利润改善的判断也要撤回。",
+          "sources": [
+            {
+              "name": "《异环》官网｜1.6版角色、时装与活动日程",
+              "url": "https://yh.wanmei.com/m/news/gamebroad/20261216/265609.html"
+            },
+            {
+              "name": "完美世界｜12月15日已披露研发环节",
+              "url": "https://www.pwrd.com/cn/news/press/p2026/20261215/89341.shtml"
+            },
+            {
+              "name": "中国证券报｜12月18日采访，20日刊出",
+              "url": "https://www.cs.com.cn/ssgs/01/2026/12/20/detail_2026122010060536.html"
+            },
+            {
+              "name": "三七互娱｜三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642884.PDF#page=2"
+            },
+            {
+              "name": "完美世界｜收盘市值",
+              "url": "https://stockanalysis.com/quote/she/002624/"
+            },
+            {
+              "name": "三七互娱｜收盘市值",
+              "url": "https://stockanalysis.com/quote/she/002555/"
+            },
+            {
+              "name": "完美世界｜日线和成交量",
+              "url": "https://stockanalysis.com/quote/she/002624/history/"
+            },
+            {
+              "name": "三七互娱｜同期日线",
+              "url": "https://stockanalysis.com/quote/she/002555/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "完美世界",
+              "code": "002624.SZ",
+              "product": "《异环》《诛仙世界》",
+              "business": "研发和运营游戏，靠玩家持续付费获得收入。《异环》是今年前三季游戏收入增长的主要来源。",
+              "impact": "同一角色再次带动付费，有助于分摊前期投放成本。尚无证据能把这笔收入归给AI工具。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "完美世界｜三季报与《异环》各渠道流水",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639052.PDF#page=2"
+                },
+                {
+                  "name": "《异环》官网｜1.6版角色、时装与活动日程",
+                  "url": "https://yh.wanmei.com/m/news/gamebroad/20261216/265609.html"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "协创数据｜融资过了一关，哪一批算力能开始收钱？",
+          "summary": "9月受理的定增申请通过深交所上市审核中心审核，12月18日22:36已有报道，20日下午能读到落款21日的公司公告。还需证监会同意注册，不能把原计划最高募集的80亿元当成到账资金。",
+          "chain": "协创智算先花钱采购、部署服务器，客户分批验收后才付算力服务费。10月披露的合同含税上限374.90亿元，11月公司明确每批验收后计费60个月，本次融资进展没有增加合同金额。",
+          "valuation": "12月18日市值约628亿元，除以最近四季归母净利润约35.3亿元，约17.8倍。同一市值除以2025年利润则约54倍。前三季经营现金净流入14.1亿元，购建长期资产付出168.9亿元，盈利增长还需要回款支撑。",
+          "sentiment": "12月11日至18日，协创跌4.54%，同做算力的润泽科技跌2.78%。协创18日收128.28元，成交量约为此前五日均量的0.73倍。周五收盘早于目前核到的审核通过报道，不能当作消息后的反应。",
+          "trigger": "12月21日起，先查交易所是否披露注册进度，再找首批服务验收报告、计费规模或回款证据。融资可缓解采购压力，能否增加每股利润还取决于发行股数和实际租金。",
+          "invalid": "若设备已采购却迟迟未验收，利息和设备折旧可能先侵蚀收益。仅有融资注册或供应商排产，维持观察。",
+          "sources": [
+            {
+              "name": "巨潮资讯｜审核通过公告，落款12月21日",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-21/1225735500.PDF"
+            },
+            {
+              "name": "机会报｜18日晚审核状态记录",
+              "url": "https://www.yuediaoyan.com/IR/index.php/Index/companyNewsListDetail?id=159547&type=4"
+            },
+            {
+              "name": "协创数据｜11月18日合同交付与计费说明",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225677028.PDF#page=1"
+            },
+            {
+              "name": "协创数据｜三季报与再融资用途",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626501.PDF#page=7"
+            },
+            {
+              "name": "协创数据｜2025年分季度利润",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-03-17/1225012787.PDF#page=13"
+            },
+            {
+              "name": "协创数据｜市值与股本",
+              "url": "https://stockanalysis.com/quote/she/300857/"
+            },
+            {
+              "name": "协创数据｜历史行情",
+              "url": "https://stockanalysis.com/quote/she/300857/history/"
+            },
+            {
+              "name": "润泽科技｜同期行情",
+              "url": "https://stockanalysis.com/quote/she/300442/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "协创数据",
+              "code": "300857.SZ",
+              "product": "协创智算的算力云服务、定制服务器",
+              "business": "可以把配好的服务器卖给企业，也可以自建机群，让客户付费使用算力训练或运行模型。",
+              "impact": "融资有助于周转，付款进度取决于验收。公司未在这份协议里点名客户，不推测是哪家大模型厂商。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "协创数据｜11月18日合同交付与计费说明",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225677028.PDF#page=1"
+                },
+                {
+                  "name": "协创数据｜算力集成和运营的区别",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-09-16/1225568927.PDF#page=63"
+                },
+                {
+                  "name": "协创数据｜三季报与再融资用途",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626501.PDF#page=7"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "《RAID》开发商早已卖出，8.2亿美元是怎么算的？",
+          "summary": "MTG在2024年11月11日签约收购Plarium，2025年2月12日完成交割。基础对价6.2亿美元，另有与2025年和2028年收入挂钩的两笔款项，最高合计2亿美元。8.2亿是原协议上限，不能算成本周新交易。",
+          "chain": "玩家在游戏官网直接充值，发行商通常能省下部分平台费。MTG披露，三季度集团直销收入占比从去年同期26%升至42%，但吸引新玩家的支出也涨了6%，抵消了大部分节省。",
+          "valuation": "截至12月18日，MTG市值123.6亿瑞典克朗，约为近12个月收入的1倍、净利润的44倍。三季度扣除利息、税和折旧摊销等影响后的调整利润率仍为23%，与去年同期持平。收入规模大，净利润未必同步增长。",
+          "sentiment": "12月11日至18日，MTG的B股跌2.06%，18日成交量约为前五日均量的1.07倍。这是交割近两年后的交易表现，不用它推断当年的收购反应，也不据此推演国内游戏股重估。",
+          "trigger": "公司预定2027年2月4日披露全年业绩。重点对照直销占比、拉新支出占收入比例和利润率，看10月起美国安卓外链收费后还能节省多少。",
+          "invalid": "若直销占比继续升、获客费用率却高于三季度的39%，利润率又没有改善，就不能把绕开部分平台分成当作新增利润。",
+          "sources": [
+            {
+              "name": "MTG｜原始收购条款及附条件付款",
+              "url": "https://www.mtg.com/plarium-acquisition-2024/"
+            },
+            {
+              "name": "MTG｜2025年2月交割公告",
+              "url": "https://www.mtg.com/press-releases/mtg-completes-the-acquisition-of-plarium-and-becomes-a-scaled-midcore-gaming-leader/"
+            },
+            {
+              "name": "MTG｜三季度业绩、渠道成本与财报日历",
+              "url": "https://www.mtg.com/press-releases/another-solid-quarter-with-sek-3-bn-net-sales-23-adjusted-ebitda-margin/"
+            },
+            {
+              "name": "MTG B股｜历史行情",
+              "url": "https://stockanalysis.com/quote/sto/MTG.B/history/"
+            },
+            {
+              "name": "MTG｜市值与滚动盈利",
+              "url": "https://stockanalysis.com/quote/sto/MTG.B/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "Plarium",
+              "code": "",
+              "product": "《RAID: Shadow Legends》《Mech Arena》",
+              "business": "开发和运营角色扮演游戏，靠玩家在游戏内持续消费获得收入。",
+              "impact": "玩家是否留下、拉新是否划算，决定游戏能给收购方贡献多少利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "MTG｜Plarium工作室与游戏",
+                  "url": "https://www.mtg.com/playamp/plarium/"
+                },
+                {
+                  "name": "MTG｜2025年2月交割公告",
+                  "url": "https://www.mtg.com/press-releases/mtg-completes-the-acquisition-of-plarium-and-becomes-a-scaled-midcore-gaming-leader/"
+                }
+              ]
+            },
+            {
+              "name": "Modern Times Group",
+              "code": "STO: MTG.B",
+              "product": "《RAID: Shadow Legends》及游戏直销渠道",
+              "business": "收购和运营游戏工作室，承担推广费用并取得游戏收入。",
+              "impact": "直销能减少部分渠道成本，但若获客变贵，省下的费用就会被抵消。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "MTG｜2025年2月交割公告",
+                  "url": "https://www.mtg.com/press-releases/mtg-completes-the-acquisition-of-plarium-and-becomes-a-scaled-midcore-gaming-leader/"
+                },
+                {
+                  "name": "MTG｜三季度业绩、渠道成本与财报日历",
+                  "url": "https://www.mtg.com/press-releases/another-solid-quarter-with-sek-3-bn-net-sales-23-adjusted-ebitda-margin/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
