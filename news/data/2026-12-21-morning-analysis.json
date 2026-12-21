@@ -1,0 +1,266 @@
+{
+  "issue": "2026-12-21-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "周一先核对黄金股的盈利差异和伊拉克装船进度。Roblox收购已在19日晚报评估，未见新增付费数据。韩国两家存储厂的全年投资额仍是估计，未核到对应的国内订单。股价与成交量均截至12月18日收盘，盘前商品报价仅代表标注时点。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "周三晚看通胀，为什么先观察中金黄金？",
+          "summary": "北京时间08:21，现货黄金突破每盎司3680美元。两家矿企上周都涨了，但中金黄金用更低的估值交出了更好的前三季利润。它也有铜业务，不能把全部增长归给黄金。",
+          "chain": "矿企卖出自产金，靠售价和成本的差额赚钱。前三季中金黄金的矿产金销量同比降7.13%，山东黄金自产金销量降22.29%。要弥补销量减少造成的收入缺口，山东黄金需要更大的涨价幅度。",
+          "valuation": "12月18日按过去12个月每股盈利计算，中金黄金市盈率13.6倍，山东黄金34.5倍。前三季归母净利润分别同比增长54.64%、下降19.60%。若山东黄金恢复产量，两者的估值差可能缩小。",
+          "sentiment": "截至周五，中金黄金收19.44元，五日涨4.57%，山东黄金收25.05元，五日涨3.17%。周五成交量只及各自此前五日均量的55%和73%。两股已反弹，暂未看到同步放量。",
+          "trigger": "12月23日21:30，美国将公布11月个人消费支出价格指数和三季度经济增速终值。若通胀压力减轻且金价保持强势，24日再看矿企能否普遍走强、中金黄金成交量能否恢复到此前五日均量。",
+          "invalid": "若美元金价上行但人民币金价回落，国内卖价未必受益。若后续矿产金销量继续下滑，或利润改善主要靠铜，就下调对黄金业务的预期。",
+          "sources": [
+            {
+              "name": "美国经济分析局 · 发布日程",
+              "url": "https://www.bea.gov/news/schedule"
+            },
+            {
+              "name": "金十 · 08:21现货黄金",
+              "url": "https://flash.jin10.com/detail/20261221082154139800"
+            },
+            {
+              "name": "中金黄金三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639943.PDF#page=1"
+            },
+            {
+              "name": "山东黄金三季报 · 产销量",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637134.PDF#page=6"
+            },
+            {
+              "name": "中金黄金 · 滚动估值",
+              "url": "https://stockanalysis.com/quote/sha/600489/"
+            },
+            {
+              "name": "山东黄金 · 滚动估值",
+              "url": "https://stockanalysis.com/quote/sha/600547/"
+            },
+            {
+              "name": "中金黄金 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/600489/history/"
+            },
+            {
+              "name": "山东黄金 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/600547/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "中金黄金",
+              "code": "600489.SH",
+              "product": "矿产金、矿山铜",
+              "business": "开矿、选矿并销售金和铜产品。",
+              "impact": "前三季矿山铜销量增长2.76%，能部分缓冲黄金销量下滑，需分别看两种金属的价格。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中金黄金三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639943.PDF#page=1"
+                }
+              ]
+            },
+            {
+              "name": "山东黄金",
+              "code": "600547.SH",
+              "product": "自有矿山生产的黄金",
+              "business": "开采金矿，也加工外购原料。",
+              "impact": "前三季自产金产量下降30.63%，恢复生产的进度会影响每克黄金分摊的成本。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "山东黄金三季报 · 产销量",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637134.PDF#page=6"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "巴士拉传出暂停泵油，看到少装船再算中国海油的收益",
+          "summary": "北京时间21日02:04，欧洲新闻台报道一艘油轮遭击，残骸落到另一艘。消息人士称巴士拉预防性暂停泵油。昨晚未明的船只身份有了进展，但仍不清楚少装了多少油。",
+          "chain": "巴士拉若持续少装油，炼厂才可能竞价改买其他原油，抬高上游卖价。中国海油主要靠开采和销售油气挣钱。中国石油还经营炼厂，原料涨价也可能挤压炼油利润。",
+          "valuation": "12月18日中国海油和中国石油滚动市盈率分别为10.1倍和12.2倍。海油前三季实际卖油均价每桶86.32美元，同比涨26.4%，归母净利润增16.8%。利润已受高油价支撑，不能按袭击次数上调估值。",
+          "sentiment": "继周末延布港风险后，又多了伊拉克装船这一条线索。海油周五收29.79元，五日涨3.37%，当天成交量为此前五日均量的47%。周一07:01美国WTI原油低开0.7%，暂未印证扩大短缺的判断。",
+          "trigger": "21日至22日看巴士拉港方或船东是否确认装船延误、出口计划下调，再核对中东现货原油相对基准油价是否持续涨价。",
+          "invalid": "如果安全检查后很快补装，或者改走其他装运点后总出口未减少，就撤销这次事件带来的额外涨价假设。",
+          "sources": [
+            {
+              "name": "英国海事贸易行动办公室 · 12月20日",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/07-20261220ukmtowarning255.pdf?rev=64e16d58a3e343a6bf4a7ede890e1564#page=1"
+            },
+            {
+              "name": "欧洲新闻台 · 巴士拉泵油情况",
+              "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+            },
+            {
+              "name": "金十 · 07:01美国原油",
+              "url": "https://flash.jin10.com/detail/20261221070131506800"
+            },
+            {
+              "name": "中国海油三季报 · 实现油价",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649273.PDF#page=6"
+            },
+            {
+              "name": "中国石油三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637500.PDF#page=1"
+            },
+            {
+              "name": "中国海油 · 滚动估值",
+              "url": "https://stockanalysis.com/quote/sha/600938/"
+            },
+            {
+              "name": "中国石油 · 滚动估值",
+              "url": "https://stockanalysis.com/quote/sha/601857/"
+            },
+            {
+              "name": "中国海油 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/600938/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巴士拉港装油区",
+              "code": "",
+              "product": "伊拉克南部原油装船与转运",
+              "business": "把出口原油装上油轮，部分货物在海上转船。",
+              "impact": "安全检查可能让油轮排队，实际少运多少仍待港方说明。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "欧洲新闻台 · 巴士拉泵油情况",
+                  "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+                },
+                {
+                  "name": "英国海事贸易行动办公室 · 12月20日",
+                  "url": "https://www.ukmto.org/-/media/ukmto/products/07-20261220ukmtowarning255.pdf?rev=64e16d58a3e343a6bf4a7ede890e1564#page=1"
+                }
+              ]
+            },
+            {
+              "name": "中国海油",
+              "code": "600938.SH",
+              "product": "渤海垦利10-2等油气田",
+              "business": "开发油气田，向炼厂等客户出售原油和天然气。",
+              "impact": "若替代采购抬升公司实际卖价，且产量和开采成本稳定，上游利润才可能增加。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "中国海油三季报 · 实现油价",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649273.PDF#page=6"
+                }
+              ]
+            },
+            {
+              "name": "中国石油",
+              "code": "601857.SH",
+              "product": "原油、汽柴油及加油站",
+              "business": "既开采油气，也炼油和销售成品油。",
+              "impact": "若原油采购成本涨得比成品油快，炼油利润会抵消部分上游收益。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "中国石油三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637500.PDF#page=1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "艾布鲁要求回购，钱还没到账，算力业务却在收缩",
+          "summary": "12月18日证监会披露中昊芯英涉嫌虚增收入和利润。20日晚新增的是艾布鲁已发函要求查账、提请回购，子公司相关算力业务正逐步暂停。芯片投资和租赁收入两头都有风险。",
+          "chain": "艾布鲁从环保治理拓展到出租算力，另通过控股子公司持有中昊芯英9.0978%的股份。回购提案要走股东会等程序，即使股权款能收回，也不能替代客户支付的租金。",
+          "valuation": "前三季归母净亏损6546万元，市盈率不适用。用周五收盘价12.46元乘三季末股本，估算市值28.18亿元，约为三季末归母净资产8.00亿元的3.52倍。若资产减值，同一股价对应的倍数还会更高。",
+          "sentiment": "监管通报和公司发函是两个节点。截至12月18日收盘，五日累计跌8.58%，周五成交量为此前五日均量的76%。股价已先走弱，但不能说周五就消化了周日晚披露的停运风险。",
+          "trigger": "本周先查对方书面回复和股东会通知。协议约定的上市或整体出售期限为12月31日，届时要再核对回购条件。发函并不代表对方已承诺付款。",
+          "invalid": "只有出现可执行的付款安排和实际回款，才下调股权风险。算力业务还要单独确认恢复运营、客户验收和租金到账。",
+          "sources": [
+            {
+              "name": "证监会 · 12月18日通报",
+              "url": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml"
+            },
+            {
+              "name": "艾布鲁 · 发函与算力业务风险公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-21/1225735546.pdf#page=1"
+            },
+            {
+              "name": "财联社 · 20日22:12报道",
+              "url": "https://m.cls.cn/detail/2567087"
+            },
+            {
+              "name": "艾布鲁半年报 · 上饶算力中心",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516970.PDF#page=11"
+            },
+            {
+              "name": "艾布鲁三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-26/1225621926.pdf#page=2"
+            },
+            {
+              "name": "艾布鲁 · 日线",
+              "url": "https://stockanalysis.com/quote/she/301259/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "艾布鲁",
+              "code": "301259.SZ",
+              "product": "农村污水治理、上饶星罗人工智能算力中心",
+              "business": "做环境治理工程，也向训练和运行模型的客户出租算力。",
+              "impact": "暂停相关业务可能减少租金收入，设备和股权也要分别评估是否减值。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "艾布鲁 · 发函与算力业务风险公告",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-12-21/1225735546.pdf#page=1"
+                },
+                {
+                  "name": "艾布鲁半年报 · 上饶算力中心",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225516970.PDF#page=11"
+                }
+              ]
+            },
+            {
+              "name": "中昊芯英",
+              "code": "",
+              "product": "“刹那”AI芯片和“泰则”计算集群",
+              "business": "设计用于大模型计算的芯片，并把多片芯片连成集群。",
+              "impact": "其账目核验结果和实际支付能力，决定投资能收回多少。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "艾布鲁 · 发函与算力业务风险公告",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-12-21/1225735546.pdf#page=1"
+                },
+                {
+                  "name": "证监会 · 12月18日通报",
+                  "url": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml"
+                },
+                {
+                  "name": "艾布鲁年报 · 参股公司产品",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225225175.PDF#page=39"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-21 08:40",
+  "generatedAt": "2026-12-21 08:40"
+}
