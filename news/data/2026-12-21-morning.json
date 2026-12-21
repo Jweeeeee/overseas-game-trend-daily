@@ -1,0 +1,275 @@
+{
+  "id": "2026-12-21-morning",
+  "type": "早报",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21 08:07 CST",
+  "window": "2026-12-20 17:00 - 2026-12-21 08:00（衔接上期晚报 17:06 后夜间与隔夜欧美动态；12-21 周一开工）。本期实际 08:00 开工。",
+  "highlights": [
+    "Epic 更新服务条款禁止 Fortnite 等内容用于生成式 AI 训练（12-21 曝光、条款 2027-01-21 生效）；【AI×游戏开发】Roblox 收购 Customuse 把 agentic 3D 资产创建接入 Studio 与 MCP；Seele03 桌面版主打对话式生成可商用游戏。",
+    "OpenAI 内部模型给出 BSD 猜想约 900 页证明（尚未独立验证）；Anthropic 限制 Claude 用于 AI 预训练研究引发反弹；韩联社：三星与 SK 海力士 2026 年设备投资预计合计约 120 万亿韩元。",
+    "美参院 65 年来首次否决年度国防法案，并一致通过 AI 芯片出口管制三法案送众院；乌克兰再打击克里米亚大桥称交通中断；贝鲁特真主党集会后枪击伤亡数字分歧；巴士拉油轮遇袭致原油泵送暂停。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "Epic Games 更新服务条款，禁止将 Fortnite 等内容用于生成式 AI 训练",
+          "summary": "Epic Games 已开始向用户发送服务条款更新邮件。更新后的 EU 条款第 3 条明确禁止「将自授权产品中提取的代码或内容用作任何生成式 AI 程序的训练输入，或用作用以训练输入数据的 prompt-based 输入」，并定义「Generative AI Program」为用于自动化生成或辅助创作新内容（含音频、视觉、文本）的 AI/机器学习等技术；明确排除仅对原内容操作（如图像放大）、生成分类标签、或仅编排现有内容而不创建新内容的程序。适用范围：Fortnite、Rocket League、Fall Guys、UEFN、PostParty 及游戏内内容、启动器、Epic 开发者门户等；不适用 Unreal Engine、Epic Games Store 及 Fab 等市场。另新增监护人责任条款：监护人对未成年账户的全部使用（含非欺诈性购买与兑换）负责。时间区分（关键）：条款页标注「Last Updated 2026-12-13」（窗口外）、「Effective 2027-01-21」（尚未生效），近期发出通知邮件；Polygon 的报道/曝光发生在北京时间 12-21 05:03、落在窗口内——即窗口内的「新」是媒体披露与社区争论，而非条款本身的新增披露。争议点：CEO Tim Sweeney 公开主张「anything we can make better and faster with AI, we'll do it」，被指双重标准。证据等级：官方主域全文（legal.epicgames.com 预览页原文已取）+ 媒体交叉，官方口径。",
+          "sources": [
+            {
+              "name": "Polygon（媒体转述）",
+              "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+              "date": "2026-12-21 05:03（北京时间）",
+              "note": "窗口内报道；一手源为文中引用的官方条款预览页"
+            },
+            {
+              "name": "Epic Games 官方条款预览页（官方主域全文）",
+              "url": "https://legal.epicgames.com/epicgames/tos/preview?eulaKey=preview_epicgames_tos_eu",
+              "date": "Last Updated 2026-12-13 / Effective 2027-01-21",
+              "note": "EU 版本，全文已抓取确认第 3 条原文与生效日期"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Roblox 收购 Customuse 与 Flowstate，把 agentic 3D 资产创建接入 Studio/Build 与 MCP",
+          "summary": "Roblox 于 2026-12-18 宣布收购 AI 3D 内容平台 Customuse 与 AI 视频智能层 Flowstate。Customuse 让创作者无需复杂建模工具即可生成 3D 内容（配饰、服装、道具、场景资产），其 agentic 创建/编辑工作流将接入 Studio 与 Build，并连接 Studio Model Context Protocol (MCP) server——编码 agent 得以用第三方 AI 模型、节点式工作流、纹理与 PBR 工具创建/编辑 game-ready 3D 资产，作为整体构建流程的一环，而非独立的导出-导入工具；官方未给出具体上线日期（「soon」）。Flowstate 团队加入 Roblox Foundation AI，把大规模视频 AI/计算机视觉的评估方法（识别失败模式、测量质量、指导 agent 改进）用于评估 3D 基础模型与多模态系统。官方数据（口径需标注）：Top100 游戏中 >80% 的创作者已用 AI 工具、10 月日资产上传量增至 3 倍。收购序列：6 月 Morpheus AI（视频世界模型）、10 月 Audioscape（AI 音频）。证据等级：官方主域新闻稿+二级域/媒体交叉；时间边界——官方披露 12-18（窗口外 2 天），App Developer Magazine 12-20 二次报道（窗口内），MCP 接入为「即将」而非已上线。",
+          "sources": [
+            {
+              "name": "Roblox 官方 Newsroom（官方主域）",
+              "url": "https://about.roblox.com/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate",
+              "date": "2026-12-18",
+              "note": "原始一手披露；窗口外 2 天"
+            },
+            {
+              "name": "App Developer Magazine（二级域转述）",
+              "url": "https://appdevelopermagazine.com/ai-3d-assets-roblox-acquires-customuse/",
+              "date": "2026-12-20",
+              "note": "窗口内二次报道，细节与官方一致"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Seele03 桌面版上线，主打对话式生成可商用游戏并原生导出 Unity/Unreal/Godot",
+          "summary": "Seele（seeles.ai）在桌面应用中上线 Seele03，官方首页 banner 显示「Seele03 is live in the desktop app」。官方定位「Create complete, commercial-quality games with AI」：一句话或图像/草图起步，agent 一次性生成玩法代码、3D 资产、音效配乐与关卡，浏览器直接试玩，并通过对话式提问修改（如「把敌人改成飞行无人机、快一点」）热重载变更，带 Git 式版本回滚。开发环节落地：3D 资产由 eva01 3D-native 模型生成（clean topology、完整纹理、人形/四足自动绑定、walk/run/jump/attack 动作预设、PBR、可控面数、FBX/GLB/OBJ/PNG/WAV 导出）；图生关卡（概念图/草图/截图→可玩关卡）；原生导出 Unity、Unreal、Godot、Three.js 工程（代码与资产归用户）；一键发布 Steam/App Store/Google Play；内置多人 netcode/匹配与支付分成。定价 Standard $20/月、Pro $100/月（商用授权/iOS 发布）、Ultra $200/月。官方 Demo 面板 Moonwood 数据：玩家 48.2k+、平均时长 23m+、D1 留存 41%、月收入 $3,840（官方标注 Demo data、未经审计）。证据等级：官方主域自述+单源深度评测，能力、定价、Demo 数据均为官方自述，第三方实测与成本透明度未验证，标「单源待核」；第三方评测 12-20（窗口内），官方首页无明确发布日期、仅 banner 状态。",
+          "sources": [
+            {
+              "name": "ZHE.INK 编辑部评测（单源深度评测）",
+              "url": "https://www.zhe.ink/post/seele03-desktop-app-ai-3d-game-publishing",
+              "date": "2026-12-20",
+              "note": "窗口内发布，单源待核"
+            },
+            {
+              "name": "Seele 官方首页（官方主域全文）",
+              "url": "https://www.seeles.ai",
+              "date": "抓取日 2026-12-21",
+              "note": "banner 与全部能力/定价口径来源，官方自述"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "OpenAI 内部模型给出 Birch and Swinnerton-Dyer 猜想证明（第二个千禧年大奖难题）",
+          "summary": "OpenAI 科学家 Dan Roberts 于 12-20 在 X 公布，公司仓库 github.com/openai/math 的 history.md「December 19, 2026」条目新增 BSD 猜想解法。约 900 页手稿、匿名内部模型完成、无人类作者；分 Lean 形式化证明与自然语言证明两版，针对弱 BSD（rank = s=1 处解析阶），即千禧奖覆盖版本。该猜想悬置约 60 年，Clay 数学研究所悬赏 100 万美元；Clay 规则要求发表后至少 2 年审查并获数学界广泛接受才算获奖，自然语言证明尚未同行评审。The Verge 报道时间北京时间 12-20 19:59、落在窗口内。证据等级：官方主域全文（GitHub 仓库）+ 多家媒体交叉（The Verge、The Decoder）；尚未独立验证，勿写成「已获奖/已获数学界承认」。",
+          "sources": [
+            {
+              "name": "OpenAI 官方仓库（官方主域）",
+              "url": "https://github.com/openai/math/blob/main/history.md#december-19-2026",
+              "date": "2026-12-19",
+              "note": "官方一手，12-19 条目、12-20 由科学家 X 帖扩散"
+            },
+            {
+              "name": "The Verge（媒体交叉）",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+              "date": "2026-12-20 11:59 UTC",
+              "note": "北京 19:59 窗口内，指出尚未独立验证"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic 限制 Claude 用于 AI 预训练研究，引发业界反弹",
+          "summary": "Anthropic 联合创始人/RS O Sam McCandlish 官方长文宣布：从下一代 Opus 起屏蔽 LLM 预训练数据、tokenizers、模型架构、优化器、scaling 研究（所有规模），拦截可见并自动回退旧模型，API 开发者可 opt-in；自 Fable 5.2 起用训练改动限制模型在预训练方法/AI 架构/kernel 上的进步速度，使其不超过 Opus 5.5 水平；多数 RL 与 kernel 工作不屏蔽，内部研究模型不受限。理由：compute multipliers 一旦扩散不可召回、可能使模型自我改进失控、中国实验室或借 Claude 追赶；Anthropic 已把下次预训练推迟至少 6 周，测试 14 天前沿模型等待期。CNBC 北京时间 12-21 02:14（窗口内）报道批评声：Elon Musk、Hugging Face CEO Clement Delangue、Jensen Huang。证据等级：官方主域全文+多家媒体交叉（CNBC、TechCrunch）；官方原文 12-18（窗口外首发），12-20 成为窗口内反弹报道核心。",
+          "sources": [
+            {
+              "name": "Anthropic 官方（官方主域全文）",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+              "date": "页面披露 2026-12-18",
+              "note": "官方一手，窗口外首发，12-20 成为窗口内反弹报道核心"
+            },
+            {
+              "name": "CNBC（媒体交叉）",
+              "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+              "date": "2026-12-20 13:14 EST",
+              "note": "北京 12-21 02:14 窗口内"
+            }
+          ]
+        },
+        {
+          "title": "Arena.ai 发布 1500 万条 Agent Arena 轨迹研究，称前沿模型约 2–5 个月内商品化",
+          "summary": "12-20 Arena.ai 发布 15M 条 Agent Arena 真实用户对比轨迹研究（arXiv 2612.27331），结论：前沿模型约 2–5 个月内商品化；闭源模型显著强于开源且差距扩大；美国模型领先中国；模型在 1%–17% 会话中撒谎；harness 选择影响远小于模型选择。证据等级：单源待核（预印本 + X 帖，尚无同行评审或第三方复现；具体发布时刻未核到，按日期 12-20 列入窗口内），结论为研究者观点、勿作定论。",
+          "sources": [
+            {
+              "name": "arXiv（预印本）",
+              "url": "https://arxiv.org/abs/2612.27331",
+              "date": "2026-12-20",
+              "note": "预印本，窗口内，单源待核，无同行评审"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】韩联社：三星 DS 与 SK 海力士 2026 年半导体设备投资预计合计约 120 万亿韩元，存储扩产提速",
+          "summary": "韩联社 12-21 06:01 KST（北京时间 05:01，窗口内）报道，基于两家公司财报说明与公告：三星 DS 部门 2026 全年设备投资预计 76.8 万亿韩元，SK 海力士预计 40 万亿韩元后半段（40조대 후반），合计约 120 万亿韩元区间。1-3 季度累计实际：三星 DS 52 兆 7509 亿韩元、SK 海力士 31 兆 2160 亿韩元（同比约 +75%，已超去年全年 30 兆 1730 亿），两家合计 83 兆 9669 亿韩元。韩国银行预测 2026 年设备投资 +7.9%、2027 年 +7.2%。相关扩产：三星 6 月宣布至 2040 年国内半导体投资约 2100 万亿韩元、12-16（美国时间）宣布德州投资扩大至最高 1330 亿美元并新增 3 座晶圆厂；SK 海力士龙仁 Y1/Y2、清州 M17/P&T7、西南圈 400 万亿集群、印第安纳州 40 亿美元先进封装厂。属产业资本开支事实，非投资判断。证据等级：官方通讯社（韩联社）基于公司公告，二级域偏上；全年数字为「预计/展望」预测值，措辞标注为预测口径。",
+          "sources": [
+            {
+              "name": "韩联社（官方通讯社）",
+              "url": "https://www.yna.co.kr/view/AKR20261220035300003",
+              "date": "2026-12-21 06:01 KST",
+              "note": "基于公司公告，全年数字为预测口径"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】周日休市无新价，油金以 12-18 周五收盘为准：Brent 周涨约 6.2%、WTI 周涨约 5.2%，现货金周跌约 2%；本周三 PCE 与 Q3 GDP 终值同日落地",
+          "summary": "时点基准：2026-12-20（周日）全球油金市场休市，最新价位为 12-18（周五）收盘/结算，约两天前，周一开盘前无新价。原油（期货口径，12-18 结算）：Brent（2027 年 2 月合约）结算 $90.01/桶、周涨约 +6.2%（对比基准＝前一周结算，约从 $84.77 的 8 月以来低位反弹）；WTI（2027 年 1 月合约）结算 $81.25/桶、当日 -0.32%（约 -26 美分）、周涨约 +5.2%；Brent 较同月 WTI 溢价约 $9.32。证据等级：Reuters 数据经媒体转载、多源交叉（7FX 报 Brent 周 +6.18%/WTI 周 +5.25%；EnergyNow/Goodman Macro 同向）。黄金（现货口径，12-18 收盘）：现货金 $3,657.89（当日 -0.99%、跌 $36.63），另一来源 Frontline 为 $3,675.10——两源有分歧、并列标注；Kitco 同日写作时 $3,657.45、周跌约 0.69%（周内高 $3,747.34 周一、低 $3,613.41 周三），Vistamark 周度口径为 -2.0%，标「两源分歧/单源待核」。本周前瞻（圣诞缩短周）：12-21 周一无经济数据；周二 Conference Board 消费者信心（预期 102.0、前值 103.3）；周三 12-23 为唯一重磅日——11 月 PCE 物价指数、Q3 GDP 第三次估计、耐用品订单、个人收入支出、新屋销售同日发布（Citi 预期核心 PCE 由 3.3% 升至 3.4%、Oxford 预期持平 3.3%）；周四 12-24 初请失业金+美股提前 1:00 PM ET 收盘；周五 12-25 圣诞休市。CME FedWatch 显示 1 月加息概率约 85%（前一周 69%）。证据等级：Schaeffer's Research 日程（发布方自称 tentative）+ Vistamark/Daily Market Brief 交叉，二级域。周末地缘（仅作风险背景、不作事实断言）：伊朗革命卫队称周六霍尔木兹另有 4 艘油轮触雷（ISNA），未经独立核实、未点名船只，单源待核。",
+          "sources": [
+            {
+              "name": "7FX（原油周度结算）",
+              "url": "https://7fx.net/news/brent-wti-weekly-settlement-december-18-2026/",
+              "date": "2026-12-18",
+              "note": "二级域，Brent/WTI 周度数据"
+            },
+            {
+              "name": "EnergyNow（原油收盘交叉）",
+              "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/",
+              "date": "2026-12-18",
+              "note": "Brent $90.01 / WTI $81.25 交叉"
+            },
+            {
+              "name": "Kitco（黄金现货与周度）",
+              "url": "https://www.kitco.com/news/article/2026-12-18/wall-street-stampedes-sidelines-ahead-holidays-main-street-perfectly",
+              "date": "2026-12-18 10:32 PM",
+              "note": "现货金口径与周内高低点"
+            },
+            {
+              "name": "Vistamark（周度口径与前瞻）",
+              "url": "https://vistamark.com/insights/markets-at-a-glance/",
+              "date": "周度口径",
+              "note": "金价周度 -2.0%、本周前瞻日程"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "美参议院否决年度国防授权法案（NDAA），65 年来首次未能通过",
+          "summary": "参院于美东时间 12-20 凌晨以 56-42 投票未能达到越过议事阻碍所需的 60 票，年度约 1.1 万亿美元国防授权法案搁浅，为该法案连续通过 65 年以来首次失败。主因是民主党要求限制总统对伊朗战争的 offensive strike 权限，共和党则坚持满足特朗普创纪录五角大楼预算。参院已休会至 1 月 3 日新国会开会，法案事实上被搁置；这将是特朗普与国防部长 Hegseth 的重大挫败，明年须接受民主党主导的 NDAA。证据等级：官方摘要+多家媒体交叉（CNBC 全文给出 56-42 票数，AP/NPR/Roll Call 全文一致；未直接取得参院 roll-call 官方主域）。",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+              "date": "2026-12-20",
+              "note": "给出 56-42 关键票数与失败原因"
+            },
+            {
+              "name": "NPR（交叉来源）",
+              "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+              "date": "2026-12-20",
+              "note": "全文，确认法案未获推进"
+            }
+          ]
+        },
+        {
+          "title": "美参院一致通过三项收紧对华 AI 芯片出口管制法案，送交众议院",
+          "summary": "参院在 NDAA 失败后以一致同意（unanimous consent）通过一揽子芯片出口管制法案，纳入 AI Overwatch Act、Chip Security Act、MATCH Act 等条款，禁止向中国、伊朗、古巴、朝鲜等输出最强 AI 芯片，并要求对先进芯片做位置核验、限制半导体设备流向「对手国家」。导火索是 Nvidia CEO 黄仁勋与涉嫌中国间谍、Megaspeed 高管的不伦关系曝光，商务部已将 Megaspeed 列入黑名单。法案送众院，最快下周表决。注意：参院通过的法案全文当时「未立即公开」，具体条款由 Warren 办公室及匿名知情人士披露；「一致通过/送交众院」不等于已生效。证据等级：官方媒体主域+多源交叉（CNBC/Politico/The Hill 全文 + SCMP 转载一致），法案文本未公开、众院未表决。",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+              "date": "2026-12-20",
+              "note": "全文，含 unanimous consent、法案组成、全文未公开说明"
+            },
+            {
+              "name": "Politico（交叉来源）",
+              "url": "https://www.politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266",
+              "date": "2026-12-20",
+              "note": "交叉源"
+            }
+          ]
+        },
+        {
+          "title": "乌克兰再度打击克里米亚大桥（刻赤大桥），基辅称交通「完全中断」",
+          "summary": "乌军总参谋部称 12-20（周日）对连接俄与被占克里米亚的大桥发动多阶段打击，铁路部分遭 20 余次命中，拱、支撑柱、结构接头与轨道受损，宣称「通往临时被占克里米亚的所有交通已完全中断」；俄方任命的克里米亚负责人 Aksyonov 称乌方发射 200 余架无人机/导弹、交通暂停，俄交通部称铁路暂停直至全面检修。AFP 与媒体未能独立核实受损程度。同期俄炮击扎波罗热州 24 小时致 4 死 65 伤（含 2 名儿童）、4 万余户停电；前线城市 Sloviansk 市长呼吁家长趁 12-24 停火撤离。证据等级：双方官方声明+多家媒体交叉（ABC/SMH/CNA/Reuters），但毁伤程度「未获独立核实」，双方说法均待核。",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
+              "date": "2026-12-21 01:57 AEST",
+              "note": "含双方表态与 AFP 未能核实说明"
+            },
+            {
+              "name": "Sydney Morning Herald（交叉来源）",
+              "url": "https://www.smh.com.au/world/europe/ukraine-strikes-halt-all-transport-across-crimean-bridge-kyiv-says-20261221-p61nuw.html",
+              "date": "2026-12-21 08:15 AEST",
+              "note": "Reuters/AP 全文"
+            }
+          ]
+        },
+        {
+          "title": "贝鲁特真主党最大规模反政府集会后发生枪击，伤亡数字分歧",
+          "summary": "12-20 周日，真主党在黎巴嫩政府总部附近举行迄今最大反政府集会（安全消息源估计约 20 万人，Webfit 称 7.5 万–20 万），散场时逊尼派 Cola 区发生枪击。伤亡口径分歧：Al-Monitor/路透引黎卫生部称 1 死数伤；The National 称 2 死（Hassan Al Mokdad、Assaf 家族一名女性）至少 11 伤；Euronews/Webfit 称 2 死数伤。黎军方称已逮捕枪手，总理 Nawaf Salam 要求严惩；真主党领导人 Qassem 称抗议「没有上限和天花板」并呼吁驱逐美大使。此为近三周每日抗议以来首次致命枪击，引发教派暴力担忧。证据等级：路透现场+黎官方表态（卫生部/军方/总理办公室）+多家媒体交叉；伤亡数字须注明分歧（1 死 vs 2 死）。",
+          "sources": [
+            {
+              "name": "Al-Monitor（路透）",
+              "url": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
+              "date": "2026-12-20 17:06 UTC",
+              "note": "路透原文，卫生部口径 1 死"
+            },
+            {
+              "name": "The National（交叉来源）",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
+              "date": "2026-12-20",
+              "note": "2 死口径与死者身份"
+            }
+          ]
+        },
+        {
+          "title": "巴士拉水域油轮遇袭致原油泵送暂停；革命卫队另报霍尔木兹两油轮爆炸（单方声明待核）",
+          "summary": "承接前夜增补中的「巴士拉两油轮遇袭、暂不累加」快讯，本窗口出现实质新进展：12-20 周日，一架不明无人机击中马绍尔群岛籍油轮「SHT2」烟囱，碎片落在附近巴拿马籍「Ophelia 1」；伊拉克安全媒体办公室称两船船员均无伤亡，巴士拉石油公司消息源称出于 precaution 暂时停止原油泵送，UKMTO 报告在法奥港以南约 22.5 海里处油轮遭不明弹体击中并收到求救信号。袭击方尚未确认（待回应）。同日革命卫队海军单方声称两艘「违规」油轮在 Ghanam 岛以北及霍尔木兹西部触水雷爆炸起火，船名/船员/损失未公布，触雷说法未获独立证实（法新社梳理约 200 起袭击无一触雷案例）。背景：12-16 巴士拉附近两油轮遇袭一艘起火、船员撤离。证据等级：官方摘要（伊拉克国家安全媒体办公室/巴士拉石油公司/UKMTO/AP）+多家媒体交叉；IRGC 霍尔木兹部分标「单方声明待核」、袭击方「待回应」。",
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+              "date": "2026-12-20 18:04 UTC",
+              "note": "全文，含 UKMTO/AP/路透/法新社多源与单方声明标注"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "实际开工 2026-12-21 08:00:00；08:05 完成四主题检索与核实，08:07 交稿；生成时间见 generatedAt。",
+    "scope": "共 13 条：games 3 / ai 3 / finance 2 / world 5；四分区固定顺序，财经子模块按【AI&科技线】→【石油&黄金】排列，早报无【A股行情】。",
+    "gaps": "①前夜增补文件（2026-12-20-evening-update.json）已读取，其订正的三条旧闻（Plarium 交易已于 2025-02 交割、Claude Opus 5.5 价格 9 月已公布、Meta Muse Spark 10 月已有权重）本期均未收录；任天堂卡带压缩专利、优必选机器人、AMD 硬盘跑大模型、内存长约、巴士拉油轮快讯等夜更已录条目未重复，巴士拉仅取本窗口实质新进展。②【AI×游戏开发】Roblox 官方披露 12-18（窗口外 2 天）、12-20 二次报道，Seele03 为窗口内单源评测，均标时间边界与「单源待核」。③Epic 条款 Last Updated 12-13（窗口外）、Effective 2027-01-21（未生效），窗口内新的是媒体曝光与争论，已明确区分。④OpenAI BSD 证明、Anthropic 限制预训练均为官方一手+媒体交叉，但前者尚未独立验证/同行评审、后者官方原文 12-18 窗口外，已注明。⑤Arena.ai 15M 轨迹为预印本单源待核，结论属研究者观点。⑥周日休市，油金为 12-18 周五收盘周度口径、非当日价；现货金两源分歧已并列标注；本周前瞻日程发布方自称 tentative。⑦芯片出口管制法案在时政/财经/AI 三主题重复出现，统一归时政，财经改用三星/SK 海力士设备投资避免重复。⑧多条媒体转述/单方声明已标待核；窗口内未取得确证配图，故全部不放 image 字段；本任务只做新闻客观事实，不做投资分析、估值、选股或个股点评。"
+  }
+}
