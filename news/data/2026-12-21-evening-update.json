@@ -1,0 +1,192 @@
+{
+  "issue": "2026-12-21-evening",
+  "baseGeneratedAt": "2026-12-21 17:07 CST",
+  "label": "夜间增补 · 模型用量、游戏制作与盘后公告",
+  "note": "截至今晚，未看到能改变原三项判断的交付或盈利证据。中国移动同批采购新增另一家中标方的公告，已单列说明。海外核对了模型平台、开发者仓库及日韩游戏媒体，部分订阅未能刷新。口罩哥、奥特之父、MR Dang、史诗级韭菜未核到今天可引用的新原帖，微博线索缺精确发帖时间。",
+  "sections": [
+    {
+      "id": "horizon",
+      "title": "AI 与游戏｜从工具到付费",
+      "items": [
+        {
+          "title": "DeepSeek占据调用榜前三，个人用户付费仍待确认",
+          "summary": "截至12月20日的一周，OpenRouter榜首的V4.1 Flash 1214处理约110万亿个词元，旧版1017的用量却下降40%。这是单个平台的用量，可能包含版本迁移。21日20:02，IT之家转述晚点称网页和应用拟在免费额度用完后提供自选按量付费。尚未核到官方上线说明，不能拿开发者调用量估算个人收入。",
+          "sources": [
+            {
+              "name": "OpenRouter · 截至20日的周榜，随时间更新",
+              "url": "https://openrouter.ai/rankings"
+            },
+            {
+              "name": "DeepSeek · 12月14日版本说明",
+              "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/"
+            },
+            {
+              "name": "IT之家 · 转述晚点消息",
+              "url": "https://www.ithome.com/1/045/360.htm"
+            },
+            {
+              "name": "DeepSeek · 开发者接口价格",
+              "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
+            }
+          ]
+        },
+        {
+          "title": "腾讯云定下两个旧版Flash的停用日",
+          "summary": "21日17:56 已有公开报道。腾讯云将在2027年1月22日零时下线V4.1-Flash-1017与不带日期的V4.1-Flash，仅符合条件的用户会自动迁移到届时新版。游戏团队若用它生成角色对白，先用同一组剧情测试角色口吻、响应时间和每千轮费用。",
+          "sources": [
+            {
+              "name": "腾讯云 · 范围与切换条件",
+              "url": "https://cloud.tencent.com/announce/detail/2632"
+            },
+            {
+              "name": "金十 · 17:56 报道",
+              "url": "https://flash.jin10.com/detail/20261221175600115800"
+            }
+          ]
+        },
+        {
+          "title": "ActionMeshV2让已有的3D角色跟着视频动",
+          "summary": "补录。论文于北京时间12月18日03:07提交，今晚核到代码和模型权重。团队把角色外形固定下来，每帧用128个控制点描述动作。做游戏原型时可以拿同一只怪物试跑、跳、转身，比较脚底打滑和穿模要修几分钟。演示还不能证明能省下量产工时。",
+          "sources": [
+            {
+              "name": "作者 · 动作演示",
+              "url": "https://actionmeshv2.rsabathier.com/"
+            },
+            {
+              "name": "论文 · 提交记录与方法",
+              "url": "https://arxiv.org/abs/2612.29558"
+            },
+            {
+              "name": "研究团队 · 代码",
+              "url": "https://github.com/facebookresearch/ActionMeshV2"
+            },
+            {
+              "name": "模型权重",
+              "url": "https://huggingface.co/facebook/ActionMeshV2"
+            }
+          ]
+        },
+        {
+          "title": "Steam每百款新游戏，约44款披露使用生成式AI",
+          "summary": "补录韩国GameMeca于21日16:02（北京时间）报道的统计。年内34,823款新作中，15,220款披露使用生成式AI。这是开发者自报，不能推算成AI独立制作的比例。对小团队，更值得对比的是相同推广预算下，每千次商店曝光带来的试玩和愿望单有没有变少。",
+          "sources": [
+            {
+              "name": "GameMeca · 截至21日的统计和披露范围",
+              "url": "https://www.gamemeca.com/view.php?gid=1786090"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "盘后核对｜合同、订单与反证",
+      "items": [
+        {
+          "title": "大华再报36.94亿元，仍是中国移动同一批采购",
+          "summary": "19:37 可核。大华旗下华启智慧收到中标通知，金额含税，最终看合同。12月15日的候选名单已同时列出华启智慧和长江计算。今晚确认的是另一家供应商的份额，不能给行业多算一轮采购，也未披露烽火的交付进度。",
+          "sources": [
+            {
+              "name": "大华股份 · 中标暨关联交易公告",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202612211832955338_1.pdf"
+            },
+            {
+              "name": "证券时报 · 15日七家候选名单",
+              "url": "https://www.stcn.com/article/detail/4382635.html"
+            },
+            {
+              "name": "财联社 · 19:37中标报道",
+              "url": "https://m.cls.cn/detail/2568069"
+            }
+          ]
+        },
+        {
+          "title": "上海精测与老客户签下1.58亿元量测设备合同",
+          "summary": "19:14 可核。上海精测签下多份合同，设备用于检查晶圆薄膜厚度和微小图形尺寸。客户身份保密，交付期限为订单生效后六个月。下一步核对按期交货和客户验收，不能由此认定某家晶圆厂正在扩产。",
+          "sources": [
+            {
+              "name": "精测电子 · 合同和交付条款",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202612211832954764_1.pdf"
+            },
+            {
+              "name": "财联社 · 19:14合同报道",
+              "url": "https://m.cls.cn/detail/2568048"
+            }
+          ]
+        },
+        {
+          "title": "天阳科技签下6.94亿元算力服务，先看设备能否按期到位",
+          "summary": "21日晚披露，天阳与云粒智慧于18日签约。公司称对今年利润影响不大，若未按期备好设备，存在承担相关总价款20%违约金的风险。另一份公告涉及10月GPU采购宣传的风险披露，监管部门已事先告知拟处罚，尚非最终决定。两件事不能混为一谈。",
+          "sources": [
+            {
+              "name": "天阳科技 · 算力云服务协议",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202612211832952244_1.pdf"
+            },
+            {
+              "name": "天阳科技 · 行政处罚事先告知",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202612211832955448_1.pdf"
+            }
+          ]
+        },
+        {
+          "title": "二六三澄清，邮箱能拦钓鱼邮件，没带来单独的网安订单",
+          "summary": "20:22 可核。公司说明，邮箱里的防护功能没有单独签约或收费，也没有量子科技相关收入。判断一家公司是否真能从新需求赚钱，先找客户有没有为这项功能另付一笔钱。",
+          "sources": [
+            {
+              "name": "二六三 · 异动公告",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202612211832956649_1.pdf"
+            },
+            {
+              "name": "财联社 · 20:22业务澄清",
+              "url": "https://m.cls.cn/detail/2568103"
+            }
+          ]
+        },
+        {
+          "title": "黄金夜盘走低，原油还要等实际装船数据",
+          "summary": "20:02，上海黄金交易所黄金延期合约盘初报789.37元／克，跌0.75%，与下午的美元现货金口径不同。晚间披露的沙特原油库存增加约4,642万桶，统计月份是10月。它解释不了本周海湾运输受阻多少，仍要看巴士拉装船量。",
+          "sources": [
+            {
+              "name": "金十 · 黄金延期合约盘初",
+              "url": "https://flash.jin10.com/detail/20261221200225214800"
+            },
+            {
+              "name": "金十 · 转引JODI十月库存",
+              "url": "https://flash.jin10.com/detail/20261221200220409800"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区观点｜触觉传感",
+      "items": [
+        {
+          "title": "特斯拉招智能织物工程师，离机器人用上电子皮肤还有多远？",
+          "summary": "韭研公社「戈壁淘金」21日10:07和12:51两次转载，把招聘解读为机器人触觉量产提速。两帖按同一线索计。能核到的是织物传感打样和供应商工艺岗位，穿戴产品也能用这套工艺。下一步看是否明确用于人形机器人、能否通过反复弯折测试，以及谁拿到付费试单。",
+          "sources": [
+            {
+              "name": "戈壁淘金 · 10:07转载",
+              "url": "https://www.jiuyangongshe.com/a/2zdp8akrhtc"
+            },
+            {
+              "name": "同一作者 · 12:51转载",
+              "url": "https://www.jiuyangongshe.com/a/1hzrz9d7a2z"
+            },
+            {
+              "name": "特斯拉 · 织物传感器打样岗位",
+              "url": "https://www.tesla.com/en_QA/careers/search/job/textile-sensor-prototyping-technician-292820"
+            },
+            {
+              "name": "Simplify · 智能织物供应商岗位职责",
+              "url": "https://simplify.jobs/p/b6ef76dd-1008-499f-8eb4-2d4f23e24f87/Supplier-Industrialization-Engineer"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-21 21:44",
+  "generatedAt": "2026-12-21 21:44"
+}
