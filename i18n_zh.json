@@ -1390,5 +1390,33 @@
   "crazygames:scrap-wild-mfd": {
     "title": "废土狂想",
     "desc": ""
+  },
+  "crazygames:bubble-shooter-classic": {
+    "title": "泡泡射击",
+    "desc": ""
+  },
+  "crazygames:mister-mine": {
+    "title": "矿先生",
+    "desc": ""
+  },
+  "crazygames:wood-block-journey": {
+    "title": "木块之旅",
+    "desc": ""
+  },
+  "crazygames:mahjong-tower-2": {
+    "title": "麻将塔",
+    "desc": ""
+  },
+  "crazygames:bubble-story": {
+    "title": "泡泡故事",
+    "desc": ""
+  },
+  "crazygames:snow-rider-3d": {
+    "title": "雪地飞驰3D",
+    "desc": "《雪地飞驰3D》是一款激动人心的街机速度游戏，你将驾驶雪橇穿越充满障碍的惊险山坡，享受雪地乐趣。你的目标是躲避迎面而来的障碍物，并在途中收集奖励，同时在雪坡上疾驰而下。"
+  },
+  "crazygames:daily-puzzle": {
+    "title": "每日拼图",
+    "desc": ""
   }
 }
