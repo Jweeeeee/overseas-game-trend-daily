@@ -1,0 +1,305 @@
+{
+  "id": "2026-12-22-morning",
+  "type": "早报",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22 08:05 CST",
+  "window": "2026-12-21 17:00 - 2026-12-22 08:00（衔接上期晚报 17:07 后夜间与隔夜欧美动态；12-22 周二开工）。本期实际 08:00 开工。",
+  "highlights": [
+    "【AI×游戏开发】OpenAI Voyager/GPT-Ada 两周做出两款可玩 3D 游戏（CRITTERZ Island、UE5.9 Bite Size Town），主打可编辑资产+引擎工作流，数字为厂商自述。",
+    "OpenAI 发布 GPT-6.2 Cyber 自动挖洞打补丁；Anthropic 发布 Claude Opus 5.6/Sonnet 5.6 并推出 Claude 3D Builds；agentic-awesome-skills v23.0.0 一次新增 17 个 skill。",
+    "美众院 331:0 通过芯片出口管制法案送交特朗普；现货金 12-21 收盘跌 1.08% 至 3618.68 美元创 12-02 以来最低；特朗普对进口无烟煤加征 100% 关税；苏丹金矿坍塌伤亡口径分歧；SpaceX 星舰第 16 飞成功塔捕助推器。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】OpenAI 推出 Voyager 早期访问与首款模型 GPT-Ada：两周做出两款可玩 3D 游戏，主打「可编辑资产 + 引擎工作流」",
+          "summary": "2026-12-21（二级报道 14:00 UTC＝22:00 北京、23:01＝次日 07:01 北京，均在窗口内）。OpenAI 面向少数企业/研究机构推出邀请制 Voyager，首款模型 GPT-Ada 拟接入 Codex、OpenAI API 与合作平台，暂无公开定价/公开 API。游戏开发落地：与 Native Foreign、Amersia 合作为动画电影 CRITTERZ 做 CRITTERZ Island（约 1.8GB 研究预览，Mac/Windows 可下载，除音乐外角色、动画、环境、玩法全部由模型生成；从 2D 片段提取动作节奏生成 3D 角色 Skye，生成山脊地形、滑翔机风场物理与可交互植被着色器；Codex 另做角色表情编辑器与对话/寻路转任务线的 3D 映射工具，后者称 1 小时内完成）；与 Epic Games 交流、在 UE5.9 从零做 Bite Size Town（GPT-Ada 4 小时完成一只木鸭模型及动画，含 16 大块/37 碎片并配置 Unreal Chaos Physics，同类方法扩展至约 600 个物件）；Blender 车辆场景按每轮胎每秒 480 次检测路面生成物理模拟、以代码生成全部 12 条音轨且保持可编辑。口径：官方主域 openai.com/index/voyager/ 与 /index/next-generation-game-development/ 已定位但 web_fetch 被 Cloudflare 拦截未能直读，按「官方摘要+媒体交叉」采用两家二级来源；全部性能与工时数字为 OpenAI 及合作方自述，无独立评测（无公开 API、第三方无法复测），部分演示使用未命名「候选模型」而非 GPT-Ada，标「厂商自述/单源待核」。证据等级：官方摘要+媒体交叉。",
+          "sources": [
+            {
+              "name": "The Independent AI（二级转述，转引官方原文）",
+              "url": "https://theindependentai.com/news/2026-12-21/openai-gpt-ada-voyager-3d-game-development",
+              "date": "2026-12-21",
+              "note": "转引官方 /index/voyager/ 与 /index/next-generation-game-development/"
+            },
+            {
+              "name": "BlueWillow AI（二级转述）",
+              "url": "https://bluewillow.ai/briefings/openai-launches-gpt-ada-targeting-3d-world-generation-and-aaa-game-productio",
+              "date": "2026-12-21 14:00 UTC",
+              "note": "窗口内二次报道，数字与另一二级源一致"
+            }
+          ]
+        },
+        {
+          "title": "网易《Destiny: Rising》宣布停服：12-20 22:00 PST 停充值和下载，2027-02-21 关服，上线不足两年",
+          "summary": "时间边界：游戏内停服通知与「禁止充值/新注册、各平台下架」生效于 2026-12-20 22:00 PST（＝北京 12-21 14:00，略早于窗口起点 17:00），但玩家截图于 12-21 早间 PT（北京 12-21 晚至 12-22 凌晨）扩散、媒体集中核实报道在 12-21，属窗口内曝光/发酵。关键口径：Bungie 授权、网易开发发行的 F2P 手游（2025 年 8 月全球上线，可用 MuMuPlayer 模拟器在 PC 玩），最终赛季第 7 季「Season of Afterglow」自 2026-12-24 维护后持续至 2027-02-21 23:00 PST（UTC-8）关服；通知未说明停服原因；美国 App Store/Google Play 页面周一晨已显示 not found。证据等级：游戏内官方通知原文被逐字引用并由 Inven Global、MobileGamer.biz、MMOhuts 等多媒体交叉，但截至周一晨官网 playdestinyrising.com 与官方 X 尚未发布公告，标「官方游戏内通知+媒体交叉，官方站/X 未同步」。",
+          "sources": [
+            {
+              "name": "Inven Global（媒体交叉）",
+              "url": "https://www.invenglobal.com/articles/30310/destiny-rising-shuts-down-february-21-after-less-than-two-years",
+              "date": "2026-12-21",
+              "note": "停服时间与最终赛季安排"
+            },
+            {
+              "name": "MobileGamer.biz（媒体交叉）",
+              "url": "https://mobilegamer.biz/netease-bungie-collab-destiny-rising-is-shutting-down/",
+              "date": "2026-12-21 10:56:38 WP",
+              "note": "确认停服与平台下架"
+            }
+          ]
+        },
+        {
+          "title": "tinyBuild 治愈系维修模拟《ReStory: Chill Repair Shop》12-21 登陆 iOS/Android，Steam 已售 75 万份并支持局域网存档迁移",
+          "summary": "2026-12-21（Games Press 官方新闻稿 21/12/2026；Pixel Herald 16:49，窗口内）。休闲/模拟手游买量与转化要点：PC 版 2026 年早些时候上线 Steam，发行商 tinyBuild 称销量 75 万份、Steam 好评率 96%（压倒性好评）、OpenCritic 86 分；手游为买断制，官方稿标 iOS $8.99、Android $9.99，但 Pixel Herald 核查美国 App Store 与 Google Play 实时标价均为 $9.99（口径冲突，以商店页为准）；支持 PC 与手机同一局域网下从主菜单 Transfer Saves 迁移 Steam 存档，含经授权 Atari 主机等 Y2K 设备维修与分支剧情，开发方称本周晚些时候推冬季假日更新。证据等级：官方新闻稿（Games Press 分发）+ 商店页 + Pixel Herald 交叉，属官方摘要+媒体交叉；75 万销量与 96%/86 分为发行商自述口径。",
+          "sources": [
+            {
+              "name": "Games Press（tinyBuild 官方新闻稿）",
+              "url": "https://www.gamespress.com/Critically-Acclaimed-Electronics-Repair-Shop-Simulator-ReStory-Launche",
+              "date": "2026-12-21",
+              "note": "官方分发稿，销量/好评率/定价口径来源"
+            },
+            {
+              "name": "Pixel Herald（媒体交叉）",
+              "url": "https://pixelherald.com/restory-launches-on-mobile-with-steam-save-transfers/",
+              "date": "2026-12-21",
+              "note": "商店实时标价核查与存档迁移"
+            },
+            {
+              "name": "US App Store（商店页）",
+              "url": "https://apps.apple.com/us/app/restory-chill-repair-shop/id6831212598",
+              "date": "抓取日 2026-12-22",
+              "note": "实时标价 $9.99"
+            },
+            {
+              "name": "Google Play（商店页）",
+              "url": "https://play.google.com/store/apps/details?id=com.tinybuild.restory&hl=en_US&gl=US",
+              "date": "抓取日 2026-12-22",
+              "note": "实时标价 $9.99"
+            }
+          ]
+        },
+        {
+          "title": "Splitgate 开发商 1047 Games 放弃 live-service，转做 10 美元以下买断制 P2P 独立游戏，团队由约 90 人缩至约 25 人",
+          "summary": "GamesIndustry.biz 北京时间 12-21 19:19（窗口内）报道：1047 Games 表示不再做 live-service 标题，转向 10 美元以下的买断制 P2P 独立游戏；团队规模从约 90 人缩减至约 25 人，不再承担服务器成本。发行方称「我们是个没有服务器成本的小团队，不需要卖出数百万份」。属商业模式转向的小案例，对休闲/独立手游的成本结构与变现取舍有参考。证据等级：媒体转述（GamesIndustry.biz 单一专访，标单源待核），未涉及投资判断。",
+          "sources": [
+            {
+              "name": "GamesIndustry.biz（媒体转述）",
+              "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
+              "date": "2026-12-21 11:19 GMT",
+              "note": "单一专访，单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "OpenAI 发布 GPT-6.2 Cyber：无需源码即可对编译软件与固件挖漏洞、自动打补丁并验证补丁",
+          "summary": "12-21 发布（SiliconANGLE 更新 18:29 EST＝北京 12-22 07:29，窗口内）。ExploitBench Plus（已知 Chrome 漏洞→任意代码执行）成功率 82.7%，对比 Gemini Titanium 63.5%、Claude Mythos 5.2 为 36.5%，输出 token 不到 Titanium 的 1/5。ExploitGym 标准配置最高推理强度成功开发利用 78.3%，开启 ASLR/栈保护后降至 75.4%（仅 -2.9 个百分点；上一代 GPT-6 Cyber 同条件降 13.7 个百分点）。内部测试自主串联内核与用户态 6 个漏洞取得无凭据 root；另在约 2 小时内找到某防火墙认证绕过（GPT-6 Cyber 通宵未果）。初期仅向 Daybreak Red 选定客户及 Amazon Bedrock 开放；配套收紧账户安全、破密风险防护，推出面向合法研究者的 Daybreak for Cryptography 试点。定价未披露。证据等级：官方发布页 openai.com/index/introducing-gpt-6-2-cyber/ 存在但抓取遇验证页未直读，以媒体转述（含官方原文链接与具名引语）为主，标「官方页待直读复核」。",
+          "sources": [
+            {
+              "name": "SiliconANGLE（媒体转述）",
+              "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/",
+              "date": "2026-12-21 18:29 EST",
+              "note": "文中给出官方发布链接、基准数字与具名引语；官方页抓取遇验证页"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic 正式发布 Claude Opus 5.6 与 Sonnet 5.6，新增 Claude 3D Builds 工件类型；Sonnet 5.6 成为免费档默认模型",
+          "summary": "12-21 发布（媒体更新 17:30 EST＝北京 12-22 06:30，窗口内）。Opus 5.6 主打编码/分析/设计与视觉空间感知：FrontierCode 2.0 得 57.6%（GPT-6.3 Astra 44.1%、Gemini 4 Neon 46.2%）、Terminal-Bench 4.1 得 73%（Astra 67.3%）；高推理档在 Artificial Analysis Intelligence Index 上以约 1/3 成本追平 Astra 最佳成绩。Sonnet 5.6 成为免费档默认模型，FrontierCode 2.0 中档由 Sonnet 5.5 的 15% 提至 47%；Anthropic 测试中 Sonnet 5.6 比 5.5 多修复 34% 应用设计缺陷。两款均支持 Claude 3D Builds（自然语言生成/迭代/导出可用于搭建或 3D 打印的模型）并在 Claude Duet 主动式 Agent 中上线。安全侧：新增分类器将密码学/数论/复杂度理论/量子算法研究请求转给旧模型；上期已发的预训练研究拦截分类器仅作用于 Opus 5.6、预计影响 <0.1% 会话，微调与传统 ML 不受影响，Anthropic 承认批评但坚持决定并称已把下一次大规模预训练推迟至少 6 周。价格不变：Opus 输入 $4/百万 token、输出 $20/百万；Sonnet $2/$10。证据等级：Anthropic 官方主域直读（官方摘要，最高级）+ 媒体详述基准与定价。去重说明：上期已发 Opus 5.5 与「限制 Claude 用于 AI 预训练研究」，本条为新一代模型正式发布的实质新进展。",
+          "sources": [
+            {
+              "name": "Anthropic 官方公告（官方主域）",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "date": "2026-12-21",
+              "note": "官方主域直读，模型/定价/安全口径来源"
+            },
+            {
+              "name": "SiliconANGLE（媒体交叉）",
+              "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+              "date": "2026-12-21 17:30 EST",
+              "note": "基准数字与批评背景；Bloomberg 同日另有报道但抓取遇反爬验证页"
+            }
+          ]
+        },
+        {
+          "title": "agentic-awesome-skills 发布 v23.0.0：一次新增 17 个 skill，目录 3,882→3,899",
+          "summary": "GitHub 官方 release（commit 70e76e0，GPG 已验证签名）。新增含 paper-research（跨 arXiv/OpenAlex/Crossref/OpenReview/Europe PMC 检索、引文审计与 BibTeX/RIS 输出）、mocktrap（阻断 Agent 伪造绿色测试）、defend-and-log（AWS/Azure/GCP/Cloudflare/K8s 默认关闭日志审计）、ios-build-and-test、staticbox、gh-prloop、local-video-multilang-dub-sync 等；同时恢复 1,692 项 skill 许可证与 356 项 guide 许可证，Core 增加搜索结果分类器与发布时目录校验。时间点：页面显示 released this 21 Dec 17:19，未标时区；按 UTC 折算约北京 12-22 01:19、按美东折算约 12-22 06:19，两种口径均在窗口内。证据等级：一手来源（GitHub 官方仓库 release 正文，已 web_fetch 直读）。",
+          "sources": [
+            {
+              "name": "GitHub（官方仓库 release 正文）",
+              "url": "https://github.com/sickn33/agentic-awesome-skills/releases",
+              "date": "release v23.0.0，2026-12-21",
+              "note": "官方一手直读；时间戳时区未在页面标明，按两种口径折算均在窗口内"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】美国众议院 331:0 通过芯片出口管制法案并送交特朗普，较上期「参院版本」构成实质新进展",
+          "summary": "美东 12-21（北京 12-22 凌晨），美国众议院以 331 票赞成、0 票反对通过全面芯片出口管制法案并送交总统特朗普；白宫尚未立即回应特朗普是否计划签署（待回应、不推断）。法案上周日已获参议院一致通过，本次为「众院通过并送交总统」的实质新进展。法案赋予国会对先进芯片出口的监管权、要求企业追踪芯片流向打击走私，并施压盟友进一步限制先进芯片制造设备的销售与维修；条款纳入《人工智能监督法案》(AI Overwatch Act)、《芯片安全法案》(Chip Security Act)、《匹配法案》(Match Act)，据报道涉及阿斯麦(ASML)浸没式深紫外光刻设备及日本芯片设备制造商。时点：报道发布北京 12-22 07:34，窗口内。性质：科技政策立法客观事实，非模型/产品本身，无涨跌归因与个股判断。证据等级：A（高）——原文经 web_fetch 核实、援引路透社并有多源交叉印证 331:0。去重说明：上期已发参院版本，本期取众院通过的实质新进展；该事件在 AI/时政子任务均出现，统一归本子模块避免三主题重复。",
+          "sources": [
+            {
+              "name": "财闻／东方财富",
+              "url": "https://finance.eastmoney.com/a/202612223960662058.html",
+              "date": "2026-12-22 07:34",
+              "note": "原文核实，331 票全票通过、送交特朗普、三项法案名称及对 ASML/日本设备商影响"
+            },
+            {
+              "name": "Reuters（NewsBreak 转载）",
+              "url": "https://newsbreak.com/reuters-555486/5083827546341-us-house-of-representatives-approves-chips-export-control-legislation",
+              "date": "2026-12-21",
+              "note": "路透原稿转载，确认众院通过；reuters.com 直抓 401，仅作标题与摘要佐证"
+            },
+            {
+              "name": "Chipdispatch",
+              "url": "https://chipdispatch.com/articles/331-0-vote-advances-china-bound-ai-chip-export-curbs",
+              "date": "2026-12-21",
+              "note": "独立交叉印证 331:0 与法案内容，细节未写入摘要"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-21 收盘现货金跌 1.08% 至 3618.68 美元/盎司（12-02 以来最低），布油微涨；12-22 亚市早盘金价约 3622.50",
+          "summary": "黄金（现货 XAU/USD 口径）：12-21 周一收盘 3618.68 美元/盎司，较上周五收盘 -1.08%，盘中最低 3612.01 为 12-02 以来最低；12-22 亚市早盘约 3622.50。对比基准＝上周五收盘；时点＝12-21 收盘/12-22 早盘；口径＝现货。交叉：中新经纬/东方财富 06:26 报现货金跌超 1%、报 3618.80；ausecure 报周五 3657.15→周一 3618.15（-1.07%），各源约 0.6 美元差异已标注。原油（期货口径）：布伦特 12-21 收盘两源口径不一——汇通网 90.72（+0.29%）、中新经纬引 ICE 2 月合约 90.61（+0.66%），属不同合约/快照，并列标注不硬编单一值；WTI 汇通 81.81（+0.94%）、中新经纬引 NYMEX 1 月合约 81.94（+0.85%）。证据等级：黄金 A（多源交叉，vendor 差异约 0.6 美元）、原油 B（布油收盘两源口径矛盾，并列待核）。未做涨跌归因、无炒作判断与投资建议。缺口：结构化数据源 westockdata CLI 安装被阻断（SHA256 清单校验失败，疑似发布源被篡改），按纪律未绕过、改用 web_search/web_fetch 取证并标注。",
+          "sources": [
+            {
+              "name": "汇通网／网易《12月22日财经早餐》",
+              "url": "http://www.163.com/dy/article/LEO2O5150519ALI0.html",
+              "date": "2026-12-22 07:18",
+              "note": "原文核实，金/油收盘价、涨跌幅与亚市早盘快照"
+            },
+            {
+              "name": "中新经纬／东方财富《美股收盘》",
+              "url": "https://finance.eastmoney.com/a/202612223960622169.html",
+              "date": "2026-12-22 06:26",
+              "note": "ICE 布油 2 月 90.61(+0.66%)、NYMEX 轻质原油 1 月 81.94(+0.85%)、现货金 3618.80"
+            },
+            {
+              "name": "ausecure",
+              "url": "https://ausecure.com/gold-market-close-dec-21-2026",
+              "date": "2026-12-21",
+              "note": "仅搜索摘要未抓原文，佐证周五 3657.15→周一 3618.15(-1.07%)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "特朗普签署公告：对进口无烟煤加征 100% 关税，2027-01-11 生效",
+          "summary": "白宫 12-21 发布公告（Proclamation），依《贸易扩张法》第 232 条、商务部调查后对无烟煤进口加征 100% from ad valorem 关税；美东 2027-01-11 00:01 生效，在现有关税之外叠加。日、韩、台湾、瑞士、列支敦士登、欧盟成员国合计税率封顶 15%，英国 10%。理由为国家安全（无烟煤用于电弧炉炼钢，支撑海军舰艇/装甲/基建）；公告称进口激增已致美国无烟煤贸易顺差下降 43%，并指示商务部长与贸易代表启动谈判，180 天内无协议可再加码。时点：公告落款 12-21，路透 12-21 21:58 UTC（北京 12-22 05:58）发稿。证据等级：官方主域（whitehouse.gov 公告原文）+ 路透交叉，最高级。",
+          "sources": [
+            {
+              "name": "白宫（官方主域公告原文）",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+              "date": "2026-12-21",
+              "note": "官方原文已抓取核实"
+            },
+            {
+              "name": "Reuters（Yahoo 转载）",
+              "url": "https://news.yahoo.com/trump-imposes-100-tariff-us-214101597.html",
+              "date": "2026-12-21",
+              "note": "交叉印证，含各国税率上限"
+            }
+          ]
+        },
+        {
+          "title": "联合国安理会通过第 2846 号决议，推荐圭亚那籍波拉德任联合国代理秘书长（两个月）",
+          "summary": "安理会 12-21 下午（纽约时间）闭门会议以鼓掌方式通过第 2846 号决议，因秘书长人选未能达成共识，推荐现任副秘书长凯瑟琳·波拉德（Catherine Pollard，圭亚那籍，66 岁）出任代理秘书长，任期 2027-01-01 至 2027-02-28；决议明确代理秘书长不作为下一任秘书长人选考虑。由本月安理会轮值主席国利比里亚常驻代表 Lewis Brown II 宣布。时点：新华社英文稿 2026-12-22 06:16:30（北京）。证据等级：官方会议进程（安理会决议）+ 官方媒体通稿 + Reuters/Jamaica Gleaner 交叉。",
+          "sources": [
+            {
+              "name": "新华网英文（官方媒体）",
+              "url": "http://news.cn/english/20261222/01452d414d994f9c9afc2aebcc3428f6/c.html",
+              "date": "2026-12-22 06:16:30",
+              "note": "已抓取核实，含决议号与任期"
+            },
+            {
+              "name": "Jamaica Gleaner（转 Reuters）",
+              "url": "https://jamaica-gleaner.com/article/world-news/20261221/un-security-council-recommends-guyanas-catherine-pollard-caretaker",
+              "date": "2026-12-21",
+              "note": "交叉印证"
+            }
+          ]
+        },
+        {
+          "title": "苏丹东部金矿坍塌重大伤亡：官方称 35 死 9 伤，法新社称至少 43 死，伤亡口径分歧",
+          "summary": "苏丹矿产资源公司 12-21 声明：东部卡萨拉州奈赫尔阿特巴拉地区卡尔卡拉（Al-Karkara）矿场发生坍塌，系矿井内梯子断裂所致，被困矿工已全部救出并送医；声明未给出事故具体时间与伤亡数字。伤亡口径多方分歧、须并列标注：① 苏丹矿产资源公司数据经《苏丹论坛报》披露、新华社转引：35 死、9 伤；② 路透引两名政府官员：逾 30 死；③ 法新社：至少 43 死。背景：距上次西科尔多凡州金矿坍塌（至少 70 死）仅三个月。证据等级：官方声明确认事件+媒体转述，伤亡数字分歧（并列标注，待官方统一口径）。时点：坍塌发生于 12-21，原文未注具体时刻。",
+          "sources": [
+            {
+              "name": "新华网（官方媒体）",
+              "url": "http://news.cn/world/20261222/6cb804209ed841558f6fb933fdceb201/c.html",
+              "date": "2026-12-22",
+              "note": "35 死/9 伤口径"
+            },
+            {
+              "name": "Al Jazeera（含 Reuters/AP）",
+              "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people",
+              "date": "2026-12-21",
+              "note": "已抓取核实，并列 30+/43 两种口径"
+            }
+          ]
+        },
+        {
+          "title": "明尼苏达州当选州长克洛布查尔任命凯利·莫里森填补其参议员席位",
+          "summary": "民主党籍当选州长 Amy Klobuchar 于 12-21 宣布，任命民主党联邦众议员、妇产科医生 Kelly Morrison（57 岁）在其 1 月 4 日就任州长后接任参议员席位，任至 2027 年 11 月特别选举产生继任者为止（填补余下约三年任期，至 2031 年 1 月）；Morrison 成为首位代表明尼苏达州的医生参议员。她将不参加众议员席位连任，该席位将于 2027 年 5 月底/6 月初另行特别选举。背景：2027 年 11 月这场将是全美当年唯一的参议员选举，也是 2017 年以来首次奇数年参议员特别选举。时点：AP 稿 12-21 10:52 EST（北京 12-21 23:52）。证据等级：官方宣布（Klobuchar 社媒视频）+ AP 主流媒体，单线通稿但多家转载一致。",
+          "sources": [
+            {
+              "name": "AP（WHSV 转载）",
+              "url": "https://whsv.com/2026/12/21/heres-who-minnesota-gov-elect-amy-klobuchar-is-appointing-replace-her-senate",
+              "date": "2026-12-21 10:52 EST",
+              "note": "已抓取核实"
+            },
+            {
+              "name": "Yahoo News",
+              "url": "https://www.yahoo.com/news/politics/article/who-is-kelly-morrison-meet-the-ob-gyn-who-will-replace-amy-klobuchar-in-the-senate-185813825.html",
+              "date": "2026-12-21",
+              "note": "补充背景，已抓取核实"
+            }
+          ]
+        },
+        {
+          "title": "SpaceX 星舰第 16 飞成功用发射塔机械臂捕获助推器，为 2025 年 3 月以来首次",
+          "summary": "美东 12-21 下午，SpaceX 从德州 Starbase 发射第 16 枚星舰；美东 16:21（北京 12-22 05:21）官方 X 账号宣布 Super Heavy has been caught by Mechazilla，助推器由发射塔机械臂成功捕获——这是第 4 次助推器捕获、也是自 2025 年 3 月以来首次，并为首次 Starship V3 助推器捕获。上级进入轨道并释放全部 24 颗 Starlink V3 卫星；若周二（约 14:45 ET）再完成上级塔捕，将成为首次实现整枚轨道火箭完全回收。证据等级：官方一手（SpaceX X 帖/spacex.com 任务页）+ Reuters + space.com 交叉，高。属窗口内全球关注的工程进展。",
+          "sources": [
+            {
+              "name": "StockAnalysis（引 Reuters + SpaceX 官方 X）",
+              "url": "https://stockanalysis.com/news/spacex-starship-flight-16-booster-catch/",
+              "date": "2026-12-21",
+              "note": "已抓取核实，含 16:21 ET 官方帖时间戳"
+            },
+            {
+              "name": "Reuters（原文链接）",
+              "url": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21/",
+              "date": "2026-12-21",
+              "note": "交叉印证"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "实际开工 2026-12-22 08:00:00；08:04 完成四主题检索与核实，08:06 交稿；生成时间见 generatedAt。",
+    "scope": "共 14 条：games 4 / ai 3 / finance 2 / world 5；四分区固定顺序，财经子模块按【AI&科技线】→【石油&黄金】排列，早报无【A股行情】；games 含【AI×游戏开发】1 条。",
+    "gaps": "①前夜增补文件（2026-12-21-evening-update.json）已读取，其内容以投资订单/研报为主（大华/上海精测/天阳科技/二六三公告、黄金夜盘、特斯拉织物传感等），本任务不做投资分析故未收录；其中 ActionMeshV2、Steam 生成式 AI 披露无窗口内实质新进展，未重复。②芯片出口管制法案在 AI/财经/时政子任务均出现，统一归财经【AI&科技线】避免三主题重复；上期已发参院版本，本期取众院通过送交总统的实质新进展，白宫是否签署属待回应。③GPT-Ada/Voyager 同一发布，游戏分区取「两款可玩 3D 游戏+UE5.9 落地」开发角度、AI 分区不再重复其芯片/科研角度；Claude Opus 5.6 归 AI 主题（模型发布为主），游戏分区不重复。④Voyager 官方主域被 Cloudflare 拦截未直读、GPT-6.2 Cyber 官方页遇验证页，均按「官方摘要+媒体交叉」并标待复核；全部性能/工时数字为厂商自述、无独立评测。⑤Destiny: Rising 停服生效时点（12-20 22:00 PST＝北京 12-21 14:00）略早于窗口起点，窗口内的是截图扩散与媒体核实，已写明时间边界；官网/官方 X 尚未同步公告。⑥1047 Games 转买断制为单一专访、标单源待核。⑦油价布油收盘两源口径矛盾已并列、未硬编单一值；结构化数据源 westockdata 安装被阻断（SHA256 清单校验失败、疑似发布源被篡改），按纪律未绕过、改用检索取证并标注。⑧苏丹金矿坍塌伤亡三口径并列待官方统一；多条媒体转述/单方声明已标待核。⑨窗口内未取得确证配图，故全部不放 image 字段；本任务只做新闻客观事实，不做投资分析、估值、选股或个股点评。"
+  }
+}
