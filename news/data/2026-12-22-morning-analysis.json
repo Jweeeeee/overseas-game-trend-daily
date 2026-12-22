@@ -1,0 +1,234 @@
+{
+  "issue": "2026-12-22-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "cutoff": "2026-12-22 08:39",
+  "generatedAt": "2026-12-22 08:41",
+  "note": "今早优先看游戏更新后的付费变化。美国众议院通过芯片出口法案，尚未核到由此新增的国产算力订单。已核对海外厂商和日韩游戏消息，部分订阅更新不全。时间均为北京时间，A 股行情截至 12 月 21 日收盘。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "巨人网络｜24 日晚开新地图，玩家回来会花钱吗？",
+          "summary": "《超自然行动组》在苹果中国区游戏畅销榜从昨晚第 25 降到今早第 30。24 日晚的博物馆地图给了第二次检验机会，眼下付费回暖的证据还不够。",
+          "chain": "17 日圣诞活动开启，18 日限定时装登场。22 日盘前已能查到无限梦境新地图预告，首发时刻待核。新谜题能让老玩家再约一局，只有他们随后购买时装等道具，才能带来新增流水。",
+          "valuation": "21 日收盘，按过去 12 个月净利润计，巨人约 11.2 倍市盈率，恺英约 13.5 倍，三七约 15.8 倍。巨人前三季扣非利润同比增 109%，单看第三季增 27%。增速放缓，估值折价能否收窄取决于主力游戏能火多久。",
+          "sentiment": "21 日收 18.93 元，涨 2.49%，恺英和三七也涨逾 2%。巨人成交量只有前五日均量的 0.86 倍，近五日跌 3.7%，近二十日涨 2.1%。股价尚未明显抢跑，昨天的涨幅也没有明显跑赢同行。",
+          "trigger": "苹果榜单时间为 21 日 22:21 和 22 日 07:37。先记下更新前同一时段的名次，25 至 27 日每天早上再比一次。连续三天进入前 15 才上调观察优先级，这是一条研究假设。",
+          "invalid": "如果更新后只在免费榜上升，畅销排名仍在 30 名附近或更低，就放弃这轮付费回暖假设。排名也会受竞品活动影响，不能据此推算安卓及全平台收入。",
+          "sources": [
+            {
+              "name": "《超自然行动组》官方账号 · 博物馆预告",
+              "url": "https://www.taptap.cn/moment/884051949521996997?group_id=805089"
+            },
+            {
+              "name": "游戏官方公告 · 圣诞活动与新地图",
+              "url": "https://www.taptap.cn/app/714123/topic?type=official"
+            },
+            {
+              "name": "苹果中国区 · 游戏畅销榜动态数据",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "巨人网络 · 三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645387.PDF"
+            },
+            {
+              "name": "巨人网络 · 收盘与成交",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "巨人网络 · 滚动估值",
+              "url": "https://stockanalysis.com/quote/she/002558/"
+            },
+            {
+              "name": "恺英网络 · 同业对照",
+              "url": "https://stockanalysis.com/quote/she/002517/"
+            },
+            {
+              "name": "三七互娱 · 同业对照",
+              "url": "https://stockanalysis.com/quote/she/002555/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》《球球大作战》",
+              "business": "靠研发、运营游戏和玩家付费取得收入。半年报明确指出《超自然行动组》是上半年增长的重要来源。",
+              "impact": "新地图即使吸引玩家回流，也可能只带动活跃。能否多赚，取决于回流玩家留下多少、额外消费多少。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "巨人网络 · 半年报的收入来源",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225514014.PDF"
+                },
+                {
+                  "name": "《超自然行动组》官方账号 · 博物馆预告",
+                  "url": "https://www.taptap.cn/moment/884051949521996997?group_id=805089"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "GPT-Ada 两周做出游戏，第一笔钱可能省在哪？",
+          "summary": "电影还没上映，团队已经能试玩片中的岛屿。最先可以比较的是淘汰一个不好玩方案的成本，离判断整款游戏能省多少预算还很远。",
+          "chain": "电影团队提供镜头和概念图，OpenAI 团队用虚幻引擎把角色和场景做成可玩原型。片方可以在签下大额改编合同前测试玩法。若原型便宜到能多试几版，先受影响的是早期美术和试制预算。",
+          "valuation": "双方未披露项目报价和完整工时，无法给出可靠的股权估值对照。按虚幻引擎标准条款，一款游戏终身毛收入超过 100 万美元的部分通常按 5% 分成，符合条件可降至 3.5%，商城销售另有豁免。多做几个免费原型，未必给引擎厂带来分成。",
+          "sentiment": "按 OpenAI 官方订阅时间，21 日 13:44 已列出游戏案例，22:00 发布 Voyager 计划。两篇材料共用同一案例，不能算两轮客户采购。没有核到国内厂商的付费合同，暂不映射 A 股涨幅。",
+          "trigger": "接下来先找第二家独立团队的同规格对照。把模型费、人工修图、调试和返工都算进去，每个通过内部评审的可玩版本到底便宜多少？",
+          "invalid": "若样片很快，但到手机适配、联机与性能优化时仍要重做大半资源，节省的时间就可能全部花回去。",
+          "sources": [
+            {
+              "name": "OpenAI · 两款游戏的制作过程",
+              "url": "https://openai.com/index/next-generation-game-development/"
+            },
+            {
+              "name": "OpenAI · Voyager 的开放范围",
+              "url": "https://openai.com/index/voyager/"
+            },
+            {
+              "name": "Epic · 虚幻引擎 5.9 授权条款变化",
+              "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9"
+            },
+            {
+              "name": "Epic · 游戏分成与商城豁免",
+              "url": "https://www.unrealengine.com/license"
+            },
+            {
+              "name": "OpenAI · 官方订阅发布时间",
+              "url": "https://openai.com/news/rss.xml"
+            }
+          ],
+          "entities": [
+            {
+              "name": "OpenAI",
+              "code": "",
+              "product": "Voyager 首款模型 GPT-Ada",
+              "business": "向少数企业及研究机构开放模型，部分项目由研究人员代做实验。",
+              "impact": "要看到外部工作室持续付费，才能从演示推到商业需求。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "OpenAI · Voyager 的开放范围",
+                  "url": "https://openai.com/index/voyager/"
+                },
+                {
+                  "name": "OpenAI · 两款游戏的制作过程",
+                  "url": "https://openai.com/index/next-generation-game-development/"
+                }
+              ]
+            },
+            {
+              "name": "Native Foreign 与 Amersia",
+              "code": "",
+              "product": "动画电影《CRITTERZ》",
+              "business": "两家制作方与 OpenAI 一起把电影素材改成可操作的游戏场景。",
+              "impact": "若试玩能提前筛掉不合适的改编方案，片方可以少花试制费。尚无发行收入证明。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "OpenAI · 两款游戏的制作过程",
+                  "url": "https://openai.com/index/next-generation-game-development/"
+                }
+              ]
+            },
+            {
+              "name": "Epic Games",
+              "code": "",
+              "product": "虚幻引擎 5.9",
+              "business": "提供搭建游戏世界的引擎。团队向第二个原型项目分享了大型游戏的制作经验。",
+              "impact": "更多项目最终上市并达到收费门槛，才可能增加游戏授权分成。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "OpenAI · 两款游戏的制作过程",
+                  "url": "https://openai.com/index/next-generation-game-development/"
+                },
+                {
+                  "name": "Epic · 虚幻引擎 5.9 授权条款变化",
+                  "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9"
+                },
+                {
+                  "name": "Epic · 游戏分成与商城豁免",
+                  "url": "https://www.unrealengine.com/license"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "二六三｜邮箱能拦钓鱼邮件，客户单独付钱了吗？",
+          "summary": "没有。昨晚的澄清让今天的检验很明确。即使海外安全模型再有进展，二六三目前也没有能对应这轮热度的独立网安收入。",
+          "chain": "11 月 18 日公司在互动易介绍企业邮箱功能。12 月 21 日盘后进一步说明，过滤垃圾邮件等功能随通信产品提供，没有独立网安合同或在手订单。量子科技业务同样被否认。",
+          "valuation": "公司前三季归母净亏约 1,031 万元，扣非利润同比降 53.8%。21 日市值约 113.2 亿元，除以近一年营收 8.97 亿元，市销率约 12.6 倍，高于 2025 年末的 10.5 倍。通信收入增长若不能变成利润，这份溢价就缺少支撑。",
+          "sentiment": "21 日收 8.23 元，涨 6.47%，成交量是前五日均量的 1.18 倍。近五日涨 42.1%，二十日涨 109.4%。同日电科网安涨 7.54%，说明多只股票同时走强，不能据此认定它们拿到了同类订单。",
+          "trigger": "22 日是澄清后首个交易日。比较二六三和电科网安收盘表现，观察两者是否开始分化。若板块走强而二六三放量回落，题材溢价可能正在消退。",
+          "invalid": "若公司后来披露可单独计价的安全产品合同、有明确交付金额且开始确认收入，再重算业务价值。仅有新增邮箱功能或股价继续走强，都不足以推翻当前判断。",
+          "sources": [
+            {
+              "name": "二六三 · 异动及业务澄清",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737577.PDF"
+            },
+            {
+              "name": "二六三 · 2026 年三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628503.PDF"
+            },
+            {
+              "name": "第一财经 · 21 日晚间披露报道",
+              "url": "https://www.yicai.com/brief/103500158.html"
+            },
+            {
+              "name": "二六三 · 市值及过去一年收入",
+              "url": "https://stockanalysis.com/quote/she/002467/"
+            },
+            {
+              "name": "二六三 · 历年市销率",
+              "url": "https://stockanalysis.com/quote/she/002467/financials/ratios/"
+            },
+            {
+              "name": "二六三 · 收盘与成交",
+              "url": "https://stockanalysis.com/quote/she/002467/history/"
+            },
+            {
+              "name": "电科网安 · 同日行情",
+              "url": "https://stockanalysis.com/quote/she/002268/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "二六三",
+              "code": "002467.SZ",
+              "product": "企业邮箱、全球网络通信",
+              "business": "企业向它购买网络与通信服务，邮箱内置过滤和安全识别功能。",
+              "impact": "安全功能可能帮助留住客户。没有单独收费的合同，不能把整份邮箱收入都算成网安收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "二六三 · 异动及业务澄清",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737577.PDF"
+                },
+                {
+                  "name": "二六三 · 2026 年三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628503.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
