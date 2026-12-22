@@ -1,0 +1,180 @@
+{
+  "issue": "2026-12-22-evening",
+  "baseGeneratedAt": "2026-12-22 17:08 CST",
+  "label": "夜间增补 · 游戏实测、芯片订单与油运",
+  "cutoff": "2026-12-22 21:41",
+  "generatedAt": "2026-12-22 21:41",
+  "note": "保留傍晚的三项投资判断。苹果中国区游戏畅销榜 20:35 的《超自然行动组》排第 38，较 16:35 后退一位，仍等 24 日晚新地图。海外核对了厂商原文、产品试玩和日韩游戏报道，部分订阅缺失。口罩哥、奥特之父、MR Dang 和史诗级韭菜均未核到当日可引用的原帖。除另注外，时间均为北京时间。",
+  "sections": [
+    {
+      "id": "horizon",
+      "title": "AI 与前沿研究｜从游戏试玩到宇宙模型",
+      "items": [
+        {
+          "title": "《CRITTERZ》有了第三方试玩，第一小时好玩吗？",
+          "summary": "早报讲了制作速度。22 日，Axios 记者 Herb Scribner 试玩后认可场景细节，但嫌任务和对白单调。他用的是 MacBook Air，卡顿原因还不能确定。对制作团队，更值得测的是改完第一轮任务后，有多少陌生玩家愿意再开一局。",
+          "sources": [
+            {
+              "name": "Axios · 记者试玩",
+              "url": "https://www.axios.com/2026/12/22/openai-critterz-video-game-code"
+            },
+            {
+              "name": "OpenAI · 研究预览和下载",
+              "url": "https://openai.com/index/next-generation-game-development/"
+            }
+          ]
+        },
+        {
+          "title": "Unity 放出了可玩的赛车小游戏，第一批玩家是作者家人",
+          "summary": "补看 Unity 21 日的案例。亚太营销负责人 Boyoung 用 Spark 在对话里制作并发布《88 MPH Run》。家人通关比他还快，他就把第三关调难了。这个内部案例展示了从试玩到改关卡的过程，尚未公布总工时或外部玩家留存。",
+          "sources": [
+            {
+              "name": "Unity Play · 直接试玩",
+              "url": "https://play.unity.com/en/games/4454f6ae-2ade-4452-917a-9712cdd33140/88-mph-run"
+            },
+            {
+              "name": "Unity · 作者与制作过程",
+              "url": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark"
+            }
+          ]
+        },
+        {
+          "title": "给角色临时配音，一万字符的生成费约 0.13 美元",
+          "summary": "补录 Mistral 21 日发布的 Voxtral 3.1 公开预览。语音合成支持 39 种语言，每百万字符 13 美元。按此单价，策划可以先给多条支线配临时对白，检查台词是否挤占镜头时间。这个价格不含重录、声音授权、翻译和人工审听。",
+          "sources": [
+            {
+              "name": "Mistral · 开放范围、语种与单价",
+              "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
+            }
+          ]
+        },
+        {
+          "title": "GPT-Ada 参与的宇宙学预印本，究竟算出了什么？",
+          "summary": "12 月 18 日提交的论文由三位物理学家署名，OpenAI 21 日介绍了模型的参与过程。研究者在一个理论模型中检验了三维空间加速膨胀时，额外维度受到扰动后能否保持稳定。下一步看独立团队能否复算，这项工作尚不能解释真实宇宙为何加速膨胀。",
+          "sources": [
+            {
+              "name": "arXiv · 论文与提交记录",
+              "url": "https://arxiv.org/abs/2612.30255"
+            },
+            {
+              "name": "OpenAI · 人与模型分别做了什么",
+              "url": "https://openai.com/index/gpt-ada-physics/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "盘后新证据｜订单、供电和真实出货",
+      "items": [
+        {
+          "title": "源杰科技这笔 24.6 亿元订单，和上周那笔不同",
+          "summary": "18:33 已有公开报道。15 日披露的是 A 客户约 17.8 亿元，今晚披露的是 C 客户约 24.6 亿元，后者为大功率激光器芯片采购额，不含税。客户未具名，交付受产能提升和型号调整影响，不能将两单相加当成明年收入。",
+          "sources": [
+            {
+              "name": "源杰科技 · 订单及履约风险",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225739295.PDF"
+            },
+            {
+              "name": "财联社 · 两次公告对照",
+              "url": "https://m.cls.cn/detail/2569240"
+            }
+          ]
+        },
+        {
+          "title": "亚马逊参与的 12 台小型核反应堆，还差几步才能供电？",
+          "summary": "今晚海外报道提到的项目，三方已于美国当地 21 日公布。X-energy 与 Vistra 计划在宾州现有核电站评估新建机组，亚马逊参与出资。960 兆瓦是规划上限，接下来还要做场址研究、申请建设许可、作出最终投资决定。近期机房不能把它算作可用电力。",
+          "sources": [
+            {
+              "name": "X-energy · 三方公告与项目阶段",
+              "url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/"
+            },
+            {
+              "name": "Tom’s Hardware · 22 日跟进",
+              "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal"
+            }
+          ]
+        },
+        {
+          "title": "布油触及 94 美元，能核到的出货变化有多大？",
+          "summary": "21:08 布伦特原油触及每桶 94 美元。伊方称当日四艘油轮起火，实际损失仍待独立确认。另据油轮跟踪数据，截至 20 日的四周，俄罗斯海运原油出口日均 377 万桶，比上一个四周滚动窗口少 6 万桶。这两个地区要分开看，海峡实际少运多少仍待核实。",
+          "sources": [
+            {
+              "name": "金十 · 布油盘中报价",
+              "url": "https://flash.jin10.com/detail/20261222210846084800"
+            },
+            {
+              "name": "金十 · 伊方说法",
+              "url": "https://flash.jin10.com/detail/20261222210726063800"
+            },
+            {
+              "name": "金十 · 俄罗斯四周滚动出货量",
+              "url": "https://flash.jin10.com/detail/20261222201042261800"
+            }
+          ]
+        },
+        {
+          "title": "今晚金价下跌，上周全球黄金 ETF 仍有净申购",
+          "summary": "20:44 现货黄金报每盎司 3582.51 美元，日内跌超 1%。世界黄金协会 21 日周报显示，截至 18 日当周，全球黄金 ETF 净流入约 5.36 亿美元。北美净流入 7.30 亿美元，亚洲净流出约 1.24 亿美元。周报回答不了今晚谁在卖，需等新一周申赎数据。",
+          "sources": [
+            {
+              "name": "世界黄金协会 · 周报第 16 页",
+              "url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf#page=16"
+            },
+            {
+              "name": "金十 · 20:44 金价",
+              "url": "https://flash.jin10.com/detail/20261222204435076800"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区观点｜把发帖时间和后续证据对上",
+      "items": [
+        {
+          "title": "网安热门股会分化吗？盘前有人把二六三列作风险观察",
+          "summary": "淘股吧作者落雨凌辰 22 日 00:19 复盘前一天，提醒网安、量子板块可能分化，点名观察二六三走强还是下跌。二六三当天跌 9.96%，电科网安跌 7.32%。前一晚二六三已澄清没有网安在手订单，两只下跌不能证明整板块分化，也不能算作者预测了跌停。",
+          "sources": [
+            {
+              "name": "淘股吧 · 落雨凌辰原帖",
+              "url": "https://www.tgb.cn/a/2xIxuN8Grsa"
+            },
+            {
+              "name": "第一财经 · 21 日 20:57 澄清消息",
+              "url": "https://www.yicai.com/brief/103500158.html"
+            },
+            {
+              "name": "二六三 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002467/history/"
+            },
+            {
+              "name": "电科网安 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002268/history/"
+            }
+          ]
+        },
+        {
+          "title": "灵巧手新平台被列进题材清单，离真实采购还有多远？",
+          "summary": "韭研公社作者飞火资讯 22 日 15:54 将 Linker Studio 和一组股票并列。21 日 14:23 已有产品报道，开发者可从描述动作到仿真，再把动作放到双臂真机上。要验证这条线索，先看同一个抓取任务换物体后成功率如何，再找客户付费部署记录。原帖列名无法证明供货。",
+          "sources": [
+            {
+              "name": "韭研公社 · 飞火资讯原帖",
+              "url": "https://www.jiuyangongshe.com/a/20fszf7s8ht"
+            },
+            {
+              "name": "证券时报 · 21 日产品报道",
+              "url": "https://www.stcn.com/article/detail/4389302.html"
+            },
+            {
+              "name": "第一财经 · 厂商披露",
+              "url": "https://www.yicai.com/brief/103499425.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
