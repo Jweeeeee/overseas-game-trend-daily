@@ -1,0 +1,246 @@
+{
+  "issue": "2026-12-23-evening",
+  "basis": "news",
+  "reviewer": "Codex",
+  "note": "巨人网络明晚看新地图能否带动付费，科林电气先核订单增幅，油股要防盘后油价回落。时间均为北京时间，A股取12月23日收盘，估值为市价除以过去12个月每股盈利，量倍数对比此前五个交易日均量。已核国内公告、海外产品和能源数据，部分海外订阅缺报。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "巨人网络｜股价放量涨了，明晚新地图能让玩家掏钱吗？",
+          "summary": "巨人涨1.48%，《超自然行动组》在苹果中国区游戏畅销榜却从早上07:28的第42降到16:32的第48。24日晚的博物馆地图还没开，不能用今天的涨幅证明活动有效。",
+          "chain": "暑期的云南虫谷有《鬼吹灯》联动，限定皮肤也带动付费，游戏曾重返苹果畅销榜前五。这次官网新预告的是能骑的灵猫雕像，属于局内回收物。能吸引好友回来组队，未必能让他们再买外观。",
+          "valuation": "巨人11.3倍，恺英网络14.3倍，三七互娱16.3倍。巨人扣除一次性损益后的利润前三季同比增109%，单看第三季增27%。若每股盈利下降两成，按现价就要14.1倍，折价基本消失。",
+          "sentiment": "巨人收19.18元，成交量为此前五日均量的1.62倍，近五日涨1.21%。同期恺英涨7.26%，三七涨3.38%。巨人仍落后，但今天恺英也涨1.96%，不能把上涨都归给新地图。",
+          "trigger": "24日早上约07:30先记更新前的基准。沿用早报的观察条件，25至27日每天同一时段都进前15，才上调对持续付费的判断。门槛用于跟踪，不能换算成收入。",
+          "invalid": "如果只在首晚冲高，随后两早又落到第30或更后，就撤回持续回暖的假设。苹果榜不覆盖鸿蒙等渠道，也受其他游戏集中上新影响。",
+          "sources": [
+            {
+              "name": "苹果中国区游戏畅销榜 · 动态更新",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "官方预告 · 24日晚更新",
+              "url": "https://www.taptap.cn/moment/884051949521996997?group_id=805089"
+            },
+            {
+              "name": "巨人 · 量价",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "巨人 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002558/"
+            },
+            {
+              "name": "恺英 · 量价",
+              "url": "https://stockanalysis.com/quote/she/002517/history/"
+            },
+            {
+              "name": "恺英 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002517/"
+            },
+            {
+              "name": "三七 · 量价",
+              "url": "https://stockanalysis.com/quote/she/002555/history/"
+            },
+            {
+              "name": "三七 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002555/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》《球球大作战》",
+              "business": "玩家免费组队探险，游戏靠外观等付费道具赚钱。",
+              "impact": "如果新地图能带回老玩家，还要看他们愿不愿意购买外观。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "游戏官网 · 23日灵猫雕像预告",
+                  "url": "https://www.chaoziran.com/"
+                },
+                {
+                  "name": "巨人网络半年报 · 云南虫谷与联动皮肤",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225514014.PDF"
+                },
+                {
+                  "name": "巨人网络三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645387.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "科林电气｜明年16亿元是旧目标，今天该核的是今年签了多少",
+          "summary": "15:24财联社报道，公司称今年数据中心配套新签订单约10亿元，明年目标16亿元。查回12月15日公告，16亿元早已列入计划。今天多了一项对今年订单的估算，没多出一笔16亿元合同。",
+          "chain": "公告列出去年数据中心新签3.84亿元，今年前三季7.90亿元。若范围一致，全年约10亿元意味着四季度约2.1亿元，全年同比约增160%，和报道中的近300%有出入。先等公司解释统计范围。",
+          "valuation": "科林36.9倍，金盘科技31.0倍。科林前三季归母利润同比降51%，有货发出还没满足收入确认条件，铜价也挤压利润。若股价不动，盈利需增约19%才接近金盘当前估值。",
+          "sentiment": "21日盘后披露国网中标，次日最高14.19元，收盘跌回13.59元，低于披露前的13.81元。今天收13.41元，跌1.32%，量为0.93倍，近五日跌0.81%，近二十日仍涨13.16%。今天的报道晚于收盘。",
+          "trigger": "24日先看能否放量收回13.81元并强于金盘，再等公司拆分签约、交付、验收金额。前者只能说明市场重新关注，后者才能验证订单有没有变成收入。",
+          "invalid": "若后续披露显示新签放缓，或交货后迟迟不能验收、收款，就不支持利润快速修复。国网中标和数据中心客户签单要分开核算。",
+          "sources": [
+            {
+              "name": "财联社 · 23日盘后公司回应",
+              "url": "https://m.cls.cn/detail/2570184"
+            },
+            {
+              "name": "科林电气 · 12月15日行动方案及附表",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80277660&gather=1&id=12759730"
+            },
+            {
+              "name": "科林电气 · 国网中标通知",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225735979.PDF"
+            },
+            {
+              "name": "财联社 · 21日16:41已报道",
+              "url": "https://m.cls.cn/detail/2567837"
+            },
+            {
+              "name": "科林 · 量价",
+              "url": "https://stockanalysis.com/quote/sha/603050/history/"
+            },
+            {
+              "name": "科林 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/sha/603050/"
+            },
+            {
+              "name": "金盘 · 量价",
+              "url": "https://stockanalysis.com/quote/sha/688676/history/"
+            },
+            {
+              "name": "金盘 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/sha/688676/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "科林电气",
+              "code": "603050.SH",
+              "product": "机房开关柜、一体化电力模块",
+              "business": "在工厂把供配电设备组装好，送到数据中心安装，帮客户缩短现场施工时间。",
+              "impact": "进入客户采购名单只是第一步，批量签约和验收后才有机会改善利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "公司官网 · 电力模块交付实例",
+                  "url": "https://www.kechina.com/content/details38_4915.html"
+                },
+                {
+                  "name": "科林电气 · 12月15日行动方案及附表",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80277660&gather=1&id=12759730"
+                }
+              ]
+            },
+            {
+              "name": "金盘科技",
+              "code": "688676.SH",
+              "product": "数据中心使用的高压变压器",
+              "business": "把电网输来的高压电转换成机房配电系统可用的电压。",
+              "impact": "同样受机房建设拉动。上半年该领域新签38.69亿元、确认收入12.65亿元，不能把两数相除当成交付率。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "金盘科技半年报 · 数据中心业务",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225486537.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "中国海油｜股票连涨两天，收盘后油价却跌回91美元附近",
+          "summary": "海油今天收30.83元，涨2.15%。A股收盘后，金十的布油报价从15:46的92.09美元降到17:14的91.15美元。快讯未标合约月份，与新闻区其他报价分开看，早报设的93美元观察位仍需用2月合约核验。",
+          "chain": "炼厂持续提高采购价，油田才能多赚钱。海油前三季实际卖油均价每桶86.32美元，同期布油均价88.86美元。油轮遇险引发的短期涨价要变成季度利润，还得看实际少运多少、持续多久。",
+          "valuation": "海油10.5倍，中国石油12.6倍。中国石油兼做炼油，利润还看成品油与原料的价差。假设海油每股盈利回落两成，股价不变时约13.1倍，眼下的估值优势就会消失。",
+          "sentiment": "海油昨天涨1.68%，今天成交量放到1.73倍，近五日涨4.72%。中国石油今天也涨1.67%。两股已有反应，而17:14的油价变化要等明天才能在A股交易中体现。",
+          "trigger": "今晚23:30查美国能源信息署周报，对照行业统计的原油增库248.4万桶，分清是进口增多还是炼厂少用。数据只到18日，昨晚油轮事件要另查实际装船量及同一月份的布油结算价。",
+          "invalid": "若装船量没有持续下降，且布油2月合约回到本轮上涨前的90.61美元附近，就撤回短期供应收紧的假设。单晚库存下降也不足以证明海峡运输受阻。",
+          "sources": [
+            {
+              "name": "金十 · 15:46油价",
+              "url": "https://flash.jin10.com/detail/20261223154608751800"
+            },
+            {
+              "name": "金十 · 17:14油价",
+              "url": "https://flash.jin10.com/detail/20261223171436986800"
+            },
+            {
+              "name": "新华社 · 2月合约结算",
+              "url": "https://www.xinhuanet.com/20261223/956d1c7d296148ab8929cc56ba3e80aa/c.html"
+            },
+            {
+              "name": "美国石油协会库存快讯",
+              "url": "https://flash.jin10.com/detail/20261223054243015800"
+            },
+            {
+              "name": "美国能源信息署 · 发布日程",
+              "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+            },
+            {
+              "name": "中国海油 · 量价",
+              "url": "https://stockanalysis.com/quote/sha/600938/history/"
+            },
+            {
+              "name": "中国海油 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/sha/600938/"
+            },
+            {
+              "name": "中国石油 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/sha/601857/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "中国海油",
+              "code": "600938.SH",
+              "product": "渤海垦利10-2等油田生产的原油",
+              "business": "开发海上油气田，把产出的石油和天然气卖给下游客户。",
+              "impact": "实际售价持续抬高且自身产运稳定，才有利于增厚利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中国海油三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649273.PDF"
+                }
+              ]
+            },
+            {
+              "name": "中国石油",
+              "code": "601857.SH",
+              "product": "油田原油和加油站销售的汽柴油",
+              "business": "既采油，也采购原油炼制汽柴油。",
+              "impact": "原油回落会影响采油收入。若汽柴油降价更慢，炼油业务可能缓冲一部分影响。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中国石油三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637500.PDF"
+                },
+                {
+                  "name": "中国石油 · 量价",
+                  "url": "https://stockanalysis.com/quote/sha/601857/history/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-23 17:36",
+  "generatedAt": "2026-12-23 17:36"
+}
