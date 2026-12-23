@@ -1,0 +1,232 @@
+{
+  "issue": "2026-12-23-morning",
+  "reviewer": "Codex",
+  "basis": "independent",
+  "cutoff": "2026-12-23 08:34",
+  "generatedAt": "2026-12-23 08:34",
+  "note": "盘前先看油价能否守住涨幅，游戏等玩家付费，内存等整机订单。A股价格取12月22日收盘，估值按过去12个月每股盈利计算，时间均为北京时间，展期按当地日期。截稿时新闻正文待同步，部分海外资讯源缺报。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "原油｜昨晚已经摸到94美元，今早多了一条反向证据",
+          "summary": "昨晚21:08布油触及94美元。今晨03:46公布的2月合约结算价为每桶93.90美元，较前次结算涨3.63%。05:42美国石油协会报上周原油库存增加248.4万桶，市场原本预计减少26万桶。",
+          "chain": "油轮遇险的消息会推高断供担忧，实际少运多少仍待核实。炼厂连续多付油钱，才会抬高采油公司的平均售价。美国库存统计只到18日，无法检验昨晚的运输冲击。",
+          "valuation": "中国海油滚动市盈率10.3倍，中国石油12.4倍。后者还做炼化，利润受加工价差影响。海油前三季每桶实际卖86.32美元，同期布油均价88.86美元，不能拿一晚的期货价估全年利润。",
+          "sentiment": "昨收海油30.18元，涨1.68%，量为前五日均量的1.61倍，近五日涨2.65%。中国石油涨2.28%，两股在隔夜结算前已走强，今早再高开会提前消耗上涨空间。",
+          "trigger": "今晚23:30看美国能源信息署周报。若原油增加主要来自进口，汽油和馏分油库存反而下降，再看随后两天实际装船量是否减少、布油能否守住93美元一带。",
+          "invalid": "若装船恢复正常，布油又跌回前次结算价90.61美元附近，就撤回这次供应收紧的判断。单看美国原油库存增减也无法确定全球供需。",
+          "sources": [
+            {
+              "name": "昨晚布油触及94美元",
+              "url": "https://flash.jin10.com/detail/20261222210846084800"
+            },
+            {
+              "name": "布油结算",
+              "url": "https://flash.jin10.com/detail/20261223034659722800"
+            },
+            {
+              "name": "英国海事贸易组织接报 · 巴士拉附近",
+              "url": "https://flash.jin10.com/detail/20261223054924481800"
+            },
+            {
+              "name": "美国石油协会库存快讯",
+              "url": "https://flash.jin10.com/detail/20261223054243015800"
+            },
+            {
+              "name": "美国能源信息署 · 周报日程",
+              "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+            },
+            {
+              "name": "中国海油 · 日线量价",
+              "url": "https://stockanalysis.com/quote/sha/600938/history/"
+            },
+            {
+              "name": "中国海油 · 滚动估值",
+              "url": "https://stockanalysis.com/quote/sha/600938/"
+            },
+            {
+              "name": "中国石油 · 滚动估值",
+              "url": "https://stockanalysis.com/quote/sha/601857/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "中国海油",
+              "code": "600938.SH",
+              "product": "渤海垦利10-2等油田生产的原油",
+              "business": "在海上开采油气，靠卖出的桶数和每桶实际售价赚钱。",
+              "impact": "若售价持续上升、自身产运稳定，现有油田也能多赚。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中国海油三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649273.PDF"
+                }
+              ]
+            },
+            {
+              "name": "中国石油",
+              "code": "601857.SH",
+              "product": "从油田原油到加油站的汽柴油",
+              "business": "既卖原油，也把原油加工成汽柴油销售。",
+              "impact": "采油端有利，若成品油售价跟不上原料涨幅，炼厂会抵消部分好处。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中国石油三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637500.PDF"
+                },
+                {
+                  "name": "中国石油 · 日线量价",
+                  "url": "https://stockanalysis.com/quote/sha/601857/history/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "巨人网络｜游戏股走强，主力游戏却从第30滑到第42",
+          "summary": "苹果中国区游戏畅销榜上，《超自然行动组》从22日07:37的第30降到今天07:28的第42。排名只反映相对付费表现，不能据此算出流水降了多少。",
+          "chain": "17日开启节日活动、18日推出限定时装后，付费排名仍走弱。24日晚才更新博物馆地图，组队解谜能吸引朋友回流，买外观的玩家变多才能带动收入。",
+          "valuation": "巨人滚动市盈率11.2倍，恺英网络14.0倍，三七互娱16.4倍。剔除一次性损益后，巨人前三季利润同比增109%，单看第三季增27%。假设每股盈利下滑两成、股价不动，估值便接近恺英目前水平。",
+          "sentiment": "巨人昨收18.90元，跌0.16%，量为前五日均量的1.03倍，近五日跌0.79%。恺英、三七分别涨3.88%和3.56%，成交量都超过此前五日均量的两倍。付费排名走弱，不能只凭股价落后就期待补涨。",
+          "trigger": "24日早上先记更新前排名。沿用昨天设定的观察条件，25至27日每天早上约07:30都进入前15，才上调关注度。这个门槛只用于比较活动持续性。",
+          "invalid": "若只有下载榜上升，畅销榜仍在第30或更后，或首日冲高很快回落，就不支持付费持续回暖的判断。",
+          "sources": [
+            {
+              "name": "苹果中国区游戏畅销榜 · 动态更新",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "博物馆地图预告",
+              "url": "https://www.taptap.cn/moment/884051949521996997?group_id=805089"
+            },
+            {
+              "name": "巨人 · 日线量价",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "巨人 · 滚动估值",
+              "url": "https://stockanalysis.com/quote/she/002558/"
+            },
+            {
+              "name": "恺英 · 日线量价",
+              "url": "https://stockanalysis.com/quote/she/002517/history/"
+            },
+            {
+              "name": "恺英 · 滚动估值",
+              "url": "https://stockanalysis.com/quote/she/002517/"
+            },
+            {
+              "name": "三七 · 日线量价",
+              "url": "https://stockanalysis.com/quote/she/002555/history/"
+            },
+            {
+              "name": "三七 · 滚动估值",
+              "url": "https://stockanalysis.com/quote/she/002555/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》《球球大作战》",
+              "business": "玩家可以免费组队玩，通过购买游戏内的外观、道具等付费。",
+              "impact": "地图更新可以增加开局人数，能否转成持续付费决定本轮活动的价值。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "巨人网络半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225514014.PDF"
+                },
+                {
+                  "name": "巨人网络三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645387.PDF"
+                },
+                {
+                  "name": "游戏官方动态",
+                  "url": "https://www.taptap.cn/app/714123/topic?type=official"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "江波龙｜5倍市盈率反映了涨价红利，新内存还要等订单",
+          "summary": "22日09:00可查到江波龙首款可插拔低功耗内存LPDIMM的发布稿。今晨01:20的海外报道再次提醒，插槽外形相同，电气连接却不同。旧笔记本用户不能直接换上，新产品还要等电脑厂商选用。",
+          "chain": "公司测算这套内存方案比标准DDR5笔记本内存综合成本低约两成。电脑厂商要先适配主板和底层软件，再批量采购。节省的钱有多少能留给江波龙，还看双方议价。",
+          "valuation": "江波龙滚动市盈率5.2倍，同做存储的佰维存储7.3倍。公司三季报已提示涨价对利润的推动减弱。假设每股盈利减半，股价不变时市盈率约10.3倍，当前折价会消失。",
+          "sentiment": "新品发布当日江波龙收184.03元，跌5.43%，量为前五日均量的1.26倍，近五日跌6.55%。佰维同日跌3.08%。既有利润已写进报表，新产品还没看到市场追捧。",
+          "trigger": "明年1月6至9日拉斯维加斯消费电子展期间，查有没有电脑厂商公布具体适配机型、开售时间和量产安排。只有展品就维持观察。",
+          "invalid": "若电脑厂商沿用原有内存方案，或晶圆降价使高价库存缩水，即使工程样品表现好，也不足以支撑盈利继续增长。",
+          "sources": [
+            {
+              "name": "江波龙发布稿 · 适配要求与展期",
+              "url": "https://www.prnasia.com/story/561445-1.shtml"
+            },
+            {
+              "name": "Tom’s Hardware · 兼容性",
+              "url": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules"
+            },
+            {
+              "name": "江波龙三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644948.PDF"
+            },
+            {
+              "name": "江波龙 · 日线量价",
+              "url": "https://stockanalysis.com/quote/she/301308/history/"
+            },
+            {
+              "name": "江波龙 · 滚动估值",
+              "url": "https://stockanalysis.com/quote/she/301308/"
+            },
+            {
+              "name": "佰维 · 日线量价",
+              "url": "https://stockanalysis.com/quote/sha/688525/history/"
+            },
+            {
+              "name": "佰维 · 滚动估值",
+              "url": "https://stockanalysis.com/quote/sha/688525/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "江波龙",
+              "code": "301308.SZ",
+              "product": "雷克沙存储卡、固态硬盘和这次发布的笔记本内存条",
+              "business": "把存储芯片做成手机、电脑和相机能使用的存储产品。",
+              "impact": "新机型批量采用才可能带来增量收入，暂未核实这款内存的采购量。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "江波龙 · 新内存产品",
+                  "url": "https://www.longsys.com/about-longsys/news/7763.html"
+                },
+                {
+                  "name": "江波龙三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644948.PDF"
+                },
+                {
+                  "name": "江波龙半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-11/1225467150.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
