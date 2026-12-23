@@ -1,0 +1,468 @@
+{
+  "id": "2026-12-23-evening",
+  "type": "晚报",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23 17:08 CST",
+  "window": "2026-12-23 09:30 - 2026-12-23 17:00（衔接上期早报 09:30 生成时点，重点当日白天与 A股全天收盘；12-23 周三）。本期 17:00 定时开工，17:10 生成。",
+  "highlights": [
+    "GENMUGAME《Warp Knights: Tower Offense》双端上线、Imagineer 获 San-X 授权开启合并手游预约、Neptune Corp.《Whisperborne》Android 软启动；本窗口无可核实的【AI×游戏开发】具体开发环节新落地。",
+    "面壁智能发布 MiniCPM-o 5.5 API 主打原生全双工全模态智能体；ChatGPT Dots 新增 Mac 端会议跟踪；西湖大学与阿里达摩院虚拟干细胞模型「启元」研制新药获 FDA IND；韩国出版协会调查与 CNNIC 第 58 次报告发布。",
+    "【AI&科技线】美国《2026年出口管制现代化法案》待签，中国半导体行业协会就法案发声明；【石油&黄金】12-23 盘中油价较 12-22 结算回落，现货黄金在 3600 美元/盎司下方震荡；【A股行情】三大指数集体收跌，两市成交约 1.31 万亿元，银行/保险涨幅居前、元件/通信设备跌幅居前。",
+    "伊朗称多艘油轮在霍尔木兹海峡触雷起火；巴基斯坦空袭阿富汗帕克提卡省、巴阿伤亡数字严重冲突；伊朗就美在伊拉克袭击致 3 名伊朗公民死亡誓言回应；黎巴嫩真主党支持者封锁贝鲁特多条道路；中国外交部就中欧讨论黑海航行自由表态。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "科幻战术 RPG《Warp Knights: Tower Offense》正式登陆 Android 与 iOS，主打「反向塔防」",
+          "summary": "GENMUGAME CO., LTD. 的科幻战术 RPG 于 2026-12-23 上线 Android/iOS（免费+内购），玩法为玩家率小队主动攻坚敌方阵地，围绕掩体、侧翼与站位搭配干员及武器升级；PC 版将另由一家发行商经 Steam 推出。官方 X @WarpKnights 同日发布「正式リリース」公告，Google Play 商品页已上线。证据等级：媒体+官方社媒/商店页交叉。去重：近两期及前夜增补均未列此作。",
+          "sources": [
+            {
+              "name": "GamingonPhone",
+              "url": "https://gamingonphone.com/news/warp-knights-is-flipping-the-tower-defence-formula-with-an-all-out-offense-now-on-android-and-ios/",
+              "date": "2026-12-23 15:00（07:00Z）",
+              "note": "交叉"
+            },
+            {
+              "name": "WarpKnights 官方 X",
+              "url": "https://x.com/WarpKnights/status/2135578650250563919?ref_src=twsrc%5Etfw",
+              "date": "2026-12-23",
+              "note": "官方公告"
+            },
+            {
+              "name": "Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.genmugame.warpknights",
+              "date": "2026-12-23",
+              "note": "商店页"
+            }
+          ]
+        },
+        {
+          "title": "Imagineer 获 San-X 授权，合并解谜手游《Relaxed Calm San-X Merge》开启预约",
+          "summary": "Imagineer 于 2026-12-23 启动 iOS/Android 预约（GAME NEWS TOKYO 11:01 北京时间），San-X 角色以玩偶（amigurumi）形象进入合并合成玩法，玩家按自己节奏合成道具、建设疗愈游乐园，早期预约可获限定游戏道具与数字特典。证据等级：单源待核（仅取得英文转载，日文原始报道 gamer.ne.jp 返回 403 未能直读）。",
+          "sources": [
+            {
+              "name": "GAME NEWS TOKYO",
+              "url": "https://game-news.asia/article/1029469",
+              "date": "2026-12-23 12:01 JST（11:01 北京）",
+              "note": "英文转载"
+            },
+            {
+              "name": "Gamer.ne.jp",
+              "url": "https://www.gamer.ne.jp/news/202612230008/",
+              "date": "2026-12-23",
+              "note": "日文原始报道；抓取 403 未直读"
+            }
+          ]
+        },
+        {
+          "title": "Neptune Corp. 像素风剧情 RPG《Whisperborne》在部分地区 Android 开启软启动",
+          "summary": "由 Neptune Corp. 推出的像素 JRPG 于 2026-12-23 在部分地区 Android 软启动，含英雄收集、回合制战斗与开放世界探索（购物/钓鱼/采集），宣传 114 把武器对应 514 种卡组构筑方式，支持横竖屏及与 Steam PC 版跨端合作突袭；iOS 仍在预约，App Store 标示预计 2027-02-01 上线。证据等级：单源待核（媒体无精确发布时分，无官方公告二次交叉）。",
+          "sources": [
+            {
+              "name": "GamingonPhone",
+              "url": "https://gamingonphone.com/news/whisperborne-is-ready-to-take-you-on-a-pixel-art-fantasy-adventure-on-android-with-its-soft-launch/",
+              "date": "2026-12-23",
+              "note": "单源待核"
+            },
+            {
+              "name": "Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.neptune.windtrace",
+              "date": "2026-12-23",
+              "note": "商店页"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "面壁智能/OpenBMB 发布 MiniCPM-o 5.5 API，主打「原生全双工全模态智能体」",
+          "summary": "2026-12-23 面壁智能在 2026 面壁智能×OpenBMB 技术开放日发布 MiniCPM-o 5.5（35B-A3B MoE），官方称其为「全球首个原生全双工全模态智能体模型」，可在连续语音/视频交互中自主调用工具，并配套 CPM-o Desktop 桌面智能体框架；官方 README 给出端侧优化将显存占用由 42.4 降至 7.58 GiB（降 82%）、P95 帧级决策延迟由 2.28 s 降至 0.88 s，模型权重与代码标注「coming soon」。证据等级：官方仓库+媒体交叉（具体发布分钟未精确到分，媒体首报 13:34 北京）。",
+          "sources": [
+            {
+              "name": "OpenBMB/MiniCPM-o GitHub 官方仓库",
+              "url": "https://github.com/OpenBMB/MiniCPM-o",
+              "date": "2026-12-23",
+              "note": "官方"
+            },
+            {
+              "name": "极客公园",
+              "url": "https://www.geekpark.net/news/375840",
+              "date": "2026-12-23",
+              "note": "开放日报道"
+            },
+            {
+              "name": "网易订阅",
+              "url": "https://www.163.com/dy/article/LERAM9290556KJNO.html",
+              "date": "2026-12-23 13:34:46",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "ChatGPT Dots 智能体新增会议跟踪：Mac 端转录、私密提问与主动执行待办",
+          "summary": "OpenAI 官方帮助文档与 2026-12-23 媒体确认，ChatGPT Business/Enterprise 工作区的个人 dot 可在 macOS（26.1218.0 及以上）通过本机音频监听会议，不加入会议或出现在参会名单；须先取得全体与会者同意，支持会中私密提问、自动推进行动项，会后纪要与待办存入 Space > Meetings，不额外收费。证据等级：官方功能文档+两家媒体交叉（文档页未标日期，由同日媒体首报 13:22 北京定位窗口内；Neowin 页触发 Cloudflare 未直读全文）。",
+          "sources": [
+            {
+              "name": "ChatGPT Learn（OpenAI 官方文档）",
+              "url": "https://learn.chatgpt.com/docs/dots/meetings",
+              "date": "2026-12-23",
+              "note": "官方文档；页面未标日期"
+            },
+            {
+              "name": "Neowin",
+              "url": "https://www.neowin.net/news/chatgpts-always-on-ai-agents-can-now-follow-your-meetings-and-act-on-them/",
+              "date": "2026-12-23 00:22 EST（13:22 北京）",
+              "note": "交叉；Cloudflare 拦截未直读"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/046/273.htm",
+              "date": "2026-12-23 15:18:02",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "西湖大学联合阿里达摩院以虚拟干细胞 AI 模型「启元」研制新药，获 FDA IND 许可",
+          "summary": "2026-12-23 上午阿里达摩院公布，西湖大学刘晓东团队与达摩院共同开发的虚拟干细胞模型「启元」基于 1444 套完整实验流程与超 1900 万个细胞数据训练，用于细胞命运预测、定向分化路径设计与工艺优化；据此研制的 iPSC 来源多巴胺能神经前体细胞药物 ALC01 获美国 FDA 新药临床试验许可（IND），报道称部分核心生产指标达同类产品 3 至 5 倍。证据等级：官方公告经多家媒体转述交叉，关键数字一致。",
+          "sources": [
+            {
+              "name": "第一财经",
+              "url": "https://www.yicai.com/news/103502943.html",
+              "date": "2026-12-23 11:59:43",
+              "note": "交叉"
+            },
+            {
+              "name": "钛媒体",
+              "url": "https://www.tmtpost.com/nictation/8250217.html",
+              "date": "2026-12-23 10:57",
+              "note": "交叉"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/046/176.htm",
+              "date": "2026-12-23 12:08:06",
+              "note": "交叉"
+            },
+            {
+              "name": "医药魔方 ByDrug",
+              "url": "https://bydrug.pharmcube.com/news/detail/26a524b37b05a05f76a7941e9cc4b544",
+              "date": "2026-12-23 09:00",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "韩国出版协会调查：121 家出版社中 28 家近三年收到疑似 AI 训练用途批量购书订单",
+          "summary": "韩国出版协会 2026-12-23 发布报告，受访 121 家出版社中 28 家近三年收到新客户批量购书订单、其中 8 家认为用于 AI 训练，95% 受访出版社要求政府填补法律空白；报道并回顾熊津 Booxen 2025 年 3 月至 2026 年 6 月经中间商向 Anthropic 运送约 41 万册图书的争议，Booxen 称当时不知用于 AI 训练，Anthropic 未即时回应（待回应）。证据等级：多源交叉；报告本身提示样本非随机，不可外推至全行业。",
+          "sources": [
+            {
+              "name": "The Korea Herald",
+              "url": "https://www.koreaherald.com/article/10978653",
+              "date": "2026-12-23 15:14:59 KST（14:14:59 北京）",
+              "note": "交叉"
+            },
+            {
+              "name": "Aju Press",
+              "url": "https://www.ajupress.com/view/20261223151353789",
+              "date": "2026-12-23 15:27 KST",
+              "note": "交叉"
+            },
+            {
+              "name": "韩国日报",
+              "url": "https://www.hankookilbo.com/news/article/A2026122314500004065",
+              "date": "2026-12-23 16:00 KST",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "CNNIC 第 58 次《中国互联网络发展状况统计报告》：生成式 AI 用户 7.11 亿人",
+          "summary": "中国互联网络信息中心 2026-12-23 在京发布第 58 次报告：截至 2026 年 9 月我国网民规模 11.34 亿人（较 2025 年 12 月增长 836 万人）、互联网普及率 80.7%；生成式人工智能用户规模 7.11 亿人、普及率 50.6%。证据等级：官方发布+权威媒体一致。",
+          "sources": [
+            {
+              "name": "新华社／新华网",
+              "url": "https://www.news.cn/politics/20261223/7a2b38031cd74f82a7d8cccdcd3a1d2d/c.html",
+              "date": "2026-12-23 14:56:49",
+              "note": "官方发布"
+            },
+            {
+              "name": "新京报贝壳财经",
+              "url": "https://www.bjnews.com.cn/detail/1798004710129021.html",
+              "date": "2026-12-23 15:55",
+              "note": "交叉"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/046/234.htm",
+              "date": "2026-12-23 15:02:45",
+              "note": "交叉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】美国《2026年出口管制现代化法案》送交待签，中国半导体行业协会就法案发声明",
+          "summary": "增量说明：早报已报特朗普对国会先进 AI 芯片出口管制法案称「拭目以待」，此处补法案条款范围与行业协会表态。美国国会参众两院先后通过《2026年出口管制现代化法案》（S.6088），送交特朗普待签；特朗普 12-22 称仍在研究，担忧法案重挫美国芯片产业并影响美中贸易。法案涵盖先进 AI 芯片、境外云算力远程访问、浸没式 DUV 光刻机及其安装维修服务；中国半导体行业协会 12-22 发声明，指其将冲击全球半导体产业链，并提出反制、精准制裁及重审美半导体进口关税三项建议。仅记客观事实，不作市场影响判断。证据等级：多源交叉，签署状态未定。",
+          "sources": [
+            {
+              "name": "德国之声中文网",
+              "url": "https://www.dw.com/zh/%E6%98%AF%E5%90%A6%E7%AD%BE%E7%BD%B2%E5%8F%B2%E4%B8%8A%E6%9C%80%E4%B8%A5%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%96%B0%E6%B3%95%E6%A1%88%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BA%E4%BD%95%E8%BF%9B%E9%80%80%E4%B8%A4%E9%9A%BE/a-80283496",
+              "date": "2026-12-23 06:42 UTC（14:42 北京）",
+              "note": "交叉；法案条款"
+            },
+            {
+              "name": "Channel NewsAsia",
+              "url": "https://www.channelnewsasia.com/business/us-chip-bill-widen-tech-war-6732906",
+              "date": "2026-12-23 09:35",
+              "note": "交叉"
+            },
+            {
+              "name": "山东财经网",
+              "url": "https://www.sdenews.cn/html/2026/12/23/557765.shtml",
+              "date": "2026-12-23 14:35",
+              "note": "中半协表态"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-23 盘中油价较 12-22 结算回落，现货黄金在 3600 美元/盎司下方震荡",
+          "summary": "石油（期货口径，17:00 前盘中快照）：北京时间 12-23 15:51，WTI 原油期货报 82.840 美元/桶、跌 1.78%，布伦特原油期货报 89.511 美元/桶、跌 2.00%；对比基准为报道口径的上一交易日（12-22）收盘/结算，两篇快讯均未列明基准价与具体合约。黄金（现货口径）：12-23 14:12 现货黄金报 3592.63 美元/盎司、日内跌 0.19%（同期美国黄金期货跌 0.03%），15:10 报 3594.54、15:39 交投于 3595 附近；对比基准 12-22 收盘，各源昨收基准约 3599–3606 美元/盎司（同花顺 iFinD 口径伦敦金现 12-22 收 3598.84，汇通网口径现货黄金 12-22 收 3599.81），不同源日内涨跌幅方向有差异。国内 12-23 SHFE 黄金主力收 778.56 元/克、跌 0.72%（期货口径）。仅列价格事实与口径，不作涨跌归因或投资判断。",
+          "sources": [
+            {
+              "name": "每日经济新闻",
+              "url": "https://nbd.com.cn/articles/2026-12-23/4685426.html",
+              "date": "2026-12-23 15:51:24",
+              "note": "油价盘中"
+            },
+            {
+              "name": "东方财富Choice数据",
+              "url": "https://finance.eastmoney.com/a/202612233962289233.html",
+              "date": "2026-12-23 15:53",
+              "note": "油价盘中"
+            },
+            {
+              "name": "新浪财经／环球市场播报",
+              "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcaxh4223346.shtml",
+              "date": "2026-12-23 14:12",
+              "note": "现货黄金"
+            },
+            {
+              "name": "中金在线黄金网／汇通网",
+              "url": "https://gold.cnfol.com/jinshizhibo/20261223/32453091.shtml",
+              "date": "2026-12-23 15:39:01",
+              "note": "现货黄金"
+            },
+            {
+              "name": "同花顺 iFinD",
+              "url": "https://invest.10jqka.com.cn/20261223/c683191728.shtml",
+              "date": "2026-12-23 16:30:55",
+              "note": "昨收基准与 SHFE 黄金"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12-23 三大指数集体收跌，两市成交约 1.31 万亿元，银行/保险涨幅居前、元件/通信设备跌幅居前",
+          "summary": "以 2026-12-23 收盘为锚：上证指数报 3578.63 点、跌 0.68%（成交 5915.30 亿元），深证成指报 10437.29 点、跌 1.73%（成交 7194.87 亿元），创业板指报 2227.33 点、跌 2.52%（成交 3232.08 亿元）；沪深两市成交额约 1.31 万亿元，较上一交易日缩量约 1230 亿元（含北交所口径 1.32 万亿元、13190 亿元，缩量 1242 亿元），全市场超 4800 只个股下跌。行业板块涨跌两端：银行、保险、港口航运涨幅居前；元件、教育、通信设备、航天装备、机器人、消费电子、半导体跌幅居前；概念板块中光刻机/光刻胶、食品、量子科技出现在活跃名单，算力硬件、端侧 AI 出现在调整名单。仅列客观行情事实，不做涨跌归因、个股推荐或投资判断。证据等级：多源收盘数据与板块两端一致。",
+          "sources": [
+            {
+              "name": "经济观察网",
+              "url": "https://jg-static.eeo.com.cn/article/info?id=a25a8c805bc7ce85b701801982b16c2f",
+              "date": "2026-12-23 15:39:10",
+              "note": "收盘与板块"
+            },
+            {
+              "name": "东方财富Choice数据",
+              "url": "https://finance.eastmoney.com/news/1345,202612233962261155.html",
+              "date": "2026-12-23 15:00",
+              "note": "收盘"
+            },
+            {
+              "name": "财联社",
+              "url": "https://cls.cn/detail/2570163",
+              "date": "2026-12-23 15:07",
+              "note": "交叉"
+            },
+            {
+              "name": "第一财经（东方财富转载）",
+              "url": "https://finance.eastmoney.com/a/202612233962268261.html",
+              "date": "2026-12-23 15:05",
+              "note": "交叉"
+            },
+            {
+              "name": "每日经济新闻",
+              "url": "https://nbd.com.cn/articles/2026-12-23/4685376.html",
+              "date": "2026-12-23 15:04:13",
+              "note": "交叉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "伊朗称多艘油轮在霍尔木兹海峡触雷起火，重申通行须经其武装部队许可",
+          "summary": "新华社引伊朗海军公共关系部门两份声明称，3 艘「违规」油轮在霍尔木兹海峡以东限制/禁区触雷起火，其中第三艘于当地时间零时 50 分触雷；伊朗陆军海军英文稿与革命卫队海军口径则为 2 艘，称船只关闭导航系统、且在美军战机护航下仍触雷爆炸，位置在海塞卜以北及穆桑代姆以东。伊朗方面强调所有船只通过海峡须与伊朗武装部队协调并获许可；具体受损与人员情况未见独立核实。证据等级：交叉（伊朗军方/革命卫队声明的多源转述）；触雷艘数 2 艘与 3 艘口径不一，美军护航说法为伊方单方面表述。",
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://news.cn/world/20261223/6cdd9b70d3d5459eb85fc50cd08290f2/c.html",
+              "date": "2026-12-23 10:57:02",
+              "note": "伊方声明"
+            },
+            {
+              "name": "Xinhua English",
+              "url": "https://english.news.cn/20261223/c295c38d6e5d4420b95158ac10b31246/c.html",
+              "date": "2026-12-23 15:09:45",
+              "note": "交叉"
+            },
+            {
+              "name": "界面新闻（东方财富转载，引央视新闻）",
+              "url": "https://finance.eastmoney.com/a/202612233962306334.html",
+              "date": "2026-12-23 16:06",
+              "note": "交叉"
+            },
+            {
+              "name": "Al Jazeera（实时博客）",
+              "url": "https://aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?update=5270470",
+              "date": "2026-12-23",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "巴基斯坦空袭阿富汗帕克提卡省，巴阿双方公布伤亡数字严重冲突",
+          "summary": "巴基斯坦新闻与广播部长塔拉尔 12-23 声明称，巴军方当天对阿富汗帕克提卡省两处「武装分子营地」空袭，打死 19 名「恐怖分子」并摧毁大量武器弹药；阿富汗塔利班政府副发言人菲特拉特称，巴方凌晨空袭 3 处民宅，初步造成至少 12 人死亡、20 余人受伤，多为妇女儿童。路透社表示无法独立核实双方说法，此为 12 月 4 日雷科迪克铜金矿遇袭后巴阿紧张升级的延续。证据等级：交叉（双方官方声明均经多家媒体交叉；伤亡数字相互矛盾，待回应）。",
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://news.cn/world/20261223/a7d087f95cc74278b31e3d47752c7c5b/c.html",
+              "date": "2026-12-23 15:21:16",
+              "note": "交叉"
+            },
+            {
+              "name": "Reuters（Yahoo News 转载）",
+              "url": "https://news.yahoo.com/pakistani-airstrike-afghanistan-kills-12-031231672.html",
+              "date": "2026-12-23 08:00 UTC（16:00 北京）",
+              "note": "无法独立核实"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+              "date": "2026-12-23",
+              "note": "交叉"
+            },
+            {
+              "name": "ITV News",
+              "url": "https://itv.com/news/2026-12-23/afghan-officials-say-new-pakistani-airstrikes-killed-12-in-the-east",
+              "date": "2026-12-23",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "伊朗就美在伊拉克袭击致 3 名伊朗公民死亡誓言「坚决而严厉的回应」",
+          "summary": "新华社引伊朗媒体报道，在 12-21 伊拉克南部济加尔省针对民用车辆的无人机袭击（伊朗外交部指认系美国发起，致 3 名伊朗公民和 1 名伊拉克公民死亡）后，伊朗最高领袖顾问穆赫贝尔 12-22 在德黑兰会见伊拉克驻伊大使时表示，伊朗将在合法权利框架内回应敌对行动；伊朗伊斯兰革命卫队同日声明谴责美方，称将在合法自卫权框架下作出「坚决而严厉的回应」，并指责伊拉克若为美方「开绿灯」将加剧地区不安全。伊拉克总理扎伊迪 12-22 已会见美驻伊使馆临时代办，强调不容忍侵犯主权。证据等级：交叉；袭击责任归属为伊方指认，美方未在该窗口内证实（待回应）。",
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/world/20261223/678bdf41e8b44591a4abfaf0810eb3a7/c.html",
+              "date": "2026-12-23 15:42:53",
+              "note": "伊方表态"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://www.aa.com.tr/en/us-israel-iran-war/iran-s-revolutionary-guard-vows-decisive-response-to-us-over-deadly-attack-in-iraq/4167934",
+              "date": "2026-12-23",
+              "note": "交叉"
+            },
+            {
+              "name": "AP（Japan News 转载）",
+              "url": "https://japannews.yomiuri.co.jp/news-services/ap/20261223-365363",
+              "date": "2026-12-23 10:57 JST（09:57 北京）",
+              "note": "交叉"
+            },
+            {
+              "name": "Xinhua English",
+              "url": "http://english.news.cn/20261223/9a3d17764d354ea1814ccc216f76ec65/c.html",
+              "date": "2026-12-23",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "黎巴嫩真主党支持者封锁贝鲁特多条道路，抗议政府涉爆炸物司法移交决定",
+          "summary": "12-23 清晨起，真主党支持者在贝鲁特、东贝卡谷地及马特恩区设路障、燃烧轮胎封锁多条主干道与机场通道，导致首都交通近乎瘫痪；黎巴嫩军队部署以阻止抗议者接近政府核心区并重新开放东部一条高速。这是 12 月 1 日内阁决定将查获的真主党爆炸物走私案移交最高安全司法委员会以来规模最大的动员，黎总理纳瓦夫·萨拉姆谴责封路与纵火；前一晚 martyrs square 圣诞树被焚，组织方否认与抗议有关。证据等级：多源交叉。",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut",
+              "date": "2026-12-23 06:07 UTC（14:07 北京）",
+              "note": "交叉"
+            },
+            {
+              "name": "The Jerusalem Post（转引 Reuters）",
+              "url": "https://www.jpost.com/middle-east/article-919089",
+              "date": "2026-12-23 07:41 UTC（15:41 北京）",
+              "note": "交叉"
+            },
+            {
+              "name": "L'Orient Today",
+              "url": "https://today.lorientlejour.com/article/1558686/hezbollah-supporters-stage-surprise-early-road-blocks-in-beirut-and-other-regions-martyrs-square-christmas-tree-set-ablaze-live.html",
+              "date": "2026-12-23 08:31（更新 10:25）",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "中国外交部就中欧讨论黑海航行自由表态：支持谈判达成公正持久和平协议",
+          "summary": "12-23 外交部发言人郭嘉昆主持例行记者会，就王毅外长与欧盟外交与安全政策高级代表卡拉斯前一日通话讨论黑海航行自由答问称，黑海局势动荡实质上是乌克兰危机外溢影响所致，中方支持通过谈判达成一份公正、持久、各方都能接受的和平协议，愿同国际社会共同维护全球产供链稳定畅通。证据等级：多家权威媒体转述同一场记者会交叉（未在 mfa.gov.cn 检索到 12-23 当日实录主域页面，故不标「官方」）。",
+          "sources": [
+            {
+              "name": "每日经济新闻（引央视新闻）",
+              "url": "https://nbd.com.cn/articles/2026-12-23/4685399.html",
+              "date": "2026-12-23 15:23:33",
+              "note": "交叉"
+            },
+            {
+              "name": "中国日报网（引央视新闻客户端）",
+              "url": "https://cn.chinadaily.com.cn/a/202612/23/WS6b2b8726e4b0e14252fd2f1e.html",
+              "date": "2026-12-23 16:32",
+              "note": "交叉"
+            },
+            {
+              "name": "澎湃新闻（东方财富转载）",
+              "url": "https://finance.eastmoney.com/a/202612233962270055.html",
+              "date": "2026-12-23 15:16",
+              "note": "交叉"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "实际开工 2026-12-23 17:00:00；17:08 完成四主题检索、去重与数据文件构建；生成时间见 generatedAt。",
+    "scope": "共 16 条：games 3 / ai 5 / finance 3 / world 5；四分区固定顺序，财经子模块按【AI&科技线】→【石油&黄金】→【A股行情】排列；games 本窗口无【AI×游戏开发】条目（已在 gaps 说明）。",
+    "gaps": "①窗口内【AI×游戏开发】未检索到首发于 09:30–17:00 且属于具体开发环节（UI/特效/角色/音效/数值/关卡美术）落地的新工具、新工作流或可复用案例，故省略不补旧闻；最接近的 OpenAI GPT-Ada《CRITTERZ》/《Bite Size Town》实操拆解虽有窗口内媒体新增细节（金融界 13:18、Neoteo 12:04），但官方发布页为 12-21、原型视频于 12-23 凌晨放出，均早于窗口起点，按纪律排除；The Asia Business Daily 14:18 KST 的 Sensor Tower/KOCCA 数据综述属 12 月上中旬原始报告二次转述，同样排除。②游戏 3 条中 Imagineer×San-X 预约仅取得英文转载（日文原页 403）、《Whisperborne》无精确时分与官方公告二次交叉，均标单源待核；本窗口对应美东 12-22 20:30–12-23 04:00，欧美大厂与监管/诉讼主力发稿落在窗口外，且近两期已报 FTC 诉 Roblox、Roblox Everywhere、Star Citizen Alpha 5.0，已去重。③财经【AI&科技线】中 S.6088 法案与早报时政「特朗普称拭目以待」同事件，正文已标明增量（法案条款与中国半导体行业协会声明），不重复表述特朗普表态；SK海力士圣何塞 AI Testbed 为单源待核，未入报。④金油为 17:00 前盘中快照，国际欧美盘未收，各源昨收基准 3599–3606 美元/盎司、涨跌方向存在差异，快讯未列明原油基准价与具体合约，已按口径并列；A股成交额沪深 1.31 万亿与沪深京 1.32 万亿两口径并列。⑤时政中伊朗霍尔木兹触雷 2 艘与 3 艘口径不一、美军护航与伊拉克袭击责任归属均为伊方单方表述（待回应）；巴阿空袭伤亡数字相互矛盾且路透无法独立核实；中国外交部答问未取得 mfa.gov.cn 当日实录主域页。⑥窗口内未取得确证配图，故全部不放 image 字段；本任务只做新闻客观事实，不做投资分析、估值、选股或个股点评。"
+  }
+}
