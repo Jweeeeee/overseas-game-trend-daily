@@ -1,0 +1,168 @@
+{
+  "issue": "2026-12-23-evening",
+  "baseGeneratedAt": "2026-12-23 17:08 CST",
+  "label": "夜间增补",
+  "note": "今晚补看游戏收费、算力订单、油运和美国通胀，另核两篇社区原帖。时间均为北京时间。油轮受损与出口损失仍缺独立核实，三张投资卡沿用17:36的判断。",
+  "sections": [
+    {
+      "id": "horizon",
+      "title": "AI × 游戏与前沿技术",
+      "items": [
+        {
+          "title": "给莱莎写一封信，谁会为她的回信付费？",
+          "summary": "日间补录｜SpiralAI 于22日介绍更新，日媒23日10:00详解。玩家花84个游戏内对话代币，给《莱莎的炼金工房》主角写最多200字，她会回一段带字幕的视频。玩家可选公开范围，旁人免费看公开回信，视频间可能插广告。一次生成能让多人看，关键看围观者有多少愿意自己寄信，以及寄过一次的人会不会再来。",
+          "sources": [
+            {
+              "name": "AUTOMATON · 玩法与代币",
+              "url": "https://automaton-media.com/articles/newsjp/20261223-486557/"
+            },
+            {
+              "name": "日本 App Store · RyzaChat:AI",
+              "url": "https://apps.apple.com/jp/app/ryzachat-ai/id6763540981"
+            }
+          ]
+        },
+        {
+          "title": "《持械入宋》的总策划要和华谊拍《狄仁杰》",
+          "summary": "21:25｜据财联社转述公告，华谊电影拟投入1500万至2000万元，与张汉生、挖金客合作制作暂名《狄仁杰之持械入唐》的AI电影，董事会已通过合作事项。华谊有观众熟悉的角色，张汉生有AI短剧制作经验。长片能否让角色跨场景保持一致、按预算交片，还要等成片和发行安排。",
+          "sources": [
+            {
+              "name": "财联社 · 华谊合作公告",
+              "url": "https://m.cls.cn/detail/2570844"
+            }
+          ]
+        },
+        {
+          "title": "商汤的轻量模型能直接指出该点哪里",
+          "summary": "20:23｜据IT之家报道，商汤发布 SenseNova Decision 4B。它能读图后直接给出选项或目标位置，省去生成长段解释的时间。游戏团队可以拿同一批结算、抽卡和弹窗界面，比较自动测试的误点次数和等待时间。这是可试验的用途，尚无游戏厂商采用的证据。",
+          "sources": [
+            {
+              "name": "IT之家 · 商汤模型",
+              "url": "https://www.ithome.com/1/046/560.htm"
+            }
+          ]
+        },
+        {
+          "title": "内存现货在降价，整机厂何时能省钱？",
+          "summary": "补录23日行业报价｜集邦咨询统计，DDR5 2G×8 内存颗粒现货价自12月初下跌16%。用于存储数据的512Gb TLC闪存晶圆，本周报价跌1.48%。两者的统计周期不同。电脑和游戏设备厂商能省多少，要等下次合约议价，还要看此前高价采购的库存消化了多少。",
+          "sources": [
+            {
+              "name": "集邦咨询 · 存储现货周报",
+              "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december/"
+            }
+          ]
+        },
+        {
+          "title": "铠侠想借轨道上的温差延长硬盘寿命",
+          "summary": "21日公司披露，23日21:00外媒跟进｜铠侠获日本太空战略基金支持，计划改写市售固态硬盘的控制程序，利用升温缓解闪存反复擦写造成的损耗，同时处理宇宙射线引起的数据错误。项目仍在研发。要判断普通硬盘能否用于轨道数据中心，先看反复冷热循环后的数据出错率。",
+          "sources": [
+            {
+              "name": "铠侠 · 项目说明",
+              "url": "https://www.kioxia.com/en-jp/about/news/2026/20261221-1.html"
+            },
+            {
+              "name": "Tom’s Hardware · 技术解读",
+              "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "盘后核实｜油运、黄金与算力订单",
+      "items": [
+        {
+          "title": "两处海域传出油轮遇险，实际少运了多少油？",
+          "summary": "19:17伊朗媒体转述军方称，霍尔木兹海峡有3艘油轮触雷。21:25伊拉克媒体引述安全部门称，巴士拉港附近有2艘遇袭。两条消息均待独立核实，船数暂不相加。21:00外媒转述高盛估算，海湾石油出口到月中约为每天2200万桶。部分原油可从红海装船，海峡船次无法直接换算为出口量。这份估算也早于本轮事件，要看22日以后的装船和到港记录。",
+          "sources": [
+            {
+              "name": "金十 · 伊朗方面说法",
+              "url": "https://flash.jin10.com/detail/20261223191730628800"
+            },
+            {
+              "name": "金十 · 伊拉克方面说法",
+              "url": "https://flash.jin10.com/detail/20261223212536643800"
+            },
+            {
+              "name": "OilPrice · 高盛出口估算",
+              "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html"
+            }
+          ]
+        },
+        {
+          "title": "上海金夜盘报价早于美国通胀数据85分钟",
+          "summary": "20:05上海黄金交易所黄金延期交易报每克778.5元，涨0.17%。21:30美国经济分析局公布11月个人消费支出价格指数，环比涨0.1%，同比涨3.8%。剔除食品和能源后，核心价格环比涨幅从0.3%降至0.2%。上海金开盘时还看不到这组数字。要判断黄金如何反应，需对照21:30前后的国际金价、美元和美债实际收益率。",
+          "sources": [
+            {
+              "name": "美国经济分析局 · 11月数据",
+              "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+            },
+            {
+              "name": "金十 · 上海黄金夜盘",
+              "url": "https://flash.jin10.com/detail/20261223200501223800"
+            }
+          ]
+        },
+        {
+          "title": "金溢科技卖出3343.72万元服务器配件，买入花了多少？",
+          "summary": "23日20:14已有公开报道，公告落款24日。子公司车路通第一笔交易调减数量，单价未变。含税采购3297.02万元，销售3343.72万元，客户已付款并验收。两端只差46.70万元，还要核算税费及其他成本才能知道赚了多少。第二笔尚未到交期，不能提前算入已兑现的业绩。",
+          "sources": [
+            {
+              "name": "巨潮资讯 · 合同进展公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741629.PDF"
+            },
+            {
+              "name": "新浪财经 · 23日晚快讯",
+              "url": "https://wap.cj.sina.cn/pc/7x24/5298938"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区观点｜把盘前预期和盘后说法放回行情里",
+      "items": [
+        {
+          "title": "龙丶影质疑半导体设备行情的持续性",
+          "summary": "15:12｜作者担心小公司涨得热闹，大公司没跟上。华亚智能收涨9.99%，北方华创跌2.46%，这组对照支持当日分化。但原帖称奥普光电封板，该股最高49.18元、收49.09元，收盘没有封住。明天若设备龙头也放量走强，就要重看持续性。仅凭涨跌无法判断谁在买。",
+          "sources": [
+            {
+              "name": "淘股吧 · 龙丶影原帖",
+              "url": "https://tgb.cn/a/2xLeepxbu2w"
+            },
+            {
+              "name": "华亚智能 · 日线",
+              "url": "https://stockanalysis.com/quote/she/003043/history/"
+            },
+            {
+              "name": "北方华创 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002371/history/"
+            },
+            {
+              "name": "奥普光电 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002338/history/"
+            }
+          ]
+        },
+        {
+          "title": "东方异朽阁阁主预计电科网安只能有限反弹",
+          "summary": "00:49｜作者盘前认为电科网安靠近五日均线，有反弹机会，但空间有限。当天股价最高28.41元，高过昨日收盘的27.48元，最终收26.92元，跌2.04%。盘中确实翻红，持有到收盘却没有收复失地。下一步看能否收回27.48元并守到收盘。",
+          "sources": [
+            {
+              "name": "淘股吧 · 东方异朽阁阁主原帖",
+              "url": "https://tgb.cn/a/2xKeyCXKqQU"
+            },
+            {
+              "name": "电科网安 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002268/history/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-23 21:40",
+  "generatedAt": "2026-12-23 21:42"
+}
