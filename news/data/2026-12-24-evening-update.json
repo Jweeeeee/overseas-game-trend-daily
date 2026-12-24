@@ -1,0 +1,463 @@
+{
+  "issue": "2026-12-24-evening",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "夜间确认了巨人网络充值回馈的计入日期和机器人刀具订单变化，光模块维持盘后判断。均为北京时间。股价取12月24日收盘，市盈率按近12个月盈利计算，量能对照此前五个交易日均量。海外补查了美日韩游戏、芯片与设备动态，部分订阅和社区原帖未能核实。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "巨人网络｜新地图已公布，明起充值计入元旦回馈",
+          "summary": "《超自然行动组》官网24日更新说明写明博物馆首开埃及馆和希腊馆，另预告英伦田园风时装。最影响判断的一条是，12月25日至30日的充值也计入元旦回馈。明早即使冲榜，也要分清玩家为新内容付费，还是提前充值领奖。",
+          "chain": "巨人靠卖游戏道具赚钱。暑期《鬼吹灯》联动有配套限定皮肤，这次新地图能吸引老玩家回来，回馈又给了提前充值的理由。还没核实新时装的实际到手价和奖励门槛。",
+          "valuation": "巨人滚动市盈率11.4倍，恺英14.1倍。巨人前三季扣除一次性损益后利润同比增109%，第三季增27%。若每股盈利比过去一年少两成，按现价约14.2倍，估值优势就消失了。",
+          "sentiment": "苹果中国区游戏畅销榜从07:30第45、16:31第56到20:33第59，三次都早于25日。巨人收19.27元，涨0.47%，成交量为此前五日均量的0.99倍，近五日涨2.83%，落后恺英的7.08%。",
+          "trigger": "25至27日每天约07:30看同一榜单。连续三天进前15，才上调对短期付费的判断。再比较回馈结束后一周同一时点的排名，检查活动是否透支后续消费。",
+          "invalid": "若25日冲进前15，周末两天又落到第30或更后，就撤回持续回暖假设。若只在回馈期靠前，也不能上调长期收入预期。苹果榜不含安卓，名次不能换算成流水。",
+          "sources": [
+            {
+              "name": "苹果中国区 · 游戏畅销榜，动态更新",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "游戏官网 · 元旦充值回馈预热",
+              "url": "https://www.chaoziran.com/news/945"
+            },
+            {
+              "name": "游戏官网 · 12月24日更新说明",
+              "url": "https://www.chaoziran.com/news/946"
+            },
+            {
+              "name": "巨人网络三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645387.PDF"
+            },
+            {
+              "name": "巨人网络 · 日线及成交量",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "巨人网络 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002558/"
+            },
+            {
+              "name": "恺英网络 · 日线及成交量",
+              "url": "https://stockanalysis.com/quote/she/002517/history/"
+            },
+            {
+              "name": "恺英网络 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002517/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》博物馆地图、角色皮肤",
+              "business": "玩家组队探险，巨人靠出售皮肤等游戏道具获得收入。",
+              "impact": "新地图把人带回来后，还得有人购买道具，活跃度才有机会转成收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "巨人半年报 · 联动与付费",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225514014.PDF"
+                },
+                {
+                  "name": "游戏官网 · 元旦充值回馈预热",
+                  "url": "https://www.chaoziran.com/news/945"
+                },
+                {
+                  "name": "游戏官网 · 12月24日更新说明",
+                  "url": "https://www.chaoziran.com/news/946"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "title": "机会发现"
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "中际旭创｜盘中跌破观察位，收盘站回，同行没跟上",
+          "summary": "中际盘中跌破早报观察位373.52元，最低370.50元，收盘回到377.60元。中际涨0.47%，新易盛跌1.01%。两家都没收复昨天的跌幅，暂时只看作中际一家止跌的迹象。",
+          "chain": "11月中际已说主要客户订单基本覆盖明年。今天披露的电话会补充说，个别客户缩减采购计划，暂未看到已下订单被砍。机房用光模块连接服务器，如果零件供应仍限制交货，少报一部分需求未必立刻减少销量。",
+          "valuation": "中际滚动市盈率16.4倍，仍高于新易盛的15.5倍。中际前三季扣除一次性损益后利润同比增212%，若降价让每股盈利回落两成，按现价约20.5倍。",
+          "sentiment": "两家成交额在沪深市场排前两位，但各自成交量只有此前五日均量的0.78倍和0.82倍。近五日中际跌17.55%，新易盛跌19.92%。关注度依然高，股价还没一起回升。",
+          "trigger": "明天收盘仍按早报原条件核对，中际能否收回401.43元、新易盛能否收回173.88元。两道线都是22日收盘价，过线只代表收复跌幅，订单还要看实际交货。",
+          "invalid": "若两家放量跌破今天低点370.50元和158.60元，先搁置短线修复判断。若客户延期提货或出现大幅让价，即使订单数量不变，也要重估利润。",
+          "sources": [
+            {
+              "name": "中际旭创 · 23日电话会议记录",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300308&id=12779101"
+            },
+            {
+              "name": "深交所 · 11月6日公告",
+              "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-11-06/2f157d83-5aaf-486b-be0b-b9c0f01bf8e6.PDF"
+            },
+            {
+              "name": "中际旭创三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF"
+            },
+            {
+              "name": "金十 · 24日成交额排名",
+              "url": "https://flash.jin10.com/detail/20261224150112808800"
+            },
+            {
+              "name": "中际旭创 · 日线及成交量",
+              "url": "https://stockanalysis.com/quote/she/300308/history/"
+            },
+            {
+              "name": "中际旭创 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/300308/"
+            },
+            {
+              "name": "新易盛 · 日线及成交量",
+              "url": "https://stockanalysis.com/quote/she/300502/history/"
+            },
+            {
+              "name": "新易盛 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/300502/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "中际旭创",
+              "code": "300308.SZ",
+              "product": "800G、1.6T高速光模块",
+              "business": "把服务器的电信号转成沿光纤传输的光信号，再在另一端转回来。",
+              "impact": "云厂商按期提货、产品售价稳定，才能将现有订单转成预期利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中际旭创 · 产品与订单",
+                  "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-11-06/2f157d83-5aaf-486b-be0b-b9c0f01bf8e6.PDF"
+                },
+                {
+                  "name": "中际旭创 · 电话会",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300308&id=12779101"
+                }
+              ]
+            },
+            {
+              "name": "新易盛",
+              "code": "300502.SZ",
+              "product": "人工智能服务器集群用高速光模块",
+              "business": "为云数据中心和电信网络提供高速光通信产品。",
+              "impact": "两家都卖高速光模块，但中际的披露不能替新易盛确认客户订单。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "新易盛半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499406.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "title": "潜伏观察"
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "机器人｜刀具小单增加，设备厂还要等扩产",
+          "summary": "据24日19:35的报道，恒锋工具说今年试样客户和中小批量订单增加，近期没接到突然涌来的大单。宇树在汽配厂展示的取放工件、Figure用400台机器人做训练，都还不能证明秦川机床或双环传动拿到了这两个项目的订单。",
+          "chain": "零部件厂多做一批减速器，先要用刀具加工齿轮。恒锋说定制刀具没有临时涨价。旧机床若能多排一班就做完，工厂买了刀具也未必添设备。秦川要等产能吃紧，再争取磨齿机采购合同。",
+          "valuation": "秦川前三季归母利润6935万元，扣除非经常性损益后只剩1361万元。按滚动市盈率看，秦川约170倍，双环约37倍。双环还卖汽车齿轮，两家业务不同，但秦川更需要新增利润来支撑现价。",
+          "sentiment": "18日九部门公布标准指南，22日Figure展示训练设施，23日宇树披露工厂应用。24日秦川和双环双双涨停，成交量分别为此前五日均量的0.74倍和0.99倍。近五日两家涨18.83%和15.74%，宇树同期跌3.03%。涨停限制成交，缩量也可能是卖家少。",
+          "trigger": "25日收盘看秦川、双环能否守住23日高点11.70元和53.35元。业务上分两步看，先查刀具客户有没有持续复购，再查齿轮厂是否追加设备采购。",
+          "invalid": "若只是把样机放进一条产线，或工厂用现有设备就能交货，新增机床订单的推断就落空。即便股价继续涨，也不把演示算进利润。",
+          "sources": [
+            {
+              "name": "工信部 · 18日发布",
+              "url": "https://wap.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html"
+            },
+            {
+              "name": "Figure · 训练设施",
+              "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+            },
+            {
+              "name": "恒锋工具 · 23至24日调研记录",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80201116&gather=1&id=12781497"
+            },
+            {
+              "name": "秦川机床 · 12月调研记录",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225714343.PDF"
+            },
+            {
+              "name": "秦川机床 · 日线及成交量",
+              "url": "https://stockanalysis.com/quote/she/000837/history/"
+            },
+            {
+              "name": "秦川机床 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/000837/"
+            },
+            {
+              "name": "双环传动 · 日线及成交量",
+              "url": "https://stockanalysis.com/quote/she/002472/history/"
+            },
+            {
+              "name": "双环传动 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002472/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "宇树科技",
+              "code": "688836.SH",
+              "product": "G1-D双臂人形机器人",
+              "business": "生产双臂机器人，已在汽配厂承担向设备放入工件、再取出工件的工作。",
+              "impact": "试用能否变成批量采购，要看连续运行时长、出错率和客户追加采购。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "宇树 · G1-D产品页",
+                  "url": "https://www.unitree.com/cn/G1-D/"
+                },
+                {
+                  "name": "产线应用报道",
+                  "url": "https://www.ithome.com/1/046/462.htm"
+                },
+                {
+                  "name": "宇树科技 · 日线",
+                  "url": "https://stockanalysis.com/quote/sha/688836/history/"
+                }
+              ]
+            },
+            {
+              "name": "恒锋工具",
+              "code": "300488.SZ",
+              "product": "减速器齿轮加工用的滚刀、车齿刀",
+              "business": "向零部件厂销售切削刀具，帮助工厂把金属坯料加工成齿轮。",
+              "impact": "试样变成持续复购才有助销量，尚无依据按短缺涨价估算利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "恒锋工具 · 23至24日调研记录",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80201116&gather=1&id=12781497"
+                },
+                {
+                  "name": "新浪财经 · 19:35",
+                  "url": "https://wap.cj.sina.cn/pc/7x24/5301114"
+                }
+              ]
+            },
+            {
+              "name": "秦川机床",
+              "code": "000837.SZ",
+              "product": "数控磨齿机、齿轮测量设备",
+              "business": "卖给齿轮厂加工和检查齿轮的设备，也生产减速器。",
+              "impact": "只有新增产量需要购买设备，且秦川拿到采购合同，才可能增加收入。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "秦川机床 · 制齿设备",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225714343.PDF"
+                },
+                {
+                  "name": "秦川机床三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644443.PDF"
+                }
+              ]
+            },
+            {
+              "name": "双环传动",
+              "code": "002472.SZ",
+              "product": "汽车齿轮、工业机器人减速器",
+              "business": "做汽车传动零件，也做帮助工业机器人关节减速、增加转动力的部件。",
+              "impact": "还需核实人形机器人客户选用的部件和批量采购数量。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "双环传动半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225504495.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "title": "预期兑现"
+    },
+    {
+      "id": "horizon",
+      "title": "前沿大事｜从游戏创作到芯片设计",
+      "items": [
+        {
+          "title": "Roblox 的第一笔消费，可能来自还没发游戏的人",
+          "summary": "晚报提到的百万款创作量仍是第三方估计。Roblox 官方文档写明，用 Build 改一次玩法也算一次提示，每天免费次数用完后可以花 Robux 加购。作者甚至可以在发布前邀请最多十个朋友试玩。对游戏团队，更值得分开跟踪的是创作者愿意为多少次修改付费，以及公开后有多少玩家会回来。平台没在这两份文档里披露加购率。",
+          "sources": [
+            {
+              "name": "Roblox · Build 额度与试玩",
+              "url": "https://create.roblox.com/docs/ai/build"
+            },
+            {
+              "name": "Roblox · 推荐机制",
+              "url": "https://create.roblox.com/docs/discovery"
+            }
+          ]
+        },
+        {
+          "title": "南大与华为让 AI 写芯片布线工具，14组里有两组没过时序关",
+          "summary": "12月21日提交的预印本，24日18:54有中文报道。团队让 GPT-6.3 Astra 为七款芯片设计分别编写元件排布和连线程序，在两种工艺上测试。按作者数据，信号能按时到达的有12组，商业流程为10组。下一步看别的团队能否在陌生芯片上复现，现有结果还不能证明可替代整套商用软件。",
+          "sources": [
+            {
+              "name": "研究团队 · 原始预印本",
+              "url": "https://arxiv.org/abs/2612.35488"
+            },
+            {
+              "name": "IT之家 · 中文报道",
+              "url": "https://www.ithome.com/1/047/142.htm"
+            }
+          ]
+        },
+        {
+          "title": "荷兰法院要求停售 Meta 智能眼镜，争议落在被拍的人身上",
+          "summary": "24日晚，阿姆斯特丹法院要求在荷兰立即停售相关眼镜，理由包括旁人可能在不知情时被拍摄。19:40有消息确认 Meta 表示将上诉。其他市场是否受影响，要看当地监管要求和产品如何提示正在录制。暂不能据此调减全球出货。",
+          "sources": [
+            {
+              "name": "美联社 · 法院裁决",
+              "url": "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f"
+            },
+            {
+              "name": "金十 · Meta回应",
+              "url": "https://flash.jin10.com/detail/20261224194032725800"
+            }
+          ]
+        },
+        {
+          "title": "瑞萨既想卖机器人芯片，也想让机器人进自己的工厂",
+          "summary": "瑞萨和日本 Atom 于24日披露合作备忘录，计划开发人形机器人芯片，并研究在半导体工厂使用机器人。芯片要在真机上测试反应速度、发热和持续工作能力。看下一次披露有没有具体工序、连续运行时间和批量采购，备忘录没有给出销量。",
+          "sources": [
+            {
+              "name": "瑞萨 · 日文原文",
+              "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "盘后核实｜算力、跨年资金与能源",
+      "items": [
+        {
+          "title": "行云科技交了3.52亿元服务器，尾款还要等多久？",
+          "summary": "据20:33的报道，设备已全部交付，公告列明收到7042万元预付款，占含税合同额的20%。剩下80%按每批货物签收后60个自然日内支付。还不知道每批签收日和设备采购成本，不能把合同额当作回款或利润。",
+          "sources": [
+            {
+              "name": "财联社 · 合同与交付",
+              "url": "https://m.cls.cn/detail/2572123"
+            },
+            {
+              "name": "新浪财经 · 分批付款约定",
+              "url": "https://wap.cj.sina.cn/pc/7x24/5301200"
+            }
+          ]
+        },
+        {
+          "title": "汇绿生态签下的1亿元，是准备花出去的钱",
+          "summary": "据19:02的报道，控股子公司武汉钧恒科技与鄂州临空经济区管委会签约，拟建年产100万支光模块的三期基地。钱主要用于购置设备。下一步看客户认证和产线开工率，不能用规划产能证明中际旭创或新易盛的客户追加采购。",
+          "sources": [
+            {
+              "name": "证券时报 · 项目投资合同",
+              "url": "https://www.stcn.com/article/detail/4395053.html"
+            },
+            {
+              "name": "财联社 · 项目主体",
+              "url": "https://m.cls.cn/detail/2572049"
+            }
+          ]
+        },
+        {
+          "title": "明天央行计划投放2000亿元，为什么这项工具本月仍会净回笼？",
+          "summary": "补录17:26已见的预告。央行计划25日通过中期借贷便利向银行提供一年期资金。按本月4000亿元到期、续作2000亿元算，单看这项工具将净回笼2000亿元。判断跨年资金紧不紧，还要看短期逆回购和银行间实际借钱的利率。",
+          "sources": [
+            {
+              "name": "金十 · 17:26预告",
+              "url": "https://flash.jin10.com/detail/20261224172618630800"
+            },
+            {
+              "name": "新浪财经 · 到期规模",
+              "url": "https://finance.sina.com.cn/wm/2026-12-24/doc-inkffsni7587809.shtml"
+            }
+          ]
+        },
+        {
+          "title": "俄罗斯多进口的是炼好的燃料，原油需求还要另算",
+          "summary": "18:19金十转述的行业估计显示，俄罗斯12月海运进口汽油、柴油等燃料约44万吨，环比增13%。若当地炼厂加工受限，进口成品油可以补缺，炼厂自己用的原油反而可能减少。到月底要核对实际卸货量和炼厂开工情况。",
+          "sources": [
+            {
+              "name": "金十 · 海运进口估计",
+              "url": "https://flash.jin10.com/detail/20261224181942905800"
+            },
+            {
+              "name": "云金网 · 燃料种类与供应来源",
+              "url": "https://www.jinrijinjia.cn/hjsc/news/fx202612241832592280/"
+            }
+          ]
+        },
+        {
+          "title": "上海夜盘金银同涨，白银涨幅高出1.71个百分点",
+          "summary": "20:02金十报道，上金所黄金延期合约盘初报785.30元每克，涨1.04%，白银延期合约报10130元每千克，涨2.75%。和下午的美元现货金报价币种、合约都不同。尚未核到对应时段黄金基金净申购或央行增持证据。",
+          "sources": [
+            {
+              "name": "金十 · 同时点金银报价",
+              "url": "https://flash.jin10.com/detail/20261224200213642800"
+            },
+            {
+              "name": "世界黄金协会 · 基金持有量和资金流统计口径",
+              "url": "https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区观点｜两篇盘后复盘，明天怎么检验",
+      "items": [
+        {
+          "title": "盘后许愿池担心机器人板块明天分化",
+          "summary": "淘股吧16:52。作者认为当天涨停过于集中，市场成交需回到1.3万亿元以上才有利于延续。新华财经记录的沪深成交约1.2万亿元，缩量属实，门槛是作者的判断。明天若成交仍低于1.3万亿元，今天涨停的机器人股却多数继续收高，就会削弱这条判断。",
+          "sources": [
+            {
+              "name": "盘后许愿池 · 原帖",
+              "url": "https://tgb.cn/a/2xN0gX1Q0X7"
+            },
+            {
+              "name": "新华财经 · 两市收评",
+              "url": "https://www.cnfin.com/gs-lb/detail/20261224/4513380_1.html"
+            }
+          ]
+        },
+        {
+          "title": "喜羊羊勇闯草原把中际旭创的抗跌看成防守",
+          "summary": "淘股吧16:27。作者认为海外算力主要靠中际撑住。今天中际收涨0.47%，新易盛跌1.01%，两家成交量都低于此前五日均量，符合个别股票先企稳的情形。明天若两家一起放量收复22日收盘价，单靠中际支撑的解释就站不住了。",
+          "sources": [
+            {
+              "name": "喜羊羊勇闯草原 · 原帖",
+              "url": "https://tgb.cn/a/2xMYvn4wTWx"
+            },
+            {
+              "name": "中际旭创 · 日线",
+              "url": "https://stockanalysis.com/quote/she/300308/history/"
+            },
+            {
+              "name": "新易盛 · 日线",
+              "url": "https://stockanalysis.com/quote/she/300502/history/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-24 21:35",
+  "generatedAt": "2026-12-24 21:36",
+  "baseGeneratedAt": "2026-12-24 17:08 CST",
+  "label": "夜间增补"
+}
