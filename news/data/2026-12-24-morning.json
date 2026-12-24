@@ -1,0 +1,432 @@
+{
+  "id": "2026-12-24-morning",
+  "type": "早报",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24 08:06 CST",
+  "window": "2026-12-23 17:08 - 2026-12-24 08:00（衔接上期晚报 17:08 生成时点，并核对 12-23 前夜增补 cutoff 21:40 的隔夜增量；重点隔夜欧美动态；12-24 周四）。本期 08:00 定时开工，08:08 生成。",
+  "highlights": [
+    "Brotato 暂停 Steam Workshop 称 AI 生成恶意模组达临界点；PlatinumGames 首次确认《Project G.G.》开发搁置；AppMagic 2026 手游收入榜显示全球净收入同比 -3.9%、Top10 -13.5%（单源待核）；【AI×游戏开发】Neural4D 上线 32K 纹理与结构感知 UV 展开，OpenAI 发布 GPT-Ada 可编辑 3D 世界并称已将动画电影世界转为可玩游戏。",
+    "智谱开源 GLM-5.4（754B 总参/约 32B 激活、1M 上下文）；Sam Altman 提议设美国联邦 AI 监管机构并讨论能力上限；Nature 论文估 2025 年逾 10 万条幻觉引用污染科研记录；Cloudflare 公布 TEPD 推理解耦架构（p95 首 token 延迟 -51.9%）。",
+    "【AI&科技线】《纽约时报》称 SpaceX 计划 2027 年采购约 2500 亿美元英伟达 AI 芯片，中美将「釜山协议」贸易休战延长六个月至 2027-07-10；【石油&黄金】12-23 WTI 期货结算 81.29 美元/桶（-3.62%）、布伦特 90.65（-3.46%），12-24 08:00 现货金报 3617.495 美元/盎司（较 12-23 收盘 +1.09%）；早报无【A股行情】。",
+    "俄乌首段 48 小时圣诞停火于莫斯科时间 12-24 00:01 生效，此前俄军大规模空袭伤亡口径 12–19 人并列；联合国大会任命圭亚那外交官凯瑟琳·波拉德为两个月看守秘书长（首位女性）；法国 2027 年总统选举提前一周至 4 月 11/25 日；美国联邦法官临时叫停索马里难民驱逐政策至 2027-01-08。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】Neural4D 上线 32K 纹理与结构感知 AI UV 展开，面向游戏 3D 资产管线",
+          "summary": "N4D Studio 于 12-23 21:45（北京时间）公布两组面向游戏开发的能力：32K 纹理组（4 张 8192×8192 基础色贴图，合计约 2.68 亿像素）与基于几何的结构感知 AI UV 展开，使相邻纹样保留在同一 UV 岛（演示中变色龙双眼与鼻梁共处含 391,462 三角形的岛，模型近 500 万三角形）；配合 N4D 3.0 的 4K³ 空间细化与 PBR 贴图，另提供刷选区域+文字改图的 Edit Texture 与拓扑重构 Remesh。证据等级：单源待核（企业官方通稿，仅 EIN Presswire 单一发布渠道）。",
+          "sources": [
+            {
+              "name": "EIN Presswire（Neural4D / enVision Technology 官方通稿）",
+              "url": "https://www.einpresswire.com/article/964469873/n4d-adds-32k-textures-for-sharper-detail-and-more-precise-surface-mapping",
+              "date": "2026-12-23 13:45 GMT（21:45 北京）",
+              "note": "官方通稿/单源待核"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】OpenAI 发布「Animating worlds」：GPT-Ada 写代码操控专业 3D 工具，称已将一部动画电影世界转为可玩游戏",
+          "summary": "OpenAI 于 12-24 04:17（北京时间，12-23 约 12:17 PT）发布 2 分钟人机协作动画与专题页，Voyager 系列模型 GPT-Ada 通过编写代码操作专业 3D 工具，生成可编辑角色、环境、灯光、镜头运动与卡点音效（示例含 900 万网格单元水下气泡、逾 1200 万模拟光路）；官方称已用 GPT-Ada 将一部动画电影的世界转换为可玩游戏，Quartz 另称小团队两周做出两款游戏（含《Critterz》电影联动）。12-21 的早期原型视频不在本期窗口，按去重排除。证据等级：官方页面+媒体交叉（OpenAI 官方正文受反爬未直读）。",
+          "sources": [
+            {
+              "name": "OpenAI 官方页面",
+              "url": "https://openai.com/index/animating-worlds/",
+              "date": "2026-12-23",
+              "note": "官方"
+            },
+            {
+              "name": "Inven Global",
+              "url": "https://www.invenglobal.com/articles/30422/make-the-dinosaur-mechanical-openai-shows-how-gpt-ada-animates-editable-worlds",
+              "date": "2026-12-23 19:28 UTC",
+              "note": "交叉"
+            },
+            {
+              "name": "Quartz",
+              "url": "https://qz.com/openai-gpt-ada-two-video-games-two-weeks-122326",
+              "date": "2026-12-23 13:16 UTC",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "《Brotato》暂停 Steam Workshop 支持，开发者称 AI 生成恶意模组数量达临界点",
+          "summary": "开发者于 12-24 03:48（北京时间，12-23 19:48 UTC）宣布临时下线《Brotato》Steam 创意工坊，称随 AI 生成模组泛滥，每日恶意模组数量达到临界点，未来模组须经开发者审核后才能公开发布，并称「担心使用模组玩家的安全」。这是 UGC/模组生态应对 AI 批量生成恶意内容的实际处置案例。证据等级：Steam 开发者公告+多家媒体交叉。",
+          "sources": [
+            {
+              "name": "Steam 开发者公告",
+              "url": "https://store.steampowered.com/news/app/1942280/view/759583093144160597",
+              "date": "2026-12-23",
+              "note": "官方公告"
+            },
+            {
+              "name": "PC Gamer",
+              "url": "https://pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players",
+              "date": "2026-12-23 19:48 UTC",
+              "note": "首发"
+            },
+            {
+              "name": "Kotaku",
+              "url": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992",
+              "date": "2026-12-23",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "AppMagic 发布 2026 年手游收入榜：全球净收入同比 -3.9%，头部十款合计下滑 13.5%",
+          "summary": "按 1/1–12/22 App Store+Google Play 净收入（不含 D2C 与广告），整体市场 445 亿美元（同比 -3.9%），Top10 合计 84 亿美元（同比 -13.5%）；《王者荣耀》超 12 亿美元（+3.9%）居首，《Roblox》10.5 亿美元（-14.6%），《Monopoly Go》9.8 亿美元（-27.4%），中国厂商首次占据 Top10 六个席位；《Last War: Survival》11 月收入 2250 万美元为 2023-12 以来最低。证据等级：单源待核（AppMagic 数据由 PocketGamer.biz 单一披露，原文 Royal Match 条目存在两处内部不一致数字，已规避引用）。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/the-top-grossing-mobile-games-of-2026/",
+              "date": "2026-12-23 17:00 UTC（12-24 01:00 北京）",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "PlatinumGames 首次公开确认《Project G.G.》开发已搁置",
+          "summary": "稻叶敦志在 PlatinumGames 官方博客圆桌访谈中称「此前未公开宣布，但《Project G.G.》开发已暂停」，理由是该作按旧方式开发、叠加新挑战后基础脆弱；金山俊壮称优先推进另一未公开项目，不排除日后重启但尚无安排。证据等级：官方博客+媒体交叉。",
+          "sources": [
+            {
+              "name": "PlatinumGames Official Blog",
+              "url": "https://www.platinumgames.com/official-blog/article/14112",
+              "date": "2026-12-23",
+              "note": "官方"
+            },
+            {
+              "name": "PC Gamer via Yahoo",
+              "url": "https://tech.yahoo.com/gaming/articles/platinumgames-finally-gives-official-hideki-172359664.html",
+              "date": "2026-12-23 17:23 UTC",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "Devolver Digital 与 Entity 合作，将部分 PC/主机游戏引入浏览器即点即玩",
+          "summary": "玩家可在兼容浏览器直接运行部分 Devolver 游戏，无需下载、串流或应用商店安装；Entity 提供 D2C 网页分发工具与聚合入口，交易条款未披露，Devolver 业务战略主管 Fraser MacInnes 与 Entity 游戏业务主管 Paul Farley 表态。证据等级：单源待核。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/devolver-digital-partners-with-entity-to-bring-games-to-web-browsers/",
+              "date": "2026-12-23 11:14 UTC（19:14 北京）",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "万代南梦宫《Gundam Blitz Order》开启全球 App Store/Google Play 事前登录",
+          "summary": "高达放置模拟手游开启全球预约，里程碑奖励含 1 万/3 万预约各 20 张抽卡券、5 万/8 万各 30 张，10 万预约全体赠送 Aile Strike Gundam；支持日/英/韩/繁中/简中，含共享小队等级、自动战斗与 EX 技能。证据等级：官方日文博客+媒体交叉。",
+          "sources": [
+            {
+              "name": "官方日文博客",
+              "url": "https://gundam-blitzorder.ggame.jp/blog/0005",
+              "date": "2026-12-23",
+              "note": "官方"
+            },
+            {
+              "name": "Final Weapon",
+              "url": "https://finalweapon.net/2026/12/23/gundam-blitz-order-pre-registration-is-now-open/",
+              "date": "2026-12-23 19:35 UTC",
+              "note": "交叉"
+            },
+            {
+              "name": "Inven Global",
+              "url": "https://invenglobal.com/articles/30387/gundam-blitz-order-opens-preregistration-on-app-store-and-google-play",
+              "date": "2026-12-23",
+              "note": "交叉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "智谱（Z.ai）开源 GLM-5.4：754B 总参数、约 32B 激活的 Loop Transformer 旗舰模型",
+          "summary": "智谱于 12-23 22:53（北京时间）在 Hugging Face 开源 GLM-5.4 权重（754B 总参数、约 32B 激活、1M 上下文），采用 78 个存储层执行 106 个槽位的循环设计，同步提供 ModelScope 权重；vLLM 提供 Day-0 支持（MXFP8 权重、GB300 单会话 P90 465 tok/s/用户、512 会话下 65.6K tok/s/GPU）。证据等级：官方权重仓+推理框架官方博客+媒体交叉。",
+          "sources": [
+            {
+              "name": "Hugging Face (zai-org/GLM-5.4)",
+              "url": "https://huggingface.co/zai-org/GLM-5.4",
+              "date": "2026-12-23",
+              "note": "官方"
+            },
+            {
+              "name": "vLLM Blog",
+              "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+              "date": "2026-12-23",
+              "note": "官方"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/046/592.htm",
+              "date": "2026-12-23 22:53（北京）",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "Sam Altman 提议设立美国联邦 AI 监管机构，主张对最强模型设「共同能力上限」",
+          "summary": "OpenAI CEO Sam Altman 发文称 AI 已进入需要联邦政府关注的紧急时刻，提议设立仅针对最前沿实验室与「合理可能造成灾难性危害」系统的联邦机构，讨论共同能力限制、安全案例要求，并最终限制 AI 相对人类的智能水平；TechCrunch 于北京时间 12-24 06:19 报道，Bloomberg Law 与 Unite.AI 同日交叉。与 12-23 晚报所报「白宫 AI 工作组备忘录」（依托现行法执法）为不同议题。证据等级：本人 X 原帖+多家媒体交叉。",
+          "sources": [
+            {
+              "name": "X (@sama)",
+              "url": "https://x.com/sama/status/2135841878721589325",
+              "date": "2026-12-23",
+              "note": "原帖"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+              "date": "2026-12-23 14:19 PST（12-24 06:19 北京）",
+              "note": "交叉"
+            },
+            {
+              "name": "Bloomberg Law",
+              "url": "https://news.bloomberglaw.com/ip-law/altman-says-industry-would-benefit-from-federal-direction",
+              "date": "2026-12-23 21:10 UTC",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "Nature 论文：LLM 幻觉引用在 2025 年污染科研记录超 10 万条",
+          "summary": "康奈尔等机构研究者 12-23 在 Nature 发表论文，分析 arXiv、bioRxiv、SSRN、PubMed Central 四大语料共 550 万篇论文，估计仅 2025 年就出现逾 10 万条指向不存在文献的幻觉引用；幻觉引用率与 arXiv 148 个子领域的 LLM 使用率显著相关（r=0.683），预印本审核与同行评审仅能筛除一部分。证据等级：Nature 正刊+机构新闻+媒体交叉。",
+          "sources": [
+            {
+              "name": "Nature",
+              "url": "https://www.nature.com/articles/s41586-026-11457-9",
+              "date": "2026-12-23",
+              "note": "正刊"
+            },
+            {
+              "name": "Cornell Chronicle",
+              "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations",
+              "date": "2026-12-23",
+              "note": "机构"
+            }
+          ]
+        },
+        {
+          "title": "Cloudflare 公布 TEPD 推理解耦架构，p95 首 token 延迟降 51.9%",
+          "summary": "Cloudflare 官方博客 12-23 介绍 Tokenize-Encode-Prefill-Decode（TEPD）解耦方案，在生产环境（初用于 DeepSeek-V4.1-Flash-1214）将 p95 首 token 时间降低 51.9%、prompt token/s 提升 24.2%；Mooncake KV 缓存以约 10 GiB 内存保存约 7.45 亿缓存键、p95 查找 5 ms。证据等级：官方博客+媒体交叉。",
+          "sources": [
+            {
+              "name": "Cloudflare Blog",
+              "url": "https://blog.cloudflare.com/tepd-disaggregation",
+              "date": "2026-12-23",
+              "note": "官方"
+            },
+            {
+              "name": "Superpower Daily",
+              "url": "https://superpowerdaily.com/posts/cloudflare-separates-ai-input-preparation-reporting-shorter-waits-and-higher-throughput",
+              "date": "2026-12-23 12:50 PST（12-24 04:50 北京）",
+              "note": "交叉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】《纽约时报》称 SpaceX 计划 2027 年采购约 2500 亿美元英伟达 AI 芯片",
+          "summary": "据《纽约时报》12-23 报道，SpaceX 计划 2027 年采购价值约 2500 亿美元的英伟达 AI 芯片，约相当于英伟达预计 7000 亿美元年度销售额的三分之一；其 AI 数据中心约有 200 万颗英伟达先进芯片，英伟达在部分采购中给予折扣及优先供货安排（英伟达公开口径否认特殊待遇）。原始《纽约时报》报道为单一出处，中文/英文媒体为转述。证据等级：单源原报+多家转述交叉。",
+          "sources": [
+            {
+              "name": "IT之家（引《纽约时报》）",
+              "url": "https://www.ithome.com/1/046/455.htm",
+              "date": "2026-12-23 18:17 北京",
+              "note": "转述"
+            },
+            {
+              "name": "财联社",
+              "url": "https://www.cls.cn/detail/2570654",
+              "date": "2026-12-23 19:01 北京",
+              "note": "转述"
+            },
+            {
+              "name": "每日经济新闻·每经早参",
+              "url": "https://nbd.com.cn/articles/2026-12-24/4685932.html",
+              "date": "2026-12-24 06:02 北京",
+              "note": "转述"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】中美将「釜山协议」贸易休战延长六个月至 2027 年 7 月 10 日",
+          "summary": "美国财长贝森特与贸易代表格里尔于美东时间 12-23 16:03–16:05（北京时间 12-24 05:03–05:05）联合宣布，将原定 2027-01-10 到期的中美贸易休战延长六个月至 2027-07-10。该协议框架下美方暂不新增对华科技出口限制、中方维持稀土等关键矿物出口，声明称可「避免对经济造成不必要扰动」；发布时正值特朗普权衡国会 AI 芯片出口管制法案。证据等级：美方官员联合声明+两家媒体直接引述。",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+              "date": "2026-12-23 16:05 EST（12-24 05:05 北京）",
+              "note": "交叉"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+              "date": "2026-12-23 16:03 EST",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-23 原油期货结算大跌逾 3%、12-24 早间现货金转涨（期货/现货分口径）",
+          "summary": "原油（期货口径）：12-23 WTI 原油期货结算价 81.29 美元/桶，较前一交易日结算价下跌 3.05 美元（-3.62%）；布伦特期货结算价 90.65 美元/桶，下跌 3.25 美元（-3.46%）；Trading Economics CFD 口径 WTI 报 81.157（-3.05/-3.62%，Dec/23 栏）。黄金（现货口径）：截至北京时间 12-24 08:00，国际现货黄金 XAU/USD 报 3617.495 美元/盎司，较 12-23 收盘 3578.62 美元/盎司上涨 38.875 美元（+1.09%，Swissquote 现货、按 UTC 日切）；期货口径 COMEX 黄金 12-23 收涨 0.95% 报 3641.4 美元/盎司；Trading Economics CFD 口径 12-24 报 3616.85（+18.13/+0.50%）。客观背景：特朗普称暂无立即对伊朗采取新军事行动，油价回吐部分地缘溢价。证据等级：期货结算价多源一致；现货/CFD 涨幅因对比基准与更新时点不同存在差异，已逐项标明。",
+          "sources": [
+            {
+              "name": "每日经济新闻",
+              "url": "https://nbd.com.cn/articles/2026-12-24/4686021.html",
+              "date": "2026-12-24 06:45 北京",
+              "note": "交叉"
+            },
+            {
+              "name": "财联社",
+              "url": "https://cls.cn/detail/2571038",
+              "date": "2026-12-24 03:36 北京",
+              "note": "交叉"
+            },
+            {
+              "name": "XAUAD 今日金价（Swissquote 现货）",
+              "url": "https://xauad.com/zh-cn/gold-price-today.html",
+              "date": "2026-12-24 08:00 北京",
+              "note": "现货"
+            },
+            {
+              "name": "Trading Economics Crude Oil（CFD）",
+              "url": "https://tradingeconomics.com/commodity/crude-oil",
+              "date": "2026-12-24 更新（Dec/23 栏）",
+              "note": "CFD"
+            },
+            {
+              "name": "Trading Economics Gold（CFD）",
+              "url": "https://tradingeconomics.com/commodity/gold",
+              "date": "2026-12-24 更新",
+              "note": "CFD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "俄军圣诞停火前大规模空袭，俄乌首段 48 小时停火于莫斯科时间 12-24 00:01 生效",
+          "summary": "俄罗斯国防部宣布 12-24 00:01 至 26 00:01（莫斯科时间）沿全部接触线停火，为未来两周三段 48 小时停火之首（另两段为 12-31—01-02、01-06—01-08）；停火生效前近 24 小时俄军发射逾 80 枚导弹和 200 架无人机，France24/AFP 报至少 12 人死亡、Euronews 后更新为至少 19 人，基辅约 33 万户停电，红十字国际委员会基辅总部与加拿大外交人员所在建筑受损，加拿大召见俄大使；俄方佩斯科夫与乌方泽连斯基均警告若违反停火将立即报复。证据等级：官方声明+多家通讯社交叉；伤亡口径 12 与 19 并列。",
+          "sources": [
+            {
+              "name": "France 24",
+              "url": "https://france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+              "date": "2026-12-24 00:38 巴黎时间",
+              "note": "交叉"
+            },
+            {
+              "name": "新华社英文版",
+              "url": "https://english.news.cn/20261224/22cccef656854b409747944acb553fbf/c.html",
+              "date": "2026-12-24 05:39 北京",
+              "note": "交叉"
+            },
+            {
+              "name": "TASS",
+              "url": "https://tass.com/politics/2240311",
+              "date": "2026-12-23 21:10 UTC",
+              "note": "俄方"
+            }
+          ]
+        },
+        {
+          "title": "联合国大会任命圭亚那外交官凯瑟琳·波拉德为两个月看守秘书长，首位女性领导联合国",
+          "summary": "193 个成员国组成的联合国大会 12-23 下午会议一致任命现年 66 岁的圭亚那籍副秘书长凯瑟琳·波拉德（Catherine Pollard）为看守秘书长，任期 2027-01-01 至 02-28，依据安理会 12-21 推荐；她是联合国成立 81 年来首位女性掌门人，且按决议条款不得参选正式秘书长，古特雷斯第二任期 12-31 届满。证据等级：联合国官方主域+权威媒体交叉。",
+          "sources": [
+            {
+              "name": "UN News（联合国官方）",
+              "url": "https://news.un.org/en/story/2026/12/1169065",
+              "date": "2026-12-23",
+              "note": "官方"
+            },
+            {
+              "name": "UN Meetings Coverage",
+              "url": "https://press.un.org/en/blog/ga12821",
+              "date": "2026-12-23",
+              "note": "官方"
+            },
+            {
+              "name": "Le Monde",
+              "url": "https://lemonde.fr/en/international/article/2026/12/23/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader_6811510_4.html",
+              "date": "2026-12-23",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "爱丽舍宫宣布 2027 年法国总统选举提前一周至 4 月 11 日与 25 日",
+          "summary": "法国总统府 12-23 宣布，2027 年总统选举首轮定于 4 月 11 日、次轮 4 月 25 日，较原定 4 月 18 日与 5 月 2 日提前一周，以避免第二轮落在 5 月 1 日劳动节示威次日；法内政部长 Laurent Nuñez 与各政党磋商后作出决定，新日期与法国三个学区春假重叠，可能影响投票率。证据等级：爱丽舍宫声明+通讯社交叉。",
+          "sources": [
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+              "date": "2026-12-23 16:21 CET",
+              "note": "交叉"
+            },
+            {
+              "name": "AP News",
+              "url": "https://apnews.com/article/france-presidential-election-dates-change-74736d73915f5c116636f1e6e7b106aa",
+              "date": "2026-12-23 17:50 UTC",
+              "note": "交叉"
+            },
+            {
+              "name": "Le Monde",
+              "url": "https://www.lemonde.fr/en/politics/article/2026/12/23/france-s-presidential-election-brought-forward-to-april-11-and-25_6811081_5.html",
+              "date": "2026-12-23 15:23 UTC",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "美国马萨诸塞州联邦法官临时叫停索马里难民驱逐政策至 2027 年 1 月 8 日",
+          "summary": "马萨诸塞州联邦地区法官 Myong Joun 12-23 颁布行政中止令，阻止国务院执行国务卿 Marco Rubio 上周五签发的「索马里难民移除政策」，暂停期至 2027-01-08 以便双方举证辩论；该政策针对已获准入美但尚未取得绿卡的索马里难民，政府估算影响逾 5000 人（路透称逾 4400 人），移民倡导组织已提起诉讼。证据等级：法院命令+多家媒体交叉；人数口径 5000 与 4400 并列。",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
+              "date": "2026-12-23 14:52 EST",
+              "note": "交叉"
+            },
+            {
+              "name": "Politico",
+              "url": "https://politico.com/news/2026/12/23/judge-somali-refugee-deportation-pause-01226715",
+              "date": "2026-12-23",
+              "note": "交叉"
+            },
+            {
+              "name": "USA Today（Reuters）",
+              "url": "https://usatoday.com/story/news/politics/2026/12/23/judge-blocks-trump-somali-refugee-deportation-effort/93363163007",
+              "date": "2026-12-23 13:44 ET",
+              "note": "交叉"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "实际开工 2026-12-24 08:00:00；08:06 完成四主题检索、前夜增补核对、去重与数据文件构建；生成时间见 generatedAt。",
+    "scope": "共 18 条：games 7（含【AI×游戏开发】2 条，标题带前缀）/ ai 4 / finance 3 / world 4；四分区固定顺序，财经子模块按【AI&科技线】→【石油&黄金】排列（早报无【A股行情】）。",
+    "gaps": "①前夜增补：已读取 F:/Fiance/新闻日报/site/data/2026-12-23-evening-update.json（issue=2026-12-23-evening，cutoff 2026-12-23 21:40，generatedAt 21:42），其中 SpiralAI RyzaChat、华谊 AI 电影、商汤 SenseNova Decision 4B、集邦 DDR5/闪存现货降价、铠侠轨道 SSD、霍尔木兹/巴士拉油轮遇险、美国 11 月 PCE、上海金夜盘等已在该文件出现且窗口内无新进展，均不重复写；其中个股合同与社区观点按本任务纪律不写。②【AI×游戏开发】2 条中 Neural4D 32K 纹理与 UV 展开为企业官方通稿单源待核；OpenAI「Animating worlds」官方正文受反爬未直读，由 Inven Global/Quartz 交叉印证，并已排除 12-21 早期原型视频（窗口外）。③游戏 AppMagic 2026 收入榜为 PocketGamer.biz 单源披露、原文 Royal Match 数字内部不一致（已规避引用）；Devolver×Entity 为单源待核；Level-5 无限期推迟《闪电十一人 RE》、腾讯 2027-01-26 关停《英雄联盟电竞经理》、Netmarble《Arthdal Chronicles》全球预约因篇幅和优先级未入正式条目。④财经《纽约时报》SpaceX 采购报道原文受站点验证未直读，经多家转述交叉；金油为 12-23 结算/12-24 08:00 前的分口径快照，现货与 CFD 涨幅因对比基准与更新时点不同存在差异，已逐项并列标注。⑤时政中「釜山协议」贸易休战延长同时涉及科技出口限制，已归入财经【AI&科技线】，时政分区不重复；俄乌停火前空袭死亡人数 12 与 19 两口径并列，索马里难民影响人数 5000 与 4400 并列；AP/Politico 正文受 Cloudflare 验证拦截，以检索摘要结合可访问页面交叉。⑥窗口内未取得确证配图，故全部不放 image 字段；本任务只做新闻客观事实，不做投资分析、估值、选股或个股点评。"
+  }
+}
