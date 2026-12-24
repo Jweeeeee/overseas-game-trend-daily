@@ -1,0 +1,246 @@
+{
+  "issue": "2026-12-24-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "盘前最值得核对的是光模块客户有没有撤单。游戏等今晚更新后的付费表现，原油暂时撤回短缺判断。股价和滚动市盈率截至12月23日收盘，量能与此前五个交易日均量比较。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "中际旭创｜客户调低了计划，已经下的订单还在吗？",
+          "summary": "昨晚20点的电话会记录今早披露，公司称个别客户调低了明年采购预估，暂未看到已下订单被砍。11月公司已说过订单基本覆盖明年。今天要核对的是，采购计划缩减会不会让工厂少交货。",
+          "chain": "云厂商扩建机房，要用光模块让服务器高速交换数据。公司称零件供应原本就限制了交货量，只要客户实际要的货仍多于公司能交的货，小幅下调计划对近期收入的影响就可能有限。",
+          "valuation": "按近12个月每股收益23.03元算，中际约16.3倍，新易盛约15.6倍。中际前三季扣除一次性损益后利润同比增212%，若降价使每股收益回落两成，股价不动也会变成20.4倍。",
+          "sentiment": "中际近五日跌15.54%，新易盛跌17.93%。昨天两家分别跌6.38%和6.00%，成交量为1.22倍和1.15倍。同行一起放量跌，单家公司澄清还不足以认定整个板块跌过头。",
+          "trigger": "今天先看中际能否守住昨日低点373.52元。到明天收盘，若能收回22日收盘价401.43元，且新易盛也收回173.88元，才算两家都收复了昨天的跌幅。后续看交付和毛利率。",
+          "invalid": "若两家放量再创新低，先搁置短线修复判断。若客户延期提货、撤掉已下订单，或交付增加却要大幅让价，就要下调盈利预期。",
+          "sources": [
+            {
+              "name": "中际旭创 · 12月23日电话会原文",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300308&id=12779101"
+            },
+            {
+              "name": "财联社 · 24日08:10",
+              "url": "https://m.cls.cn/detail/2571121"
+            },
+            {
+              "name": "深交所 · 11月6日订单口径",
+              "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-11-06/2f157d83-5aaf-486b-be0b-b9c0f01bf8e6.PDF"
+            },
+            {
+              "name": "中际旭创三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF"
+            },
+            {
+              "name": "中际旭创 · 日线",
+              "url": "https://stockanalysis.com/quote/she/300308/history/"
+            },
+            {
+              "name": "中际旭创 · 每股盈利与市盈率",
+              "url": "https://stockanalysis.com/quote/she/300308/"
+            },
+            {
+              "name": "新易盛 · 日线",
+              "url": "https://stockanalysis.com/quote/she/300502/history/"
+            },
+            {
+              "name": "新易盛 · 每股盈利与市盈率",
+              "url": "https://stockanalysis.com/quote/she/300502/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "中际旭创",
+              "code": "300308.SZ",
+              "product": "800G、1.6T高速光模块",
+              "business": "把电信号和光信号互相转换，让机房里不同机柜的服务器传输数据。",
+              "impact": "已接订单能按原价交货，才能缓解市场对利润下滑的担心。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中际旭创 · 订单及产品",
+                  "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-11-06/2f157d83-5aaf-486b-be0b-b9c0f01bf8e6.PDF"
+                },
+                {
+                  "name": "公司电话会",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300308&id=12779101"
+                }
+              ]
+            },
+            {
+              "name": "新易盛",
+              "code": "300502.SZ",
+              "product": "云数据中心用高速光模块",
+              "business": "给云计算机房和人工智能服务器集群提供光纤通信设备。",
+              "impact": "用来比较行业需求。中际的客户反馈不能证明新易盛的客户也没有撤单。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "新易盛半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499406.PDF"
+                },
+                {
+                  "name": "新易盛三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225642947.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "巨人网络｜新地图今晚开，先记下更新前的第45名",
+          "summary": "《超自然行动组》在苹果中国区游戏畅销榜昨晚一度排第51，今早07:30回到第45，仍低于昨天早晨的第42。今晚才更新博物馆地图，白天即使股价上涨，也无法验证新地图的付费效果。",
+          "chain": "暑期《鬼吹灯》联动既有新地图，又卖限定皮肤，游戏曾回到苹果畅销榜前五。这次预告的灵猫雕像可以在游戏里回收，想体验新玩法的玩家，未必愿意花钱买外观。",
+          "valuation": "巨人滚动市盈率11.3倍，恺英14.3倍。巨人前三季扣除一次性损益后利润同比增109%，第三季单季增27%。如果近一年每股盈利从1.70元降到1.36元，按19.18元算约14.1倍，折价就很小了。",
+          "sentiment": "22日和23日官网接连预告，巨人昨天涨1.48%，成交量放到1.62倍。近五日巨人涨1.21%，恺英涨7.26%。股价涨得较少，但成交已经活跃，不能把排名回升六位当成新增收入。",
+          "trigger": "今晚先看更新说明里有哪些付费内容。25至27日每天约07:30核对同一榜单，沿用连续三天进入前15才上调判断的标准。下周一开盘前就能核对完整周末。",
+          "invalid": "若只在首晚冲高，随后两早又排在第30或更后，就撤回持续付费回暖的假设。该榜不含安卓，竞争游戏集中上新也会改变排名。",
+          "sources": [
+            {
+              "name": "苹果中国区 · 游戏畅销榜，随时间更新",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "官方预告 · 24日晚地图更新",
+              "url": "https://www.taptap.cn/moment/884051949521996997?group_id=805089"
+            },
+            {
+              "name": "游戏官网 · 限定回收物",
+              "url": "https://www.chaoziran.com/"
+            },
+            {
+              "name": "巨人网络三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645387.PDF"
+            },
+            {
+              "name": "巨人网络 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "巨人网络 · 每股盈利与市盈率",
+              "url": "https://stockanalysis.com/quote/she/002558/"
+            },
+            {
+              "name": "恺英网络 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002517/history/"
+            },
+            {
+              "name": "恺英网络 · 每股盈利与市盈率",
+              "url": "https://stockanalysis.com/quote/she/002517/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》博物馆地图、联动皮肤",
+              "business": "玩家和朋友组队探险，巨人靠销售角色外观等游戏道具获得收入。",
+              "impact": "老玩家回归后持续购买道具，新地图才可能带来超出日常水平的收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "巨人网络半年报 · 暑期联动",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225514014.PDF"
+                },
+                {
+                  "name": "超自然行动组官网",
+                  "url": "https://www.chaoziran.com/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "中国海油｜布油两天只多了4美分，暂撤短期供应收紧假设",
+          "summary": "布伦特原油2月合约，21日至23日结算价依次为90.61、93.90、90.65美元。油轮遇险后那轮涨幅几乎消失。今晨02:20有港口消息称伊拉克南部仍在出口，实际少装了多少油还没有可靠数字。",
+          "chain": "美国截至18日当周商业原油库存增加约80万桶，日均进口增加95.3万桶，炼厂加工也增加31.3万桶。炼厂没有少用油，这组数据也早于本周袭击。海油要多赚钱，仍得看炼厂愿不愿持续多付钱。",
+          "valuation": "中国海油滚动市盈率10.5倍，中国石油12.6倍。海油前三季实际卖油均价每桶86.32美元，同期布油均价88.86美元。若每股盈利回落两成，按现价海油约13.1倍。中国石油还做炼油，两者对油价的敏感度不同。",
+          "sentiment": "海油近五日涨4.72%，中国石油涨5.53%。海油昨天放量至1.73倍，涨2.15%收30.83元。昨晚的结算跌幅发生在A股收盘后，今天才看到股票怎样消化这个落差。",
+          "trigger": "今天看海油能否守住22日收盘价30.18元。只有后续装船记录显示出口持续减少，且布油2月合约重新站稳93美元上方，才重看供应收紧的机会。",
+          "invalid": "若码头保持正常装船、油价仍在90.61美元附近，即使又有船只遇险的报道，也不据此上调季度利润预期。",
+          "sources": [
+            {
+              "name": "新华社 · 21日结算",
+              "url": "https://www.xinhuanet.com/20261222/87439874d8d44357871971b4c6ee50d7/c.html"
+            },
+            {
+              "name": "新华社 · 22日结算",
+              "url": "https://www.xinhuanet.com/20261223/956d1c7d296148ab8929cc56ba3e80aa/c.html"
+            },
+            {
+              "name": "环球市场播报 · 23日结算",
+              "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksv7203477.shtml"
+            },
+            {
+              "name": "金十 · 码头消息待核",
+              "url": "https://flash.jin10.com/detail/20261224022000829800"
+            },
+            {
+              "name": "美国能源信息署 · 23日周报",
+              "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_23/download/summary.txt"
+            },
+            {
+              "name": "中国海油 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/600938/history/"
+            },
+            {
+              "name": "中国海油 · 每股盈利与市盈率",
+              "url": "https://stockanalysis.com/quote/sha/600938/"
+            },
+            {
+              "name": "中国石油 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/sha/601857/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "中国海油",
+              "code": "600938.SH",
+              "product": "垦利10-2等海上油田的原油",
+              "business": "在海上开采油气，向下游客户卖油卖气。",
+              "impact": "持续到实际交货时的油价上涨才有机会增厚利润，单日冲高影响有限。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中国海油三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649273.PDF"
+                }
+              ]
+            },
+            {
+              "name": "中国石油",
+              "code": "601857.SH",
+              "product": "原油、加油站的汽柴油",
+              "business": "从油田开采到炼油、销售成品油都有经营。",
+              "impact": "若原料油降价快于成品油，炼油利润可能部分抵消采油收入的下降。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中国石油三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637500.PDF"
+                },
+                {
+                  "name": "中国石油 · 日线",
+                  "url": "https://stockanalysis.com/quote/sha/601857/history/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-24 08:33",
+  "generatedAt": "2026-12-24 08:34"
+}
