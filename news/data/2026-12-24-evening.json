@@ -1,0 +1,402 @@
+{
+  "id": "2026-12-24-evening",
+  "type": "晚报",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24 17:08 CST",
+  "window": "2026-12-24 08:06 - 2026-12-24 17:00（衔接上期早报 08:06 生成时点，并核对 12-23 前夜增补 cutoff 21:40；12-24 周四，A股交易日以当日收盘为锚）。本期 17:00 定时开工，17:08 生成。",
+  "highlights": [
+    "韩国公平交易委员会部分削减 Nexon 116.42 亿韩元罚款，首尔高院定于 2027-02-17 宣判；Pocket Gamer 周报集中上架 ReStory、Potion Craft、Minecraft Dungeons iOS 等 5 款新游；【AI×游戏开发】Roblox Build 引发单日逾 100 万款游戏创作、OpenAI 上线面向游戏的分层立体声音效生成。",
+    "腾讯混元发布并开源 Hy4.1 flash（提速 25%、Token 消耗降 30% 以上）；昆仑万维发布零样本人声合成模型 Mureka-Synth；Yandex 上线可代操作网站的 Alice AI 浏览器代理；印度 MeitY 称暂无立即出台综合 AI 监管框架的计划。",
+    "【AI&科技线】SK海力士公示 2027 年向 AI 及半导体基金出资 100 亿美元，IDC 测算 2026 上半年中国 AI 云市场 609.7 亿元（单源待核）；【石油&黄金】15:36 现货黄金报 3657.33 美元/盎司、日内涨 0.88%，15:04 布油 89.57（-1.2%）与 WTI 80.63（-0.8%）较 12-23 结算续跌；【A股行情】三大指数集体收涨，两市成交 11983 亿元创年内新低。",
+    "沙特主导联军称拦截胡塞导弹与无人机，胡塞宣称打击多处能源目标（受损待回应）；巴基斯坦开伯尔地区葬礼自杀式爆炸至少 12–15 人死亡；东京地院就日本自卫队官员侵闯中国驻日使馆案判刑，中国外交部提出严正交涉；十四届全国人大常委会第二十六次会议将于 12 月 28–31 日举行；特朗普称愿与将掌权的民主党合作。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "韩国公平交易委员会部分削减 Nexon 116.42 亿韩元罚款，首尔高院定于 2027 年 2 月 17 日一审宣判",
+          "summary": "首尔高等法院行政 6-3 庭于 12 月 23 日终结 Nexon Korea 诉公平交易委员会（KFTC）概率型道具处罚案辩论，指定 2027-02-17 宣判。KFTC 在诉讼中提交「更正决议」，承认原先计算罚款时误将 2013–2021 年与违规期无关的「Additional Cube」道具收入计入，故部分削减 2024 年 1 月就《冒险岛》《泡泡堂》未告知概率变更所课的 11,642,000,000 韩元罚款；具体削减金额未公开。该结果可能影响约 500 名《冒险岛》用户在水原地方法院的集体民事索赔诉讼。证据等级：两源交叉。",
+          "sources": [
+            {
+              "name": "The Asia Business Daily",
+              "url": "https://view.asiae.co.kr/en/article/IT/2026122410262532700",
+              "date": "2026-12-24 11:12 KST（更新 13:07 KST）",
+              "note": "交叉"
+            },
+            {
+              "name": "조세일보（经 Nate 新闻）",
+              "url": "https://news.nate.com/view/20261224n11743",
+              "date": "2026-12-24 11:07 KST",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "Pocket Gamer 12 月 24 日新游周报：ReStory、Potion Craft、Minecraft Dungeons iOS、GigaBash Mobile、Zoominoes 集中上架",
+          "summary": "Pocket Gamer 本周推荐 5 款 iOS/Android 新游，含 Y2K 复古设备修理模拟《ReStory: Chill Repair Shop》（含正式授权 Atari 主机）、炼金店模拟《Potion Craft》（前两章免费、一次性 $9.99 解锁全篇）、《Minecraft Dungeons》iOS 版（$6.99 含全部六部 DLC）、最多 4 人对战的怪兽破坏手游《GigaBash Mobile》（另有奥特曼/哥斯拉 DLC），以及六边形棋盘动物连消 roguelike《Zoominoes》。其中《ReStory》同日获 Hardcore Droid 独立报道其 iOS/Android 上线，属休闲模拟品类新游落地；其余四款为 Pocket Gamer 单源。",
+          "sources": [
+            {
+              "name": "Pocket Gamer",
+              "url": "https://pocketgamer.com/new-weekly-mobile-games/december-24th-2026",
+              "date": "2026-12-24",
+              "note": "周报"
+            },
+            {
+              "name": "Hardcore Droid",
+              "url": "https://www.hardcoredroid.com/restory-brings-their-millennium-era-repair-shop-sim-to-ios-and-android/",
+              "date": "2026-12-24",
+              "note": "ReStory 交叉"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Roblox 文字生成游戏工具 Build 引发产能井喷：单日逾 100 万款游戏，开发商开始变现并购买广告",
+          "summary": "Bloomberg 报道（经 The Star 转载），Roblox 于 12 月 8 日在美国推出文字生成游戏的 AI 工具 Build，玩家数分钟即可生成可玩原型；Offpath 统计上周六玩家单日创建逾 100 万款游戏，前一日出现 964 款同名《Skybound Obby》。9 月 1 日以来游戏创作量增长 512%，同时在线人数仅增 8%；7 月测试以来 5 国逾 130 万玩家发布逾 30 万款游戏，逾 75% 早期用户此前未用过 Roblox Studio。CEO Dave Baszucki 称 Build 制作的游戏已开始变现、并有人为其购买广告；Roblox 表示新发布游戏数「显著低于」第三方统计（含大量私人游戏），将按参与度推荐优质作品。属 AI 在游戏创作/关卡与原型生成环节的大规模落地，并涉及平台内买量变现。证据等级：单源待核（仅取得 Bloomberg 转载）。",
+          "sources": [
+            {
+              "name": "The Star（转 Bloomberg，Cecilia D'Anastasio）",
+              "url": "https://thestar.com.my/tech/tech-news/2026/12/24/robloxs-new-ai-game-tool-pits-quality-vs-quantity",
+              "date": "2026-12-24 09:00 MYT（北京时间 09:00）",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】OpenAI 在 ChatGPT/Codex 上线面向游戏的立体声分层音效生成，可按场景时间点编排",
+          "summary": "OpenAI 开发者账号于 12 月 24 日 10:21 AEST（北京时间 08:21）宣布改进 ChatGPT 与 Codex 的声音生成，使用专门的声音模型为「游戏、视频与世界」生成并叠加高保真立体声的音效、环境音、器乐配乐与台词，可用文字描述声音及出现时机、再用追问调整音量与时序。面向全球所有付费 ChatGPT 计划（网页与桌面端、Work 模式），暂不经 API 提供，输出带 SynthID 水印；属游戏音效/配乐开发环节的具体新工作流落地（非通用对话模型能力更新）。证据等级：交叉（两家媒体互证并均指向 OpenAI 帮助中心文档；帮助页正文抓取遇验证页，细节以媒体转述为准）。",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+              "date": "2026-12-24",
+              "note": "交叉"
+            },
+            {
+              "name": "OpenAI Help Center",
+              "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+              "date": "2026-12-24",
+              "note": "官方文档（抓取遇验证页）"
+            },
+            {
+              "name": "Gamedev AI Tools",
+              "url": "https://gamedevaitools.com/new/",
+              "date": "2026-12-24",
+              "note": "记录官方帖文时间"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "腾讯混元发布并开源 Hy4.1 flash，主打办公、前端编程与电脑操作",
+          "summary": "12 月 24 日，腾讯混元正式发布并开源 Hy4.1 flash，重点强化日常办公、前端编程与电脑操作；官方称相比 Hy4 flash 提速 25%、总 Token 消耗减少 30% 以上且价格不变（每百万 Tokens 输入 0.5 元、输出 2 元、命中缓存 0.02 元），OSWorld 2.1 成功率达 74.9%（+6.8 个百分点）。同日 14:44，腾讯 WorkBuddy 宣布接入该模型并限时免费。证据等级：官方发布 + 多家媒体交叉。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/046/799.htm",
+              "date": "2026-12-24 12:49:39",
+              "note": "交叉"
+            },
+            {
+              "name": "第一财经",
+              "url": "https://www.yicai.com/brief/103504972.html",
+              "date": "2026-12-24 12:46",
+              "note": "交叉"
+            },
+            {
+              "name": "央广网",
+              "url": "https://tech.cnr.cn/techgd/20261224/t20261224_527914494.shtml",
+              "date": "2026-12-24 13:43:40",
+              "note": "交叉"
+            },
+            {
+              "name": "IT之家（WorkBuddy 接入）",
+              "url": "https://www.ithome.com/1/046/823.htm",
+              "date": "2026-12-24 14:44:06",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "昆仑万维发布零样本人声合成模型 Mureka-Synth，仅凭短参考音频对标商业声库",
+          "summary": "12 月 24 日，昆仑万维正式发布基于 1B 参数 Diffusion Transformer（DiT）的乐谱驱动零样本神经合成大模型 Mureka-Synth。据 36氪报道，在 92 首中英双语完整歌曲、24 位听众累计 736 组配对评分的双盲评测中，该模型仅凭零样本短参考音频，在音质、综合听感、演唱自然度及音色一致性等指标上超越依赖 30–100 分钟棚录干声精调的商业声库 ACE。证据等级：多家媒体交叉（36氪正文页受安全验证限制，评测数据取自检索摘要）。",
+          "sources": [
+            {
+              "name": "证券时报·人民财讯",
+              "url": "https://stcn.com/article/detail/4394099.html",
+              "date": "2026-12-24 10:25",
+              "note": "交叉"
+            },
+            {
+              "name": "36氪",
+              "url": "https://36kr.com/p/4125840865202697",
+              "date": "2026-12-24",
+              "note": "评测原始来源"
+            },
+            {
+              "name": "第一财经",
+              "url": "https://m.yicai.com/news/103504732.html",
+              "date": "2026-12-24",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "Yandex 上线可代操作网站的 Alice AI 浏览器代理，支付与重要提交须二次确认",
+          "summary": "Yandex 官方公告称，桌面版 Yandex Browser 新增个人 AI 代理「Действуй на сайтах」（在网站上执行），可在用户已登录的站点自主跳转页面、填写表单、点击按钮完成任务（如填写政府服务申请、核查公共事业账单与自动扣款状态）；支付、提交重要文件或个人数据前须用户二次确认，并区分用户指令与页面中的提示词注入。Alice Plus 订阅用户自动获得，非订阅用户至 1 月 15 日可获免费额度。俄媒 kod.ru 于莫斯科时间 09:00（北京时间 14:00）报道。证据等级：官方主域 + 多家本地媒体交叉。",
+          "sources": [
+            {
+              "name": "Yandex 投资者关系官网",
+              "url": "https://ir.yandex.ru/press-releases?id=24-12-2026-01&year=2026",
+              "date": "2026-12-24",
+              "note": "官方公告"
+            },
+            {
+              "name": "kod.ru",
+              "url": "https://kod.ru/alisa-ai-yandex-brauzer",
+              "date": "2026-12-24 09:00 MSK（北京时间 14:00）",
+              "note": "交叉"
+            },
+            {
+              "name": "CNews",
+              "url": "https://www.cnews.ru/news/line/2026-12-24_alisa_ai_nauchilas_upravlyat",
+              "date": "2026-12-24 11:28",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "印度 MeitY 书面答复人民院：暂无立即出台综合 AI 监管框架的计划",
+          "summary": "印度电子和信息技术部（MeitY）国务部长 Jitin Prasada 在人民院（Lok Sabha）书面答复中表示，政府目前没有立即制定综合 AI 监管框架的计划，相关议题依既有立法程序处理；现行做法包括已发布的 AI 治理指南及三项机构机制。该答复经印媒于 12 月 24 日 12:22–13:53 IST（北京时间 14:52–16:23）报道。证据等级：多家印媒交叉，未直接取得印度政府官网答复原文。",
+          "sources": [
+            {
+              "name": "Hindustan Times",
+              "url": "https://www.hindustantimes.com/india-news/govt-has-no-immediate-plans-for-comprehensive-regulatory-framework-for-ai-india-says-it-ministry-101798097834738.html",
+              "date": "2026-12-24 13:53:14 IST（北京时间 16:23）",
+              "note": "交叉"
+            },
+            {
+              "name": "ET Now",
+              "url": "https://www.etnownews.com/news/india-has-no-immediate-plans-for-dedicated-ai-law-says-meity-amid-rising-cyber-risks-article-156719031",
+              "date": "2026-12-24 12:22 IST（北京时间 14:52）",
+              "note": "交叉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】SK海力士公示 2027 年向 AI 及半导体基金出资 100 亿美元",
+          "summary": "韩国存储芯片企业 SK海力士 12 月 24 日发布公示，决定 2027 年通过设立外部受托基金向 AI 及半导体产业链出资 100 亿美元（约 13.4 万亿韩元），基金成立后一年内分季度以现金缴付；公司同时维持将自由现金流五成以上用于股东回报的政策，并按计划推进设备投资。证据等级：韩联社与财联社多源一致。",
+          "sources": [
+            {
+              "name": "韩联社",
+              "url": "https://m-cn.yna.co.kr/view/ACK20261224000600881",
+              "date": "2026-12-24 10:05",
+              "note": "交叉"
+            },
+            {
+              "name": "财联社（新浪财经转载）",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfezqh7428768.shtml",
+              "date": "2026-12-24 10:52",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】IDC 测算 2026 上半年中国 AI 云市场规模 609.7 亿元、同比增长 123%",
+          "summary": "国际数据公司（IDC）最新报告显示，2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%；IDC 预测 2030 年该市场规模将达 9498.6 亿元，2026—2030 年复合增长率 57%。证据等级：单源待核（仅取得东方财富转每日经济新闻一家报道，未取得 IDC 原始报告页）。",
+          "sources": [
+            {
+              "name": "东方财富网（转每日经济新闻）",
+              "url": "https://finance.eastmoney.com/a/202612243963330623.html",
+              "date": "2026-12-24 15:16",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12 月 24 日下午现货黄金日内涨约 0.9%，国际原油期货较前一日结算价续跌",
+          "summary": "现货口径（伦敦金现）：北京时间 12 月 24 日 15:36 报 3657.33 美元/盎司，日内涨 0.88%（对比基准为 12 月 23 日收盘/前一交易日尾盘约 3625 美元/盎司；14:24 曾报 3661.69 美元/盎司、日内涨 1%）。期货口径：12 月 24 日 15:04，2 月交割布伦特原油期货报 89.57 美元/桶、跌 1.2%，WTI 原油期货报 80.63 美元/桶、跌 0.8%，对比基准为 12 月 23 日结算价 90.65 美元/桶与 81.29 美元/桶；同日 15:36 中国基金报另报 WTI 80.61 美元/桶、日跌 0.84%（与 81.29 基准一致）。布油 15:36 快讯所报 87.51 美元/桶与其「跌超 1%」涨幅口径不一致，故布油价格与涨跌幅采用新浪财经 15:04 同源报道。",
+          "sources": [
+            {
+              "name": "中国基金报（同花顺转载）",
+              "url": "https://goodsfu.10jqka.com.cn/20261224/c683232049.shtml",
+              "date": "2026-12-24 15:36",
+              "note": "交叉"
+            },
+            {
+              "name": "第一财经（东方财富网）",
+              "url": "https://finance.eastmoney.com/a/202612243963297583.html",
+              "date": "2026-12-24 14:24",
+              "note": "交叉"
+            },
+            {
+              "name": "环球市场播报（新浪财经）",
+              "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffnea7363566.shtml?finpagefr=p_108",
+              "date": "2026-12-24 15:04",
+              "note": "布油/WTI 基准"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12 月 24 日三大指数集体收涨，两市成交 11983 亿元创年内新低",
+          "summary": "以 2026-12-24 收盘为锚：上证综指报 3583.72 点、涨 0.14%，深证成指报 10478.06 点、涨 0.39%，创业板指报 2238.04 点、涨 0.48%；沪深两市成交 11983 亿元（沪市 5404 亿元、深市 6579 亿元），较前一交易日 13110 亿元缩量 1127 亿元，为年内最低，全市场超 2900 只个股上涨。板块两端：自动化设备、软件开发、贵金属、减速器、人形机器人、一体化压铸等涨幅居前；油气开采及服务、白酒、养殖业、乳业、预制菜、农村电商等跌幅居前（另据证券时报，酒店餐饮、石油、煤炭、旅游板块跌幅居前）。仅列客观行情事实，不作涨跌归因判断或个股推荐。",
+          "sources": [
+            {
+              "name": "新华财经（中国金融信息网）",
+              "url": "https://www.cnfin.com/gs-lb/detail/20261224/4513380_1.html",
+              "date": "2026-12-24 收盘后",
+              "note": "交叉"
+            },
+            {
+              "name": "澎湃新闻",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34777025",
+              "date": "2026-12-24 15:19",
+              "note": "交叉"
+            },
+            {
+              "name": "人民财讯（证券时报）",
+              "url": "https://stcn.com/article/detail/4394381.html",
+              "date": "2026-12-24 15:07",
+              "note": "交叉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "沙特主导联军称拦截胡塞导弹与无人机；胡塞武装宣称打击利雅得、延布等能源目标",
+          "summary": "沙特通讯社及沙特主导联军发言人图尔基·马利基称，拦截了胡塞武装射向沙特东部的弹道导弹，残骸坠落未致伤亡，此前数小时还拦截了 4 架飞向利雅得的无人机；胡塞发言人叶海亚·萨雷亚则宣称打击了利雅得 10 号发电站、延布炼油厂蒸馏塔和利雅得炼油厂，并称另袭击东部舒代格姆天然气处理设施引发大火。胡塞方面关于设施受损与起火的说法待回应（沙特未证实设施受损），双方交战与拦截行动本身有官方及多源交叉印证。",
+          "sources": [
+            {
+              "name": "沙特通讯社 SPA",
+              "url": "https://www.spa.gov.sa/en/N2763931",
+              "date": "2026-12-24",
+              "note": "官方"
+            },
+            {
+              "name": "半岛电视台",
+              "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+              "date": "2026-12-24 12:36（北京时间）",
+              "note": "交叉"
+            },
+            {
+              "name": "阿纳多卢通讯社",
+              "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-saudi-arabia/4169286",
+              "date": "2026-12-24 13:12（北京时间）",
+              "note": "交叉"
+            },
+            {
+              "name": "央视新闻 / 京报网",
+              "url": "https://news.bjd.com.cn/2026/12/24/12079810.shtml",
+              "date": "2026-12-24 15:24",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "巴基斯坦开伯尔-普什图省开伯尔地区葬礼发生自杀式爆炸，至少 12 至 15 人死亡",
+          "summary": "巴基斯坦警方 24 日称，开伯尔-普什图省开伯尔地区巴拉（Bara）一场葬礼祈祷期间发生自杀式爆炸，伤者被送往白沙瓦医疗中心。新华社引警方口径为至少 12 人死亡、多人受伤；路透社称至少 13 死，Dawn 报道 14 死 32 伤，中央社引省政府发言人为 13 死 25 伤，印度媒体一度报 15 死，死亡数字随统计更新而不同；截至目前未见组织认领（待回应）。",
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/world/20261224/2e91e7e0fff7433f9250c3b826933ac6/c.html",
+              "date": "2026-12-24 15:38:09",
+              "note": "交叉"
+            },
+            {
+              "name": "Dawn",
+              "url": "https://dawn.com/news/2053455/at-least-14-dead-32-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
+              "date": "2026-12-24",
+              "note": "交叉"
+            },
+            {
+              "name": "中央社",
+              "url": "https://cna.com.tw/news/aopl/202612240217.aspx",
+              "date": "2026-12-24",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "外交部对日本自卫队官员持刀侵闯中国驻日使馆案判决表示强烈不满",
+          "summary": "东京地方法院 12 月 24 日判处日本自卫队现役官员村田晃大 18 个月监禁、缓刑 4 年。外交部发言人郭嘉昆在当日例行记者会上称，中方对此强烈不满并已向日方提出严正交涉，指判决「避重就轻、敷衍了事」，要求日方严惩涉事人员、保障中国驻日使领馆及在日公民安全。证据等级：官方发布、两源交叉。",
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/20261224/85753517134c4787ab043ac88c275654/c.html",
+              "date": "2026-12-24 15:28:56",
+              "note": "交叉"
+            },
+            {
+              "name": "中国新闻网",
+              "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754108.shtml",
+              "date": "2026-12-24 15:30",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "十四届全国人大常委会第二十六次会议 12 月 28 日至 31 日在京举行，托育服务法草案等将审议",
+          "summary": "12 月 24 日 15 时，全国人大常委会法制工作委员会发言人施春风在记者会通报，第二十六次常委会会议拟审议国有资产法草案、刑事诉讼法修正草案、金融法草案、托育服务法草案二次审议稿、招标投标法修订草案，以及国务院提请的人工智能法草案、价格法修正草案、教师法修订草案等。其中托育服务法草案二审稿拟推动托幼一体化、优化小微型托育机构管理、明确普惠性托育机构收费实行政府指导价管理。证据等级：官方直播原文。",
+          "sources": [
+            {
+              "name": "中国人大网（官方文字直播）",
+              "url": "http://www.npc.gov.cn/wszb/zzzb64/",
+              "date": "2026-12-24 14:59–15:47",
+              "note": "官方直播"
+            },
+            {
+              "name": "中国新闻网",
+              "url": "http://www.chinanews.com.cn/gn/2026/12-24/10754100.shtml",
+              "date": "2026-12-24 15:23",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "美国人热议：特朗普表态不打算「否决一切」，与民主党商谈医保与移民合作",
+          "summary": "特朗普 12 月 23 日在海湖庄园签署农业法案时表示，将与即将控制国会的民主党合作，「不想否决他们做的每件事」，认为对方「不想浪费两年」；据知情人士向《纽约邮报》透露，他当日与候任众议院议长哈基姆·杰弗里斯通电话，谈及医保与移民等潜在两党合作领域但未涉及具体方案，杰弗里斯称通话「前瞻性」，两人还计划新国会宣誓后就职后见面。通话议题细节源自知情人士及杰弗里斯对 CNN 表述，单源待核（白宫未发布正式通话纪要）。按美东时间折算，两篇报道分别对应北京时间 12 月 24 日 08:45 与 10:11，落入本窗口。",
+          "sources": [
+            {
+              "name": "New York Post",
+              "url": "https://nypost.com/2026/12/23/us-news/trump-and-jeffries-discuss-bipartisan-priorities-ahead-of-dems-takeover-of-congress/",
+              "date": "2026-12-23 21:11 ET（北京时间 2026-12-24 10:11）",
+              "note": "单源待核"
+            },
+            {
+              "name": "USA TODAY",
+              "url": "https://www.usatoday.com/story/news/politics/2026/12/23/trump-says-he-will-work-with-democrats/93366675007/",
+              "date": "2026-12-23 19:45 ET（北京时间 2026-12-24 08:45）",
+              "note": "交叉"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "实际开工 2026-12-24 17:00:00；17:08 完成四主题检索、去重与数据文件构建；生成时间见 generatedAt。",
+    "scope": "共 17 条：games 4 / ai 4 / finance 4 / world 5；四分区固定顺序，games 含【AI×游戏开发】2 条（标题带前缀），财经子模块按【AI&科技线】→【石油&黄金】→【A股行情】排列，标题均带前缀。",
+    "gaps": "①覆盖窗口 08:06–17:00 衔接早报 08:06 生成时点，并核对 12-23 前夜增补 cutoff 21:40；已报且无新实质进展者不重复（OpenAI GPT-Ada/Animating worlds、智谱 GLM-5.4、Sam Altman 监管表态、Nature 幻觉引用、Cloudflare TEPD、Brotato、AppMagic、PlatinumGames、Devolver×Entity、万代南梦宫预约、Neural4D、SpaceX 芯片采购、中美釜山协议、12-23 油金结算与现货快照、俄乌圣诞停火、联合国波拉德、法国大选提前、索马里难民驱逐叫停、商汤 Decision 4B、华谊 AI 电影、SpiralAI RyzaChat、集邦存储降价、铠侠 SSD、油轮遇险、金溢科技等）。②【AI×游戏开发】Roblox Build 仅取得 Bloomberg 经 The Star 转载，标单源待核；The Path of Life（UE 5.9 由 AI 构建完整自然场景，论坛 12:24 发布）因正文抓取仅返回标题、工具与具体环节未核实，列为备选未入报。③游戏买量变现/榜单类窗口内无可精确核时的一手更新；Pocket Gamer 周报中除《ReStory》外四款为单源。④财经【AI&科技线】IDC 中国 AI 云市场测算仅取得东方财富转每日经济新闻一家，标单源待核；【石油&黄金】为 15:04–15:36 盘中快照（17:00 前无统一口径收盘后实时价），现货与期货口径、黄金昨收基准（约 3625 美元/盎司）与早报 08:00 快照（3617.495）不同，布油 15:36 快讯 87.51 美元/桶与「跌超 1%」口径矛盾，已按新浪财经 15:04 同源数据采用并写明基准；【A股行情】板块跌幅两端并列两家媒体口径。⑤时政中胡塞所称能源设施受损与起火待回应、巴基斯坦爆炸伤亡 12–15 死各源不一且无组织认领、特朗普与杰弗里斯通话议题细节单源待核；路透与 Dawn 部分正文受访问限制，已用新华网、中央社、半岛电视台等交叉。⑥窗口内未取得确证配图，故全部不放 image 字段；本任务只做新闻客观事实，不做投资分析、估值、选股或个股点评。"
+  }
+}
