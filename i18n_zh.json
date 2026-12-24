@@ -1458,5 +1458,49 @@
   "crazygames:i-am-the-manager": {
     "title": "我是经理",
     "desc": ""
+  },
+  "newgrounds:1069259": {
+    "title": "ai.ai",
+    "desc": ""
+  },
+  "gamejolt:353572": {
+    "title": "漂浮沙盒",
+    "desc": "🎮 Floating Sandbox 是一个真实的 2D 物理模拟器。它本质上是一个使用质量-弹簧网络来模拟刚体的粒子系统，并加入了热力学、流体动力学和..."
+  },
+  "crazygames:heavy-seas": {
+    "title": "重海",
+    "desc": ""
+  },
+  "crazygames:muscle-car-madness-hks": {
+    "title": "肌肉车狂热",
+    "desc": ""
+  },
+  "crazygames:ragdoll-soccer-2-players": {
+    "title": "布偶足球2人版",
+    "desc": ""
+  },
+  "gamejolt:352743": {
+    "title": "异界之旅：裂变领域",
+    "desc": ""
+  },
+  "crazygames:underwater-heist-wrm": {
+    "title": "水下抢劫",
+    "desc": ""
+  },
+  "crazygames:slosh": {
+    "title": "泼水",
+    "desc": ""
+  },
+  "crazygames:garage-tycoon-lqx": {
+    "title": "车库大亨",
+    "desc": ""
+  },
+  "crazygames:cut-the-rope-magic-aan": {
+    "title": "剪绳魔法",
+    "desc": ""
+  },
+  "crazygames:boat-rush-zvp": {
+    "title": "船速冲刺",
+    "desc": ""
   }
 }
