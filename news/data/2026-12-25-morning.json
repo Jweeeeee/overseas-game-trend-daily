@@ -1,0 +1,402 @@
+{
+  "id": "2026-12-25-morning",
+  "type": "早报",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25 08:08 CST",
+  "window": "2026-12-24 17:08 - 2026-12-25 08:00（衔接上期晚报 17:08 生成时点，并核对 12-24 前夜增补 cutoff 21:35；12-25 周五、欧美圣诞休市日）。本期 08:00 定时开工，08:08 生成。",
+  "highlights": [
+    "AppMagic 2026 全球手游下载榜：Free Fire 2.829 亿次居首、Block Blast 2.376 亿次第二，13 款破亿但总下载同比 -6.9%；SocialPeta 11 月报告显示分类/整理类解谜成买量增量；Block Blast Lite 登陆 iOS、Moon Active 推出《Sort Perfect》；【AI×游戏开发】nobound 以 MCP 实现 AI 代理无账号生成并自动试玩自修 MR 游戏原型。",
+    "印度 MeitY 发布《印度 AI 监管框架》磋商文件，把问责扩展至 AI 全价值链；纽约州签署数据中心保护法案，暂停令延至 2027 年底并设每兆瓦 100 万美元社区基金；马斯克称 Grok 4.8 改用 1.8T 循环模型；Rabbit R1 获 OS3 代理系统大改。",
+    "【AI&科技线】特朗普称将很快签署《2026 年出口管制现代化法案》，12-24 美股提前收盘三大指数收涨、费半逆势跌 0.9%，Anthropic 创上市新高；【石油&黄金】12-24 结算布油 90.80（+0.17%）、WTI 80.93（-0.44%），12-25 07:00 现货金站上 3660 美元（+1.02%，单源待核）。早报无【A股行情】。",
+    "特朗普称将在未来几周内决定是否对古巴采取军事行动；刚果（金）金沙萨洪灾死亡升至 115 人；大马士革一出租车爆炸致 3 死 7 伤。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "AppMagic 2026 全球手游下载榜：Free Fire 居首、Block Blast 第二，13 款破亿但总下载同比下滑 6.9%",
+          "summary": "PocketGamer.biz 依据 AppMagic 2026-01-01 至 12-23 的 App Store + Google Play 估算发布年度下载榜。Garena《Free Fire》（含 Max）以 2.829 亿次居首；Hungry Studio《Block Blast》2.376 亿次第二、Roblox 2.374 亿次第三、《Subway Surfers》1.529 亿次第四、《Ludo King》1.343 亿次第五。全年 13 款游戏下载破亿（2025 年 10 款），但全球手游总下载约 470 亿次、同比下滑 6.9%。休闲/解谜细分中《Arrows – Puzzle Escape》1.223 亿次第 7、《Amaze Go》1.12 亿次第 10、Easybrain《Arrow Puzzle》1.004 亿次第 13；土耳其厂商共 8 款进入百强。与已报「AppMagic 2026 手游收入榜」为不同榜单。证据等级：单源二级专业媒体、数据平台估算口径待核。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/the-most-downloaded-mobile-games-of-2026/",
+              "date": "2026-12-24 13:00 UTC（北京 21:00）",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "SocialPeta 11 月全球手游报告：分类/整理类解谜成买量最大增量，素材量成主战场",
+          "summary": "Mobidictum 发布基于 SocialPeta 的 2026 年 11 月全球手游市场报告。广告端「Learnings（分类/整理类）」成为最大增量：Android 广告 Top20 占 9 席、iOS 占 5 席，Vita Mahjong 居双平台广告素材量第一；Lilith《Warline: Sniper Squad》Android 去重素材约 2.1 万→3.1 万条（排名 16→5），App Store 下载环比 +54.2% 至第 20，其 52.2% Android 素材投美国，视频素材约占 91%。收入端《Monster Hunter Outlanders》11 月 App Store 约 1,548 万美元、环比 +460% 至第 19；《Pokémon GO》双平台约 3,790 万→6,570 万美元；《Block Blast Lite》Google Play 下载环比 +161.7% 至第 11；《Last War: Survival》iOS/Google Play 收入分别 -18.8%/-25.6%。证据等级：单源二级专业媒体 + 数据平台，原始报告未取得独立公开页，口径待核。",
+          "sources": [
+            {
+              "name": "Mobidictum",
+              "url": "https://mobidictum.com/november-2026-mobile-market-report/",
+              "date": "2026-12-24 10:00 UTC（北京 18:00）",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "Hungry Studio 轻量版《Block Blast Lite》登陆 iOS，Android 端累计下载已破 1,750 万",
+          "summary": "PocketGamer.biz 报道，Hungry Studio 将《Block Blast》官方轻量版《Block Blast Lite》上线 App Store。该作 2026-09-09 首发 Google Play，累计下载已超 1,750 万（文章要点栏另称「超 1,000 万」，与正文冲突，以正文为准并标待核）。Lite 版面向存储/硬件受限与弱网用户，仅保留经典 8×8 无尽方块消除模式，去掉完整版附加模式，支持用设备图片作棋盘背景；Android 端支持离线游玩。属头部方块解谜 IP 以「轻量版 + 下沉机型/离线」扩大覆盖的具体动作。证据等级：单源待核（App Store 上架精确时点未单列，窗口内首发为媒体报道）。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/block-blast-lite-arrives-on-ios-after-google-play-debut/",
+              "date": "2026-12-24 10:28 UTC（北京 18:28）",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "Moon Active 以《Sort Perfect》切入分类解谜（sort puzzle）赛道",
+          "summary": "PocketGamer.biz 报道，《Coin Master》开发商 Moon Active 推出新手游《Sort Perfect》，玩家观察场景、将同类物品归组清空棋盘，错误分类会增加混乱；主题世界含海滩、美食市场、花园并计划持续扩展。这是 Moon Active 两年内从金币掠夺向多品类休闲扩张的又一落子（此前有 Board Adventure、Dream Bay、Jelly Busters、Hole Stars 等）。报道援引 Gradient Universe 分析称分类解谜子品类 IAP 收入两年内从 2024 年 1.05 亿美元增至 2026 年前 11 个月 8.68 亿美元（约 8 倍；该数据源自 12-22 同站分析，非窗口内首发），并提及 Moon Active 本月计划裁员约 200 人（约 10%）。证据等级：单源待核。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/moon-active-enters-sort-puzzle-genre-with-sort-perfect/",
+              "date": "2026-12-24 10:30 UTC（北京 18:30）",
+              "note": "单源待核"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】nobound 推出 MCP「先做后注册」：AI 代理无账号即可生成、自动试玩并自修 MR 游戏原型",
+          "summary": "MR 游戏创作平台 nobound 在官方博客宣布「Build first, sign up later」，通过 MCP 服务（Streamable HTTP + OAuth）接入 ChatGPT、Claude、Claude Code、Cursor、VS Code 等，AI 代理无需 nobound 账号即可编写混合现实游戏、在内置模拟器中以脚本试玩并根据截图/运行反馈自修、保存版本并上传美术与音效素材；完成后的「Claim your experience」链接供用户打开试玩，随后注册认领，起始赠送 2,000 免费 credits，未认领内容两周后清除。文档列出 74 个 MCP 工具，与原型/美术/音频/试玩直接相关者包括 ui_concept、make_sounds、make_voice_line、build_model、upload_asset、play、playtest_run、lint、measure_perf、tune、claim_link；戴头显正式游玩与发布仍需注册并由用户确认。同日博客另发两款可复用 AI 生成特效组件 room-flashes（爆炸/枪声/法术照亮真实房间）与 sword-trails（剑气拖尾）。属「AI 原型生成 + 自动化试玩自修 + 音效/UI/特效组件」落到具体开发环节的可复用工作流案例。证据等级：官方主域第一手；精确发布时点仅锚定日期 2026-12-24 与同站 lastmod 12:10:24 UTC，无单篇小时级戳。",
+          "sources": [
+            {
+              "name": "nobound 官方博客",
+              "url": "https://nobound.dev/blog/build-first-sign-up-later",
+              "date": "2026-12-24",
+              "note": "官方主域"
+            },
+            {
+              "name": "nobound 官方文档（MCP）",
+              "url": "https://nobound.dev/docs/mcp/",
+              "date": "2026-12-24",
+              "note": "工具清单"
+            },
+            {
+              "name": "nobound 官方博客（特效组件）",
+              "url": "https://nobound.dev/blog/room-flashes",
+              "date": "2026-12-24",
+              "note": "同日特效"
+            },
+            {
+              "name": "AI技术网（中文转述）",
+              "url": "https://ai.jishu5.com/p/9954",
+              "date": "2026-12-24 19:47 UTC（北京 12-25 03:47）",
+              "note": "时间下界佐证"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "印度 MeitY 发布《印度 AI 监管框架》磋商文件，拟将问责扩展至 AI 全价值链",
+          "summary": "文件题为《Consultation Paper on Regulatory Framework for Artificial Intelligence in India》，以「Innovation over Restraint」为原则，公开征求意见期 2026-12-24 至 2027-01-31。核心变化：问责主体不再限于前沿模型开发者，而延伸至应用开发者、系统集成商、部署企业、平台与终端用户，按角色与生命周期阶段配置文档、审计、事件响应、申诉救济等比例义务；明确「仅依赖 AI 或输出的概率性不能当然免除行为者责任」。提出分级监管（low/limited/high/systemic or frontier）、高风险自主/智能体系统护栏（可验证智能体身份、可撤销权限、行动日志、重大动作人工批准、可暂停/停用，法律责任须可追溯至授权主体）、拟设 IndiaAI Safety Institute，并就关键信息基础设施运营者的网络能力模型访问、后量子密码清单与密码敏捷性征求意见。相对 12-24 晚报「印度 MeitY 称暂无立即出台综合 AI 监管框架的计划」构成实质新进展：从暂无框架转为正式发布监管框架草案。证据等级：官方主域 + 多家媒体交叉。",
+          "sources": [
+            {
+              "name": "印度政府创新门户（官方主域）",
+              "url": "https://innovateindia.mygov.in/ai-consultation/",
+              "date": "2026-12-24",
+              "note": "官方磋商页"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/industry/news/meity-proposes-ai-framework-to-extend-accountability-across-lifecycle-126122401360_1.html",
+              "date": "2026-12-24 22:05 IST（16:35 UTC）",
+              "note": "交叉"
+            },
+            {
+              "name": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece",
+              "date": "2026-12-24 23:25 IST（17:55 UTC）",
+              "note": "交叉"
+            },
+            {
+              "name": "CNBC TV18",
+              "url": "https://www.cnbctv18.com/technology/ai-rules-govt-proposes-age-checks-parental-controls-and-curbs-on-harmful-online-content-20060534.htm",
+              "date": "2026-12-24 20:42 IST（15:12 UTC）",
+              "note": "窗口内最早可核报道"
+            }
+          ]
+        },
+        {
+          "title": "纽约州州长 Hochul 签署数据中心保护法案，全州暂停令延至 2027 年底并设每兆瓦 100 万美元社区基金",
+          "summary": "州长办公室发布《Governor Hochul Signs Nation's Strongest Data Center Protections into Law》，签署《Responsible Data Center Development Act》，将 7 月签署的全州超大规模数据中心开发暂停令再延长六个月至 2027 年底，并调整适用门槛至 36 兆瓦及以上（原行政令 50 兆瓦）。新规要求数据中心按用电量每兆瓦至少向社区投资基金缴纳 100 万美元，覆盖能源成本分担、可再生能源标准、取消部分税收优惠；暂停令须在环境审查完成与新政策确立后生效。属 AI 算力基础设施监管动向。边界提示：POLITICO 与 The Real Deal 称签署/协议达成于美东「周三」（12-23 深夜），官方公告与首轮报道集中在窗口内（12-24 14:40 UTC 起）。证据等级：官方主域 + 多家媒体交叉。",
+          "sources": [
+            {
+              "name": "纽约州州长办公室（官方主域）",
+              "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+              "date": "2026-12-24",
+              "note": "官方新闻稿"
+            },
+            {
+              "name": "NEWS10",
+              "url": "https://www.news10.com/news/ny-capitol-news/gov-hochul-signs-data-center-protections-into-law/",
+              "date": "2026-12-24 09:40 EST（14:40 UTC）",
+              "note": "窗口内最早可核报道"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062715/new-yorks-data-center-moratorium-has-been-extended-through-2027",
+              "date": "2026-12-24 21:32 UTC",
+              "note": "交叉"
+            },
+            {
+              "name": "The Real Deal",
+              "url": "https://therealdeal.com/new-york/2026/12/24/hochul-signs-data-center-bill-extending-moratorium/",
+              "date": "2026-12-24 12:45 EST（17:45 UTC）",
+              "note": "门槛与协议时点"
+            }
+          ]
+        },
+        {
+          "title": "马斯克称 Grok 4.8 改用 1.8T「循环（looped）」模型，3.6T 循环模型已启动训练",
+          "summary": "马斯克在 X 发文称，决定为 Grok 4.8 采用 1.8T 循环模型，因其表现大幅优于 1.7T 非循环模型；1.8T 已进入强化学习并持续上升，计划圣诞节后不久发布至少 beta 版。同时 3.6T 循环模型已开始训练、使用更多独特训练数据，约 20 天完成。属模型路线与训练进展披露，并非已发布模型或基准成绩；xAI 未发官方公告、未公开评测数据。中文报道指出 1.8T 原计划作为 Grok 4.9 于三至四周后推出，12-18 路线图中 1.7T 对应 Grok 4.8。证据等级：单源待核（创始人个人帖 + 媒体转述，发布时点属个人估计）。",
+          "sources": [
+            {
+              "name": "Elon Musk X 原帖",
+              "url": "https://x.com/elonmusk/status/2136222634945790377",
+              "date": "2026-12-24 22:08:59 UTC（北京 12-25 06:08:59）",
+              "note": "个人主域"
+            },
+            {
+              "name": "Kabutowire",
+              "url": "https://kabutowire.com/en/news/musk-says-grok-4-8-will-use-a-1-8t-looped-model-beta-after-christmas",
+              "date": "2026-12-24 17:21 EST（22:21 UTC）",
+              "note": "交叉"
+            },
+            {
+              "name": "凤凰网科技",
+              "url": "https://tech.ifeng.com/c/8z8OeBgW4xb",
+              "date": "2026-12-25 06:55:59 北京时间",
+              "note": "计划变更背景"
+            }
+          ]
+        },
+        {
+          "title": "agentic-awesome-skills v23.3.0 发布「From Storyboard to Final Cut」，新增 21 个 skill 打通分镜到可编辑时间线",
+          "summary": "面向 AI 智能体的技能目录项目发布 v23.3.0（commit 07501c3、签名验证），主题为「From Storyboard to Final Cut」，聚焦从短片分镜规划到可编辑时间线与可读字幕的端到端工作流。新增 21 个 skill，总数达 3,946，包括 ai-film-production、kling-cli、studiorouter、3dstudio-ai-render、astra-edl-to-resolve-premiere、shorts-safezone-ass-caption-engine、agent-skill-security-audit、evolution-concept、pdf-redaction-audit 等；同时改进 `aas update --check` 提示，并将 whatsapp-cloud-api Node 模板 Axios 升级至 1.22.0 修复安全问题。官方说明托管 Core 可打开 3,512 个 skill，其余 434 个仅目录收录。对叙事演出/过场分镜与自动化剪辑流程有直接参考。证据等级：官方主域一手，单项目源。",
+          "sources": [
+            {
+              "name": "GitHub Releases（官方主域）",
+              "url": "https://github.com/sickn33/agentic-awesome-skills/releases/tag/v23.3.0",
+              "date": "2026-12-24 16:05 UTC（北京 12-25 00:05）",
+              "note": "官方一手"
+            }
+          ]
+        },
+        {
+          "title": "Rabbit R1 获 OS3「代理操作系统」大改：跨 20 台设备的本地代理与自然语言/火柴人草图 vibe-coding 原生小游戏",
+          "summary": "Rabbit 将 9 月已在 macOS/Windows/Linux 上线的 OS3 带到 R1 硬件，称其为 R1 的「rebirth」。新模式下单账号最多启用 20 台设备，OS3 代理（Rabbits）可分别访问各设备文件与应用并共享上下文，R1 变为远程语音入口；Rabbit 主张本地代理比云端虚拟机代理更便宜、更私密，模型层可选用自家托管模型（20 美元/月起）、第三方 API key 或本地模型。用户还可用自然语言提示与火柴人草图在 R1 上 vibe-code 原生应用与小游戏，并在电脑上实时预览更新；待机续航由发布时约 6 小时提升至「30–40 小时」（CEO 口述、未经第三方实测）。公司不计划立即量产新 R1 硬件（库存有限），团队转向 cyberdeck 等设备。证据等级：官方产品页 + 媒体实机上手交叉。",
+          "sources": [
+            {
+              "name": "The Verge（上手实测）",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+              "date": "2026-12-24 18:00 UTC（北京 12-25 02:00）",
+              "note": "交叉"
+            },
+            {
+              "name": "rabbit.tech 官方更新日志",
+              "url": "https://www.rabbit.tech/updates",
+              "date": "2026-12-24",
+              "note": "官方主域"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】特朗普称将很快签署芯片出口管制法案；中国外交部此前警告冲击全球半导体产供链",
+          "summary": "美东 12-24，特朗普在赴海湖庄园途中接受 NBC 采访，就国会通过的芯片出口管制法案表示「I think it's a bill that can cause lots of problems but I'm going to sign it」「I won't veto it」，称法案一送到手中就「很快」签署。该法案为《2026 年出口管制现代化法案》打包五项，含 AI Overwatch Act、Chip Security Act、MATCH Act，拟对高端半导体设新管制并延伸至盟国制设备出口限制；媒体解读 MATCH Act 含 150 天盟国协商期与潜在 90 天国家安全豁免，Chip Security Act 关键要求可自签署起最长一年内实施并设条件豁免。此前数日白宫对是否否决保持沉默；中国外交部发言人郭嘉昆 12-24 回应称该法案「严重背离两国元首重要共识和双方经贸磋商安排……严重冲击全球半导体产供链稳定」，商务部同日称将采取反制措施（中方表态为窗口前背景，不重复表述）。消息后美股芯片股盘中扩大跌幅；同日中美贸易休战延长六个月。证据等级：事件与表态多源交叉；法案条款与实施时间表为二级媒体转述，白宫与国会主域公告未取得。",
+          "sources": [
+            {
+              "name": "Los Angeles Times / Bloomberg",
+              "url": "https://www.latimes.com/business/story/2026-12-24/trump-says-he-will-soon-sign-chip-export-control-bill",
+              "date": "2026-12-24 11:48 AM PT（北京 12-25 03:48）",
+              "note": "交叉"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+              "date": "2026-12-24 12:38 EST（北京 12-25 01:38）",
+              "note": "首发采访"
+            },
+            {
+              "name": "UPI / Yahoo News",
+              "url": "https://news.yahoo.com/trump-says-sign-ai-chip-202744897.html",
+              "date": "2026-12-24 20:27 UTC（北京 12-25 04:27）",
+              "note": "交叉"
+            },
+            {
+              "name": "美国之音中文",
+              "url": "https://voachinese.com/a/trump-to-sign-chip-export-controls-bill-putting-u-s--china-trade-truce-in-new-jeopardy-20261224/8239724.html",
+              "date": "2026-12-25 02:51 北京时间",
+              "note": "中文交叉"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】12-24 美股提前收盘：三大指数收涨、费半逆势跌 0.9%；Anthropic 盘中与收盘均创上市新高",
+          "summary": "圣诞前缩短交易日（美东 12-24 13:00 提前收盘、即北京时间 12-25 02:00）：道指 +0.86% 报 50539.15、标普 500 +0.71% 报 7430.93、纳指 +0.63% 报 25187.15；本周分别 +1.95%、+1.78%、+1.2%。费城半导体指数 -0.90%（30 只成分股仅 4 只上涨），本周累计 -4.4%；SK 海力士 -2.4%、美光 -1.41%、AMD -1.34%、英特尔 -1.6%、迈威尔 -2.41%。大型科技多数收涨：苹果 +0.95%、谷歌 A +1.21%、微软 +1.4%、英伟达 +0.72%、Meta +0.91%；Anthropic 收涨 2.71% 报 157.05 美元，盘中最高 161.87 美元，盘中及收盘均创上市以来新高。纳斯达克中国金龙指数 +2.03%。仅列客观行情事实，不作估值或投资判断。证据等级：多源交叉一致。",
+          "sources": [
+            {
+              "name": "财联社 / 东方财富",
+              "url": "https://wap.eastmoney.com/a/202612253963710794.html",
+              "date": "2026-12-25",
+              "note": "收盘明细"
+            },
+            {
+              "name": "每日经济新闻",
+              "url": "https://nbd.com.cn/articles/2026-12-25/4687024.html",
+              "date": "2026-12-25 06:42",
+              "note": "交叉"
+            },
+            {
+              "name": "大河财立方",
+              "url": "https://dahecube.com/article/296957.html",
+              "date": "2026-12-25 07:30",
+              "note": "Anthropic 新高"
+            },
+            {
+              "name": "Los Angeles Times / Bloomberg",
+              "url": "https://www.latimes.com/business/story/2026-12-24/u-s-stocks-rise-to-finish-of-second-straight-winning-week",
+              "date": "2026-12-24",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-24 结算布油 90.80（+0.17%）、WTI 80.93（-0.44%）；12-25 07:00 现货金站上 3660 美元（+1.02%）",
+          "summary": "原油（期货结算口径，12-24 圣诞前缩短交易日，对比基准＝12-23 结算价）：ICE 布伦特 2 月期货结算 90.80 美元/桶，较 12-23 结算 90.65 涨 0.15 美元/+0.17%；NYMEX WTI 2 月期货结算 80.93 美元/桶，较 12-23 结算 81.29 跌 0.36 美元/-0.44%。本周布油 +0.9%、WTI -0.4%；两合约 12-25 圣诞休市。EIA 数据显示截至 12-18 当周美国原油库存增加 82.8 万桶至 4.233 亿桶，高于预期的减少 76.4 万桶。黄金（多口径并列，对比基准＝各口径 12-23 收盘/结算）：COMEX 2 月期金 12-24 官方结算 3646.7 美元/盎司、涨 28.1 美元/+0.78%；现货金截至北京时间 12-25 07:00 报站上 3660 美元/盎司、日内涨 1.02%（国际金融报单一快讯源，标单源待核）；RTHK 12-25 HKT 06:31 报现货金一度升至 3662 美元、较早时报 3636.52 美元。另有盘后电子盘快照报 COMEX 黄金 3651.5 美元/盎司（+0.91%）、Yahoo GC=F 报 12-24 close 3659.80（+1.15%），采样时点与合约/报价源口径不同，不作混用。与晚报 12-24 15:04–15:36 盘中快照（现货金 3657.33、布油 89.57、WTI 80.63）口径不同，不宜直接相减。",
+          "sources": [
+            {
+              "name": "Reuters / Euronext Live",
+              "url": "https://live.euronext.com/en/financial-news/oil-steady-iran-fears-ease-crude-set-40-annual-gain",
+              "date": "2026-12-24 21:00",
+              "note": "原油结算"
+            },
+            {
+              "name": "新华社 / The Star",
+              "url": "https://thestar.com.my/news/world/2026/12/25/crude-futures-settle-mixed",
+              "date": "2026-12-25 04:12 MYT",
+              "note": "交叉"
+            },
+            {
+              "name": "RTHK 香港电台",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1882786-20261225.htm",
+              "date": "2026-12-25 HKT 06:31",
+              "note": "COMEX 期金结算与现货"
+            },
+            {
+              "name": "国际金融报快讯",
+              "url": "https://ifnews.com/article/2026/12/25/897423.html",
+              "date": "2026-12-25 07:00",
+              "note": "现货 3660 单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "特朗普称将在未来几周内决定是否对古巴采取军事行动",
+          "summary": "美国总统特朗普 12 月 24 日接受 NBC 电话采访时表示，政府将评估是否有必要对古巴采取军事行动，「我们目前还不清楚，但在接下来的几周内我们会弄清楚的」，并称古巴问题在日程安排上「还有点早」。新华社援引美媒 22 日披露称，美政府正加紧策划对古巴实施军事打击或秘密袭击；美军南方司令部发言人 21 日说，美军在加勒比海地区（含关塔那摩美国海军基地附近）举行了一系列海上与两栖演习。证据等级：首发采访原媒体 + 官方通讯社 + 多家国际媒体交叉。",
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313",
+              "date": "2026-12-24 13:38 EST（北京 12-25 02:38）",
+              "note": "首发"
+            },
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/20261225/dfa9f60e348a400a9f3654f32554b563/c.html",
+              "date": "2026-12-25 05:28:55 北京时间",
+              "note": "交叉"
+            },
+            {
+              "name": "AFP",
+              "url": "https://www.afp.com/en/trump-says-weighing-whether-cuba-military-action-necessary-nbc",
+              "date": "2026-12-24 22:26 UTC",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "刚果（金）首都金沙萨洪灾死亡人数升至 115 人",
+          "summary": "据刚果（金）卫生部下属省级卫生部门报告，本周金沙萨因强降雨引发的洪灾已造成至少 115 人死亡，其中 81 人发生在周三至周四；至少 5,600 户家庭受影响，12 人失踪。金沙萨省长 Daniel Bumba 称主要死因为墙体坍塌、山体滑坡与河流泛滥。洪水自周一起持续至周四。证据等级：官方卫生部门报告经路透/美联社/BBC 三家交叉。",
+          "sources": [
+            {
+              "name": "Reuters（ThePrint 转载）",
+              "url": "https://theprint.in/world/floods-kill-115-in-congos-capital-this-week-health-ministry-report-shows/3135970/",
+              "date": "2026-12-24 17:30 UTC（北京 12-25 01:30）",
+              "note": "首发"
+            },
+            {
+              "name": "AP（Los Angeles Times 转载）",
+              "url": "https://latimes.com/world-nation/story/2026-12-24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-capital-kinshasa",
+              "date": "2026-12-24 10:55 PT（18:55 UTC）",
+              "note": "交叉"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/cmx22n1ekdz3o",
+              "date": "2026-12-24 23:14 UTC",
+              "note": "交叉"
+            }
+          ]
+        },
+        {
+          "title": "叙利亚首都大马士革一出租车爆炸致 3 死 7 伤",
+          "summary": "一辆出租车 12 月 24 日在叙利亚首都大马士革西部迈宰区发生爆炸。叙利亚国家通讯社援引叙过渡政府卫生部消息说，爆炸造成 3 人死亡、7 人受伤；总部位于英国的「叙利亚人权观察组织」称涉事出租车在一处安全检查站附近爆炸。叙通社援引叙安全部队消息说，有关部门已封锁现场并展开调查，以确定爆炸性质及具体情况；目前尚无组织或个人宣布负责（待回应）。证据等级：叙过渡政府卫生部数字经官方通讯社转述，多家媒体交叉。",
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://news.cn/20261225/fe1aa47e89ae4b84ae527c41f1494492/c.html",
+              "date": "2026-12-25 01:12:30 北京时间",
+              "note": "交叉"
+            },
+            {
+              "name": "韩联社",
+              "url": "https://www.yna.co.kr/view/AKR20261225000800079?section=international%2Fmiddleeast-africa",
+              "date": "2026-12-24 15:39 UTC（北京 23:39）",
+              "note": "交叉"
+            },
+            {
+              "name": "RFI 法语",
+              "url": "https://rfi.fr/fr/moyen-orient/20261224-syrie-l-explosion-d-une-voiture-fait-trois-morts-et-sept-bless%C3%A9s-%C3%A0-damas",
+              "date": "2026-12-24",
+              "note": "交叉"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "实际开工 2026-12-25 08:00:00；08:08 完成四主题检索、去重与数据文件构建；生成时间见 generatedAt。",
+    "scope": "共 16 条：games 5（含【AI×游戏开发】1 条）/ ai 5 / finance 3 / world 3；四分区固定顺序，财经子模块按【AI&科技线】→【石油&黄金】排列，早报无【A股行情】，标题均带前缀。",
+    "gaps": "①覆盖窗口 17:08–08:00 衔接上期晚报 17:08 生成时点，并核对 12-24 前夜增补 cutoff 21:35；已报且无新实质进展者不重复（韩国 KFTC 部分削减 Nexon 罚款、Pocket Gamer 周报、Roblox Build 产能、OpenAI 分层音效、腾讯 Hy4.1 flash、昆仑万维 Mureka-Synth、Yandex Alice、印度 MeitY「暂无综合监管框架」表态（本期为发布磋商文件这一实质新进展）、SK海力士 100 亿美元、IDC AI 云 609.7 亿、12-24 15:04–15:36 油金盘中快照、A股行情、沙特拦截胡塞、巴基斯坦葬礼爆炸、日本自卫队官员侵闯使馆案判决、全国人大常委会会议安排、AppMagic 收入榜、中美贸易休战延长六个月；以及前夜增补中巨人网络充值回馈、中际旭创/新易盛、机器人刀具、行云科技、汇绿生态、央行 MLF 预告、俄罗斯成品油、上金所夜盘金银、GPT-6.3 Astra 布线预印本、荷兰 Meta 眼镜裁定等，均仅作去重基线不写入客观新闻正文）。②游戏 5 条中 AppMagic 下载榜、SocialPeta 报告、Block Blast Lite、Sort Perfect 均为「数据平台/媒体 → 二级专业媒体」链路，缺一手主域榜单或商店上架精确时点，标单源待核；Block Blast Lite 正文 1,750 万与要点栏 1,000 万下载数冲突，已采用正文并注明。③【AI×游戏开发】nobound MCP 为官方主域第一手，但官方博客无单篇小时级时间戳，仅锚定日期 12-24 与同站 lastmod 12:10:24 UTC；窗口内未找到第二条同时满足「具体开发环节 + 窗口内首发 + 精确时点」的工具（东北大学 Steam 生成式 AI 披露研究原文 arXiv 2608.11539 为 11 月发表、Capcom 社长 AI 分工表态共同社原文 12-24 05:17 UTC 均窗口外，只作参考不入正式条目）。④【AI&科技线】芯片法案条款与实施时间表为中文/英文二级媒体转述，白宫与国会主域公告未取得；12-25 07:00 现货金 3660/+1.02% 为单一快讯源，COMEX 3646.7 / 电子盘 3651.5 / Yahoo GC=F 3659.80 口径分歧已并列；纽约州数据中心法案签署动作据美媒在「周三」深夜，官方公告与首轮报道落在窗口内，边界已注明。⑤12-25 为欧美圣诞休市日，无欧美盘新增交易与官方数据；大马士革爆炸性质仍在调查、暂无责任宣称；菲律宾以南海域 6.0 级地震、伊拉克巴比伦省不明空袭、秘鲁泥石流伤亡更新、以色列筹划配合对伊封锁（单电视源待回应）等按窗口外、分量不足或单源待核未列正式条目。⑥窗口内未取得确证配图，故全部不放 image 字段；本任务只做新闻客观事实，不做投资分析、估值、选股或个股点评。"
+  }
+}
