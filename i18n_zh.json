@@ -1502,5 +1502,49 @@
   "crazygames:boat-rush-zvp": {
     "title": "船速冲刺",
     "desc": ""
+  },
+  "crazygames:elemental-monsters-merge": {
+    "title": "元素怪物：合并",
+    "desc": ""
+  },
+  "crazygames:obby-1-laser-to-break-walls-pks": {
+    "title": "Obby：+1激光破墙",
+    "desc": ""
+  },
+  "crazygames:deadly-drive": {
+    "title": "致命驾驶",
+    "desc": ""
+  },
+  "crazygames:time-shooter-4": {
+    "title": "时间射击4",
+    "desc": ""
+  },
+  "crazygames:ancientcontractor": {
+    "title": "古代承包商",
+    "desc": ""
+  },
+  "gamejolt:949879": {
+    "title": "捡起它！",
+    "desc": "🎮 《捡起它！》是一款卡通风格的多人游戏，讲述小机器人为了向心怀怨恨的人类主人证明自己的价值，竞相捡起最多垃圾的故事。你会尽可能多地捡起垃圾..."
+  },
+  "crazygames:scrap-baron-ivr": {
+    "title": "废铁大亨",
+    "desc": ""
+  },
+  "crazygames:crazy-chameleon": {
+    "title": "疯狂变色龙",
+    "desc": ""
+  },
+  "crazygames:friday-night-funkin": {
+    "title": "周五夜放克",
+    "desc": ""
+  },
+  "crazygames:screwtopia-fqn": {
+    "title": "瓶盖世界",
+    "desc": ""
+  },
+  "crazygames:grand-trade-miami": {
+    "title": "迈阿密大交易",
+    "desc": ""
   }
 }
