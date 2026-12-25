@@ -1,0 +1,258 @@
+{
+  "issue": "2026-12-25-evening",
+  "reviewer": "Codex",
+  "basis": "news",
+  "cutoff": "2026-12-25 17:40",
+  "note": "下周先看国产显卡能否给出售价与实测。回看昨晚的收盘条件，秦川、双环都守住观察位，中际、新易盛均未收复22日收盘价。巨人《超自然行动组》在苹果中国区游戏畅销榜从07:30第46降至16:35第51，周末仍按早间同一时点比较。时间均为北京时间。海外核对了日美韩游戏和芯片消息，部分订阅与社区原帖未能核实。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "摩尔线程｜下周看两件事，卖多少钱、哪些游戏真能跑",
+          "summary": "“庐山”图形芯片去年12月已经亮相，11月11日大会定档，24日已有海报预热。今天的光追报道没给出零售价和到货日，值得研究的是国产显卡能否在相同预算下吸引玩家换卡。",
+          "chain": "游戏工作室先把光照和画面效果调好，玩家才有理由为显卡付钱。本地跑模型的人还会比较显存和软件兼容性，这两拨需求都得靠实际销售验证。",
+          "valuation": "25日收盘市值约1565亿元，是近四季收入的39倍。三季度扣除一次性损益后赚约2007万元，前三季合计仍亏1.31亿元，单季盈利还撑不起“便宜”的判断。",
+          "sentiment": "25日收333元，跌5.96%，成交量仅为此前五日均量的0.71倍。近五日摩尔跌0.43%，沐曦跌9.30%，前者相对抗跌，但两家今天都跌近6%。",
+          "trigger": "12月29日09:30看主题演讲是否给出价格、显存和首批供货日。30日09:30看游戏论坛，找同价显卡在同一款游戏、同画质下的帧率和卡顿数据，特别看关闭补帧后的表现。",
+          "invalid": "如果只有录好的演示，或说了峰值却没有可购买的型号，就不提高销量预期。即便先卖断货，也要核实首批数量和补货情况。",
+          "sources": [
+            {
+              "name": "2025年12月 · 庐山首次亮相报道",
+              "url": "https://finance.sina.com.cn/stock/bxjj/2025-12-20/doc-inhcmhcr1527266.shtml"
+            },
+            {
+              "name": "摩尔线程 · 11月11日定档",
+              "url": "https://mthreads.com/news/366"
+            },
+            {
+              "name": "大会日程 · 主题演讲与游戏案例",
+              "url": "https://www.bagevent.com/event/9290649"
+            },
+            {
+              "name": "快科技 · 24日预热海报",
+              "url": "https://news.mydrivers.com/1/1175/1175831.htm"
+            },
+            {
+              "name": "摩尔线程 · 三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636387.PDF"
+            },
+            {
+              "name": "摩尔线程 · 收盘市值与近四季收入",
+              "url": "https://stockanalysis.com/quote/sha/688795/"
+            },
+            {
+              "name": "摩尔线程 · 交易日行情",
+              "url": "https://stockanalysis.com/quote/sha/688795/history/"
+            },
+            {
+              "name": "沐曦股份 · 交易日行情",
+              "url": "https://stockanalysis.com/quote/sha/688802/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "摩尔线程",
+              "code": "688795.SH",
+              "product": "已上市的 MTT S80 游戏显卡、预热中的“庐山”系列",
+              "business": "向玩家卖桌面显卡，也给企业提供训练和运行模型的计算设备。",
+              "impact": "这次看游戏和本地运行模型能否带动桌面显卡销售。不能把数据中心项目折算成玩家订单。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "摩尔线程 · S80 产品页",
+                  "url": "https://www.mthreads.com/product/S80"
+                },
+                {
+                  "name": "大会日程 · 主题演讲与游戏案例",
+                  "url": "https://www.bagevent.com/event/9290649"
+                },
+                {
+                  "name": "快科技 · 24日预热海报",
+                  "url": "https://news.mydrivers.com/1/1175/1175831.htm"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "AI 让游戏开发提速，省下来的时间值多少钱？",
+          "summary": "日本手游团队 GOODROID 今天说，开发速度约翻倍后，团队把省下的时间用来复盘旧方案、想新玩法。21日披露的财年净利润从2.64亿增至14.98亿日元，但财年9月就结束了，尚无法分出多少增量来自 AI。",
+          "chain": "团队曾连续两三年没出爆款。更快做出原型，能让策划在大笔投广告前多淘汰几种不好玩的方案。真正值得跟踪的是，每花同样的测试费，有多少游戏能留住玩家并收回推广费。",
+          "valuation": "这家工作室的利润约相当于母公司 CyberAgent 同期归母利润的3.5%，只比较规模。母公司收1250日元，按上一财年每股盈利算14.7倍，按公司新财年预测算18.1倍，不能把子公司增速套给整个集团。",
+          "sentiment": "财务公告和提效访谈是两次披露。母公司近五日涨1.96%，今天跌0.20%，成交量为此前五日均量的0.58倍。卡普空今天涨0.69%，没看到受访公司额外走强。",
+          "trigger": "用已开放预约的《链锯人》手游作观察样本，上线后对比首周和第四周的下载、畅销排名。再等团队披露每款原型的测试成本、通过率和推广回本时间。",
+          "invalid": "如果做出的原型翻倍，买量测试费也翻倍，能回本的游戏数量却没变，提速就未必增厚利润。漫改游戏还有原作粉丝效应，单个爆款也证明不了 AI 的贡献。",
+          "sources": [
+            {
+              "name": "gamebiz · 25日开发团队访谈",
+              "url": "https://gamebiz.jp/news/437159"
+            },
+            {
+              "name": "gamebiz · 21日官报财务数据",
+              "url": "https://gamebiz.jp/news/437020"
+            },
+            {
+              "name": "GOODROID · 团队确认访谈",
+              "url": "https://goodroid.co.jp/news/pickup/1938/"
+            },
+            {
+              "name": "CyberAgent · 年报数据与新财年预测",
+              "url": "https://pdf.cyberagent.co.jp/C4751/xoA3/DnNg/R9oj/QgWY.pdf"
+            },
+            {
+              "name": "CyberAgent · 日线和成交量",
+              "url": "https://finance.yahoo.co.jp/quote/4751.T/history"
+            },
+            {
+              "name": "卡普空 · 同期行情",
+              "url": "https://finance.yahoo.co.jp/quote/9697.T/history"
+            },
+            {
+              "name": "GOODROID · 滚雪球游戏累计下载破亿",
+              "url": "https://goodroid.co.jp/%e6%9c%aa%e5%88%86%e9%a1%9e/1902/"
+            },
+            {
+              "name": "GOODROID · 《链锯人》手游开放预约",
+              "url": "https://goodroid.co.jp/news/pickup/1917/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "GOODROID",
+              "code": "",
+              "product": "《Snow Race!!》和《链锯人》手游",
+              "business": "开发海外休闲手游和日本动漫改编游戏，也经营广告业务。",
+              "impact": "程序和素材制作提速后，团队有更多时间筛选玩法，还缺单个项目的成本对照。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "gamebiz · 25日开发团队访谈",
+                  "url": "https://gamebiz.jp/news/437159"
+                },
+                {
+                  "name": "GOODROID · 滚雪球游戏累计下载破亿",
+                  "url": "https://goodroid.co.jp/%e6%9c%aa%e5%88%86%e9%a1%9e/1902/"
+                },
+                {
+                  "name": "GOODROID · 《链锯人》手游开放预约",
+                  "url": "https://goodroid.co.jp/news/pickup/1917/"
+                }
+              ]
+            },
+            {
+              "name": "CyberAgent",
+              "code": "4751.T",
+              "product": "旗下 GOODROID 工作室、网络广告业务",
+              "business": "运营游戏、广告和媒体等多项业务，是 GOODROID 的母公司。",
+              "impact": "只有更多项目复用这套做法并持续赚钱，单一工作室的改善才有望在集团报表里看清。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "gamebiz · 21日官报财务数据",
+                  "url": "https://gamebiz.jp/news/437020"
+                },
+                {
+                  "name": "CyberAgent · 年报数据与新财年预测",
+                  "url": "https://pdf.cyberagent.co.jp/C4751/xoA3/DnNg/R9oj/QgWY.pdf"
+                },
+                {
+                  "name": "集团 · GOODROID 介绍",
+                  "url": "https://www.cyberagent.co.jp/corporate/overview/goodroid/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "珂玛科技｜复牌跌18.16%，早报的观察条件没过",
+          "summary": "早报看两点，珂玛能否守住停牌前的78.42元，同行菲利华能否跟涨。实际低开在71.28元，最高75.37元，收64.18元。菲利华跌3.93%，两项都落空。",
+          "chain": "珂玛拟买沈阳晶润66.69%股权。晶圆厂扩产能带来新的设备零件需求，但能同时供应陶瓷件和石英件，不代表老客户马上就会追加采购。",
+          "valuation": "按收盘价和约4.36亿股算，市值约280亿元，约为近四季净利润的143倍。即使晶润重现去年未经审计的5134万元净利，按拟购比例加进来，忽略融资和摊薄也约122倍，跌后仍难说便宜。",
+          "sentiment": "12月8日至10日涨了20%，复牌收盘已低于7日的65.35元。剔除停牌日，最近五个交易日累计跌7.68%，今天成交量约为停牌前五日均量的1.55至1.56倍，两家行情源的成交量略有出入。",
+          "trigger": "下个交易日先看能否收回65.35元，那只代表回到此前连涨的起点。真正影响估值的是正式交易报告书披露的价格、增发数量和合并后每股收益。",
+          "invalid": "若晶润的利润难以持续，或新增利润抵不过股本增加，收购就不能提高每股收益。即使价格反弹，也不改变这一点。",
+          "sources": [
+            {
+              "name": "交易预案 · 晶润业务与财务数据",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82685079&gather=1&id=12781208"
+            },
+            {
+              "name": "珂玛科技 · 复牌安排与审批条件",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82685079&gather=1&id=12781207"
+            },
+            {
+              "name": "珂玛科技 · 三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623041.PDF"
+            },
+            {
+              "name": "证券时报 · 24日晚公开报道",
+              "url": "https://www.stcn.com/article/detail/4395140.html"
+            },
+            {
+              "name": "珂玛科技 · 25日收盘与近四季净利润",
+              "url": "https://stockanalysis.com/quote/she/301611/"
+            },
+            {
+              "name": "珂玛科技 · 截至12月10日交易数据",
+              "url": "https://stockanalysis.com/quote/she/301611/history/"
+            },
+            {
+              "name": "菲利华 · 同期行情",
+              "url": "https://stockanalysis.com/quote/she/300395/history/"
+            },
+            {
+              "name": "珂玛科技 · 复牌量价交叉核对",
+              "url": "https://www.laocaifu.com/stock/301611/lishi/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "珂玛科技",
+              "code": "301611.SZ",
+              "product": "晶圆加工用陶瓷加热器、静电卡盘",
+              "business": "生产给硅片加热、把硅片吸稳的设备零件。",
+              "impact": "拟用股份、可转债和现金买控制权。老客户愿意再买石英件，才有额外的销售收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "交易预案 · 晶润业务与财务数据",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82685079&gather=1&id=12781208"
+                },
+                {
+                  "name": "珂玛科技 · 复牌安排与审批条件",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82685079&gather=1&id=12781207"
+                }
+              ]
+            },
+            {
+              "name": "沈阳晶润",
+              "code": "",
+              "product": "12英寸晶圆外延设备用高纯石英件",
+              "business": "给在硅片表面生长薄层的机器配套零件，已有批量供货。",
+              "impact": "设备厂多装新机、晶圆厂开工率提高，都可能增加采购。产线闲置时更换需求也会减少。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "交易预案 · 晶润业务与财务数据",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82685079&gather=1&id=12781208"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-25 17:40"
+}
