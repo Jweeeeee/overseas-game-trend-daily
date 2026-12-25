@@ -1,0 +1,150 @@
+{
+  "issue": "2026-12-25-evening",
+  "baseGeneratedAt": "2026-12-25 17:10 CST",
+  "cutoff": "2026-12-25 21:36",
+  "label": "夜间增补",
+  "note": "时间均为北京时间。今晚补了游戏制作工具、语音支付、存储芯片回购等进展，另核对两篇社区原帖。未找到改变摩尔线程、GOODROID 和珂玛科技判断的新证据。黄金和原油未核到可替代晚报数据的新结算价。部分订阅源与关注作者的当日原帖未能核实。",
+  "sections": [
+    {
+      "id": "horizon",
+      "title": "AI 与游戏｜从写出玩法到交付成品",
+      "items": [
+        {
+          "title": "让 AI 写一款像素游戏，最后能交付什么？",
+          "summary": "19:34，Hacker News 出现了 Pixelart Studio 的项目展示。按开源项目说明，开发者用自己的 AI 写游戏，工具负责运行、预览和导出网页版及桌面版。官网有个例子，玩家靠放置铜杆把闪电引向电塔。判断它能省多少工，可让 AI 连改三次关卡，记录旧关卡出了几处问题、人工修了多久。尚未实测。",
+          "sources": [
+            {
+              "name": "Pixelart Studio · 玩法展示",
+              "url": "https://pixelart.studio/"
+            },
+            {
+              "name": "开源引擎 · 功能说明",
+              "url": "https://github.com/LegoFighter/pixelart-studio-engine"
+            }
+          ]
+        },
+        {
+          "title": "一个二维码装下语音模型，能让游戏角色离线说话吗？",
+          "summary": "21:00 海外媒体再提 sanoTTS。作者在12月20日已公布单码方案，2,795 字节装的是声音参数，英文单词怎么读还得另行处理。官网现有双码演示把这一步也装了进去，仍需程序运行。做游戏时可以先试同一句台词里的角色名、数字和停顿，听听读音能否过关。",
+          "sources": [
+            {
+              "name": "Ampixa · 单码方案及发布日期",
+              "url": "https://github.com/Ampixa/sanoTTS/blob/master/README.md"
+            },
+            {
+              "name": "Ampixa · 双码演示",
+              "url": "https://ampixa.com/Q"
+            },
+            {
+              "name": "Tom’s Hardware · 今晚报道",
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download"
+            }
+          ]
+        },
+        {
+          "title": "京东把语音确认放在付款前，最后一步仍由用户决定",
+          "summary": "21:20，IT之家转述京东公告。网页端演示中，AI 选好商品，收银台先显示金额。用户逐笔开口确认，声纹核验和风险检查通过后才付款。已接入京东收银台的商户可申请开通。下一步看多少商户实际启用，以及用户走到这一步后，完成付款的比例有没有提高。",
+          "sources": [
+            {
+              "name": "IT之家 · 京东语音支付",
+              "url": "https://www.ithome.com/1/047/739.htm"
+            }
+          ]
+        },
+        {
+          "title": "智谱限时送编程额度，第二轮在27日零点",
+          "summary": "20:59，IT之家报道 ZCode 的 GLM-5.4 体验活动。首轮25日21时开始，第二轮27日零点开放。每个账号、每台设备最多领一次，额度为一亿 Token，仅限 Start Plan 在25日23时至28日9时使用。名额有限，余量未核实。估算项目长期成本时仍需按活动结束后的价格算。",
+          "sources": [
+            {
+              "name": "IT之家 · 使用期限和领取条件",
+              "url": "https://www.ithome.com/1/047/736.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "产业补充｜三组数字，各自能说明什么",
+      "items": [
+        {
+          "title": "长鑫科技首次回购约5亿元，占总股本0.02%",
+          "summary": "20:11，IT之家转述公告，长鑫科技25日买回约1,352万股。此前方案的总金额为25亿至50亿元，首笔约占计划下限的两成。方案列了多种用途，不能把买回的股份全算成注销。判断存储芯片的需求强弱，还要看客户签单和交货价格。",
+          "sources": [
+            {
+              "name": "长鑫科技 · 部分回购股份用于注销的公告",
+              "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261215/f53a00d0e9dd44f0bc77cdeec3e96238.PDF"
+            },
+            {
+              "name": "IT之家 · 首次回购披露",
+              "url": "https://www.ithome.com/1/047/730.htm"
+            }
+          ]
+        },
+        {
+          "title": "广汽能连续做出大容量全固态电芯，装车还差两关",
+          "summary": "18:24，IT之家刊出广汽集团当日答复。60安时以上的软包电芯已经能连续制备。中试还要验证两件事，同一批电芯性能是否足够接近，反复充放电后能用多久。公司说两项都与车规量产要求有差距，尚不能确认原定年底小批量装车的进度。",
+          "sources": [
+            {
+              "name": "IT之家 · 广汽互动答复全文",
+              "url": "https://www.ithome.com/1/047/663.htm"
+            }
+          ]
+        },
+        {
+          "title": "日本真人游戏开拍前再筹千万日元，四轮累计超1.4亿",
+          "summary": "18:28，4Gamer 报道真人互动游戏《シブヤスクランブルストーリーズ》本轮众筹第七天突破1,000万日元。开发方截至今天10:30统计的1.4亿多日元包含此前三轮。它说明项目在开拍前就有玩家愿意出钱，尚不能据此推算发售销量。下一步看四轮里有多少不同的支持者。",
+          "sources": [
+            {
+              "name": "4Gamer · 开发方公布的各轮口径",
+              "url": "https://www.4gamer.net/games/905/G090534/20261225049/"
+            },
+            {
+              "name": "CAMPFIRE · 本轮项目页",
+              "url": "https://camp-fire.jp/projects/997302/view"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区原帖核对｜盘中强势，收盘还剩多少？",
+      "items": [
+        {
+          "title": "09:52 看好秦川机床的封板力度，收盘没守住",
+          "summary": "补录淘股吧作者「高标高山流水」的盘中判断。作者认为机器人题材在换领涨股，尤其看好秦川机床的封板力度。收盘核对，广东鸿图全天只成交在10.66元，秦川机床从最高13.67元回落到13.29元，仍涨6.92%。下一交易日若广东鸿图打开涨停，观察秦川能否收回13.67元，检验跟涨股的承接。",
+          "sources": [
+            {
+              "name": "高标高山流水 · 09:52 原帖",
+              "url": "https://tgb.cn/a/2xObaNtWOzA"
+            },
+            {
+              "name": "广东鸿图 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002101/history/"
+            },
+            {
+              "name": "秦川机床 · 日线",
+              "url": "https://stockanalysis.com/quote/she/000837/history/"
+            }
+          ]
+        },
+        {
+          "title": "15:22 的复盘说市场缩量，收盘数据却显示放量",
+          "summary": "补录淘股吧作者「我想抓小牛」的盘后观点。作者担心市场情绪过冷，但把沪指写成微涨、成交额写成缩小。第一财经收盘统计显示，沪指跌0.72%，沪深成交约1.23万亿元，比上一交易日多282亿元，超过4,700只股票下跌。下个交易日若成交仍活跃，先看上涨家数能否一起回升。",
+          "sources": [
+            {
+              "name": "我想抓小牛 · 15:22 原帖",
+              "url": "https://www.tgb.cn/a/2xOyJYxpBna"
+            },
+            {
+              "name": "第一财经 · 收盘统计",
+              "url": "https://www.yicai.com/news/103507173.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-25 21:37"
+}
