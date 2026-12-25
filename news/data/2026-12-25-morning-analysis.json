@@ -1,0 +1,254 @@
+{
+  "issue": "2026-12-25-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "cutoff": "2026-12-25 08:37",
+  "note": "今早先看珂玛复牌能否守住停牌前的涨幅。任天堂买技术团队，巨人网络等玩家付费，两件事都还不足以上调盈利预期。昨晚的光模块和机器人观察条件要等今天收盘才能核对。时间均为北京时间。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "珂玛科技今天复牌，买下晶润能多赚多少？",
+          "summary": "12月10日已披露拟控股沈阳晶润。24日晚预案把比例定在66.69%，也第一次让我们能粗算这笔收购对利润的影响。业务互补有依据，交易作价还没定，暂时看不出便宜。",
+          "chain": "芯片厂扩产要买设备，开工后还要更换耗材。珂玛原来卖陶瓷件，晶润能批量供应高纯石英件。两家可以一起向设备厂推销，但每种零件仍要单独通过客户验证。",
+          "valuation": "停牌前市值342亿元，约为过去一年净利润的174倍，前三季扣非利润同比降40%。若晶润能重现2025年未经审计的5134万元净利，按拟购比例对应约3424万元，假设市值和原业务利润不变，忽略融资成本与摊薄，合计利润对应的市盈率仍约149倍。",
+          "sentiment": "12月8至10日股价已涨20%，10日收78.42元，成交量为此前五日均量的2.22倍。珂玛停牌期间，石英材料同行菲利华从10日收盘到24日跌7%，没看到同步升温。",
+          "trigger": "25日先看复牌后到收盘能否守住78.42元，再看菲利华是否跟上。下一份交易报告书要核对收购价、增发股数和合并后每股利润。",
+          "invalid": "若高开后收在停牌前价格下方，短线接力偏弱。晶润2024年还亏损5531万元，若利润回落或增发后每股收益不升，就不能把产品变多当成股东赚得更多。",
+          "sources": [
+            {
+              "name": "珂玛科技 · 首次停牌公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719328.PDF"
+            },
+            {
+              "name": "交易预案 · 晶润业务与财务数据",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82685079&gather=1&id=12781208"
+            },
+            {
+              "name": "珂玛科技 · 复牌安排与审批条件",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82685079&gather=1&id=12781207"
+            },
+            {
+              "name": "珂玛科技 · 三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623041.PDF"
+            },
+            {
+              "name": "证券时报 · 24日晚公开报道",
+              "url": "https://www.stcn.com/article/detail/4395140.html"
+            },
+            {
+              "name": "理杏仁 · 停牌时市值与滚动市盈率",
+              "url": "https://www.lixinger.com/equity/company/detail/sz/301611/301611/fundamental/valuation/pe-ttm"
+            },
+            {
+              "name": "珂玛科技 · 截至12月10日交易数据",
+              "url": "https://stockanalysis.com/quote/she/301611/history/"
+            },
+            {
+              "name": "菲利华 · 同期行情",
+              "url": "https://stockanalysis.com/quote/she/300395/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "珂玛科技",
+              "code": "301611.SZ",
+              "product": "晶圆加工用陶瓷加热器、静电卡盘",
+              "business": "生产给硅片加热、把硅片吸稳的设备零件。",
+              "impact": "拟用股份、可转债和现金买控制权。老客户愿意再买石英件，才有额外的销售收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "交易预案 · 晶润业务与财务数据",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82685079&gather=1&id=12781208"
+                },
+                {
+                  "name": "珂玛科技 · 复牌安排与审批条件",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82685079&gather=1&id=12781207"
+                }
+              ]
+            },
+            {
+              "name": "沈阳晶润",
+              "code": "",
+              "product": "12英寸晶圆外延设备用高纯石英件",
+              "business": "给在硅片表面生长薄层的机器配套零件，已有批量供货。",
+              "impact": "设备厂多装新机、晶圆厂开工率提高，都可能增加采购。产线闲置时更换需求也会减少。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "交易预案 · 晶润业务与财务数据",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82685079&gather=1&id=12781208"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "任天堂增持 PUX，游戏里的图像识别值多少钱？",
+          "summary": "任天堂2013年入股，2023年加到49.22%，昨天又签约，计划增至70%。PUX 已替它开发和测试软件多年。这次能确认的是任天堂想掌握这支团队，还没有哪款新游戏宣布采用新功能。",
+          "chain": "任天堂拟付给原股东 Morpho 2.1亿日元，买下20.78%股份。PUX 会识别人脸和手写文字。玩家能不能用表情或笔迹参与玩法，要看开发者把它做进哪款游戏。",
+          "valuation": "按约定价格和比例折算，PUX 整体股权约值10.1亿日元，是截至今年3月财年净利润的6.9倍，利润同比降约8%。任天堂昨收9330日元，按公司本财年预测每股盈利268.90日元算约35倍，小额收购很难改变它的估值。",
+          "sentiment": "24日北京时间16时才公告。任天堂截至24日的五个交易日已涨9%，24日成交量仅为此前五日均量的0.64倍。25日08:36任天堂涨1.67%，卡普空也涨0.63%，不能把涨幅全算给并购。",
+          "trigger": "先查后续游戏演示或开发者文档，是否点名 PUX 并展示玩家能用的新交互。再核对2027年4月1日能否如期交割。",
+          "invalid": "如果只是内部测试提效，就没有证据支持新玩法带动销量。任天堂自己也预计对业绩影响很小，暂不据此推算国内游戏公司订单。",
+          "sources": [
+            {
+              "name": "任天堂 · 收购条款及历次增持",
+              "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html"
+            },
+            {
+              "name": "Morpho · 转让公告及PUX三年财务",
+              "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261224/20261224502726.pdf"
+            },
+            {
+              "name": "PUX · 游戏和娱乐应用",
+              "url": "https://www.pux.co.jp/technology/project/entertainment/"
+            },
+            {
+              "name": "任天堂 · 本财年盈利预测",
+              "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105.pdf"
+            },
+            {
+              "name": "东京交易所披露时间 · 日本当地时间",
+              "url": "https://finance.yahoo.co.jp/quote/7974.T/disclosure"
+            },
+            {
+              "name": "任天堂 · 日线和成交量",
+              "url": "https://finance.yahoo.co.jp/quote/7974.T/history"
+            },
+            {
+              "name": "任天堂 · 盘中行情",
+              "url": "https://finance.yahoo.co.jp/quote/7974.T"
+            },
+            {
+              "name": "卡普空 · 盘中行情",
+              "url": "https://finance.yahoo.co.jp/quote/9697.T"
+            }
+          ],
+          "entities": [
+            {
+              "name": "PUX",
+              "code": "",
+              "product": "FaceU 人脸识别软件、手写文字识别技术",
+              "business": "从画面中找出眼睛、嘴巴等位置，也为游戏开发团队做软件测试。",
+              "impact": "技术已有娱乐用途，但没有证据显示任天堂这次要把 FaceU 装进某款游戏。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "任天堂 · 收购条款及历次增持",
+                  "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html"
+                },
+                {
+                  "name": "PUX · 游戏和娱乐应用",
+                  "url": "https://www.pux.co.jp/technology/project/entertainment/"
+                },
+                {
+                  "name": "PUX · FaceU 产品说明",
+                  "url": "https://www.pux.co.jp/technology/product/"
+                }
+              ]
+            },
+            {
+              "name": "任天堂",
+              "code": "7974.T",
+              "product": "Nintendo Switch 2 主机和游戏",
+              "business": "靠卖游戏机和游戏软件获得收入，长期委托 PUX 参与研发。",
+              "impact": "控股后更容易协调开发进度。只有缩短开发周期或带来额外销量，才容易看到财务回报。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "任天堂 · 收购条款及历次增持",
+                  "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html"
+                },
+                {
+                  "name": "任天堂 · 本财年盈利预测",
+                  "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105.pdf"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "巨人网络｜畅销榜升了13位，同一时点却退了1位",
+          "summary": "苹果中国区游戏畅销榜上，《超自然行动组》从昨晚20:33的第59升至今早07:30的第46，昨天07:30却是第45。昨晚约定的25至27日连续三天进前15，第一天就没达到，不上调短期收入预期。",
+          "chain": "博物馆新地图给老玩家回来的理由，25至30日充值又能计入元旦回馈。玩家可能把本来下周才花的钱挪到今天，两项刺激同时出现，很难只凭榜单分清。",
+          "valuation": "24日巨人滚动市盈率11.36倍，恺英网络14.08倍。巨人前三季扣非利润同比增109%，单看第三季增27%。若未来一年每股利润少两成，股价不动，市盈率也会升至14.2倍，折价就没了。",
+          "sentiment": "24日巨人收19.27元，涨0.47%，成交量为此前五日均量的0.99倍。近五日巨人涨2.83%，恺英涨7.08%，巨人这轮表现较弱，但还看不到新增付费接力。",
+          "trigger": "26日和27日仍按北京时间07:30左右比较。若周末才冲上去，单独记作周末反弹。回馈结束后再对照一周，看玩家还愿不愿意付费。",
+          "invalid": "周末若仍在第30名以后，短期付费明显增强的证据就更弱。苹果榜不含安卓，也不能直接换算收入，单个早晨不足以给整场活动下结论。",
+          "sources": [
+            {
+              "name": "苹果中国区 · 游戏畅销榜，动态更新",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "游戏官网 · 元旦充值回馈预热",
+              "url": "https://www.chaoziran.com/news/945"
+            },
+            {
+              "name": "游戏官网 · 12月24日更新说明",
+              "url": "https://www.chaoziran.com/news/946"
+            },
+            {
+              "name": "巨人网络三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645387.PDF"
+            },
+            {
+              "name": "巨人网络 · 日线及成交量",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "巨人网络 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002558/"
+            },
+            {
+              "name": "恺英网络 · 日线及成交量",
+              "url": "https://stockanalysis.com/quote/she/002517/history/"
+            },
+            {
+              "name": "恺英网络 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002517/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》博物馆地图、角色皮肤",
+              "business": "玩家组队探险，巨人靠出售皮肤等游戏道具获得收入。",
+              "impact": "新地图吸引玩家回流后，还要看谁愿意掏钱买外观，以及回馈结束后能否维持。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "巨人半年报 · 联动与付费",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225514014.PDF"
+                },
+                {
+                  "name": "游戏官网 · 元旦充值回馈预热",
+                  "url": "https://www.chaoziran.com/news/945"
+                },
+                {
+                  "name": "游戏官网 · 12月24日更新说明",
+                  "url": "https://www.chaoziran.com/news/946"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-25 08:37"
+}
