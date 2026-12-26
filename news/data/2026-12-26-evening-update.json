@@ -1,0 +1,134 @@
+{
+  "issue": "2026-12-26-evening",
+  "baseGeneratedAt": "2026-12-26 17:05 CST",
+  "label": "夜间增补",
+  "note": "今晚确认高达新动画播出平台及两款模型档期，补核 AI 游戏、国产算力、黄金和油运。未查到掌阅账号受限名单、两款游戏工具的返修实测或星钥光子的付费订单，保留原三项判断。部分海外厂商订阅缺数，未核到重点作者当晚可交叉验证的新观点。时间均为北京时间。",
+  "sections": [
+    {
+      "id": "horizon",
+      "title": "游戏｜从高达跨媒介发行到 AI 赛事防作弊",
+      "items": [
+        {
+          "title": "高达明春先卖游戏，动画和模型能把玩家再带回来吗？",
+          "summary": "今晚21:30，日媒报道高达 RG 企划新进展。动画明年4月播出早在9月就已公布，今天新确认的是富士电视台全国播出、第二支预告和两款拼装模型的档期。游戏《GUNDAM ROGUE ORBIT》定于3月5日发售，模型分在4月和5月。看动画首播周游戏活跃人数能否再升，并排除同期打折的影响。",
+          "sources": [
+            {
+              "name": "高达官网·12月26日动画与游戏",
+              "url": "https://gundam-official.com/titles/rg-project/xarx-zero/news/detail/?id=m08x9oj9obfs7z0n9sm4dsyt"
+            },
+            {
+              "name": "高达官网·两款模型档期",
+              "url": "https://gundam-official.com/titles/rg-project/xarx-zero/news/detail/?id=z7rcicru5ztj7gcjaqw30nhd"
+            },
+            {
+              "name": "高达官网·9月原公告",
+              "url": "https://gundam-official.com/titles/rg-project/xarx-zero/news/detail/?id=r3gircojylscg505jiqn4z91"
+            },
+            {
+              "name": "4Gamer·今晚报道",
+              "url": "https://www.4gamer.net/games/013/G101360/20261225072/"
+            }
+          ]
+        },
+        {
+          "title": "AI 帮忙查资料，和 AI 直接写剧情，观众会一样介意吗？",
+          "summary": "21:13 国内媒体跟进贝恩12月21日的调查。6月美英各有1,000人受访。对 AI 介入核心创作感到兴趣下降的比例，美国约50%、英国约43%，用在构思、调研和制作支持时约30%。调查覆盖多种媒体。游戏团队可以把后台工具和玩家看得到的成品分开测试，别把问卷比例直接当成销量损失。",
+          "sources": [
+            {
+              "name": "贝恩·原报告图三",
+              "url": "https://www.bain.com/insights/you-can-trust-us-established-medias-edge-in-the-ai-age/"
+            },
+            {
+              "name": "IT之家·今晚跟进",
+              "url": "https://www.ithome.com/1/047/978.htm"
+            }
+          ]
+        },
+        {
+          "title": "《影之诗》防 AI 作弊，保留的线上赛怎么监考？",
+          "summary": "12月21日公布的赛制今天经韩国媒体跟进。线上冠军赛 OCS 年底结束，BO3 Showdown 继续在线上办，计划从预选赛就要求选手从肩后拍下操作过程，交给主办方。这样仍给异地玩家留了参赛机会。下一届要看报名人数、核查耗时和申诉量，才能判断这笔防作弊成本值不值。",
+          "sources": [
+            {
+              "name": "Cygames·赛事说明",
+              "url": "https://shadowverse-wb.com/ja/news/detail/?id=01MA1J6MFWHB8H5PH9GNPAWFK6"
+            },
+            {
+              "name": "Shadowverse Magazine·分赛制说明",
+              "url": "https://shadowverse-magazine.com/news/svwb/76015/"
+            },
+            {
+              "name": "GameMeca·26日跟进",
+              "url": "https://www.gamemeca.com/view.php?gid=1786394"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区观点核对｜腾讯会买多久？",
+      "items": [
+        {
+          "title": "燧原科技要保障交付到2028年，腾讯承诺买到哪一年？",
+          "summary": "15:31，韭研公社「逻辑挖掘王」转载的帖子把腾讯需求看到了2028年。燧原26日公告写的是，拟议协议要求燧原保障到2028年底前的订单交付，交货节奏仍按订单和双方确认执行。公告没有给出腾讯2028年最低采购额。先看股东会能否通过，再查实际交付和回款。",
+          "sources": [
+            {
+              "name": "韭研公社·当日转载帖",
+              "url": "https://www.jiuyangongshe.com/a/2gxypd7nhef"
+            },
+            {
+              "name": "燧原科技公告·第一节第四项",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81112134&gather=1&id=12785085"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "产业补录｜智能家居、黄金与油运",
+      "items": [
+        {
+          "title": "海思开放星闪组网，先看不同品牌的灯能否同时亮",
+          "summary": "今天14:28已有大会报道，18:04的报道补充了开发工具信息。海思向开发者开放星闪 Mesh，WS63 芯片的开发包提供组网示例，让设备对好时间再一起动作。现场多盏灯同时亮只是第一步。下一步看不同厂家的设备在有干扰的住宅里能否连续多天稳定联动。",
+          "sources": [
+            {
+              "name": "快科技·开发者大会",
+              "url": "https://news.mydrivers.com/1/1176/1176233.htm"
+            },
+            {
+              "name": "IT之家·开发包与现场演示",
+              "url": "https://www.ithome.com/1/047/953.htm"
+            }
+          ]
+        },
+        {
+          "title": "新疆腾龙岭金矿的27.4吨，何时能变成产量？",
+          "summary": "今晚18:54再度报道的数字，25日已有公开报道。山东黄金集团旗下勘查团队用了30个月，把矿区确认的金资源量从3.7吨增至27.4吨。这是地下累计查明的金属量。要估算每年能卖出多少金，还得看开采方案、每年能处理多少矿石，以及最终能回收几成。",
+          "sources": [
+            {
+              "name": "大众新闻·12月25日",
+              "url": "https://www.dzwww.com/news/sdnews/202612/t20261225_18422651.htm"
+            },
+            {
+              "name": "IT之家·今晚跟进",
+              "url": "https://www.ithome.com/1/047/962.htm"
+            }
+          ]
+        },
+        {
+          "title": "沙特朱拜勒外海油轮起火，能加到海峡遇袭船数里吗？",
+          "summary": "英国海事贸易行动办公室第270号警报转述第三方报告，事发时间为25日20:30，地点在沙特朱拜勒东北约66海里。船上火已扑灭，船员安全。警报没有给出船名，地点也与早报所述海峡水域不同。分开记录，暂不累加。要判断少运了多少油，仍需船舶身份和装卸延误记录。",
+          "sources": [
+            {
+              "name": "英国海事贸易行动办公室·270-26号警报",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261225-ukmto_warning_270_26.pdf?rev=56a8685a8e0d4a2591d908f74bd964ea#page=1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-26 21:44",
+  "generatedAt": "2026-12-26 21:45"
+}
