@@ -1,0 +1,462 @@
+{
+  "id": "2026-12-26-morning",
+  "type": "早报",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26 08:08 CST",
+  "window": "2026-12-25 17:10 - 2026-12-26 08:00（衔接上期晚报 17:10 生成时点，并核对 12-25 前夜增补 cutoff 21:36；12-26 周六、欧美圣诞休市尚未复市）。本期 08:00 定时开工，08:09 生成。",
+  "highlights": [
+    "Playtika 借玛丽莲·梦露百年诞辰推三款老虎机 IP 联动；Cygames《偶像大师 灰姑娘女孩 星光舞台》目标 12-28 复服（AWS 迁移收尾）；KONAMI《麻雀ファイトガール》コナステ版开启事前登录；【AI×游戏开发】UnityLab v1.2.1 面向编码 Agent 提供 Unity 热重载与自动化 playtest，Microsprite 上线 MCP 像素美术工作流。",
+    "蚂蚁 inclusionAI 开源 Agent-Venus 125BA6B/35BA3B 多模态智能体模型及 CUA Skill；马斯克称 SpaceX/xAI 拟用约 22 万块 GB300、20 天训练 3.6T 参数循环模型（原始主张单源待核，xAI 未披露技术细节）。",
+    "【AI&科技线】商务部就美拟签署《2026 年出口管制现代化法案》答记者问称「必将坚决反制」，西安奕材单日公告合计约 157 亿元投向合肥、武汉 12 英寸硅片基地；【石油&黄金】国际金油圣诞休市无 12-26 当日新成交，窗口内国内夜盘沪金主力收 788 元/克（+0.45%）、SC 原油主力 573.1 元/桶（+1.06%）。早报无【A股行情】。",
+    "俄乌圣诞停火到期约 1 小时后基辅遭弹道导弹袭击、双方互指违规；霍尔木兹海峡伊朗称一天内 4 艘油轮触雷/起火（已报事项实质升级、美方否认）；科威特指无人机自伊拉克射入并致 1 名军官受伤；特立尼达和多巴哥降级对古巴外交关系；尼日利亚圣诞救济粮发放踩踏至少 19 死；也门拉斯伊萨港燃料目标遭空袭。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "Playtika 借玛丽莲·梦露百年诞辰推三款老虎机 IP 联动，首发《Slotomania》",
+          "summary": "12-25 21:00 北京（13:00 UTC／美东 08:00，GlobeNewswire 分发时刻）Playtika 官方宣布与 Authentic Brands Group 旗下玛丽莲·梦露遗产达成合作，首发于《Slotomania》梦露主题老虎机并加入角色、特别促销与 live-ops 活动，随后扩展至《House of Fun》《Fortune's Ultimate Slots》。首席营收官 Liran Paz 称为公司史上最重要 IP 合作之一，未披露财务条款。属欧美休闲手游大厂 IP 联动与变现动向。证据等级：官方主域全文＋分发平台交叉。",
+          "sources": [
+            {
+              "name": "Playtika Newsroom",
+              "url": "https://news.playtika.com/2026-12-25-playtika-brings-marilyn-monroe-to-its-slots-games-in-a-landmark-collaboration-celebrating-her-100th-birthday",
+              "date": "2026-12-25",
+              "note": "官方全文"
+            },
+            {
+              "name": "GlobeNewswire",
+              "url": "https://www.globenewswire.com/news-release/2026/12/25/3427409/0/en/playtika-brings-marilyn-monroe-to-its-slots-games-in-a-landmark-collaboration-celebrating-her-100th-birthday.html",
+              "date": "2026-12-25T13:00Z",
+              "note": "精确分发时刻"
+            }
+          ]
+        },
+        {
+          "title": "Cygames《偶像大师 灰姑娘女孩 星光舞台》目标 12-28 复服，AWS 迁移收尾",
+          "summary": "12-25 17:47 北京（18:47 JST）AUTOMATON 引官方 X 第⑦次紧急维护公告：以 12-28 服务再开为目标推进 AWS 环境迁移与动作确认，视情况可能变更；提醒玩家换机前勿删旧端 App 以保数据继承。系 12-07 因 NHN Tecolas 服务器未授权访问停服后的首个明确复开日期（同系列《碧蓝幻想》12-21、《赛马娘》12-23、《公主连接》12-24 已复开，《神击的巴哈姆特》仍未定）。对已报「Cygames 12-07 服务器未授权访问」构成实质新进展。证据等级：官方摘要＋媒体交叉。",
+          "sources": [
+            {
+              "name": "AUTOMATON",
+              "url": "https://automaton-media.com/articles/newsjp/20261225-487182/",
+              "date": "2026-12-25 18:47 JST",
+              "note": "引官方 X"
+            },
+            {
+              "name": "官方 X @imascg_stage",
+              "url": "https://x.com/imascg_stage/status/2136387330391113756",
+              "date": "2026-12-25",
+              "note": "官方公告"
+            }
+          ]
+        },
+        {
+          "title": "KONAMI 宣布《麻雀ファイトガール》コナステ版制作决定并开启事前登录",
+          "summary": "12-25 19:49 北京（20:49 JST）4Gamer 刊发厂商发表：KONAMI Arcade Games 将 2023 年 3 月营运的街机在线麻将移植至 PC／手机「コナステ」，配信日与对应 OS 未定，已开放事前登录；凭 KONAMI ID 可与街机版数据联动，事前登录奖励（全角色立直曲等）部分可在街机版即时使用；12-29 至 31 Comic Market 109 南馆 2141 展位可试游两个版本。证据等级：官方主域全文＋媒体交叉。",
+          "sources": [
+            {
+              "name": "4Gamer",
+              "url": "https://www.4gamer.net/games/070/G107047/20261225067/",
+              "date": "2026-12-25 20:49 JST",
+              "note": "含厂商发表文"
+            },
+            {
+              "name": "官方事前登录页",
+              "url": "https://p.eagate.573.jp/game/mfg/1/konasta/pre/index.html",
+              "date": "2026-12-25",
+              "note": "官方主域"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】UnityLab v1.2.1 发布：面向编码 Agent 的 Unity 热重载与自动化 playtest",
+          "summary": "GitHub Release 精确时刻 2026-12-25T10:27:43Z＝12-25 18:27 北京，Apache 2.0、Windows 10/11 x64，支持 Unity 2021.3／2022.3 LTS／Unity 6；约 0.15 秒 C# 热重载且保持 Play 模式状态，提供 39 个 MCP 工具（默认启用 22 个），覆盖自动化 playtest、截图、Console 报错读取与性能分析，适配 Claude Code／Cursor 等编码 Agent。属代码热重载与自动化试玩验证工作流；媒体实测为作者自测、未获独立验证，项目仅 3 stars，采纳前需自测。证据等级：官方主域全文＋API 时刻核实。",
+          "sources": [
+            {
+              "name": "GitHub Release v1.2.1",
+              "url": "https://github.com/ngdinhanh/UnityLab/releases/tag/v1.2.1",
+              "date": "2026-12-25",
+              "note": "官方发布页"
+            },
+            {
+              "name": "GitHub Releases API",
+              "url": "https://api.github.com/repos/ngdinhanh/UnityLab/releases/tags/v1.2.1",
+              "date": "2026-12-25T10:27:43Z",
+              "note": "published_at 精确时刻"
+            },
+            {
+              "name": "Gogashare",
+              "url": "https://gogashare.com/en/news/unitylab-hot-reload-mcp-v121-20261225/",
+              "date": "2026-12-25",
+              "note": "二级报道"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Microsprite 上线 MCP 像素美术工作流，Agent 可直接绘制分层精灵并导出 Godot/Phaser 资源",
+          "summary": "12-26 01:03 北京（2026-12-25T17:03:56Z）以 Show HN 发布（46 分、13 评论）。浏览器端免费像素／帧动画编辑器，通过 https://microsprite.com/mcp 接入 Claude、ChatGPT、Cursor 等 MCP 客户端，Agent 可按分层、帧率、调色板直接生成并修改精灵图，支持 16–128px 画布、洋葱皮、PICO-8／Endesga 32 等调色板，导出 GIF／MP4／PNG 图集＋JSON（Phaser）或 SpriteFrames（Godot）及引擎用 zip。免费账号存 20 个精灵，10 美元一次性包增 1000 个并解锁 128px。属角色／像素美术生成与引擎导出工作流。证据等级：官方主域全文＋社区时间交叉。",
+          "sources": [
+            {
+              "name": "Microsprite 官方站",
+              "url": "https://microsprite.com/",
+              "date": "2026-12-25",
+              "note": "功能与 MCP 全文"
+            },
+            {
+              "name": "Hacker News Algolia 索引",
+              "url": "https://hn.algolia.com/api/v1/search?numericFilters=created_at_i%3E1798189800%2Ccreated_at_i%3C1798243200&tags=story&hitsPerPage=50",
+              "date": "2026-12-25T17:03:56Z",
+              "note": "story 51051388 精确时刻"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "蚂蚁 inclusionAI 开源 Agent-Venus 多模态智能体模型及 CUA Skill，19 个原生桌面工具",
+          "summary": "inclusionAI（蚂蚁集团）公开 Agent-Venus 家族：125BA6B（125B 总参/6B 激活，基于 Qwen3.8-Flash-Next 微调）与 35BA3B（35B/3B，基于 Qwen4-35B-A3B），采用 qwen-community-1.0 许可，面向 GUI/桌面自主软件任务，支持图文输入、工具调用与多步推理。官方称 20 项能力评测中 17 项居首、均分 68.2（对比 DeepSeek-V4.1-Flash-1017 64.7、GLM-5.3-Flash 61.3、Qwen3.8-Flash-Next 61.0），MCP-Atlas 89.8、OSWorld-Verified 85.9、Terminal-Bench 2.1 88.8；10 项行为安全均分 85.6，RedTeamCUA 攻击成功率 2.4%。同步发布 Agent-Venus CUA Skill，含 19 个原生桌面工具、桌面工具检查与 macOS 点击演示。HF 仓库 lastModified 为 2026-12-25T17:51:44Z（北京 12-26 01:51:44），模型卡 News 标注「2026-12-25 · We released the Agent-Venus CUA Skill」，窗口内 12-25 21:41 英文编译、12-26 01:51 中文编译交叉印证。证据等级：官方主域全文＋官方 API 精确时间戳＋二级编译交叉；评测数字为官方自报。",
+          "sources": [
+            {
+              "name": "Hugging Face 官方模型卡",
+              "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+              "date": "2026-12-25",
+              "note": "官方全文，含 News 与评测表"
+            },
+            {
+              "name": "Hugging Face Model API",
+              "url": "https://huggingface.co/api/models/inclusionAI/Agent-Venus-125BA6B",
+              "date": "2026-12-25T17:51:44Z",
+              "note": "lastModified 精确时刻"
+            },
+            {
+              "name": "GitHub inclusionAI/Agent-Venus",
+              "url": "https://github.com/inclusionAI/Agent-Venus/",
+              "date": "2026-12-25",
+              "note": "官方代码与技术报告入口"
+            },
+            {
+              "name": "arXiv 技术报告",
+              "url": "https://arxiv.org/pdf/2612.39625",
+              "date": "2026-12-25",
+              "note": "官方论文 2612.39625"
+            },
+            {
+              "name": "读懂AI时代",
+              "url": "https://www.readaitime.com/news/2026-12-26/1wcwjway",
+              "date": "2026-12-26 01:51 北京",
+              "note": "中文二级编译"
+            },
+            {
+              "name": "Apply Coding",
+              "url": "https://applycoding.com/news/2026-12-25-ant-groups-inclusionai-open-sources-agent-venus-125b-and-35b-multimodal-moe-mode",
+              "date": "2026-12-25T13:41:52Z",
+              "note": "英文二级编译"
+            }
+          ]
+        },
+        {
+          "title": "马斯克称 SpaceX/xAI 拟用约 22 万块 GB300、20 天训练 3.6T 参数循环模型（单源待核）",
+          "summary": "马斯克于 12-25 17:03 UTC（北京 12-26 01:03）在 X 发帖称，将用约 22 万块英伟达 GB300、约 20 天训练一个 3.6 万亿参数循环（recurrent）模型，处理约 130 万亿 token；财联社 12-26 02:48 转述其称旧 JAX 软件最多支持约 4.5 万 GPU、需 6 个多月，新方案改用自研 C/C++ 训练栈。该主张与 12-25 早报已报的 Grok 4.8（1.8T）属不同项目。xAI 截至窗口末未发布训练日志、基准、定价或正式发布说明，性能与时间表未获独立验证。证据等级：原始主张单源待核（仅马斯克 X 帖，正文 403 仅采二级摘要与时间戳），技术细节待回应。",
+          "sources": [
+            {
+              "name": "FourWeekMBA",
+              "url": "https://fourweekmba.com/ai-musk-says-3-6t-grok-trains-in-20-days-on-220k-gb300s/",
+              "date": "2026-12-25 18:00 UTC",
+              "note": "摘要给出 X 原帖 17:03 UTC 首发时刻"
+            },
+            {
+              "name": "财联社（新浪转载）",
+              "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfksqh0726768.shtml",
+              "date": "2026-12-26 02:48 北京",
+              "note": "22 万 GB300、20 天、3.6T、130 万亿 token"
+            },
+            {
+              "name": "CEO Economy",
+              "url": "https://ceoeconomy.com/article/musk-says-xai-will-rush-out-grok-4-8-beta-after-disclosing-huge-new-tr",
+              "date": "2026-12-25 16:58 ET",
+              "note": "区分 3.6T 与 Grok 4.8 beta，指出无技术披露与独立验证"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】商务部就美拟签署《2026 年出口管制现代化法案》答记者问，称「中方必将坚决反制」",
+          "summary": "12-25 19:54（央视网）／19:56（新华网客户端转商务部网站），商务部新闻发言人就美东时间 12-24 特朗普表示仍将签署国会通过的《2026 年出口管制现代化法案》答记者问。发言人重申，美国会推动的相关立法「严重干涉他国主权，严重破坏国际经贸秩序，严重冲击全球产供链稳定，严重阻碍科技普惠发展与良性竞争」，中方坚决反对，「必将坚决反制，坚定维护国家主权、安全、发展利益」；并称美相关立法如若实施，必将引发国际产供链巨大震荡和混乱，美方应承担全部责任。与 12-25 晚报「外交部就美国芯片出口管制法案表态」分属不同部门、不同时点的新表态；仅记录表态文本，不涉及具体反制措施或市场影响判断。证据等级：官方主域＋央视/新华交叉。",
+          "sources": [
+            {
+              "name": "商务部网站（新华网客户端转载）",
+              "url": "https://app.xinhuanet.com/news/article.html?articleId=2026122519c5322ebc99474eb45104e7e902bdab",
+              "date": "2026-12-25 19:56",
+              "note": "标注来源商务部网站"
+            },
+            {
+              "name": "央视网经济频道",
+              "url": "https://jingji.cctv.com/2026/12/25/ARTIEhoylpugVfAmnCIwl4G1261225.shtml",
+              "date": "2026-12-25 19:54",
+              "note": "据商务部网站消息"
+            },
+            {
+              "name": "商务部官网",
+              "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_2512457b3f5c42289b8ac1e7db8d63cd4.html",
+              "date": "2026-12-25",
+              "note": "官方主域"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】西安奕材单日公告合计约 157 亿元投向合肥、武汉 12 英寸硅片基地",
+          "summary": "12-25 盘后，西安奕材（688783.SH）公告两项投资：①拟与合肥经开区管委会及相关投资方共同投资约 97 亿元建设奕斯伟合肥硅材料基地，规划产能约 50 万片/月；总投资中资本金约 50 亿元（合肥国资指定主体合计直接增资 20 亿元，公司通过控股平台增资合计 30 亿元），其余约 47 亿元由项目公司通过银行贷款等方式解决。②拟在武汉项目基础上追加投资约 60 亿元扩产，资本金 20 亿元（武汉东湖高新区管委会投资平台出资 6 亿元，公司以自有资金及引进市场化投资机构出资 14 亿元），其余约 40 亿元贷款等方式解决；实施后武汉项目及扩产产能合计达 100 万片/月以上。两项目均生产集成电路用 12 英寸硅单晶抛光片及外延片，公告称 AI、算力基础设施、HBM 及数据中心驱动全球晶圆产能扩张。口径说明：金额为项目总投资与资本金筹措安排、非已发生支出；仅陈述投资与产能事实，不作业绩或个股评价。证据等级：上市公司公告一手来源＋每经、财联社、新浪多源交叉。",
+          "sources": [
+            {
+              "name": "每日经济新闻",
+              "url": "https://www.nbd.com.cn/articles/2026-12-25/4687859.html",
+              "date": "2026-12-25 22:27",
+              "note": "据公司公告逐项列示投资额、资本金与产能"
+            },
+            {
+              "name": "科创板日报/财联社",
+              "url": "https://cls.cn/detail/2573347",
+              "date": "2026-12-25",
+              "note": "交叉核实合肥 50 万片/月与武汉合计 100 万片/月以上"
+            },
+            {
+              "name": "新浪财经",
+              "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfiztc6489935.shtml",
+              "date": "2026-12-25",
+              "note": "晚间公告快递交叉"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】国际金油圣诞休市无 12-26 当日新成交；国内夜盘沪金收 788 元/克（+0.45%）、SC 原油 573.1 元/桶（+1.06%）",
+          "summary": "①交易状态：12-25 欧美圣诞假期，CME/ICE 旗下黄金、WTI、布伦特期货及欧美现货金市全天休市；12-26 周六亚洲早盘国际现货/CFD 与欧美期货均未恢复交易，下一恢复时点为 12-28 周一。故国际现货金、COMEX 金、布伦特/WTI「无 12-26 当日新成交」，不编造当日涨跌幅。②最近可得国际收盘/最后价（12-24，对比 12-23 收盘），现货金多源分歧并列：12-25 晚报口径 3634.66 美元/盎司（+0.29%）；Kitco 12-24 19:55 EST 收 3636.10（+0.31%，前收 3624.90）；Investing.com 标「25/12 Closed」3636.99（+0.30%，前收 3626.15）；国际金融报 12-26 汇编列 3646.77（+0.15%，未标时点/来源）。COMEX 金 3651.50 美元/盎司（12-25 晚报 +0.28%，国际金融报列 +0.91%，口径分歧并列）。布伦特结算/最后价 90.80 美元/桶（+0.17%）、WTI 80.93 美元/桶（-0.44%）；新浪 12-26 01:19 另报布油 88.14、WTI 80.83 为休市期间单源报价、口径未明，不作主口径。③窗口内确有可核实新成交（国内期货、人民币计价）：12-25 夜盘（21:00 开市至 12-26 02:30 收盘）上期所沪金主力收 788 元/克（+0.45%）、沪银主力 10281 元/千克（+1.42%）、上期能源 SC 原油主力 573.1 元/桶（+1.06%）；涨跌幅按国内夜盘惯例相对上一交易日（12-24）结算价/夜盘基准，而非 12-25 日盘收盘（12-25 日盘沪金主连 787.50 元/克、上海油主连 571.60 元/桶）。口径：现货金美元/盎司现货，COMEX 金美元/盎司期货，布伦特/WTI 美元/桶期货/结算价，沪金与 SC 原油人民币计价国内期货。证据等级：休市与复市安排 A、国内夜盘价多源交叉、国际现货金分歧并列披露。",
+          "sources": [
+            {
+              "name": "新浪财经",
+              "url": "https://finance.sina.cn/china/gjcj/2026-12-26/detail-inkfksqh0681560.d.html",
+              "date": "2026-12-26 01:19",
+              "note": "CME/ICE 休市与 12-28 复市；休市期间暂报价单源"
+            },
+            {
+              "name": "金十数据 · 夜盘主力合约收盘",
+              "url": "https://flash.jin10.com/detail/20261226023223961800",
+              "date": "2026-12-26 02:32",
+              "note": "沪金 788(+0.45%)、沪银 10281(+1.42%)、SC 原油 573(+1.06%)"
+            },
+            {
+              "name": "财联社",
+              "url": "https://www.cls.cn/detail/2573361",
+              "date": "2026-12-26 02:32",
+              "note": "SC 原油 573.1 元/桶及沪金沪银夜盘收盘"
+            },
+            {
+              "name": "东方财富研究中心",
+              "url": "https://finance.eastmoney.com/a/202612263964700224.html",
+              "date": "2026-12-26 02:30",
+              "note": "国内夜盘涨跌幅交叉核实"
+            },
+            {
+              "name": "Gold Dollar Daily",
+              "url": "https://www.golddollardaily.com/2026/12/gold-price-today-christmas-day-thursday-close-monday-levels.html",
+              "date": "2026-12-25",
+              "note": "Kitco 12-24 收盘与复市时点"
+            },
+            {
+              "name": "国际金融报",
+              "url": "https://emwap.eastmoney.com/a/202612263964718556.html",
+              "date": "2026-12-26",
+              "note": "分歧口径并列与 12-25 日盘收盘"
+            },
+            {
+              "name": "Investing.com · XAU/USD",
+              "url": "https://investing.com/currencies/xau-usd",
+              "date": "2026-12-25",
+              "note": "25/12 Closed 3636.99(+0.30%)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "俄乌圣诞停火到期后基辅遭弹道导弹袭击，双方互指违规",
+          "summary": "停火于莫斯科时间 12-26 00:01（基辅时间 23:00）到期约 1 小时后，基辅市长称首都遭弹道导弹袭击、基础设施受损，暂无人员伤亡初报；乌总参谋部称停火期间俄方逾 3500 次违规、近 4000 次无人机袭击、至少 665 次炮击，俄国防部否认停火结束后打击基辅，反指乌方 3556 次违规；美欧司令部称停火期间无重大远程打击。俄方另预告 12-31 至 01-02、01-06 至 01-08 两段新年/东正教圣诞停火。双方数字均无法独立核实，并列披露。证据等级：A2（双方说法并列）。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/ukraine-says-russia-launched-missile-strike-after-truce-expiry-moscow-denies-2026-12-25/",
+              "date": "2026-12-26 06:31",
+              "note": "基辅与双方战报"
+            },
+            {
+              "name": "新华社英文",
+              "url": "https://english.news.cn/20261225/bf2512d03bc14b56a5d9e9c26de31f90/c.html",
+              "date": "2026-12-25 21:50",
+              "note": "停火到期前后"
+            },
+            {
+              "name": "RFE/RL",
+              "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html",
+              "date": "2026-12-26 07:07",
+              "note": "停火时段与后续安排"
+            },
+            {
+              "name": "TASS",
+              "url": "https://tass.com/defense/2241419",
+              "date": "2026-12-26",
+              "note": "俄国防部说法与后续停火日期"
+            }
+          ]
+        },
+        {
+          "title": "霍尔木兹海峡一天内 4 艘油轮触雷/起火（已报事项实质升级），美方否认伊方指控",
+          "summary": "伊朗革命卫队海军称 12-25 一天内共 4 艘油轮触雷：早间 2 艘在海峡东侧，晚间 2 艘在西侧被指走「未授权航线」且受美军空中支援；伊朗军队海军另称 21:40 至 22:45 两艘海峡以东起火。部分媒体转引累计 14 艘的说法，美国财长 Bessent 斥伊朗指控为谎言。系 12-25 晚报「伊朗称霍尔木兹海峡多艘油轮触雷起火」的实质升级；4 艘获多源转引，14 艘与美方说法冲突，无独立核实、无人员伤亡确认。证据等级：B1（伊方逐次通报，多方冲突并列）。",
+          "sources": [
+            {
+              "name": "财联社（转央视）",
+              "url": "https://www.cls.cn/detail/2573380",
+              "date": "2026-12-26 06:15",
+              "note": "伊方 4 艘通报"
+            },
+            {
+              "name": "国际在线转央视",
+              "url": "https://news.cri.cn/20261226/265b8a5d-bdce-4d5f-bc64-456b461b8ad8.html",
+              "date": "2026-12-26 06:27",
+              "note": "交叉核实"
+            },
+            {
+              "name": "半岛电视台",
+              "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d8%b9%d8%af%d8%af-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d8%a7%d9%84%d9%85%d8%b5%d8%a7%d8%a8%d8%a9",
+              "date": "2026-12-26 07:29",
+              "note": "数量升级"
+            },
+            {
+              "name": "The Namibian",
+              "url": "https://neweralive.na/posts/14-vessels-hit-mines-in-strait-of-hormuz-as-us-iran-trade-blame",
+              "date": "2026-12-26 05:09",
+              "note": "含美方否认与 14 艘单源转引"
+            }
+          ]
+        },
+        {
+          "title": "科威特指无人机自伊拉克境内发射击中国防设施，「真主旅」认领袭击",
+          "summary": "科威特军方称 12-24 晚无人机自伊拉克射入、击中国防设施致 1 名军官受伤，保留回应权利；伊拉克什叶派武装「真主旅」宣称对袭击美军基地负责，美军暂无伤亡报告。袭击本身首发于 12-24 晚（窗口外），本条取窗口内新华社／AP 新披露的科方归因、伤情与武装认领。证据等级：A2。",
+          "sources": [
+            {
+              "name": "新华社英文",
+              "url": "https://english.news.cn/20261226/d36ad6a2a35a4c28b2af2bde17e19f0e/c.html",
+              "date": "2026-12-26 06:58",
+              "note": "科威特军方与真主旅认领"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/hub/kuwait",
+              "date": "2026-12-26 03:24",
+              "note": "更新页"
+            }
+          ]
+        },
+        {
+          "title": "特立尼达和多巴哥降级对古巴外交关系、撤回驻哈瓦那外交人员",
+          "summary": "特多政府宣布立即降级与古巴外交关系并撤出外交官，理由为担忧美国对古巴军事干预；古巴外交部此前予以谴责。系 12-25 早报已报「特朗普称未来几周决定是否对古巴采取军事行动」外溢至加勒比的新动作。证据等级：A2。",
+          "sources": [
+            {
+              "name": "新华社英文",
+              "url": "https://english.news.cn/20261225/b3db8155283642f4bdf660ef0af4861f/c.html",
+              "date": "2026-12-25 23:21",
+              "note": "特多政府决定"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/cuba-us-military-intervention-trinidad-tobago-eb5683c09e9a1ed46214485b076d087e",
+              "date": "2026-12-26 03:49",
+              "note": "交叉核实"
+            },
+            {
+              "name": "UPI",
+              "url": "https://www.upi.com/Top_News/World-News/2026/12/25/trinidad-downgrades-diplomatic-relations-Cuba/5421798227618/",
+              "date": "2026-12-26 04:18",
+              "note": "正文 403，仅核检索摘要"
+            }
+          ]
+        },
+        {
+          "title": "尼日利亚卡拉巴尔圣诞发放救济粮发生踩踏，至少 19 死 12 伤",
+          "summary": "凌晨人群聚集冲击「City Boy Movement」总部抢夺据称由参议员名义发放的圣诞大米，警方称死者含 15 女、3 成年男、1 未成年男；主办方否认组织活动，总统 Tinubu 呼吁安全发放。证据等级：A2（AP／DW／TASS 交叉）。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/nigeria-stampede-christmas-charity-68c1070deab91b557bd06b8da8a0c24f",
+              "date": "2026-12-25 23:49",
+              "note": "事件概述"
+            },
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330",
+              "date": "2026-12-26 02:50",
+              "note": "警方伤亡细目"
+            }
+          ]
+        },
+        {
+          "title": "也门拉斯伊萨港燃料目标遭空袭，胡塞媒体伤亡数字冲突",
+          "summary": "荷台达西北拉斯伊萨油港遭袭；路透称击中一艘卸燃料船只，胡塞 Al-Masirah TV 经半岛电视台称 2 死 10 伤，新华社引同一媒体称 1 死 10 伤（3 人危重）；匿名也门政府官员称击中载油卡车、燃料供胡塞军用。沙特联军同日称拦截一枚射向利雅得方向的无人机。伤亡 1 死/2 死冲突，并列披露不取定论。证据等级：B1。",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+              "date": "2026-12-26 01:51",
+              "note": "2 死 10 伤与船只被击中"
+            },
+            {
+              "name": "新华社英文",
+              "url": "https://english.news.cn/20261226/76a27e19c64b44d9bdc26e6b59af9c81/c.html",
+              "date": "2026-12-26 06:58",
+              "note": "1 死 10 伤口径"
+            }
+          ]
+        },
+        {
+          "title": "特朗普圣诞发文抨击犯罪与移民，成美国内热议焦点",
+          "summary": "特朗普 12-25 在 Truth Social 发文指责「激进左翼犯罪分子」从内部摧毁国家，附与孙辈合影，并称若参加中期选举共和党不会惨败；同期白宫推动参议院废除阻挠议事以避免 1 月 30 日政府停摆，进一步引发两党争论。证据等级：A1/A2。",
+          "sources": [
+            {
+              "name": "新华社英文",
+              "url": "https://english.news.cn/20261226/48d164ab86c84d8e79d3b81cf558f1f7/c.html",
+              "date": "2026-12-26 06:58",
+              "note": "圣诞发文"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/25/trump-senate-filibuster-shutdown-schumer",
+              "date": "2026-12-25 22:11",
+              "note": "参议院阻挠议事与停摆争论"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "实际开工 2026-12-26 08:00:00 CST，检索与数据文件完成 08:09 CST，公网验收以最终回复为准；窗口 2026-12-25 17:10 - 2026-12-26 08:00 CST，核对 12-25 前夜增补 cutoff 21:36。",
+    "scope": "四分区共 17 条：游戏 5（含【AI×游戏开发】2）/ AI 2 / 财经 3（【AI&科技线】2 +【石油&黄金】1，早报无【A股行情】）/ 时政 7。仅客观事实与原文链接，不做投资分析、估值、选股或个股点评。",
+    "gaps": "前夜增补读取情况：已读 2026-12-25-evening-update.json（cutoff 21:36），其中 Pixelart Studio、sanoTTS、京东语音支付、智谱 ZCode、长鑫科技回购、广汽全固态电芯、日本真人互动游戏众筹等已报且窗口内无实质新进展，不重复；科威特袭击取窗口内新披露归因与认领、霍尔木兹取当日 4 艘升级。缺口：AI 监管动向本窗口未检索到可信更新（荷兰 Meta 眼镜禁售 12-24、印度 MeitY 12-25 早报、特朗普签法案 12-24 均为窗口外首发）；英伟达 nano-code2video/nano-skill、范式智能 Phai-E1、CMU FlashCUA、百度 Xiaoda 等二次报道均属窗口外首发已排除；马斯克 3.6T 训练主张仅 X 原帖单源待核且 xAI 无技术披露；12-26 周六且欧美圣诞休市，国际金油无当日新成交、现货金 12-24 收盘存在 3634.66/3636.10/3636.99/3646.77 多口径分歧并列，COMEX 金 +0.28% 与 +0.91% 并列；westock CLI 本机不可用改多源交叉；俄乌双方战报、霍尔木兹触雷船只数、也门伤亡数字多方冲突未获独立第三方核实；未取得确证配图故无 image 字段。"
+  }
+}
