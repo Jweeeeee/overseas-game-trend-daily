@@ -1,0 +1,254 @@
+{
+  "issue": "2026-12-26-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "cutoff": "2026-12-26 08:36",
+  "note": "周六A股休市。周一优先核实油轮延误有没有影响交货。硅片扩产还得看售价和成本，游戏周末排名回升尚不足以上调预期。海外游戏和模型工具有新演示，未核到足以改变盈利判断的付费数据。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "原油｜周一核对两件事，油轮是否延误、布油能否站稳90.80美元",
+          "summary": "今晨新增的是伊方对海峡西侧油轮遇险的通报。多轮通报可能重叠，尚未核清船名，也不知道实际少运了多少油。国内原油夜盘涨1.06%，但仅凭这点还不能上调油企利润预期。",
+          "chain": "若船东绕行或延迟交货，炼厂要为及时拿到原油多付钱。只有涨价持续到交货结算，中国海油才可能多赚。前三季公司实际卖油均价为每桶86.32美元。",
+          "valuation": "25日收盘，中国海油滚动市盈率10.51倍，中国石油12.57倍。后者还做炼油，油价涨也会推高原料成本。若海油每股盈利回落约16%，股价不变时市盈率就接近12.5倍。",
+          "sentiment": "海油25日涨1.31%，收30.83元，恰好回到23日收盘价。近五个交易日海油涨3.49%，中石油涨2.68%，25日成交量分别只有此前五日均量的0.85倍、0.63倍。两股都在新通报前上涨，成交未放大。",
+          "trigger": "12月28日09:00和15:00各看一次布伦特2月合约，对照24日收盘的90.80美元。同步查船东公告和实际装运量。价格持续走高、延误有独立证据，才加强供应收紧判断。",
+          "invalid": "若通行和装货没有明显减少，或布油冲高后回到节前水平，就撤回短期缺油假设。若缺船运数据，仍待核实。",
+          "sources": [
+            {
+              "name": "财联社 · 06:15转述伊方通报",
+              "url": "https://www.cls.cn/detail/2573380"
+            },
+            {
+              "name": "财联社 · 国内夜盘收盘",
+              "url": "https://www.cls.cn/detail/2573361"
+            },
+            {
+              "name": "新华社 · 布伦特2月合约",
+              "url": "https://www1.xinhuanet.com/fortune/20261225/e2a56edebfe94022a18060c639d67694/c.html"
+            },
+            {
+              "name": "ICE · 12月28日交易安排",
+              "url": "https://www.ice.com/publicdocs/futures/Christmas_And_New_Year_2026.pdf"
+            },
+            {
+              "name": "中国海油 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/600938/history/"
+            },
+            {
+              "name": "中国海油 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/sha/600938/"
+            },
+            {
+              "name": "中国石油 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/601857/history/"
+            },
+            {
+              "name": "中国石油 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/sha/601857/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "中国海油",
+              "code": "600938.SH",
+              "product": "垦利10-2等油田的原油",
+              "business": "把海上油田开采的原油卖给炼厂等客户。",
+              "impact": "它受国际油价影响。没有证据表明涉事油轮运的是它的油。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "中国海油 · 三季报第6页",
+                  "url": "https://www.cnoocltd.com/tzzgx/dqbg/jb/202610/P020261030624515059877.pdf"
+                },
+                {
+                  "name": "中国海油 · 产量来源",
+                  "url": "https://www.cnoocltd.com/xwzx/gsxw/2026/202610/t20261030_123123.html"
+                }
+              ]
+            },
+            {
+              "name": "中国石油",
+              "code": "601857.SH",
+              "product": "油田原油、加油站的汽柴油",
+              "business": "既开采原油，也加工和销售成品油。",
+              "impact": "原油涨价有利于采油业务，若汽柴油跟涨慢，炼油利润会承压。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "中国石油三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637500.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "西安奕材｜157亿元扩产，真正付钱买硅片的是谁？",
+          "summary": "西安奕材去年已启动武汉项目，今年10月首批设备搬入。公司当月就说，长单锁定了明年九成以上产能。昨晚新增的是武汉追加60亿元和合肥拟投97亿元，不能把原先的锁单比例套到两地新增产能上。",
+          "chain": "晶圆厂用硅片做存储和逻辑芯片。两地计划靠贷款等筹约87亿元，合肥预算还含项目公司拟付给西安奕材的约7亿元技术许可费。后者不能当成外部客户采购，两地也未披露对应的新增硅片订单金额。",
+          "valuation": "前三季归母净利润1.51亿元，扣除非经常性损益后亏4.73亿元。按25日市值除以近12个月营收，西安奕材约16.3倍，沪硅产业约18.1倍。折价约一成，能否算便宜取决于涨价能否盖过新厂折旧。",
+          "sentiment": "25日收13.63元，跌4.22%，成交量为此前五日均量的0.62倍。近五日跌10.39%，沪硅产业跌2.02%。两项公告在收盘后披露，周五的下跌也无法说明市场已消化扩产成本。",
+          "trigger": "12月28日收盘先看相对沪硅产业的弱势有没有扭转。2027年1月11日10:30股东会审合肥项目。武汉原项目预计明年6月投产，届时查实际出货和每片售价。",
+          "invalid": "合肥项目若未获批准，就剔除其规划的每月50万片。若明年出货增加、扣非亏损仍不收窄，扩产带动盈利改善的判断就要下调。",
+          "sources": [
+            {
+              "name": "西安奕材 · 合肥项目及许可费",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82488929&gather=1&id=12784416"
+            },
+            {
+              "name": "西安奕材 · 武汉扩产公告",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82488929&gather=1&id=12784414"
+            },
+            {
+              "name": "股东会 · 议案一及时间",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82488929&gather=1&id=12784421"
+            },
+            {
+              "name": "西安奕材 · 三季报及客户验证",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611250.PDF"
+            },
+            {
+              "name": "上海证券报 · 10月26日长单披露",
+              "url": "https://finance.sina.com.cn/roll/2026-10-26/doc-iniwpmtu2533729.shtml"
+            },
+            {
+              "name": "西安奕材 · 市值及营收",
+              "url": "https://stockanalysis.com/quote/sha/688783/"
+            },
+            {
+              "name": "沪硅产业 · 市值及营收",
+              "url": "https://stockanalysis.com/quote/sha/688126/"
+            },
+            {
+              "name": "西安奕材 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/688783/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "西安奕材",
+              "code": "688783.SH",
+              "product": "12英寸抛光片、外延片",
+              "business": "给晶圆厂提供制造芯片的硅片，公司披露已向三星和美光等客户批量供货。",
+              "impact": "新产线需要客户验证和持续采购。现有客户名单不能证明新厂已有相应订单。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "西安奕材 · 三季报及客户验证",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611250.PDF"
+                },
+                {
+                  "name": "西安奕材 · 合肥项目及许可费",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82488929&gather=1&id=12784416"
+                },
+                {
+                  "name": "西安奕材 · 武汉扩产公告",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82488929&gather=1&id=12784414"
+                }
+              ]
+            },
+            {
+              "name": "沪硅产业",
+              "code": "688126.SH",
+              "product": "300毫米半导体硅片",
+              "business": "同样为芯片制造提供硅片，也销售较小尺寸的产品。",
+              "impact": "用来比较行业景气。若新增供应快于需求，两家都可能面临价格压力。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "沪硅产业 · 三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648934.PDF"
+                },
+                {
+                  "name": "沪硅产业 · 日线",
+                  "url": "https://stockanalysis.com/quote/sha/688126/history/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "巨人网络｜周六早晨升到第40，付费回暖仍待验证",
+          "summary": "《超自然行动组》在苹果中国区游戏畅销榜，24日至26日早晨依次排第45、46、40。今早约07:34比昨天升了6位，但连续三天进前15的条件已落空。周末只看到一次回升，不上调收入预期。",
+          "chain": "24日开博物馆地图，25日起充值又能计入元旦回馈。地图可能带老玩家回流，回馈也可能只是让玩家提前买皮肤。只靠一张榜，分不出哪部分是新消费。",
+          "valuation": "25日巨人滚动市盈率11.09倍，同行恺英网络13.99倍。巨人前三季扣非利润同比增109%，第三季单季增27%。若未来一年每股利润比过去一年少两成，按现价计算约13.9倍，折价几乎消失。",
+          "sentiment": "25日巨人跌2.44%，收18.80元，成交量为此前五日均量的0.83倍。近五个交易日巨人涨1.79%，恺英涨6.04%。巨人没有跟上同行，暂时也看不到玩家付费大幅回升。",
+          "trigger": "27日07:30左右再查同一榜单。即使单日冲进前15，也只记作周末走强。等回馈结束，再对比一周的同一时段，检查有没有把后续消费提前。",
+          "invalid": "若明早仍排在第30名之后，或回馈一结束就回落，短期持续回暖的证据就更弱。苹果榜不含安卓，名次也不能直接折算成收入。",
+          "sources": [
+            {
+              "name": "苹果中国区 · 游戏畅销榜（动态）",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "24日早报 · 更新前基准",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-24-morning-analysis.json"
+            },
+            {
+              "name": "25日早报 · 首日验证",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-25-morning-analysis.json"
+            },
+            {
+              "name": "巨人网络三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645387.PDF"
+            },
+            {
+              "name": "巨人网络 · 日线及成交量",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "巨人网络 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002558/"
+            },
+            {
+              "name": "恺英网络 · 日线及成交量",
+              "url": "https://stockanalysis.com/quote/she/002517/history/"
+            },
+            {
+              "name": "恺英网络 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002517/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》博物馆地图、时装",
+              "business": "玩家组队探险，游戏通过出售时装等虚拟道具获得收入。",
+              "impact": "要看到更多玩家留下来并持续付费，新地图的人气才可能转成长期收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "巨人半年报 · 联动与付费",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225514014.PDF"
+                },
+                {
+                  "name": "游戏官网 · 元旦充值回馈预热",
+                  "url": "https://www.chaoziran.com/news/945"
+                },
+                {
+                  "name": "游戏官网 · 12月24日更新说明",
+                  "url": "https://www.chaoziran.com/news/946"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-26 08:37"
+}
