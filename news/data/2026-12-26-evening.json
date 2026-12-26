@@ -1,0 +1,534 @@
+{
+  "id": "2026-12-26-evening",
+  "type": "晚报",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26 17:05 CST",
+  "window": "2026-12-26 08:08 - 2026-12-26 17:00（衔接上期早报 08:08 生成时点；12-26 周六，欧美圣诞假期休市，A股周六休市）。本期 17:00 定时开工，17:08 生成。",
+  "highlights": [
+    "Greenware v0.1.7 以 Python 程序为可修订真源导出 GLB 与碰撞/挂点数据供 Agent 迭代；AgentSprite v1.0.0 无头 2D/2.5D 精灵·瓦片·动画渲染器附 7 个 MCP 工具；美国单人工作室《Little Avenues: City Builder》登陆 iOS/iPad/Mac，主打零广告零订阅零内购货币、额外地图一次性买断；《Escape from Tarkov》第 2 赛季「UNTAR Control」启动更新维护（截至交稿尚未开服）。",
+    "蚂蚁百灵开源 Ling-3.3-flash（560B 总参/25B 激活、1M 上下文、MIT 许可，128K–256K 代码吞吐最高为上代 2.75 倍）；抖音短剧创作者中心按账号限额治理同质化 AI 短剧；国家数据局称加快出台数据规则赋能 AI 创新；YouGov 六国民调显示西方公众对 AI 以不信任为主。",
+    "【AI&科技线】新紫光集团智遨通 3D 近存大算力 GPGPU「天胜一号」在天津点亮（不依赖 HBM3/HBM4）；全国工信工作会议部署 2027 年 AI 终端消费应用与超大规模智算集群。【石油&黄金】12-26 周六国际金油无新成交、CME 12-28 07:00 恢复；窗口内国内夜盘沪金 788 元/克（+0.45%）、SC 原油 573.1 元/桶（+1.06%）。【A股行情】12-26 休市，12-25 沪指 3557.74（-0.73%）、深成指 10310.05（-1.60%）、创业板 2189.33（-2.18%），两市成交约 1.23 万亿元，12-28 复市。",
+    "美军舰现身古巴近海，FAA 以「特别行动」为由改道南佛州国际航班；孟加拉国因哈西娜拟 12-28 返国传闻升级全国安保并发生爆炸致 BNP 成员 1 死；缅甸领导人敏昂莱宣布 12-27 至 29 日访华；印度昌迪加尔市政公司 35 席计票 BJP 暂领先；巴西养老院火灾死亡数字 13 死与 14 死并存。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】Greenware v0.1.7 上线 PyPI：以 Python 程序为「可修订源」的 3D 游戏资产 MCP/SDK/CLI 管线",
+          "summary": "精确首发时刻 2026-12-26 08:29:40 北京时间（PyPI upload_time_iso_8601 = 2026-12-26T00:29:40.555447Z）。Instrukt Labs 发布 0.1.7（Python 3.11+，核心 Apache-2.0、Blender 插件 GPL-3.0-or-later），核心工作流是以 Python 程序而非一次性网格作为 3D 资产真源，导出 GLB 及材质、关节、碰撞体、挂点数据；改尺寸时支撑件、碰撞与坐姿点联动重算，避免 AI 生成网格「改一处废全图」。Python SDK、CLI 与本地 MCP server 共享同一套操作供 AI Agent 迭代调用，已提供 three.js / Godot / Blender / Unity / Unreal / Roblox Studio / s&box 导入器。Gogashare 12-26 交叉核查称仓库建于 12-15、38 stars。证据等级：官方主域（PyPI 上传记录）＋工具站交叉；功能描述来自官方项目说明，未独立跑通。",
+          "sources": [
+            {
+              "name": "PyPI JSON API",
+              "url": "https://pypi.org/pypi/greenware/json",
+              "date": "2026-12-26T00:29:40Z",
+              "note": "官方主域精确上传时间"
+            },
+            {
+              "name": "Gogashare",
+              "url": "https://gogashare.com/en/news/greenware-v017-python-3d-assets-revise-in-game-20261226/",
+              "date": "2026-12-26",
+              "note": "交叉核查，未实机运行"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】AgentSprite v1.0.0 发布：无头 2D/2.5D 精灵·瓦片·动画渲染器 + 7 个 MCP 工具",
+          "summary": "精确首发时刻 2026-12-26 10:39:59 北京时间（GitHub Releases Atom 2026-12-26T02:39:59Z，commit e408473 带 GPG 签名）。单文件 Windows x64 二进制约 608 KB、零运行时依赖、MIT；4 种渲染风格（pbr_25d 含 4×SSAA/GGX PBR/AO/Bloom、pixel_art 16/32/64 像素+调色板量化+Bayer 4×4 抖动、cel_shaded 卡通光照、isometric 2:1 等距 3D 挤出）、有机 SDF 与平滑 CSG、28 种材质+6 种程序纹理+seamless 无缝瓦片（--tile-2x2 接缝校验）；参数化动画导出 strip/grid PNG 精灵表＋.json 帧元数据直供 Unity / Godot / Aseprite，stdio 上提供 7 个 MCP 工具，配套音频工具 AgentDAW v1.0.0。证据等级：官方主域（GitHub Release＋Atom 精确核时）；项目规模小、仅 Windows，未做实机渲染验收，社区交叉有限。",
+          "sources": [
+            {
+              "name": "GitHub Release v1.0.0",
+              "url": "https://github.com/romamuravey/AgentSprite/releases/tag/v1.0.0",
+              "date": "2026-12-26",
+              "note": "官方发布页"
+            },
+            {
+              "name": "GitHub Releases Atom",
+              "url": "https://github.com/romamuravey/AgentSprite/releases.atom",
+              "date": "2026-12-26T02:39:59Z",
+              "note": "精确时刻"
+            }
+          ]
+        },
+        {
+          "title": "美国单人工作室休闲城建《Little Avenues: City Builder》登陆 iOS/iPad/Mac，主打零广告零订阅零内购货币",
+          "summary": "精确首发时刻 2026-12-26 16:00:00 北京时间（Apple iTunes Lookup API releaseDate 与 currentVersionReleaseDate 均为 2026-12-26T08:00:00Z，版本 1.0.5）。开发者 Austin OConnor（Saturday Workshop，美国单人工作室），免费下载，支持 iPhone/iPad/Apple silicon Mac、Game Center、iCloud、离线运行。玩法为触屏优化放置/建造城建：曲线路网、立交、5 类分区、真实交通模拟、公交/地铁/火车站、昼夜四季、6 张地图、6 个里程碑（人口超 15 万）。变现设计：第一张地图「Willowbend」全功能免费、无广告、无订阅、无宝石/体力/倒计时付费、不售消耗品、不收集任何数据；额外地图与 Creative Mode 仅一次性买断（All Maps 封顶并含后续新增地图）。对欧美休闲手游变现设计有直接参考价值。证据等级：官方主域（Apple App Store 官方元数据＋官方站价目与新闻稿）。",
+          "sources": [
+            {
+              "name": "Apple iTunes Lookup API",
+              "url": "https://itunes.apple.com/lookup?id=6838886864&country=us",
+              "date": "2026-12-26T08:00:00Z",
+              "note": "首发时刻与版本"
+            },
+            {
+              "name": "App Store 页面",
+              "url": "https://apps.apple.com/us/app/little-avenues/id6838886864",
+              "date": "2026-12-26",
+              "note": "官方上架页"
+            },
+            {
+              "name": "Saturday Workshop Press Kit",
+              "url": "https://saturdayworkshop.com/little-avenues/press",
+              "date": "2026-12-19",
+              "note": "官方站预告与价目"
+            }
+          ]
+        },
+        {
+          "title": "Battlestate Games 启动《Escape from Tarkov》第 2 赛季「UNTAR Control」与 1.4.0.0 更新，同步发布 Arena 0.7.0",
+          "summary": "官方「UNTAR Control Trailer」发布 2026-12-26 15:20:01 北京时间（07:20:01 UTC）；1.4.0.0 安装维护按官方公告于 15:00 北京时间开始、预计 7–9 小时，截至 17:00 交稿服务器仍处维护中、赛季内容尚未实装可玩。赛季设定为「联合国特遣队 UNTAR 守住防线」平行世界，UN 巡逻队/狙击队/特战队在地图巡逻，违反停火或无端击杀会遭追击；资源紧缺、保险与信号弹空投关闭、跳蚤市场需完成 Peacekeeper 全球任务后以欧元解锁；新地下多层地图 The End of the Line、新 Boss Povodyr、FAMAS/G3 步枪、GPS 导航仪、移动换弹、56 个个人修正器、免费 Battle Pass 且赛季结束归档可永久解锁奖励。衍生作 Tarkov: Arena 0.7.0 同日上线新地图 Gate / Floor 52，切换至与主作相同的 RenderStack 图形基座并优化 DLSS / FSR 2/3。证据等级：官方主域＋媒体交叉；官网 1.4.0.0 补丁说明页标注 12-25（公告首发略早于窗口），窗口内实质进展为开季维护启动与赛季预告发布。",
+          "sources": [
+            {
+              "name": "Battlestate 官方 YouTube",
+              "url": "https://www.youtube.com/watch?v=hfADvpJeGmQ",
+              "date": "2026-12-26T07:20:01Z",
+              "note": "赛季预告精确时刻"
+            },
+            {
+              "name": "Escape from Tarkov 官网 News",
+              "url": "https://www.escapefromtarkov.com/news",
+              "date": "2026-12-25",
+              "note": "1.4.0.0 公告"
+            },
+            {
+              "name": "Game*Spark 英文版",
+              "url": "https://en.gamespark.jp/article/2026/12/26/3763.html",
+              "date": "2026-12-26 16:32 北京",
+              "note": "维护进度与 Arena 0.7.0 汇总"
+            },
+            {
+              "name": "Insider Gaming",
+              "url": "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes/",
+              "date": "2026-12-26T07:01Z",
+              "note": "交叉核实"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "蚂蚁百灵开源 Ling-3.3-flash 多模态 MoE：560B 总参/25B 激活、1M 上下文、MIT 许可",
+          "summary": "官方通稿 Business Wire 2026-12-26 07:00 UTC（15:00 北京时间）、蚂蚁集团官网同日发布；最早中文快讯 36氪 12:24 北京时间。采用 7∶1 混合注意力（7 层 KDA + 1 层 CSA），官方称 128K–256K 代码生成吞吐最高为上代 2.75 倍，8 卡 H20-3E 单请求 >250 tokens/s；Artificial Analysis 智能指数 30→41，AutomationBench-AA 54.5%→78.7%，Terminal-Bench 35.4%→61.1%，AA-Omniscience 幻觉率 34.7%→20.8%（相对降 40%）；已上 Hugging Face / ModelScope、适配平头哥真武，Ling Studio 提供体验与 API，定价每百万 token 输入 2.2 元、输出 8.8 元、缓存命中 0.22 元。证据等级：官方主域（antgroup.com＋Business Wire＋HF 权重仓库）＋多家媒体交叉；评测数字为官方与第三方基准引用。与早报已报 Agent-Venus 为不同模型。",
+          "sources": [
+            {
+              "name": "Ant Group 官方通稿",
+              "url": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+              "date": "2026-12-26",
+              "note": "官方主域"
+            },
+            {
+              "name": "Business Wire",
+              "url": "https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale",
+              "date": "2026-12-26T07:00Z",
+              "note": "精确发布时刻"
+            },
+            {
+              "name": "Hugging Face 权重",
+              "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+              "date": "2026-12-25",
+              "note": "权重先于官宣上传"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/047/889.htm",
+              "date": "2026-12-26 15:11",
+              "note": "中文交叉"
+            },
+            {
+              "name": "财联社·科创板日报",
+              "url": "https://www.cls.cn/detail/2573431",
+              "date": "2026-12-26 11:53",
+              "note": "定价与真武适配"
+            }
+          ]
+        },
+        {
+          "title": "抖音集团短剧创作者中心发布《同质化 AI 剧治理公告》，按账号限额 AI 短剧上传",
+          "summary": "首批媒体披露 2026-12-26 11:27:34（第一财经），新浪科技 14:49、IT之家 14:58:42 跟进；公告称「近日」发布、精确首发时刻未公开。规则：平台每月识别严重同质化内容集中的账号（含关联主体账号），当月可上传新剧数＝「上月上架剧数－其中严重同质化剧数」，达额后原则上不再支持当月继续上传；首批治理账号站内信通知 12-28 发送，禁止换主体/新开/借用账号规避。背景为 12-01 广电总局微短剧专项治理推进会（年内已下线有害低俗微短剧 19.5 万部次、清理同质化 28 万部次）。证据等级：官方公告摘要＋三家媒体交叉；未检索到抖音公告原文页，首发时刻单源待核。属平台内容生产工作流新规。",
+          "sources": [
+            {
+              "name": "第一财经",
+              "url": "https://www.yicai.com/news/103508027.html",
+              "date": "2026-12-26 11:27",
+              "note": "最早可核实披露"
+            },
+            {
+              "name": "新浪科技",
+              "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmyis0355643.shtml",
+              "date": "2026-12-26 14:49",
+              "note": "交叉核实"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/047/886.htm",
+              "date": "2026-12-26 14:58",
+              "note": "交叉核实"
+            }
+          ]
+        },
+        {
+          "title": "国家数据局：加快出台完善数据规则赋能 AI 创新发展的政策，支持合法获取的数据用于 AI 训练与推理",
+          "summary": "央视新闻 2026-12-26 10:52:10 首发报道（全国数据工作会议于 12-25 举行，事件日与公开披露日相差一日）。国家数据局负责人表示将针对重点行业数据流通利用问题研究制定涵盖数据产权、收益分配、安全治理的细化指引；加快出台完善数据规则赋能 AI 创新发展的政策，支持合法获取的数据用于 AI 训练和推理；推动公共数据资源开发利用责任制、配合财政部推进企业数据资产入表；制定《国家数据基础设施建设行动计划》，用好全国一体化算力网降低 AI 开发应用门槛。同日 IT之家 15:28 另报「我国日均词元调用量超 1200 万亿，近半年增长一倍多」。证据等级：官方媒体首发（央视新闻）＋联合早报/IT之家交叉。",
+          "sources": [
+            {
+              "name": "央视新闻",
+              "url": "https://news.cctv.com/2026/12/26/ARTIav3TbmQEgOYx6R3W4m3N261226.shtml",
+              "date": "2026-12-26 10:52",
+              "note": "官方媒体首发"
+            },
+            {
+              "name": "联合早报",
+              "url": "https://www.zaobao.com.sg/news/china/story20261226-10206874",
+              "date": "2026-12-26 14:39",
+              "note": "交叉核实"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/047/894.htm",
+              "date": "2026-12-26 15:28",
+              "note": "词元调用量补充"
+            }
+          ]
+        },
+        {
+          "title": "华为云宣布通过国家首批智算云服务安全评估试点（企业单方公布、单源待核）",
+          "summary": "2026-12-26 12:35:49（第一财经最早）华为云端宣布「近日」由国家网信办牵头、四部委联合组织的智算云安全评估总结会召开，华为云试点通过首批智算云服务安全评估；国家网信办委托中国电子技术标准化研究院承担检查与多轮现场测试。官方介绍纵深防御覆盖大模型安全（防火墙误报率 <0.01%、256K 超长会话阻断）、智能体安全（任务接收/工具调用/执行全链路限流阻断）、AI 基础设施与数据安全（机密计算、数据胶囊「出域即失效」）。该试点于 2026-05-06 启动。证据等级：企业官方宣布＋第一财经/财联社/界面/IT之家交叉；网信办侧总结会通稿与首批名单未检索到，标注企业单方公布、单源待核。",
+          "sources": [
+            {
+              "name": "第一财经",
+              "url": "https://www.yicai.com/news/103508062.html",
+              "date": "2026-12-26 12:35",
+              "note": "最早披露"
+            },
+            {
+              "name": "财联社",
+              "url": "https://www.cls.cn/detail/2573470",
+              "date": "2026-12-26 15:11",
+              "note": "交叉核实"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/047/922.htm",
+              "date": "2026-12-26 16:45",
+              "note": "技术细节"
+            },
+            {
+              "name": "中国网络安全审查认证和市场监管大数据中心",
+              "url": "https://www.isccc.gov.cn/tpxw/202605/t20260507_11374.htm",
+              "date": "2026-05-06",
+              "note": "试点启动背景"
+            }
+          ]
+        },
+        {
+          "title": "YouGov 六国民意调查：西方公众对 AI 以不信任为主，多数要求更严监管、放缓开发（单源待核）",
+          "summary": "卫报 2026-12-26 08:08 GMT（16:08 北京时间）首发报道，调查于 12 月在丹麦、法国、德国、意大利、英国、美国开展。六国对 AI 影响社会的悲观∶乐观约 2∶1（悲观 39%–53%，乐观 17%–24%）；62%–80% 对 AI 公司负责开发缺乏信心；认为监管过少者 49%（法）–71%（英），认为过多者仅 3%–11%；54%–61% 支持「放缓开发但允许继续」，为各国第一选项；将「机器人/AI」列为人类灭绝前三大诱因者 20%–32%，较去年翻倍；多数支持西方政府与非民主国家达成国际 AI 安全协议。证据等级：媒体报道＋图表数据单源（YouGov 原始报告页未检索到，标单源待核）；属民意调查而非政策发布。",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+              "date": "2026-12-26 08:08 GMT",
+              "note": "首发报道，单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】新紫光集团智遨通 3D 近存大算力 GPGPU「天胜一号」在天津点亮",
+          "summary": "新紫光集团于北京时间 12-26 宣布，旗下智遨通自主研发的 GPGPU 芯片「天胜一号」于 12-23 在天津成功点亮，测试科目全部通过、达到预期目标。技术口径：基于「紫弦」三维近存计算架构，本次点亮采用四层 DRAM 与两层逻辑芯片垂直堆叠（架构最高支持八层、单芯存储容量可达 120GB），不依赖 HBM3/HBM4；企业称可采用相对落后制造工艺。「全球首款」属企业/媒体表述，未经第三方独立验证。证据等级：B（IT之家、新浪科技、凤凰科技等多源转载同一企业发布，属单一信源链）。仅记录点亮事实与企业技术表述，不做性能或产业判断。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/047/902.htm",
+              "date": "2026-12-26 15:59",
+              "note": "原始报道，含架构细节"
+            },
+            {
+              "name": "新浪科技",
+              "url": "https://finance.sina.com.cn/tech/digi/2026-12-26/doc-inkfmyki6516023.shtml",
+              "date": "2026-12-26",
+              "note": "交叉核对"
+            },
+            {
+              "name": "凤凰科技",
+              "url": "https://tech.ifeng.com/c/8zAipCx8UQo",
+              "date": "2026-12-26",
+              "note": "交叉核对"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】全国工业和信息化工作会议部署 2027 年 AI 终端消费应用、超大规模智算集群等",
+          "summary": "全国工业和信息化工作会议 12-25 至 26 在京举行。新华社 12-26 16:09 通稿：2027 年要推动人工智能终端消费应用，推进「人工智能+制造」行动，建设超大规模智算集群，建设一批零碳工厂、零碳算力设施，制定「人工智能+平台经济健康发展」政策措施，开展人形机器人与具身智能、原子级制造等未来产业创新任务「揭榜挂帅」，积极推进 6G 创新发展；实施新一轮制造业重点产业链高质量发展行动。每经 AI 快讯补充会议提出实施「人工智能+三品」专项行动，培育银发产品、超高清、虚拟现实等消费增长点。证据等级：A（新华社通稿，人民网转载、每经交叉）。",
+          "sources": [
+            {
+              "name": "人民网转新华社",
+              "url": "http://finance.people.com.cn/n1/2026/1226/c1004-40858393.html",
+              "date": "2026-12-26 16:09",
+              "note": "新华社通稿全文"
+            },
+            {
+              "name": "新浪财经转每经AI快讯",
+              "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmuai5997332.shtml",
+              "date": "2026-12-26",
+              "note": "补充「人工智能+三品」"
+            },
+            {
+              "name": "国际金融报",
+              "url": "https://ifnews.com/article/2026/12/26/897780.html",
+              "date": "2026-12-26 07:13",
+              "note": "交叉核实"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-26 周六国际金油无新成交（CME 12-28 07:00 恢复）；窗口内国内夜盘沪金 788 元/克（+0.45%）、SC 原油 573.1 元/桶（+1.06%）",
+          "summary": "①休市与恢复（对比基准＝正常交易日收盘）：CME 旗下 COMEX 黄金/白银、NYMEX WTI 原油按北京时间 12-25 02:45 提前结束交易，ICE 布伦特 12-25 03:00 提前结束；12-25 圣诞节全天休市，12-26 周六无 COMEX/WTI/布伦特/国际现货金当日新成交，CME 贵金属与能源期货于北京时间 12-28 07:00 恢复、ICE 能源类 12-28 恢复正常交易（具体时刻以交易所公告为准），不编造 12-26 国际涨跌幅。②最近可得国际收盘（12-24 提前收盘，对比 12-23 收盘/结算，多口径并列）：COMEX 2027年2月黄金期货 3651.5 美元/盎司，新华财经与国际金融报报 +32.9 美元/+0.91%、每经黄金早参同价报 +0.28%（同价不同涨幅、口径分歧）；国际现货金（XAU/USD 现货/CFD 报价口径）每经 3634.66（+0.29%）、Kitco/CWG 买价 3636.10、金十 3636.99（+0.37%）、Investing.com 同价 +10.84/+0.30%、国际金融报 3646.77（+0.15%），四组数值并存不取单一官方收盘；WTI 2月期货 80.93 美元/桶（-0.44%）、布伦特 2月期货 90.80 美元/桶（+0.17%）。新浪 12-26 01:19 假期平台暂报价 3636.54 / 80.83 / 88.14 属清淡交投平台报价、非交易所收盘，单源待核不作主口径。③窗口内国内夜盘（12-25 21:00–12-26 02:30 收盘，对比基准＝12-25 日盘收盘/前一收盘）：上期所沪金主力 788 元/克（+0.45%）、沪银主力 10281 元/千克（+1.42%）、上期能源 SC 原油主力 573.1 元/桶（+1.06%，金十报 573 元/桶）。证据等级：休市排程 A、期货收盘多源交叉 A、现货金与 COMEX 涨幅分歧并列披露。",
+          "sources": [
+            {
+              "name": "新华财经",
+              "url": "https://www.cnfin.com/dz-lb/detail/20261225/4513713_1.html",
+              "date": "2026-12-25",
+              "note": "COMEX 3651.5 +0.91%、WTI 80.93、布伦特 90.80"
+            },
+            {
+              "name": "每经网 · 黄金早参",
+              "url": "https://nbd.com.cn/articles/2026-12-25/4687110.html",
+              "date": "2026-12-25 09:36",
+              "note": "现货 3634.66 +0.29%、COMEX 3651.5 +0.28%"
+            },
+            {
+              "name": "国际金融报",
+              "url": "https://ifnews.com/article/2026/12/26/897780.html",
+              "date": "2026-12-26 07:13",
+              "note": "现货 3646.77 +0.15%、多口径汇总"
+            },
+            {
+              "name": "新浪财经（休市排程）",
+              "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtw7369410.shtml",
+              "date": "2026-12-24 20:14",
+              "note": "提前收盘与 CME 12-28 07:00 恢复"
+            },
+            {
+              "name": "新浪财经（假期报价）",
+              "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfksqh0681560.shtml",
+              "date": "2026-12-26 01:19",
+              "note": "休市与平台暂报价单源"
+            },
+            {
+              "name": "财联社（国内夜盘）",
+              "url": "https://www.cls.cn/detail/2573361",
+              "date": "2026-12-26 02:32",
+              "note": "沪金 788 +0.45%、SC 原油 573.1 +1.06%"
+            },
+            {
+              "name": "金十数据",
+              "url": "https://flash.jin10.com/detail/20261226023223961800",
+              "date": "2026-12-26 02:32",
+              "note": "夜盘收盘交叉核实"
+            },
+            {
+              "name": "东方财富研究中心",
+              "url": "https://finance.eastmoney.com/a/202612263964700224.html",
+              "date": "2026-12-26 02:30",
+              "note": "国内夜盘交叉核实"
+            },
+            {
+              "name": "Investing.com · XAU/USD 历史数据",
+              "url": "https://investing.com/currencies/xau-usd-historical-data",
+              "date": "2026-12-25",
+              "note": "3636.99 +0.30%"
+            },
+            {
+              "name": "金山金融 · 圣诞假期排程",
+              "url": "https://gmfutures.com/news/gb/companynewsinfo.asp?ID=29974",
+              "date": "2026-12-24",
+              "note": "ICE 能源 12-28 恢复"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12-26 周六休市：12-25 沪指 3557.74（-0.73%）、创业板指跌 2.18%，两市成交约 1.23 万亿元；12-28 复市",
+          "summary": "12-26（周六）A股休市，无当日行情，按纪律改为「上一交易日 12-25 周五复盘＋下一交易日 12-28 周一前瞻」。12-25 收盘：上证指数 3557.74 点、跌 0.73%（中国经济网、21财经/东方财富、国际金融报正文均报 -0.73%；东方财富另一收评、国际金融报「亚太股市」栏及华安 ETF 点评报 -0.72%，属口径/四舍五入分歧并列）；深证成指 10310.05 点、跌 1.60%；创业板指 2189.33 点、跌 2.18%；科创50 报 1234.62 点、跌 2.25%。两市成交额 12264.97 亿元（沪市 5563.86 亿元＋深市 6701.11 亿元，约 1.23 万亿元），较前一交易日 11983 亿元增加约 282 亿元（界面新闻报放量约 282.27 亿元）。板块上涨端：保险、国有大型银行、股份制银行、航运港口、照明设备；下跌端：数字媒体、影视院线、装修装饰、广告营销、消费电子、半导体（中国经济网另列电机）。涨跌家数口径分歧：713 涨/4449 跌（沪深两市）与 734–735 涨/4786–4788 跌（含北交所）并列。下一交易日 12-28（周一）恢复交易；东方财富财经日历列 12-28 金海转债 1 只可转债申购（单源待核）。证据等级：指数点位、成交额、板块涨跌多源交叉 A；仅写客观行情事实，不做涨跌归因、题材强弱判断或个股推荐。",
+          "sources": [
+            {
+              "name": "中国经济网",
+              "url": "https://finance.ce.cn/stock/gsgdbd/202612/t20261225_3342446.shtml",
+              "date": "2026-12-25 15:16",
+              "note": "收评与板块两端"
+            },
+            {
+              "name": "东方财富转21财经",
+              "url": "https://finance.eastmoney.com/a/202612253964317795.html",
+              "date": "2026-12-25 15:12",
+              "note": "三大指数、科创50、成交额"
+            },
+            {
+              "name": "新浪财经（Wind统计）",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfirau0934016.shtml",
+              "date": "2026-12-25",
+              "note": "12265亿元与放量282亿元"
+            },
+            {
+              "name": "界面新闻（东方财富转载）",
+              "url": "https://finance.eastmoney.com/a/202612253964315353.html",
+              "date": "2026-12-25 15:04",
+              "note": "12264.97亿元与涨跌家数"
+            },
+            {
+              "name": "东方财富网（分歧口径）",
+              "url": "https://finance.eastmoney.com/a/202612253964324645.html",
+              "date": "2026-12-25",
+              "note": "沪指 -0.72% 口径"
+            },
+            {
+              "name": "东方财富财经日历",
+              "url": "https://data.eastmoney.com/dcrl/dashi.html?date=2026-12-28",
+              "date": "2026-12-25",
+              "note": "12-28 日历单源待核"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "美军舰现身古巴近海，FAA 以「特别行动」为由改道南佛州国际航班",
+          "summary": "路透核实的邮轮乘客视频首发约 01:14 UTC（09:14 北京时间），视频显示美军 USS Hershel \"Woody\" Williams 舰载直升机出现在距古巴 Playa Covarrubias 约 12 公里海域，船舶追踪数据印证。FAA 空中交通管制系统咨询通告 ATCSCC ADVZY 019（署名 12-26 00:20，生效 260200–270200，即北京时间 10:00–次日 10:00）要求进出迈阿密、劳德代尔堡、棕榈滩、奥帕洛卡的国际到达航班经 ZQA 深水航路绕行，理由栏写「OTHER」，备注「IMPLEMENTED DUE TO SPECIAL OPERATIONS」。属 12-25「特朗普称未来几周决定是否对古巴动武」的实质新进展。证据等级：FAA 官网官方主域＋Reuters 影像核实与多国媒体交叉；冲突/待回应：FAA 通告未点名古巴或军舰，「因军舰而改道」系媒体关联推断，美军南方司令部、古巴驻美使馆与 FAA 均未说明「特别行动」内容。",
+          "sources": [
+            {
+              "name": "FAA Current Reroutes Advisory 019",
+              "url": "https://www.fly.faa.gov/current_reroutes/showAdvisoryHandler?advzy=019",
+              "date": "2026-12-26",
+              "note": "官方原通告"
+            },
+            {
+              "name": "Yahoo/Reuters",
+              "url": "https://news.yahoo.com/us-warship-spotted-off-cuba-011416091.html",
+              "date": "2026-12-26 01:14 UTC",
+              "note": "影像核实与船舶追踪"
+            },
+            {
+              "name": "Türkiye Today",
+              "url": "https://www.turkiyetoday.com/world/faa-reroutes-florida-flights-for-special-operations-as-us-warship-nears-cuba-3235261",
+              "date": "2026-12-26 06:24 UTC",
+              "note": "并报两事"
+            },
+            {
+              "name": "Anadolu Ajansı",
+              "url": "https://aa.com.tr/en/americas/citing-unspecified-special-operations-us-aviation-regulator-reroutes-south-florida-bound-flights-in-area-near-cuba/4171466",
+              "date": "2026-12-26 07:44 UTC",
+              "note": "交叉核实"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+              "date": "2026-12-26",
+              "note": "多国交叉"
+            },
+            {
+              "name": "The Hindu",
+              "url": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
+              "date": "2026-12-26",
+              "note": "多国交叉"
+            }
+          ]
+        },
+        {
+          "title": "哈西娜拟 12-28 返国传闻发酵，孟加拉国全国升级安保，沙里亚特普尔爆炸致 BNP 成员 1 死",
+          "summary": "PTI/《印度商业线报》06:36 UTC（14:36 北京时间）、DD India 06:28/08:23 UTC 报道：达卡 Shahjalal 国际机场增派 SWAT、便衣与警力并强化身份核验，机场外出现 4 辆囚车；边境警卫队在边境增派排级兵力，使用无人机、热成像、探照灯、夜视仪；西南边境贝纳波尔港住宅旅馆被令暂停营业，印方 BSF 在 Petrapole 对应增兵；沙里亚特普尔 Naria 一名 BNP 成员在游行中因疑似人民联盟投掷土制炸弹身亡，皮罗杰普尔监狱门外发生两枚土制炸弹爆炸、无狱内损失。背景：禁党人民联盟 12-25 宣布哈西娜将于 12-28 经贝纳波尔返国（窗口外首发，不单列）。冲突口径并列：达卡警局发言人称不知有新增 SWAT 或囚车部署；孟加拉国驻新德里高级专员公署新闻部长称 12-28 返国为「误导性宣传」（哈西娜无有效护照/旅行许可、已被缺席判死刑）；执政 BNP 与总理 Tarique Rahman 未立即置评。证据等级：BGB/内政部/警方/地方媒体＋PTI＋Reuters 图片多源交叉；暴力细节与地方部署为媒体转述，单源待核。",
+          "sources": [
+            {
+              "name": "The Hindu BusinessLine / PTI",
+              "url": "https://www.thehindubusinessline.com/news/bangladesh-tightens-security-ahead-of-ousted-pm-hasinas-new-return-date/article71858401.ece",
+              "date": "2026-12-26 14:36 北京",
+              "note": "含 DMP 与驻新德里官员否认口径"
+            },
+            {
+              "name": "DD India（安保）",
+              "url": "https://ddindia.co.in/2026/12/bangladesh-tightens-nationwide-security-amid-reports-of-hasinas-possible-return-on-28-december/",
+              "date": "2026-12-26 16:23 北京",
+              "note": "机场与边境部署细节"
+            },
+            {
+              "name": "DD India（暴力）",
+              "url": "https://ddindia.co.in/2026/12/violence-in-bangladesh-bnp-worker-killed-in-shariatpur-blast-crude-bombs-explode-outside-pirojpur-jail/",
+              "date": "2026-12-26 14:28 北京",
+              "note": "据地方媒体"
+            },
+            {
+              "name": "NewsOnAir",
+              "url": "https://newsonair.gov.in/former-pm-sheikh-hasina-to-return-to-bangladesh-on-december-28-announces-awami-league-party/",
+              "date": "2026-12-26 16:38 北京",
+              "note": "交叉印证"
+            }
+          ]
+        },
+        {
+          "title": "缅甸领导人敏昂莱宣布 12-27 至 29 日访华，将赴桂林参会并会见中方官员",
+          "summary": "Reuters 首发 02:04 UTC（10:04 北京时间），Aju Press 03:06 UTC 转载；缅甸总统府女发言人 Telegram 公告发布于 12-25（窗口外，报道首发在窗口内）。缅甸军方支持的领导人、总统敏昂莱（Min Aung Hlaing）将于 12-27 至 29 日访华，赴桂林参加地区峰会并与中国政府官员会谈，计划会见香港特区行政长官及商界代表；系其今年就任总统后第二次访华（6 月曾访华会晤习近平）。同期背景：缅甸军方宣布 12-24 起停攻两日，军方政府计划 2027-02-05 至 09 在内比都举行和平会议；内战累计已致逾 10 万人死亡、约 380 万人流离失所。证据等级：缅甸总统府官方 Telegram 声明＋Reuters/Aju Press 交叉；行程细节未见中方官方主域同步公告，待回应。",
+          "sources": [
+            {
+              "name": "Yahoo/Reuters",
+              "url": "https://www.yahoo.com/news/articles/myanmars-military-backed-leader-visit-020441544.html",
+              "date": "2026-12-26 10:04 北京",
+              "note": "窗口内首发"
+            }
+          ]
+        },
+        {
+          "title": "印度昌迪加尔市政公司 35 席选举计票，BJP 暂领先、国大党紧随（计票中）",
+          "summary": "计票于 09:00 IST（11:30 北京时间）开始，《印度教徒报》更新 12:56 IST（15:26 北京时间）。12-23 投票，投票率 75.30%（2021 年 60.8%）；35 席中截至 07:26 UTC，BJP 已赢 12 席、领先 2 席，国大党赢 8 席、领先 3 席，AAP 赢 1 席（Ward 30），独立候选人赢 1 席（Ward 14）；其余席位计票中。BJP 竞争 33 席、盟友 Shiromani Akali Dal 竞争 2 席，共 175 名候选人。证据等级：选举计票官方数据经 PTI/《印度教徒报》/《印度快报》/Hindustan Times 多源交叉；各媒体将「已胜/领先/趋势」混报、数字滚动变化，以上为 07:26 UTC 截点，非最终结果。",
+          "sources": [
+            {
+              "name": "The Hindu / PTI",
+              "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-poll-results-final-on-december-26-2026/article71858452.ece",
+              "date": "2026-12-26 15:26 北京",
+              "note": "逐席名单与投票率"
+            }
+          ]
+        },
+        {
+          "title": "巴西圣卡塔琳娜州养老院火灾伤亡确认，13 死与 14 死口径并存",
+          "summary": "火情起于当地 12-25 19:24（UTC-3）＝12-26 06:24 北京时间，起火本身早于窗口起点约 1 小时 44 分；窗口内新进展为 AFP/《卫报》05:27 GMT（13:27 北京时间）等发布伤亡确认、消防部门通报火势受控及地方宣布哀悼 7 天。Porto Belo 市养老院起火，消防与政府证实多人遇难，起火原因调查中，遇难者是否全部为入住老人未最终确认（消防发言人称「概率很高」）。冲突口径并列：NDTV、Rai News、DW 报 13 死 7 伤；AFP/《卫报》、BBC、Jiji、NOS 报至少 14 死 8 伤，不取定论。证据等级：地方消防/市政府通报经 AFP、卫报、BBC、DW 多源转述，无一手政府文书。",
+          "sources": [
+            {
+              "name": "The Guardian / AFP",
+              "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+              "date": "2026-12-26 13:27 北京",
+              "note": "至少14死8伤与起火时刻"
+            },
+            {
+              "name": "DW",
+              "url": "https://dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808",
+              "date": "2026-12-26",
+              "note": "13死7伤口径"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "实际开工 2026-12-26 17:00:00 CST，检索与数据文件完成 17:05 CST，公网验收以最终回复为准；窗口 2026-12-26 08:08 - 17:00 CST。",
+    "scope": "四分区共 18 条：游戏 4（含【AI×游戏开发】2）/ AI 5 / 财经 4（【AI&科技线】2 +【石油&黄金】1 +【A股行情】1）/ 时政 5。仅客观事实与原文链接，不做投资分析、估值、选股或个股点评。",
+    "gaps": "缺口与口径：12-26 周六且欧美圣诞假期未复市，PocketGamer.biz 等欧美手游行业媒体无原创更新，窗口内无可核实的休闲手游日榜/收入榜或买量平台政策变化；欧美官方主域更新稀少，未见新的重要国际会议成果或总统/议会选举。《Tarkov》1.4.0.0 截至 17:00 仍在维护窗口、赛季尚未开服；Greenware、AgentSprite 功能描述来自官方项目说明未实机验收；抖音 AI 短剧治理公告与网信办智算云评估总结会无官方原文页、分别依赖媒体交叉与企业单方公布；YouGov 原始报告未定位、仅卫报单源；「天胜一号」「全球首款」未经第三方验证；国际现货金 12-24 收盘四组数值与 COMEX 同价不同涨幅并列，12-26 无国际新成交不编造涨跌幅；12-25 沪指 -0.73%/-0.72% 与涨跌家数口径分歧并列；12-28 财经日历单源待核；westockdata CLI 与东方财富行情 API 本机不可用，A股改多源网页交叉；FAA「特别行动」与古巴军舰因果、哈西娜 12-28 返国真实性、巴西火灾遇难者身份均无官方确认；巴西火灾与哈西娜相关暴力起于窗口外/边界，仅窗口内新进展入条；未取得确证配图故无 image 字段。"
+  }
+}
