@@ -1,0 +1,292 @@
+{
+  "issue": "2026-12-26-evening",
+  "reviewer": "Codex",
+  "basis": "news",
+  "cutoff": "2026-12-26 17:39",
+  "note": "周一先看抖音限额涉及哪些账号，周三看长光华芯增资表决。AI游戏工具先算返工成本。A股周六休市，行情取12月25日收盘，滚动估值用近12个月业绩。早报关注的原油交货量仍待核实。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "掌阅科技｜抖音限制重复短剧，谁能接住空出来的流量？",
+          "summary": "12月1日广电总局部署治理同质化短剧。今天媒体披露，抖音集团对部分账号的限制将具体到每月能上传几部。掌阅有热门作品，也有批量制作工具，规则对它有利有弊。周一先看谁被限额。",
+          "chain": "掌阅的《林家媳妇不好惹》在抖音播放超1.4亿次。若重复剧减少，观众转看掌阅的新剧，它才有机会多拿分成。若用它的泡漫工具批量做剧的团队也被限额，制作需求反而可能下降。",
+          "valuation": "按25日市值除以近12个月营收，掌阅约2.6倍，中文在线约10.3倍。两家都亏损，业务组合也不同。掌阅前三季扣除非经常性损益后亏9,448万元，播放量还得换成扣掉推广费后能留下的钱。",
+          "sentiment": "25日掌阅收20.78元，跌6.02%，成交量为此前五日均量的1.12倍。近五个交易日掌阅跌4.77%，中文在线跌4.20%。两股一起走弱，不能把周五下跌归因于周六才见报的细则。",
+          "trigger": "12月28日平台计划发首批站内信。若有可核实的通知，先查涉及哪些制作方。随后一周，比较掌阅新剧进入热门榜的数量和停留天数，剔除旧剧反复上榜。",
+          "invalid": "若掌阅相关账号也受限，或竞争者少传剧后掌阅的新剧仍没得到更多播放，就撤回流量转移假设。未见公开通知也不能推定掌阅未受影响。",
+          "sources": [
+            {
+              "name": "第一财经 · 26日11:27报道",
+              "url": "https://www.yicai.com/news/103508027.html"
+            },
+            {
+              "name": "IT之家 · 适用范围与额度算法",
+              "url": "https://www.ithome.com/1/047/886.htm"
+            },
+            {
+              "name": "广电总局 · 12月1日会议",
+              "url": "https://weihu.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html"
+            },
+            {
+              "name": "掌阅科技 · 三季报第1、5页",
+              "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/12ea37e82c304776aa3c019cebbaae96.PDF"
+            },
+            {
+              "name": "掌阅 · 日线和成交量",
+              "url": "https://stockanalysis.com/quote/sha/603533/history/"
+            },
+            {
+              "name": "掌阅 · 市值及营收",
+              "url": "https://stockanalysis.com/quote/sha/603533/"
+            },
+            {
+              "name": "中文在线 · 日线",
+              "url": "https://stockanalysis.com/quote/she/300364/history/"
+            },
+            {
+              "name": "中文在线 · 市值及营收",
+              "url": "https://stockanalysis.com/quote/she/300364/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "抖音集团短剧创作者中心",
+              "code": "",
+              "product": "AI短剧上传额度",
+              "business": "平台按账号识别严重雷同的剧集，决定受限账号还能上传几部新剧。",
+              "impact": "规则限制供给，未承诺把播放量分给哪家。平台公告原页未核到，通知安排据媒体转述。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "第一财经 · 规则转述",
+                  "url": "https://www.yicai.com/news/103508027.html"
+                },
+                {
+                  "name": "IT之家 · 规则转述",
+                  "url": "https://www.ithome.com/1/047/886.htm"
+                }
+              ]
+            },
+            {
+              "name": "掌阅科技",
+              "code": "603533.SH",
+              "product": "《林家媳妇不好惹》、泡漫AI",
+              "business": "把小说改成短剧和漫剧，也把选题、剧本、制作、分发工具提供给创作者。",
+              "impact": "有辨识度的新剧可能得到更多曝光，但要核对制作方是否受限和每部剧实际分账。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "掌阅科技 · 三季报第1、5页",
+                  "url": "https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/12ea37e82c304776aa3c019cebbaae96.PDF"
+                },
+                {
+                  "name": "掌阅 · 半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225510832.PDF"
+                }
+              ]
+            },
+            {
+              "name": "中文在线",
+              "code": "300364.SZ",
+              "product": "次元神笔、海外短剧平台 FlareFlow",
+              "business": "开发文学版权，用AI辅助制作短剧，也在海外发行。",
+              "impact": "只作同行估值参照。国内平台对账号的限制不能直接套到海外业务。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "中文在线 · 半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225504423.PDF"
+                },
+                {
+                  "name": "中文在线 · 三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-26/1225620142.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "AI做游戏｜把长椅改宽，能少返几次工？",
+          "summary": "昨天日本手游团队GOODROID说开发速度约翻倍。今天两个工具给了更具体的检验办法。拿一张游戏里的长椅改宽，看支架、碰撞范围和角色坐的位置能不能一起改对。重点看最后验收花了几小时。",
+          "chain": "游戏工作室付的是美术、程序和测试的人力成本。Greenware让多个部件跟着同一参数变化，AgentSprite能批量导出角色动画。反复改尺寸、改动作的团队更可能先省钱。",
+          "valuation": "示例测算，尚未实测。每件素材原需10小时，其中4小时提速一倍，另外6小时不变，总工时只省两成。接入和返修若多花2小时，节省就归零。两款工具均未核到可用的利润数据，暂不估值。",
+          "sentiment": "今天17:31韩媒重提8月公开的研究。约51万条Steam英文评价中，披露使用生成式AI的游戏获推荐比例为68.4%，按预设规则生成内容的对照组为86.3%。两组游戏不同，差距不能归因于某款工具，也不能当作销量降幅。",
+          "trigger": "下一步看团队能否公开同批素材的对照测试。固定修改三轮，把导入引擎、人工修图、碰撞检查和返修一起计时，再比较验收通过率。",
+          "invalid": "若第一版出得快，三轮后总工时没有下降，或相同工时下通过率更低，就不把提速计入利润。未核到上市游戏公司采用这两款工具的证据。",
+          "sources": [
+            {
+              "name": "Greenware · 0.1.7 示例及许可",
+              "url": "https://pypi.org/project/greenware/0.1.7/"
+            },
+            {
+              "name": "AgentSprite · 1.0 发布说明",
+              "url": "https://github.com/romamuravey/AgentSprite/releases/tag/v1.0.0"
+            },
+            {
+              "name": "gamebiz · 25日GOODROID访谈",
+              "url": "https://gamebiz.jp/news/437159"
+            },
+            {
+              "name": "GameMeca · 26日17:31报道",
+              "url": "https://www.gamemeca.com/view.php?gid=1786408"
+            },
+            {
+              "name": "Steam评价研究 · 原文表2及局限",
+              "url": "https://arxiv.org/pdf/2608.11539"
+            }
+          ],
+          "entities": [
+            {
+              "name": "Instrukt Labs",
+              "code": "",
+              "product": "Greenware 0.1.7",
+              "business": "用程序描述3D资产，让模型尺寸、碰撞范围和互动位置联动调整。",
+              "impact": "若导入实际游戏后仍能保留修改，团队可能少做重复劳动。开源下载量不能当作收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Greenware · 0.1.7 示例及许可",
+                  "url": "https://pypi.org/project/greenware/0.1.7/"
+                }
+              ]
+            },
+            {
+              "name": "AgentSprite",
+              "code": "",
+              "product": "角色动作图集、可拼接的地图图块",
+              "business": "把动画逐帧排成一张图，连同每帧的位置数据一起导出，供游戏引擎读取。",
+              "impact": "要看不同动作间是否保持一致，以及导入后还需多少人工修补。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "AgentSprite · 1.0 发布说明",
+                  "url": "https://github.com/romamuravey/AgentSprite/releases/tag/v1.0.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "长光华芯｜硅光产线按期通线，下一步看付费订单",
+          "summary": "苏州星钥光子3月开工，11月预计年底通线，今天兑现了这一进度。尚未核到付费代工的金额、交货期和合格率。长光华芯参股这家工厂，不能把工厂的销售额全部算给它。",
+          "chain": "芯片设计公司把图纸交给星钥生产，合格芯片越多、设备越忙，分到每片的固定成本才越低。11月公告显示，星钥截至9月底净亏约625万元。按增资方案，长光华芯仍按所占份额确认损益，工厂亏损也会影响它。",
+          "valuation": "25日长光华芯滚动市盈率约357倍，同做激光芯片的源杰科技约74倍。两家产品结构不同。长光华芯前三季归母利润5,208万元，扣除非经常性损益后只剩约280万元，股价回落后估值仍高。",
+          "sentiment": "11月27日长光华芯和源杰科技都涨停，无法单独归因于星钥。长光华芯从12月3日收盘157.88元退到25日107.70元。近五个交易日它跌19.02%，源杰跌17.94%，25日成交量分别为此前五日均量的0.77和0.89倍。",
+          "trigger": "12月30日14:30股东会审议增资。按方案，长光华芯旗下研究院拟投入8,000万元，完成后持股比例将从24.40%升至33.11%。之后看2027年初能否按计划投产，并有客户重复下单。",
+          "invalid": "若增资未通过，就沿用原持股比例。若只有试产、没有持续付费订单，折旧反而可能扩大亏损。即使表决通过，也不能据此提高盈利预期。",
+          "sources": [
+            {
+              "name": "长光华芯 · 上交所增资公告",
+              "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-26/688048_20261126_I4D6.pdf"
+            },
+            {
+              "name": "股东会资料 · 议案二",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12760314&stockid=688048"
+            },
+            {
+              "name": "长光华芯 · 三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631613.PDF"
+            },
+            {
+              "name": "IT之家 · 通线报道",
+              "url": "https://www.ithome.com/1/047/891.htm"
+            },
+            {
+              "name": "长光华芯 · 联营核算说明",
+              "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12724802&stockid=688048"
+            },
+            {
+              "name": "长光华芯 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/688048/history/"
+            },
+            {
+              "name": "长光华芯 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/sha/688048/"
+            },
+            {
+              "name": "源杰科技 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/688498/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "星钥光子",
+              "code": "",
+              "product": "苏州8英寸硅光晶圆代工线",
+              "business": "在硅片上制造能传输和处理光信号的芯片，可用于数据中心高速互连。",
+              "impact": "客户验证后批量付费生产，才有机会摊薄设备成本。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "长光华芯 · 上交所增资公告",
+                  "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-26/688048_20261126_I4D6.pdf"
+                },
+                {
+                  "name": "苏州市政府 · 3月开工计划",
+                  "url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202603/44cc73aaaced46e88aab3f0e413c852c.shtml"
+                },
+                {
+                  "name": "IT之家 · 通线报道",
+                  "url": "https://www.ithome.com/1/047/891.htm"
+                }
+              ]
+            },
+            {
+              "name": "长光华芯",
+              "code": "688048.SH",
+              "product": "工业激光切割设备里的激光芯片",
+              "business": "销售半导体激光芯片和器件，通过全资研究院投资星钥光子。",
+              "impact": "增资后，星钥的经营结果对长光华芯利润的影响会更大。尚未核到长光华芯因此收到的采购订单。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "长光华芯 · 半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534249.PDF"
+                },
+                {
+                  "name": "长光华芯 · 上交所增资公告",
+                  "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-26/688048_20261126_I4D6.pdf"
+                },
+                {
+                  "name": "股东会资料 · 议案二",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12760314&stockid=688048"
+                }
+              ]
+            },
+            {
+              "name": "源杰科技",
+              "code": "688498.SH",
+              "product": "高速光模块里的激光器芯片",
+              "business": "生产把电信号转换为光信号的芯片。",
+              "impact": "仅用作同行对照，未核实其与这条产线的订单关系。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "源杰科技 · 半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225527905.PDF"
+                },
+                {
+                  "name": "源杰科技 · 滚动市盈率",
+                  "url": "https://stockanalysis.com/quote/sha/688498/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-26 17:42"
+}
