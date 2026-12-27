@@ -1,0 +1,248 @@
+{
+  "issue": "2026-12-27-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "今天周日。周一看市场怎样给海力士新规格定价，周三看《愤怒的小鸟》能否把下载转成付费。暂未核到这些项目给 A 股公司带来直接订单。全国词元调用量缺少付费占比，沙特遇袭也未证实原油出口减少。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "金山软件｜《愤怒的小鸟》回归，老玩家会再花一次钱吗？",
+          "summary": "下周最值得做的验证，是看免费榜的人气能否传到畅销榜。1月21日公布代理合作，11月30日定档，今早国区商店仍列12月30日推出。新信息要等开服后的付费表现。",
+          "chain": "金山世游负责大陆发行和运营，Rovio 提供游戏。下载免费，商店列有30元的财富塔复活礼包。玩家付费还要扣除渠道、授权和推广成本，双方分成未披露。",
+          "valuation": "12月24日金山软件收19.86港元，市值约为过去一年营收的2.33倍，低于去年底的3.64倍。三季度游戏及其他收入同比降25%，少了约2.26亿元人民币。新作要补上这个缺口，得看公司能确认多少收入。",
+          "sentiment": "定档当天金山跌3.04%。截至24日近5个交易日跌2.65%，同期网易港股涨5.70%。金山24日半日市成交量达此前5日均量的1.17倍，有换手，暂未见股价持续走强。",
+          "trigger": "12月30日、31日和1月2日各在20点看一次国区 iPhone 游戏免费榜与畅销榜。若下载热度回落后，畅销排名还能连续改善，再核对是否靠限时礼包拉动。",
+          "invalid": "若推迟上线，先撤掉下周验证。若只是免费榜冲高，畅销榜跟不上，或促销结束后付费迅速回落，就不把怀旧热度计入利润预期。",
+          "entities": [
+            {
+              "name": "金山世游",
+              "code": "",
+              "product": "《愤怒的小鸟：经典归来》",
+              "business": "负责游戏在中国大陆的发行和运营，安排活动、推广与付费内容。",
+              "impact": "如果老玩家主动回流，推广费用可能降低。能否留住付费玩家决定后续收益。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Rovio · 1月21日合作公告",
+                  "url": "https://www.rovio.com/articles/angry-birds-games-return-to-china-strategic-partnership-between-kingsoft-shiyou-and-rovio/"
+                },
+                {
+                  "name": "国区 App Store · 日期及内购",
+                  "url": "https://apps.apple.com/cn/app/id6780719132"
+                }
+              ]
+            },
+            {
+              "name": "Rovio",
+              "code": "",
+              "product": "《愤怒的小鸟2》",
+              "business": "弹弓打绿猪的原作开发商，和金山世游合作推出中国版本。",
+              "impact": "新增玩家能扩大品牌影响，具体授权收入尚未公开。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Rovio · 1月21日合作公告",
+                  "url": "https://www.rovio.com/articles/angry-birds-games-return-to-china-strategic-partnership-between-kingsoft-shiyou-and-rovio/"
+                },
+                {
+                  "name": "国区 App Store · 日期及内购",
+                  "url": "https://apps.apple.com/cn/app/id6780719132"
+                }
+              ]
+            },
+            {
+              "name": "金山软件",
+              "code": "03888.HK",
+              "product": "《剑网3》、WPS Office",
+              "business": "金山世游的母公司，三季度游戏及其他业务约占集团收入28%。",
+              "impact": "集团还经营办公软件，不能把整家公司的估值当作单款游戏的价格。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "Rovio · 1月21日合作公告",
+                  "url": "https://www.rovio.com/articles/angry-birds-games-return-to-china-strategic-partnership-between-kingsoft-shiyou-and-rovio/"
+                },
+                {
+                  "name": "金山软件 · 港交所三季报",
+                  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500559_c.pdf"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "国区 App Store · 日期及内购",
+              "url": "https://apps.apple.com/cn/app/id6780719132"
+            },
+            {
+              "name": "Rovio · 1月21日合作公告",
+              "url": "https://www.rovio.com/articles/angry-birds-games-return-to-china-strategic-partnership-between-kingsoft-shiyou-and-rovio/"
+            },
+            {
+              "name": "金山软件 · 港交所三季报",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500559_c.pdf"
+            },
+            {
+              "name": "北京日报 · 定档时间",
+              "url": "https://xinwen.bjd.com.cn/content/s6b0ea208e4b0e42f8f03966e.html"
+            },
+            {
+              "name": "金山软件 · 日线",
+              "url": "https://stockanalysis.com/quote/hkg/3888/history/"
+            },
+            {
+              "name": "金山软件 · 历年市销率",
+              "url": "https://stockanalysis.com/quote/hkg/3888/financials/ratios/"
+            },
+            {
+              "name": "网易港股 · 同期日线",
+              "url": "https://stockanalysis.com/quote/hkg/9999/history/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "SK海力士｜同样96GB，改卖三颗内存就能多赚吗？",
+          "summary": "今早7:31的公司通稿（见早报原文）披露，客户更关注8层32GB内存。6月送样的是12层48GB，提前量产的是8层32GB。客户可以拿量产品验证系统，还没看到具体采购量。",
+          "chain": "加速器厂商买高速内存给 AI 芯片供数据。假设容量固定为96GB，两颗48GB换成三颗32GB，内存层数合计仍是24层。新款单颗毛利要超过旧款的三分之二，总毛利才会增加。实际设计还受空间和带宽限制。",
+          "valuation": "12月24日收117.8万韩元，滚动市盈率约4.44倍，去年底为10.47倍。三季度营业利润率从去年同期47%升至80%。若存储价格回落，按高利润算出的低倍数很容易消失。",
+          "sentiment": "截至24日近20个交易日涨11.87%，同期三星电子涨7.24%。最近5日海力士回落3.76%，24日成交量为前5日均量的0.78倍。这是公告前的行情，无法说明市场已接受新规格。",
+          "trigger": "28日韩股开市后对比两家存储厂表现。更关键的是客户下一版加速器用几颗、每颗售价多少，以及海力士是否确认通过客户验证并批量出货。",
+          "invalid": "若封装成本上升或客户压价，让单颗毛利降至原来的三分之二或更低，上述情形就没有毛利增量。公司此前披露的长约覆盖多种产品，不能都算给新款。",
+          "entities": [
+            {
+              "name": "SK海力士",
+              "code": "000660.KS",
+              "product": "HBM4E 高带宽内存",
+              "business": "把多层存储芯片叠在一起，让 AI 加速器更快取到数据。",
+              "impact": "规格变小可能增加封装颗数。能否多赚钱要看合格率、合同单价和实际出货。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "SK海力士 · 8层量产公告",
+                  "url": "https://news.skhynix.com/en/mass-production-hbm4e"
+                },
+                {
+                  "name": "SK海力士 · 三季度财报",
+                  "url": "https://news.skhynix.com/en/q3-2026-business-results/"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "SK海力士 · 8层量产公告",
+              "url": "https://news.skhynix.com/en/mass-production-hbm4e"
+            },
+            {
+              "name": "IT之家 · 8:13报道",
+              "url": "https://www.ithome.com/1/048/009.htm"
+            },
+            {
+              "name": "6月 · 12层送样公告",
+              "url": "https://news.skhynix.com/en/12-layer-hbm4e-sample-1/"
+            },
+            {
+              "name": "SK海力士 · 三季度财报",
+              "url": "https://news.skhynix.com/en/q3-2026-business-results/"
+            },
+            {
+              "name": "海力士 · 日线",
+              "url": "https://stockanalysis.com/quote/krx/000660/history/"
+            },
+            {
+              "name": "海力士 · 历年市盈率",
+              "url": "https://stockanalysis.com/quote/krx/000660/financials/ratios/"
+            },
+            {
+              "name": "三星电子 · 同期日线",
+              "url": "https://stockanalysis.com/quote/krx/005930/history/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "《GTA 6》｜首日热卖已兑现，开发者谈 AI 不足以上调盈利预期",
+          "summary": "隔夜有开发者把《GTA 6》当成人工创作价值的例子。销量证据早在11月20日就有了。访谈没有披露研发工时、节省的成本或新的销量，也不能替代制作方对工具使用的说明。",
+          "chain": "玩家向商店买游戏，Rockstar 制作发行，母公司 Take-Two 按会计规则确认收入。公司估算全球首日零售额37.9亿美元，这个数字不能直接填进集团季度营收。",
+          "valuation": "截至12月24日，Take-Two 收211.25美元，市值约为过去一年收入的6.17倍，高于3月底的5.49倍。9月季度仍净亏5,400万美元，滚动收入还没纳入11月发售，得等新财报再比较。",
+          "sentiment": "11月19日发售当天股价跌3.67%，次日涨0.65%。截至12月24日近20个交易日跌7.08%，近5日回升2.80%。24日美股提前收市，成交量仅为前5日均量的0.25倍，不据此判断热度。",
+          "trigger": "核对截至12月31日的季度财报。公司11月9日预计该季集团净营收32.7亿至34.2亿美元、净利润2.50亿至2.76亿美元。重点看两项能否同时超过上沿。",
+          "invalid": "若净营收和利润都超过指引上沿，且后续付费持续，重新评估增长空间。若只有零售额好看，利润没有跟上，维持谨慎。",
+          "entities": [
+            {
+              "name": "Rockstar Games",
+              "code": "",
+              "product": "《GTA 6》《荒野大镖客》",
+              "business": "Take-Two 旗下游戏厂牌，凭借开放世界主机游戏吸引玩家购买。",
+              "impact": "首发销售已验证吸引力，长期收入仍要看新玩家和后续消费。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Take-Two · 首日零售额估算",
+                  "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records?pubDate=20261120"
+                }
+              ]
+            },
+            {
+              "name": "Take-Two",
+              "code": "TTWO.US",
+              "product": "《GTA》系列、《NBA 2K》",
+              "business": "拥有多个游戏厂牌，销售游戏及游戏内内容。",
+              "impact": "集团利润还受平台结算、研发费用和推广投入影响。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Take-Two · 财报与季度指引",
+                  "url": "https://ir.take2games.com/node/32676"
+                },
+                {
+                  "name": "Take-Two · 首日零售额估算",
+                  "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records?pubDate=20261120"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "GamesRadar+ · 开发者访谈",
+              "url": "https://www.gamesradar.com/games/grand-theft-auto/why-gta-6-is-the-ultimate-argument-against-ai-according-to-devs-a-game-like-this-can-only-be-made-by-humans/"
+            },
+            {
+              "name": "Take-Two · 首日零售额估算",
+              "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records?pubDate=20261120"
+            },
+            {
+              "name": "Take-Two · 财报与季度指引",
+              "url": "https://ir.take2games.com/node/32676"
+            },
+            {
+              "name": "Take-Two · 日线",
+              "url": "https://stockanalysis.com/stocks/ttwo/history/"
+            },
+            {
+              "name": "Take-Two · 历年市销率",
+              "url": "https://stockanalysis.com/stocks/ttwo/financials/ratios/"
+            },
+            {
+              "name": "纳斯达克 · 节日交易安排",
+              "url": "https://m.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-27 08:38",
+  "generatedAt": "2026-12-27 08:38"
+}
