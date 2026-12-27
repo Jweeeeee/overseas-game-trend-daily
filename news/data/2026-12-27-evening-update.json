@@ -1,0 +1,118 @@
+{
+  "issue": "2026-12-27-evening",
+  "baseGeneratedAt": "2026-12-27 17:13 CST",
+  "label": "夜间增补",
+  "sections": [
+    {
+      "id": "extra",
+      "title": "晚间公告与芯片进展",
+      "items": [
+        {
+          "title": "比亚迪拟追加投资地平线，先把股权和订单分开",
+          "summary": "地平线27日披露，双方25日签了五年框架，准备把车载芯片和智驾合作延伸到具身智能。比亚迪本来就是客户。18:39的报道及后续消息提及约3.9亿港元的拟认购款，约7.8亿港元是认股权证全数行使后的潜在总额。公告明确，框架下的具体交易还没有约束性协议。下次要找的是具体车型选用哪款芯片、何时量产。",
+          "sources": [
+            {
+              "name": "港交所 · 地平线公告第1至3页",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700022_c.pdf"
+            },
+            {
+              "name": "IT之家 · 签约与拟认购条件",
+              "url": "https://www.ithome.com/1/048/217.htm"
+            },
+            {
+              "name": "每日经济新闻 · 19:36跟进",
+              "url": "https://m.nbd.com.cn/articles/2026-12-27/4688444.html"
+            }
+          ]
+        },
+        {
+          "title": "MiniMax演示生成5秒视频，哪一步用上了自研芯片设计？",
+          "summary": "27日20:40外媒跟进的是22日已披露的实验。团队用可反复编程的芯片模拟新设计，分担一部分计算，其余仍交给显卡。最高7.86倍能效是团队在特定任务和相同延迟约束下的比较。想知道做游戏过场动画能省多少钱，还得看芯片实际制成后，生成同画质整段视频的耗电和用时。",
+          "sources": [
+            {
+              "name": "MiniMax · 设计与原型验证",
+              "url": "https://www.minimax.io/blog/eda-chip-design"
+            },
+            {
+              "name": "Tom’s Hardware · 27日跟进",
+              "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "horizon",
+      "title": "游戏开发与前沿研究",
+      "items": [
+        {
+          "title": "一张RTX 4070能跑60帧，游戏还能放多少角色？",
+          "summary": "FrostPunchGames在25日展示了Neushade，用小型神经网络计算场景光影。开发者称餐厅场景跑到每秒60帧，27日19:20的跟进报道指出，实际渲染分辨率、是否插帧都没说清。每帧只有约16.7毫秒，再加上人群、动画和战斗特效后能否稳定，才是评估实机表现的关键。",
+          "sources": [
+            {
+              "name": "Wccftech · 开发者回应",
+              "url": "https://wccftech.com/indie-dev-showcases-real-time-neural-path-tracing-at-60-fps-on-an-rtx-4070-using-tiny-neural-networks/"
+            },
+            {
+              "name": "Tom’s Hardware · 场景与测试缺口",
+              "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI公布强版BSD猜想预印本，和上周那篇有何不同？",
+          "summary": "21日早报追踪的是19日的较弱版本。OpenAI在标注25日的更新中公开了更强结论的手稿及配套论文，今晚社区讨论升温。克雷数学研究所23日的说明早于这批新稿，讨论的是此前的工作。尚未核到数学界对新稿完成独立复核的结论。",
+          "sources": [
+            {
+              "name": "OpenAI · 版本记录",
+              "url": "https://github.com/openai/math/blob/main/history.md"
+            },
+            {
+              "name": "OpenAI · 新预印本",
+              "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026"
+            },
+            {
+              "name": "克雷数学研究所 · 23日说明",
+              "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区观点核对｜机器人板块",
+      "items": [
+        {
+          "title": "四只都站在五日线上，为什么仍要看分化？",
+          "summary": "27日18:55，淘股吧作者顺势为王1986认为机器人方向表现较持续。核对25日收盘，他跟踪的双环传动、模塑科技、浙江荣泰和柯力传感确实都高于各自最近五日平均收盘价，但当天只有模塑科技上涨，柯力传感跌4.18%。周一若多数跌回均线下方，板块韧性的说法就会减弱。四只样本不能代表整个板块。",
+          "sources": [
+            {
+              "name": "淘股吧 · 顺势为王1986原帖",
+              "url": "https://tgb.cn/a/2xS7MDyt1TL"
+            },
+            {
+              "name": "双环传动 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002472/history/"
+            },
+            {
+              "name": "模塑科技 · 日线",
+              "url": "https://stockanalysis.com/quote/she/000700/history/"
+            },
+            {
+              "name": "浙江荣泰 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/603119/history/"
+            },
+            {
+              "name": "柯力传感 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/603662/history/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "本次补充公告、技术演示和社区观点。未核到改变晚报三项投资判断的交付或盈利证据，保留原稿。金油未核到新的可靠供需数据。口罩哥、奥特之父、MR Dang和史诗级韭菜的当日原帖未核实。",
+  "cutoff": "2026-12-27 21:37",
+  "generatedAt": "2026-12-27 21:37"
+}
