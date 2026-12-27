@@ -1,0 +1,258 @@
+{
+  "issue": "2026-12-27-evening",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "周日休市，明天先看享界能否拿出可比较的实测数据。游戏开发工具暂未查到付费采用证据，英伟达明年占高带宽内存需求43%仍是预测，买方占比下降也可能源于其他客户扩单。金油周末场外报价不当作收盘价。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "明天11点，享界V8能否从深圳一路开到南宁？",
+          "summary": "鸿蒙智行27日预告，28日将直播纯电版全程不补电挑战。V8在11月20日就已交付首批用户，这次能检验的是长途续航，订单还要另看。",
+          "chain": "如果带家人出远门能少停一次充电，买家可能更愿意选纯电版。北汽新能源11月总销量48,007辆，同比增长48.5%，包含其他车型，不能据此推算V8销量。",
+          "valuation": "北汽蓝谷25日收3.39元，市值约为过去一年营收的0.70倍，去年底为1.60倍。前三季毛利约6.32亿元，连21.81亿元销售费用都覆盖不了，估值回落仍难说便宜。",
+          "sentiment": "上市当天跌3.59%，下一交易日涨3.46%。截至25日，近20日跌11.26%，近5日跌6.35%，同期赛力斯跌8.91%，北汽蓝谷25日成交量仅为此前5日均量的0.89倍，未见抢跑。",
+          "trigger": "28日11点先记路线、均速、载重和起止电量，再和标称最高830公里的测试条件对照。1月初查12月产销快报，另找V8分车型交付数。",
+          "invalid": "若直播没有披露工况，就无法外推家庭高速续航。若靠大幅优惠才带动销量，下一份财报毛利率仍未改善，增销也难以支持扭亏判断。",
+          "entities": [
+            {
+              "name": "北汽蓝谷",
+              "code": "600733.SH",
+              "product": "享界V8、极狐汽车",
+              "business": "子公司北汽新能源做整车，交付后能留下多少钱取决于售价和制造成本。",
+              "impact": "首批车已经交付，后续要看能否在少打折的情况下放量。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "北汽蓝谷 · 半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225527313.PDF"
+                },
+                {
+                  "name": "北汽蓝谷 · 11月产销",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12733952&stockid=600733"
+                },
+                {
+                  "name": "北汽蓝谷 · 三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648992.PDF"
+                }
+              ]
+            },
+            {
+              "name": "华为",
+              "code": "",
+              "product": "鸿蒙智行、享界V8",
+              "business": "与北汽合作打造享界车型，鸿蒙智行组织这次续航实测。",
+              "impact": "实测可能改变消费者对纯电长途出行的看法，双方具体收益分配尚未核实。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "北汽集团 · 上市与交付",
+                  "url": "https://www.baicgroup.com.cn/baicgroup/News/NewsShort/2026/11/I1574773950230036480.html"
+                },
+                {
+                  "name": "IT之家 · 27日直播预告",
+                  "url": "https://www.ithome.com/1/048/132.htm"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "IT之家 · 27日直播预告",
+              "url": "https://www.ithome.com/1/048/132.htm"
+            },
+            {
+              "name": "北汽集团 · 上市与交付",
+              "url": "https://www.baicgroup.com.cn/baicgroup/News/NewsShort/2026/11/I1574773950230036480.html"
+            },
+            {
+              "name": "北汽蓝谷 · 半年报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225527313.PDF"
+            },
+            {
+              "name": "北汽蓝谷 · 11月产销",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12733952&stockid=600733"
+            },
+            {
+              "name": "北汽蓝谷 · 三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225648992.PDF"
+            },
+            {
+              "name": "北汽蓝谷 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/600733/history/"
+            },
+            {
+              "name": "北汽蓝谷 · 市销率",
+              "url": "https://stockanalysis.com/quote/sha/600733/financials/ratios/"
+            },
+            {
+              "name": "赛力斯 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/601127/history/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "AI眼镜网售额增83%，有多少人还会花钱配镜？",
+          "summary": "26日22:35中新社已报道这组数据，27日跟进报道只算一次。前11个月重点平台AI眼镜网售额同比增83.3%，跑赢智能穿戴整体的14.5%，但线下配镜收入仍缺数据。",
+          "chain": "买家先把钱付给硬件品牌。有近视需求的人如果另外付费验光、换镜片，门店和镜片商才有第二笔生意。最值得问的是每卖100副，有几副付费加配。",
+          "valuation": "25日博士眼镜收14.17元，滚动市盈率24.42倍，低于去年底47.62倍和明月镜片的33.18倍。前者做零售、后者做镜片，且博士前三季扣非利润增30.19%，低于归母利润增幅49.23%，不宜把利润增长全算给AI。",
+          "sentiment": "11月27日两股都涨超12%，可见此前已有一轮同步升温。截至25日，博士和明月近20日分别跌12.80%和12.33%，近5日跌7.20%和0.55%，当日成交量约为前5日均量的1.00倍和0.82倍。",
+          "trigger": "28日先看镜片和零售两端是否一起放量。下次调研或年报再核对付费配镜比例，以及开设智能眼镜专柜后同一家店的毛利有没有增加。",
+          "invalid": "若品牌包配镜片、大量买家只用平光镜，或门店新增毛利抵不过人员和推广成本，硬件热销就难转成两家的新增利润。",
+          "entities": [
+            {
+              "name": "博士眼镜",
+              "code": "300622.SZ",
+              "product": "SMART GLASSES 体验店、智能眼镜专柜",
+              "business": "做眼镜零售和验配。半年报披露已有两家概念店，160余家门店设专柜。",
+              "impact": "能接触到顾客，能否赚到额外的验配收入仍待验证。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "博士眼镜 · 半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225517622.PDF"
+                },
+                {
+                  "name": "博士眼镜 · 三季报",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12670961&stockid=300622"
+                }
+              ]
+            },
+            {
+              "name": "明月镜片",
+              "code": "301101.SZ",
+              "product": "近视镜片、小米智能眼镜配镜服务",
+              "business": "生产镜片，与小米合作提供视力矫正配镜服务并共享销售渠道。",
+              "impact": "受益取决于配镜订单，公司10月称其他智能眼镜业务对业绩贡献较小。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "明月镜片 · 10月调研记录",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-26/1225622159.PDF"
+                },
+                {
+                  "name": "明月镜片 · 估值",
+                  "url": "https://stockanalysis.com/quote/she/301101/financials/ratios/"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "中新社 · 26日晚南昌报道",
+              "url": "https://www.chinanews.com/cj/2026/12-26/10755416.shtml"
+            },
+            {
+              "name": "IT之家 · 27日跟进",
+              "url": "https://www.ithome.com/1/048/175.htm"
+            },
+            {
+              "name": "博士眼镜 · 半年报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225517622.PDF"
+            },
+            {
+              "name": "博士眼镜 · 三季报",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12670961&stockid=300622"
+            },
+            {
+              "name": "明月镜片 · 10月调研记录",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-26/1225622159.PDF"
+            },
+            {
+              "name": "博士眼镜 · 日线",
+              "url": "https://stockanalysis.com/quote/she/300622/history/"
+            },
+            {
+              "name": "博士眼镜 · 估值",
+              "url": "https://stockanalysis.com/quote/she/300622/financials/ratios/"
+            },
+            {
+              "name": "明月镜片 · 日线",
+              "url": "https://stockanalysis.com/quote/she/301101/history/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "优必选下线5,000台，股价此前20个交易日已涨近48%",
+          "summary": "9月工厂投产、11月发布Walker S3，27日报道了截至26日的累计产量。5,000台包含Walker S系列和轮式机型，不能当成5,000台S3已经卖出。",
+          "chain": "汽车厂和仓库愿意为稳定搬运、分拣付钱。机器人下线说明工厂能造，客户验收后再给第二条产线下单，才更能说明用它划算。",
+          "valuation": "24日收79.10港元，市值约398亿港元，约为过去一年营收的13倍，去年底为28.51倍。上半年集团营收12.69亿元人民币、净亏3.39亿元，仍需靠销量和毛利增长支撑估值。",
+          "sentiment": "截至24日港股半日市，近20日涨47.57%，近5日涨4.77%，当天涨7.84%。半天成交量约为此前5日均量的0.77倍，时长不同，不能据此判断降温，也不能把此前涨幅归因于周末报道。",
+          "trigger": "28日观察消息公开后涨幅能否保留。下份业绩先和上半年全尺寸人形机器人销量921台按同一口径比较，再查客户复购和回款。",
+          "invalid": "若只有产量增长，客户验收和回款没跟上，规模化盈利的判断就站不住。累计产量与半年销量的机型和时间范围都不同，不能相减估库存。",
+          "entities": [
+            {
+              "name": "优必选",
+              "code": "09880.HK",
+              "product": "双足Walker S3、轮式Cruzr S2和Y1",
+              "business": "向工厂等客户提供机器人及配套方案。上半年全尺寸人形机器人产品及方案收入约5.9亿元人民币。",
+              "impact": "能生产的机型变多了，仍缺这一批设备的验收数量和实际回款。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "上海证券报 · 下线机型",
+                  "url": "https://wap.eastmoney.com/a/202612273965177420.html"
+                },
+                {
+                  "name": "优必选 · Walker S3",
+                  "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s3/"
+                },
+                {
+                  "name": "优必选 · 2026年中报",
+                  "url": "https://financialfilings.com/filings/ubtech-robotics-corp-ltd/interim-quarterly-report/2026/61290635/"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "上海证券报 · 下线机型",
+              "url": "https://wap.eastmoney.com/a/202612273965177420.html"
+            },
+            {
+              "name": "IT之家 · 柳州工厂",
+              "url": "https://www.ithome.com/1/048/097.htm"
+            },
+            {
+              "name": "优必选 · Walker S3",
+              "url": "https://www.ubtrobot.com/cn/humanoid/products/walker-s3/"
+            },
+            {
+              "name": "优必选 · 2026年中报",
+              "url": "https://financialfilings.com/filings/ubtech-robotics-corp-ltd/interim-quarterly-report/2026/61290635/"
+            },
+            {
+              "name": "新京报 · 半年业绩",
+              "url": "https://www.bjnews.com.cn/detail/1787925444129150.html"
+            },
+            {
+              "name": "优必选 · 日线",
+              "url": "https://stockanalysis.com/quote/hkg/9880/history/"
+            },
+            {
+              "name": "优必选 · 市销率",
+              "url": "https://stockanalysis.com/quote/hkg/9880/financials/ratios/"
+            },
+            {
+              "name": "优必选 · 滚动收入",
+              "url": "https://stockanalysis.com/quote/hkg/9880/statistics/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-27 17:38",
+  "generatedAt": "2026-12-27 17:38"
+}
