@@ -1,0 +1,308 @@
+{
+  "id": "2026-12-27-evening",
+  "type": "晚报",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27 17:13 CST",
+  "window": "2026-12-27 08:06 - 2026-12-27 17:00（衔接上期早报 08:06 生成时点；12-27 周日，欧美金油、美股与 A股休市）。本期 17:00 定时开工，17:13 生成。",
+  "highlights": [
+    "游戏行业要闻本窗口未检索到可信更新（检索范围：GamesIndustry.biz、PocketGamer.biz、Game Dev Wire、The Digital Play Lab 及多源主源核验）；【AI×游戏开发】两项窗口内首发：Thoughtful Game Building（单交互原型与可玩性调参 Skill）、roblox-icon-generator（Claude 以代码绘制游戏 UI 图标）。",
+    "韩国内政安全部将开放 9.4 万张防灾安防 CCTV 数据集与洪水/儿童拐走两类 AI 检测模型；香港 AIEET 公布首批 30 个项目、近 20 个已投用；Medusa 发布对话式 AI 媒体筹划代理 Planning Agent；马斯克再剧透 Grok 4.8，称多项基准超越 Gemini Neon、匹配 Neon 2 或需 3.6T 模型。",
+    "【AI&科技线】Omdia 预计 2027 年 HBM 供应价较今年高 50%–90%、英伟达需求占比降至 43%；英伟达 2026 年对外投资至少 700 亿美元、参与 148 轮融资。【石油&黄金】周日休市，窗口内现货金 3636.76（-0.0055%）、WTI 暗油 81.03（-0.20%）、布伦特暗油 88.32（-0.06%）均为 OTC 参考价，与 12-24 交易所结算口径并列。【A股行情】12-25 周五复盘：沪指 3557.74（-0.73%/-0.72%）、深成指 10310.05（-1.60%）、创业板 2189.33（-2.18%）、两市成交 12264.97 亿元；12-28 周一为下一正常交易日，无涨跌预判。",
+    "塞尔维亚总统选举开始投票，学生运动阵营领跑，炸药厂爆炸案调查阴影未散；美国两党议员警告勿未经国会批准对古巴动武，多米尼加在美协助下扣押赴古巴柴油；刚果（金）政府数据显示埃博拉确诊突破 1.4 万例、死亡 7066 例；真主党确认总参谋长 Bilal Abu Issa 身亡，以军宣布将打击贝卡谷地并令边境城镇撤离；俄国防部称在敖德萨东北黑海击中运货船及多处能源设施，乌方未证实。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】Thoughtful Game Building：面向 Claude / Codex 的单交互原型与可玩性调参 Skill",
+          "summary": "KyleBuildsAI 发布的 Agent Skill，核心为单个 SKILL.md（238 行 / 22,535 字节），给 Claude Code 与 Codex 提供「是什么游戏→玩家重复动作→原型单一交互→建地图→调手感→做成场所」六阶段流程，强调先做两个可玩版本、一次只改一个变量再由人判断手感，而非一次生成整款游戏。附三个可玩 HTML 示例：2D 平台跳跃对比土狼时间 0.1 秒（保持间距与跳跃高度不变）、2D 射击保持伤害不变仅改目标受击后坐力、3D 赛车保持车速与赛道不变仅加弯道预警；气闸示例要求「按住超控 4 秒保住扫描仪电量 vs 立即开门逃生」，敌人在 3.6 秒抵达致两种打法都失败 0.4 秒，把「接触前时间」改为 4.5 秒则两种策略皆可行。支持 Claude Plugin ZIP 与 Codex `$skill-installer` / `~/.agents/skills/` 安装；仓库 4 commits、0 stars、v1.0.0，未声明许可证（商用需先确认授权）。证据等级：一级主源 GitHub 及 commits/main.atom 直接时间戳＋二级域核验稿交叉。",
+          "sources": [
+            {
+              "name": "GitHub 主仓库",
+              "url": "https://github.com/KyleBuildsAI/thoughtful-game-building",
+              "date": "2026-12-27 11:50 CST"
+            },
+            {
+              "name": "GitHub 提交时间源",
+              "url": "https://github.com/KyleBuildsAI/thoughtful-game-building/commits/main.atom",
+              "date": "2026-12-27 03:50:07 UTC"
+            },
+            {
+              "name": "核验稿",
+              "url": "https://gogashare.com/en/news/thoughtful-game-building-one-interaction-20261227/",
+              "date": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】roblox-icon-generator：Claude 以代码绘制游戏 UI 图标、不调用图像模型",
+          "summary": "mvvthw 发布、MIT 许可的 Claude Code Skill，由 Claude 编写 Python（numpy / opencv-python / pillow）按形状逐层绘制道具、工具、食物、奖励、货币类游戏图标，输出 512 与 256 px 透明 PNG，可用于任意游戏而非仅 Roblox。核心 SKILL.md（66 行 / 6,751 字节）规定「5–12 个大形状从后往前叠放」、512 px 外描边 20 / 部件间线 8 / 小部件 5、左上光源、每材质三色调、高光只落在最大部件，并以 40 px 缩略图可读性为通过线；scripts/sticker.py 131 行 / 12,297 字节。二级域实测：四个示例（汉堡/剑/药水/宝箱）一次性绘制 16.4 秒、单剑 1.6 秒、检查表 0.25 秒，256 px 与参考图差异仅宝箱与药水各 4/65,536 像素、剑 2 像素；依赖安装约 33 秒 / 238 MB；不适合写实画风与人物。仓库 1 commit、0 stars。证据等级：一级主源 GitHub 及提交时间戳＋二级域核验稿交叉。",
+          "sources": [
+            {
+              "name": "GitHub 主仓库",
+              "url": "https://github.com/mvvthw/roblox-icon-generator",
+              "date": "2026-12-27 12:39 CST"
+            },
+            {
+              "name": "GitHub 提交时间源",
+              "url": "https://github.com/mvvthw/roblox-icon-generator/commits/main.atom",
+              "date": "2026-12-27 04:39:56 UTC"
+            },
+            {
+              "name": "核验稿",
+              "url": "https://gogashare.com/en/news/roblox-icon-generator-code-drawn-icons-20261227/",
+              "date": "2026-12-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "韩国内政安全部将开放 9.4 万张防灾安防 CCTV 数据集与两类 AI 检测模型",
+          "summary": "韩国内政安全部（행정안전부）12-27 宣布将于 12-28 开放「AICCTV 门户」（aicctv.go.kr），首批公开 9.4 万张不含个人信息的灾害·安全监控影像，来自与 9 个地方政府及山林厅围绕 8 类事故（洪水、山火、交通事故等）收集的约 22 万张影像；含个人信息部分拟于 2027 年第一季度经去标识化后追加。同步公开两类检测模型：洪水检测模型准确率 90% 以上，已在首尔冠岳、安阳、原州、济州 4 地 120 处现场试点；儿童拐走/诱骗检测模型结合警方案件记录与专家意见，覆盖 5 类可疑行为。门户支持按事故类型筛选检索与数据集加工。证据等级：官方公告经韩联社、Aju Press、ZDNet Korea、News1 多源核实（高）。",
+          "sources": [
+            {
+              "name": "韩联社",
+              "url": "https://www.yna.co.kr/view/AKR20261224173700530",
+              "date": "2026-12-27 11:00 CST"
+            },
+            {
+              "name": "Aju Press",
+              "url": "https://www.ajupress.com/view/20261227130036616",
+              "date": "2026-12-27 12:01 CST"
+            },
+            {
+              "name": "News1",
+              "url": "https://www.news1.kr/local/moi/6398643",
+              "date": "2026-12-27 11:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "香港「AI+与高效能方案专家组」公布首批 30 个项目，近 20 个已投用",
+          "summary": "香港特区政府新闻公报 12-27 12:00 HKT 公布，AIEET 自 2025 年 10 月成立以来首批 30 个项目覆盖 13 个决策部门，近 20 个已推出：运输署基于大模型的「easy 车牌申请/批准」将车辆牌照续期通知发出时间由最长 10 个工作日缩短至 1 个工作日；公司注册处 AI 纸本表格识别准确率由 70% 升至 97%；数字政策办公室升级 iAM Smart 智能助理；渠务署用视觉语言模型实时检测街道水浸；屋宇署以无人机影像评估外墙损毁；天文台以多模型 AI 预报汇集提升天气预报。2026 年「100 项公共行政 AI 工具」目标已达，余下项目（食环署渗水、入境处学生/外佣签证文件核查）将于 2027 年推进，并正物色第二批项目。证据等级：官方主源＋SCMP 多源核实（高）。",
+          "sources": [
+            {
+              "name": "香港特区政府新闻公报",
+              "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122600249.htm",
+              "date": "2026-12-27 12:00 HKT"
+            },
+            {
+              "name": "香港政府新闻网",
+              "url": "https://www.news.gov.hk/eng/2026/12/20261227/20261227_121904_148.html",
+              "date": "2026-12-27 15:32 CST"
+            },
+            {
+              "name": "SCMP",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3379445/hong-kong-rolls-out-nearly-20-30-first-batch-ai-projects-boost-public-services",
+              "date": "2026-12-27 16:15 CST"
+            }
+          ]
+        },
+        {
+          "title": "Medusa 发布对话式 AI 媒体筹划代理 Planning Agent",
+          "summary": "广告技术公司 Medusa（C&E Growth Partners Ltd，英格兰及威尔士注册）通过 Newsfile 发布 Planning Agent：左侧对话、右侧实时方案预览，分 Research / Planning / Monitor 三环节，按客户隔离会话，可在未连接广告账户时使用；平台整体可对接 Meta Ads、Google Ads、TikTok Ads、LinkedIn Ads、ChatGPT Ads、DV360；该代理不直接投放或改动广告活动；Starter 套餐 39 美元/月含 7 天试用。创始团队 Mike Ernst、Chrisa Chatzisavva、Emre Kaya。电讯发布时间 2026-12-26 19:56 EST＝12-27 00:56 UTC／08:56 CST，属窗口内首发。证据等级：单源待核（厂商新闻稿经多平台转载，无独立第三方核实）。",
+          "sources": [
+            {
+              "name": "Newsfile",
+              "url": "https://www.newsfilecorp.com/release/330340/Medusa-Launches-Planning-Agent-a-Conversational-AI-Media-Planner",
+              "date": "2026-12-27 08:56 CST"
+            },
+            {
+              "name": "Adalytica",
+              "url": "https://adalytica.com/news/medusa-planning-agent-media-buyers-d70100f4",
+              "date": "2026-12-27 12:04 CST"
+            }
+          ]
+        },
+        {
+          "title": "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
+          "summary": "马斯克于当地时间 12-26 晚（北京时间 12-27）在 X 连续回复互动：回应 Tim Sweeney 转发的「Gemini 4 Neon 2 泄露基准」帖称「Grok 4.8 在多项基准测试中已经超越了 Neon，但如果 Neon 2 的数据属实，我们可能需要 3.6T（3.6 万亿参数）模型才能与 Neon 2 匹敌」，随后确认「3.6T 显然会比 1.8T 强得多」；其公布的 Artificial Analysis Intelligence Index v5.1.1 图表显示 1.8T frontrunner 综合得分 56.8，在 47 款已发布主力模型中列第 6，较 Grok 4.7（xhigh，34.4 分，第 26 名）提升 22.4 分、升 20 位，称超越 Gemini 4 Carbon（55.3）、Gemini Helium（55.3）与 Claude Opus 5.5（55.1），距 Gemini 4 Neon（59.4）差 2.6 分。SpaceXSI（原 xAI）尚未正式公布 Grok 4.8 完整基准报告、API 型号 ID、定价或上线日期，开发者文档最新仍为 9 月 Grok 4.7。与 12-25 早报已报「1.8T 循环模型」相比，本条为新增基准与 3.6T 路线表态。证据等级：媒体转述 X 帖，单源待核、独立评测缺失。",
+          "sources": [
+            {
+              "name": "IT之家 / 新浪科技",
+              "url": "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqcif5288083.shtml",
+              "date": "2026-12-27 14:47 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】Omdia：2027 年 HBM 供应价预计较今年高 50%–90%，英伟达需求占比降至 43%",
+          "summary": "市场研究机构 Omdia 报告（IT之家 12-27 14:38 转述）称，英伟达在全球 HBM 总需求占比由 2025 年 71% 降至 2026 年 57%、2027 年预计 43%（两年降 28 个百分点）；2027 年 HBM 供应价已敲定，较 2026 年高 50%–90%；今明两年供应量已通过预付款及含违约金条款的长期协议锁定，2028 年起价格可能下跌。口径：研究机构预测价格/需求占比，非交易所成交价；底层 Omdia 报告「近日发布」，窗口内为媒体发布时点。证据等级：二级（媒体转述研究机构报告，未见原报告全文，单报告待核）。",
+          "sources": [
+            {
+              "name": "IT之家 / 新浪科技",
+              "url": "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqcii5861172.shtml",
+              "date": "2026-12-27 14:38 CST"
+            },
+            {
+              "name": "财联社转载",
+              "url": "https://c.m.163.com/news/a/LF5MHVCC05198CJN.html",
+              "date": "2026-12-27"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】英伟达 2026 年对外投资至少 700 亿美元、参与 148 轮融资",
+          "summary": "通信世界 12-27 09:10 发布，引 CNBC「本周」报道：英伟达 2026 年对外投资至少 700 亿美元，主要流向大模型开发商、云计算企业及数据中心设备供应商；Dealroom 数据显示今年参与 148 轮融资（2025 年 97 轮，增长逾五成）；监管文件显示截至 10 月 25 日的 2027 财年前九个月购入股权证券 581 亿美元，上年同期不足 50 亿美元；Anthropic 于 11 月 20 日披露英伟达购买其 100 亿美元股票。口径：媒体报道＋第三方数据库统计＋监管文件汇总，非公司财报口径；底层 CNBC 报道与 Dealroom 统计早于窗口，窗口内为媒体发布时点。证据等级：二级（自媒体转述，单源待核）。",
+          "sources": [
+            {
+              "name": "通信世界 / 网易号",
+              "url": "https://www.163.com/dy/article/LF554O4Q051288FS.html?f=post2020_dy_recommends",
+              "date": "2026-12-27 09:10 CST"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】周日休市参考报价：现货黄金微跌、WTI/布伦特「暗油」场外参考价小幅回落",
+          "summary": "12-27 周日欧美金油及 COMEX/NYMEX/ICE 休市，以下均为窗口内场外/现货参考报价，不得包装为当日交易所结算涨跌。黄金：今日价格网 12-27 13:16:35 伦敦金（现货/OTC）3636.76 美元/盎司，较昨结 3636.96 -0.20（-0.0055%），日区间 3606.47–3662.64；最近交易日 12-24 COMEX 2 月金 3646.70（+0.78%）为已报期货结算基准，仅作口径对照。石油：金投网 12-27 15:10 WTI 暗油（OTC 参考报价，非 NYMEX 期货结算）81.03 美元/桶，较前一交易日收盘 81.19 -0.16（-0.20%），成交 1185 手；15:20 布伦特暗油 88.32 美元/桶，较前一交易日收盘 88.37 -0.05（-0.06%），成交 887 手。对比基准为金投网暗油自有「前一交易日收盘」，与已报 12-24 NYMEX WTI 80.93（-0.44%）/ICE 布伦特 90.80（+0.17%）期货结算价存在行情商与合约口径分歧（布伦特差约 2.5 美元/桶），不混用。证据等级：二级行情门户报价页，单源待核。",
+          "sources": [
+            {
+              "name": "今日价格网",
+              "url": "https://www.jinrijiage.cn/gold/4075.html",
+              "date": "2026-12-27 13:16 CST"
+            },
+            {
+              "name": "金投网 WTI 暗油",
+              "url": "https://energy.cngold.org/c/2026-12-27/c10970235.html",
+              "date": "2026-12-27 15:10 CST"
+            },
+            {
+              "name": "金投网布伦特暗油",
+              "url": "https://energy.cngold.org/c/2026-12-27/c10970236.html",
+              "date": "2026-12-27 15:20 CST"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】上一交易日（12-25 周五）收盘复盘 + 下一交易日（12-28 周一）日程前瞻",
+          "summary": "12-25 收盘：上证指数 3557.74 点、跌 0.73%（另一媒体 -0.72%，差 0.01 个百分点）、成交 5563.86 亿元；深证成指 10310.05 点、跌 1.60%、成交 6701.11 亿元；创业板指 2189.33 点、跌 2.18%、成交 3046.65 亿元。两市合计成交 12264.97 亿元，较上一交易日放量 282.27 亿元（+2.36%，另一媒体约 1.23 万亿元）。申万二级涨幅端：国有大型银行Ⅱ +1.47%、保险Ⅱ +1.38%、白色家电 +1.29%、小金属 +0.71%；跌幅端：数字媒体 -6.05%、渔业 -5.86%、影视院线 -4.91%、电机Ⅱ -4.49%、通信设备 -4.11%。涨跌家数 735 涨 / 4788 跌（另一媒体超 4700 只下跌、涨停 24–29 家 / 跌停 94 家口径略有差异）。12-27 周日 A股休市；12-28 为正常周一交易日，窗口内未检索到可核实的官方交易日程变更或专项政策发布安排，不作涨跌预判与个股推荐。证据等级：二级（中国经济网收评与智通财经/新浪交叉，东方财富佐证）。",
+          "sources": [
+            {
+              "name": "中国经济网收评",
+              "url": "https://finance.ce.cn/stock/gsgdbd/202612/t20261225_3342446.shtml",
+              "date": "2026-12-25 15:16"
+            },
+            {
+              "name": "新浪/智通财经",
+              "url": "https://k.sina.com.cn/article_5835524730_15bd30a7a02002dxr6.html?from=finance",
+              "date": "2026-12-25 15:29"
+            },
+            {
+              "name": "东方财富收评",
+              "url": "https://finance.eastmoney.com/a/202612253964317795.html",
+              "date": "2026-12-25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "塞尔维亚举行总统选举，学生运动阵营领跑，炸药厂爆炸案调查阴影未散",
+          "summary": "12-27 塞尔维亚总统选举开始投票，分析预计学生运动阵营再度获胜。学生名单推举 65 岁化学学者、塞尔维亚科学院院士拉多米尔·赛奇奇（Radomir Saicic）领跑，对手包括前内政部长、社会党主席伊维察·达契奇与商人博戈柳布·卡里奇；预计投票率远低于 10-25 议会选举近 70% 水平。武契奇执政 14 年后其进步党因滥用职权调查与拘留抵制本次选举；学生名单上周提名原央行行长德扬·索斯基奇为候任总理，新政府预计 1 月中旬后才就职。选举笼罩在 12-12 巴里奇 Prva Iskra 炸药厂连续爆炸阴影下：AP 称爆炸致 20 死、逾 1700 伤；12-23 一名西方政府官员及另一知情者向 AP 称美及盟国情报机构怀疑系俄方破坏，克里姆林宫发言人佩斯科夫 12-22 斥为「完全空洞、与现实毫无关系的指控」；塞有组织犯罪检察官主办调查并已向 Eurojust 求助，尚无公开结论。证据等级：二级域（AP 原发，NPR / Boston Globe 转载交叉；官方选举结果尚未公布）。",
+          "sources": [
+            {
+              "name": "AP News",
+              "url": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d",
+              "date": "2026-12-27 14:01 CST"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+              "date": "2026-12-27 15:31 CST"
+            }
+          ]
+        },
+        {
+          "title": "美国两党议员警告勿未经国会批准对古巴动武；多米尼加在美机构协助下扣押赴古巴柴油",
+          "summary": "CBS News 12-27 03:04 UTC（11:04 CST）更新汇总两党反对声音：众议院少数党领袖哈基姆·杰弗里斯称「侵略战争不是答案，美国绝不能对古巴发动军事行动」；共和党参议员兰德·保罗称「别再开一场新战争」；即将卸任的共和党参议员比尔·卡西迪称「先发制人袭击古巴须经国会批准，除非存在迫在眉睫的威胁」；民主党众议员普拉米拉·贾亚帕尔称未经国会批准动武违宪。美南方司令部 12-26 声明证实正在加勒比海含关塔那摩基地附近开展「海上与两栖训练」。另据半岛电视台/AFP 12-27 00:00 UTC，多米尼加工贸部 12-26 声明称在科摩罗籍货船 MV Grace 进入海纳港时扣押 10 个集装箱、265,740 升（70,200 加仑）柴油，目的地为古巴、货值约 51.6 万美元，封条被篡改且与舱单不符，行动获美国国土安全调查局（HSI）与海关及边境保卫局（CBP）协助；古巴总统迪亚兹-卡内尔 12-26 称已为可能袭击做准备、「不会投降」。特朗普「未来几周决定是否对古巴军事行动」已于 12-25 早报报道，本条仅以国会反对与燃油扣押为新进展。证据等级：官方摘要＋媒体交叉。",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+              "date": "2026-12-27 11:04 CST"
+            },
+            {
+              "name": "Al Jazeera / AFP",
+              "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
+              "date": "2026-12-27 08:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "刚果（金）政府数据：埃博拉累计确诊突破 1.4 万例、死亡 7066 例",
+          "summary": "路透社 12-27 08:36 UTC（16:36 CST）据刚果（金）政府数据报道，全国已有 8 省报告疫情，累计确诊 14,001 例、死亡 7,066 例，为本轮疫情首次突破 1.4 万例确诊。路透配图说明为东部布尼亚发现的 Bundibugyo 毒株疫情（2026-11-02 资料照）；报道未将各省及毒株分布单独拆分。Channel Africa、Nation Africa 等非洲媒体约 08:26 UTC 跟进同一组政府数据。证据等级：二级域（Reuters 据刚果政府数据首发，Yahoo/Reuters 转载与非洲媒体交叉）。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/",
+              "date": "2026-12-27 16:36 CST"
+            },
+            {
+              "name": "Yahoo / Reuters 转载",
+              "url": "https://yahoo.com/news/world/articles/congo-ebola-cases-top-14-083623676.html",
+              "date": "2026-12-27 16:36 CST"
+            }
+          ]
+        },
+        {
+          "title": "真主党确认总参谋长 Bilal Abu Issa 身亡，以军宣布将打击贝卡谷地并令边境城镇撤离",
+          "summary": "真主党 12-27 确认其军事总参谋长比拉勒·阿布·伊萨（Bilal Abu Issa，本名 Mohammed Ali Sharf）在 12-26 贝鲁特以南黎巴嫩山地区以军空袭中身亡，系 2025 年以来以军击杀的第三任真主党军事总参谋长（前两任 Fuad Shukr、Haytham Ali Tabatabai）。以军称该行动基于精准情报、消除了「对以色列平民及国防军士兵的立即威胁」，并宣布将打击黎巴嫩东部贝卡谷地真主党基础设施，要求 Nabi Chit 居民于 12-27 撤离；对以黎边境以色列平民的安全指引不变。真主党 27 日上午通过 Al-Manar TV 宣布暂停贝鲁特机场外持续多日的静坐示威，以便筹备葬礼（此前静坐阻断道路并导致机场 27 日 30 余架次航班取消，该航班数字已报，此处仅作背景）。2026 年 6 月美方斡旋停火后以军仍持续在黎南实施打击并维持驻军，双方口径分歧明显。证据等级：官方摘要＋媒体交叉（真主党确认、以军声明经 Reuters / Al-Monitor / Ynet 核实）。",
+          "sources": [
+            {
+              "name": "Al-Monitor / Reuters",
+              "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-will-strike-hezbollah-bekaa-after-killing-groups",
+              "date": "2026-12-27 12:13 CST"
+            },
+            {
+              "name": "Ynetnews",
+              "url": "https://www.ynetnews.com/article/2i42x6f2k",
+              "date": "2026-12-27 12:53 CST"
+            }
+          ]
+        },
+        {
+          "title": "俄国防部称在敖德萨东北黑海击中运货船及多处能源设施，乌方未证实",
+          "summary": "俄罗斯国防部 12-27 发布战报称，俄军夜间对乌克兰军工与能源设施实施打击，并在敖德萨东北约 26 公里（16 英里）的黑海海域击中一艘据称运送军用货物的货船；另称击中扎波罗热州一家变压器厂，以及捷尔诺波尔州、罗夫诺州各一座变电站。路透社明确表示无法独立核实俄方战报，乌方截至发稿亦未确认上述损失。此为对已报「圣诞停火结束后俄军突袭基辅」之外的新目标声明，非同一事件重复。证据等级：媒体转述·单源待核（俄国防部单方声明经 Reuters 转述，Straits Times、MarketScreener 转载；独立核实缺失）。",
+          "sources": [
+            {
+              "name": "Yahoo / Reuters 转载",
+              "url": "https://news.yahoo.com/russia-says-struck-cargo-vessel-072700356.html",
+              "date": "2026-12-27 15:27 CST"
+            },
+            {
+              "name": "The Straits Times",
+              "url": "https://straitstimes.com/world/europe/russia-says-struck-cargo-vessel-near-ukraines-odesa",
+              "date": "2026-12-27"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "实际开工 2026-12-27 17:00:01 CST；检索截止 17:00 CST；生成 17:13 CST（争取 17:25 前交稿）；双仓三分支推送与公网验收于生成后完成并如实记录。",
+    "scope": "覆盖 2026-12-27 08:06 至 2026-12-27 17:00 CST，衔接上期早报 08:06 生成时点，已出现且无新进展的事件不重复。全文共 15 条：games 2（均为【AI×游戏开发】）/ ai 4 / finance 4 / world 5。所有链接均为检索直接返回的真实链接；财经仅写客观事实，不做投资分析、估值、选股或个股点评。",
+    "gaps": "游戏行业要闻本窗口未检索到可信更新（检索范围：GamesIndustry.biz、PocketGamer.biz、Game Dev Wire、The Digital Play Lab 与主源核验；索尼 PlayStation 隐私政策 AI 训练、SciPlay CEO 任命、HighXP 融资、Xbox Game Pass 离库、任天堂收购 PUX、《LEGO The Incredibles》下架等均经主源核实为窗口外首发或旧闻转载），故 games 分区仅收录 2 条窗口内首发的【AI×游戏开发】条目。westockdata CLI 返回 AUTH_REQUIRED、东方财富 push2his 接口连接失败，A股与金油改用公开媒体交叉核验：上证 -0.73%/-0.72% 与成交额 12264.97 亿元/约 1.23 万亿元两口径并列；12-27 周日欧美金油、COMEX/NYMEX/ICE、A股、上金所与 INE 均休市，窗口内黄金与暗油报价为现货/OTC 参考价，与 12-24 交易所结算价存在行情商与合约口径分歧（布伦特差约 2.5 美元/桶），不包装为当日交易所涨跌；12-28 前瞻仅确认下一正常交易日，无官方日程变更或政策发布安排。Omdia HBM 预测、英伟达对外投资、Medusa Planning Agent、马斯克 Grok 4.8 基准与 3.6T 表态、俄国防部黑海战报均标「单源待核」或「单报告待核」，官方完整基准报告与独立评测缺失；塞尔维亚选举官方结果尚未公布，爆炸案调查无公开结论；俄方战报乌方未证实。未取得确证配图故无 image 字段。"
+  }
+}
