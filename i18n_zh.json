@@ -1634,5 +1634,57 @@
   "crazygames:delve-quest": {
     "title": "深入探索",
     "desc": ""
+  },
+  "newgrounds:1070470": {
+    "title": "别招惹IGGY",
+    "desc": ""
+  },
+  "crazygames:all-out-nju": {
+    "title": "All Out",
+    "desc": ""
+  },
+  "crazygames:piece-of-cake-merge-and-bake": {
+    "title": "小蛋糕：合并与烘焙",
+    "desc": ""
+  },
+  "crazygames:space-survivors-bug-swarm": {
+    "title": "太空幸存者：虫群入侵",
+    "desc": ""
+  },
+  "crazygames:dig-to-china-vny": {
+    "title": "挖到中国！",
+    "desc": ""
+  },
+  "crazygames:papas-hotdoggeria": {
+    "title": "爸爸的热狗店",
+    "desc": ""
+  },
+  "crazygames:hidden-object-detective-story": {
+    "title": "隐藏物体：侦探故事",
+    "desc": ""
+  },
+  "crazygames:global-city-qkk": {
+    "title": "全球城市",
+    "desc": ""
+  },
+  "crazygames:shelf-raiders": {
+    "title": "书架掠夺者",
+    "desc": ""
+  },
+  "crazygames:slideways-rally-hsv": {
+    "title": "滑道竞速",
+    "desc": ""
+  },
+  "crazygames:pirate-empire-jup": {
+    "title": "海盗帝国",
+    "desc": ""
+  },
+  "crazygames:aura-stealer-street-flex": {
+    "title": "灵光掠夺者：街头风格",
+    "desc": ""
+  },
+  "crazygames:highway-drive": {
+    "title": "高速公路驾驶",
+    "desc": ""
   }
 }
