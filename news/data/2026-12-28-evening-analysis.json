@@ -1,0 +1,262 @@
+{
+  "issue": "2026-12-28-evening",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "31日上新的游戏时装，今天就可能有人提前充值。韩国工作室公布了美术返工明细，北京移动京芯一期的日产数字还有分歧。今晚先看哪些变化能带来新增收入。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "巨人网络｜31日上新皮肤，先看玩家会不会多花钱",
+          "summary": "《超自然行动组》今天公布“埃及女王”和“春庭瓷韵”，均定在12月31日零点。24日开博物馆地图，26日早晨排苹果中国区游戏畅销榜第40，今天16:36排第42。还看不出付费持续回暖。",
+          "chain": "暑假《鬼吹灯》联动时，巨人靠限定皮肤带动付费。这次25日至30日的充值也计入回馈，玩家可能提前充钱，31日单看一天容易误判。",
+          "valuation": "28日按过去四季每股利润算，巨人市盈率10.98倍，恺英网络13.80倍。巨人前三季扣非利润同比增109%，但第三季单季只增27%，若未来一年每股利润比过去四季低两成，按现价算就要13.73倍。",
+          "sentiment": "巨人收18.61元，跌1.01%，成交量仅为前五日均量的59%。近五个交易日巨人跌1.69%，恺英涨2.43%。近五天没看到股价提前走强。",
+          "trigger": "12月29日至30日每天16:30左右记下同榜名次。31日至1月2日若连续三天进前15，再看随后一周能否留在前30。两道门槛只用来判断热度能否延续。",
+          "invalid": "若只在上新当天冲高，随后又退到40名附近，就不据此上调收入预期。苹果榜不含安卓，名次也不能换算为流水。",
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》博物馆地图、角色时装",
+              "business": "玩家组队探险，游戏通过时装等虚拟道具收费。",
+              "impact": "新地图可能吸引老玩家回归。只有新时装带来额外消费，这些玩家贡献的收入才会提高。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "巨人半年报 · 第10页暑期联动",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225514014.PDF"
+                },
+                {
+                  "name": "游戏官网 · 博物馆地图",
+                  "url": "https://www.chaoziran.com/news/946"
+                },
+                {
+                  "name": "游戏官网 · 28日预告列表",
+                  "url": "https://www.chaoziran.com/"
+                }
+              ]
+            },
+            {
+              "name": "《超自然行动组》元旦回馈",
+              "code": "",
+              "product": "米娅时装“春庭瓷韵”",
+              "business": "玩家在12月25日至30日的充值也计入回馈。",
+              "impact": "部分玩家可能提前消费，31日的表现要结合前后几天一起看。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "官方 · 春庭瓷韵充值回馈",
+                  "url": "https://www.chaoziran.com/news/953"
+                },
+                {
+                  "name": "官方 · 提前充值计算规则",
+                  "url": "https://www.chaoziran.com/news/945"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "官方 · 埃及女王上线时间",
+              "url": "https://www.chaoziran.com/news/954"
+            },
+            {
+              "name": "苹果中国区 · 游戏畅销榜（动态）",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "26日早报 · 周末榜单记录",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-26-morning-analysis.json"
+            },
+            {
+              "name": "巨人网络 · 三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645387.PDF"
+            },
+            {
+              "name": "巨人网络 · 日线与成交量",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "恺英网络 · 日线与成交量",
+              "url": "https://stockanalysis.com/quote/she/002517/history/"
+            },
+            {
+              "name": "巨人网络 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002558/"
+            },
+            {
+              "name": "恺英网络 · 滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002517/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "AI做游戏｜439种模型里，175种生成后直接用了",
+          "summary": "韩国京畿内容振兴院28日公开制作手册。《Nyomnyom》用了VARCO生成的364种模型，其中189种要人工修改。对游戏团队，最值得试的是批量做场景道具。",
+          "chain": "工具商靠订阅收费。若生成后还得花大量时间修模型、调贴图，省下的外包费可能很少。另一团队EXLIX实测同一物件从8小时降至1至3小时，复杂物件仍要返工。",
+          "valuation": "按团队估算，439种模型全手工要1,756工时，混合制作约627工时，节省64%仅指这批模型。NC AI在10月披露Plus月费原价28,600韩元，项目实付、团队续费和单独利润未核到，无法给工具商估值。",
+          "sentiment": "6月发布新版，10月首月半价，今天公布制作明细。Mongaaa手册第19页显示，408种模型试用了VARCO，其中175种直接用、189种人工修改、44种改用别的工具，直接采用率约43%。",
+          "trigger": "下一份案例先比较同等质量下，每件验收合格的道具花了多少钱，再查扶持结束后有几家团队自费续订。前者检验游戏公司的收益，后者检验工具商的收入。",
+          "invalid": "如果节约的时间都被后续返工占用，或者团队只在补贴期使用，不能把节省工时直接算成新增利润。暂未核到国内上市公司靠这批项目收款。",
+          "entities": [
+            {
+              "name": "Mongaaa（몽가）",
+              "code": "",
+              "product": "休闲动作游戏《Nyomnyom》",
+              "business": "把3D道具放进Unity游戏场景，逐个检查材质和大小。",
+              "impact": "同类小物件重复制作越多，批量生成越可能节省工时。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "工作室手册 · 印刷页18至19",
+                  "url": "https://www.gcon.or.kr/gcon/cmmn/file/fileDown.do?menuNo=200063&atchFileId=0dfb4faec36c45daaef7fe172723f1ac&fileSn=2"
+                }
+              ]
+            },
+            {
+              "name": "NC AI",
+              "code": "",
+              "product": "VARCO 3D",
+              "business": "把图片变成可编辑的3D模型，向创作者销售订阅。",
+              "impact": "要看多少团队在试用后愿意持续付费，生成数量不能代替订阅收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "NC AI · 工具及套餐",
+                  "url": "https://nc-ai.com/ko/newsroom/press/nc-ai-3d-ai"
+                }
+              ]
+            },
+            {
+              "name": "EXLIX（익스릭스）",
+              "code": "",
+              "product": "钓鱼游戏《Tiny Tides》",
+              "business": "为钓鱼游戏制作布景与装饰物件。",
+              "impact": "五个月做出230多种物件。新增装饰是否能留住玩家，还要看游戏运营数据。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "工作室手册 · 印刷页23、31",
+                  "url": "https://www.gcon.or.kr/gcon/cmmn/file/fileDown.do?menuNo=200063&atchFileId=0dfb4faec36c45daaef7fe172723f1ac&fileSn=5"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "京畿内容振兴院 · 28日公开四册原件",
+              "url": "https://www.gcon.or.kr/gcon/bbs/B0000003/view.do?nttId=12606&menuNo=200063&pageIndex=1"
+            },
+            {
+              "name": "Inven · 北京时间09:42",
+              "url": "https://inven.co.kr/webzine/news?news=324979"
+            },
+            {
+              "name": "NC AI · 6月发布新版",
+              "url": "https://nc-ai.com/ko/newsroom/press/nc-ai-3d-ai-3d-2-0"
+            },
+            {
+              "name": "NC AI · 10月披露订阅价格",
+              "url": "https://nc-ai.com/ko/newsroom/press/nc-ai-3d-ai"
+            },
+            {
+              "name": "Inven Global · 工作室与游戏名称",
+              "url": "https://invenglobal.com/articles/30513/gyeonggi-content-agency-publishes-four-guides-to-ai-in-game-development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "摩尔线程｜满载消息后跌3.90%，日产量能当收入算吗？",
+          "summary": "同一座北京移动京芯智算中心，昨晚22:21人民财讯报日产近100亿词元，今天08:23 IT之家报最高日产能1万亿，14:40上证报写日均近1万亿。数字相差约100倍，实际产出、产能上限和客户付费量要分开。",
+          "chain": "北京移动按算力等向客户收费，词元是衡量模型处理文本量的单位。上证报称北京移动计划扩容，摩尔线程要再卖一批卡，还缺明确的采购和交付安排。",
+          "valuation": "按28日收盘市值除以过去四季收入，摩尔线程约37.5倍，同行沐曦约44.9倍。摩尔线程前三季扣非仍亏1.31亿元，经营现金净流出33.09亿元。市销率低于同行，仍要核对回款。",
+          "sentiment": "11月投运，昨晚披露首月满载，今天多家媒体说的是同一期工程。摩尔线程收320元，跌3.90%，近五日跌9.09%，当日成交量约为前五日均量的74%。沐曦也跌1.80%，未见两股同步走强。",
+          "trigger": "29日09:30看开发者大会有没有新增客户和采购量，14:30看国产芯片推理报告能否给出同等响应速度下每百万词元的成本。先核实哪些用量由客户付费。",
+          "invalid": "若扩容只涉及调配其他地区的设备，或大会只公布峰值性能，新增卖卡收入就缺少依据。不能用较大的产能数字乘单价估算营收。",
+          "entities": [
+            {
+              "name": "北京移动",
+              "code": "",
+              "product": "京芯智算中心一期",
+              "business": "把计算卡组成集群，向教育、能源等行业客户提供算力服务。",
+              "impact": "只有实际收费能覆盖折旧和电费，增加自建设备才更划算。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "上证报 · 后续扩容与跨区调度",
+                  "url": "https://finance.eastmoney.com/a/202612283965561289.html"
+                }
+              ]
+            },
+            {
+              "name": "摩尔线程",
+              "code": "688795.SH",
+              "product": "MTT S5000智算卡",
+              "business": "为京芯一期提供可训练和运行大模型的芯片设备。",
+              "impact": "一期投入运行已有证据，下一期的采购金额和交付日期仍待核实。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "摩尔线程 · 智算卡规格",
+                  "url": "https://mthreads.com/product/S5000"
+                },
+                {
+                  "name": "人民财讯 · 一期设备",
+                  "url": "https://finance.eastmoney.com/a/202612273965286113.html"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "27日人民财讯 · 日产口径",
+              "url": "https://finance.eastmoney.com/a/202612273965286113.html"
+            },
+            {
+              "name": "28日IT之家 · 最高产能",
+              "url": "https://m.ithome.com/mip/html/1048285.htm"
+            },
+            {
+              "name": "28日上证报 · 日均口径与扩容",
+              "url": "https://finance.eastmoney.com/a/202612283965561289.html"
+            },
+            {
+              "name": "MUSA开发者大会 · 29日议程",
+              "url": "https://www.bagevent.com/event/9290649"
+            },
+            {
+              "name": "摩尔线程 · 三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636387.PDF"
+            },
+            {
+              "name": "摩尔线程 · 日线与成交量",
+              "url": "https://stockanalysis.com/quote/sha/688795/history/"
+            },
+            {
+              "name": "摩尔线程 · 市值与收入",
+              "url": "https://stockanalysis.com/quote/sha/688795/"
+            },
+            {
+              "name": "沐曦股份 · 收盘与市销率计算依据",
+              "url": "https://stockanalysis.com/quote/sha/688802/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-28 17:40",
+  "generatedAt": "2026-12-28 17:41"
+}
