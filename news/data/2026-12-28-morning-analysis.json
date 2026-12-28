@@ -1,0 +1,254 @@
+{
+  "issue": "2026-12-28-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "盘前优先核对国产算力有没有复购，游戏先记下新角色上线前的付费排名。今天11点享界V8计划直播续航测试，仍缺新增订单证据。AI生成的游戏素材能否减少返工、金油供需是否实质改变，暂时都缺数据。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "摩尔线程｜北京移动用满了第一批卡，下一批谁买单？",
+          "summary": "27日22:21，人民财讯引述摩尔线程称，北京移动“京芯”一期11月启用，首月已满载。比上周五多了实际使用线索，尚未见运营商披露付费利用率或二期采购。",
+          "chain": "行业客户租用算力，北京移动收服务费。只有外部付费需求持续超过现有容量，运营商才更有理由扩建，摩尔线程还要拿到新订单才能多卖卡。",
+          "valuation": "25日收333元，市值约为近四季收入的39倍，同业沐曦约46倍。摩尔线程三季度扣非赚约2,007万元，前三季经营现金净流出33.09亿元，估值低于同行仍需回款支撑。",
+          "sentiment": "截至25日，近20个交易日涨9.18%，同期沐曦跌5.25%。近5日摩尔线程跌0.43%，25日跌5.96%，成交量为此前5日均量的0.71倍，两家公司走势分化。",
+          "trigger": "29日09:30看开发者大会是否披露客户追加采购，14:30看推理部署报告有没有给出同等响应速度下每百万词元的成本。30日09:30游戏论坛另看同画质实测。",
+          "invalid": "若满载主要靠短期测试，或降价后每小时租金覆盖不了设备折旧和电费，扩容理由就弱了。仅更新芯片参数，不上调收入预期。",
+          "entities": [
+            {
+              "name": "摩尔线程",
+              "code": "688795.SH",
+              "product": "MTT S5000 智算卡",
+              "business": "同一款卡既能训练大模型，也能运行模型回答用户提问。",
+              "impact": "现有设备得到使用，追加收入还要看新采购和交付。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "摩尔线程 · S5000产品规格",
+                  "url": "https://mthreads.com/product/S5000"
+                },
+                {
+                  "name": "人民财讯 · 27日22:21",
+                  "url": "https://finance.eastmoney.com/a/202612273965286113.html"
+                },
+                {
+                  "name": "摩尔线程 · 三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636387.PDF"
+                }
+              ]
+            },
+            {
+              "name": "北京移动",
+              "code": "",
+              "product": "京芯智算中心一期",
+              "business": "把成批计算卡组成集群，为教育、能源等行业客户提供算力。",
+              "impact": "能否持续收取足够的服务费，决定扩建是否划算。满载数据来自设备商。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "人民财讯 · 27日22:21",
+                  "url": "https://finance.eastmoney.com/a/202612273965286113.html"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "人民财讯 · 27日22:21",
+              "url": "https://finance.eastmoney.com/a/202612273965286113.html"
+            },
+            {
+              "name": "摩尔线程 · S5000产品规格",
+              "url": "https://mthreads.com/product/S5000"
+            },
+            {
+              "name": "MUSA大会 · 分时议程",
+              "url": "https://www.bagevent.com/event/9290649"
+            },
+            {
+              "name": "摩尔线程 · 三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636387.PDF"
+            },
+            {
+              "name": "摩尔线程 · 股价与成交量",
+              "url": "https://stockanalysis.com/quote/sha/688795/history/"
+            },
+            {
+              "name": "摩尔线程 · 市值与收入",
+              "url": "https://stockanalysis.com/quote/sha/688795/"
+            },
+            {
+              "name": "沐曦股份 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/688802/history/"
+            },
+            {
+              "name": "沐曦股份 · 市值与收入",
+              "url": "https://stockanalysis.com/quote/sha/688802/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "《胜利女神：妮姬》｜元旦新角色能把老玩家留多久？",
+          "summary": "北京时间28日07:37，苹果游戏畅销榜上，《妮姬》在日本排第45、韩国第68。先记这两个起点，等元旦多萝西新角色上线，再看付费热度能否跨过首日。",
+          "chain": "玩家为角色和时装付费，Level Infinite负责发行，开发商SHIFT UP按协议取得收入。《妮姬》占公司前三季收入的74.6%，但苹果排名看不到安卓和电脑端付费。",
+          "valuation": "按24日约1.69万亿韩元市值估算，除以2025年收入约为5.7倍，换成截至9月的近四季收入约为7.9倍。三季度《妮姬》收入同比降20.6%，只看去年收入容易低估现在的估值倍数。",
+          "sentiment": "10月29日四周年更新后，韩媒报道日韩曾登顶，但29日股价涨1.02%，30日回落0.51%。截至12月24日近5日涨2.30%，近20日涨6.25%，当日成交量为此前5日均量的1.21倍。",
+          "trigger": "12月31日先看剧情更新，1月1日再看新角色。1月2日至4日每天北京时间早上同一时段对照两地榜单，若两地连续三天进入前十，再查付费是否持续。",
+          "invalid": "若只在首日冲榜，三天内就回到更新前附近，更像老玩家集中消费。即便进入前十，也要等公司披露收入才能确认改善。",
+          "entities": [
+            {
+              "name": "SHIFT UP",
+              "code": "462870.KS",
+              "product": "《胜利女神：妮姬》《剑星》",
+              "business": "韩国游戏开发商，靠游戏内容和持续更新获得收入。",
+              "impact": "新角色能带回多少持续付费玩家，直接影响核心产品收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "发行方 · 开发与发行分工",
+                  "url": "https://www.levelinfinite.com/game/goddess-of-victory-nikke/"
+                },
+                {
+                  "name": "SHIFT UP · 2026年前三季财报",
+                  "url": "https://financialfilings.com/filings/shift-up-corporation/interim-quarterly-report/2026/76204477/"
+                }
+              ]
+            },
+            {
+              "name": "Level Infinite",
+              "code": "",
+              "product": "《妮姬》全球发行",
+              "business": "腾讯旗下游戏发行品牌，负责版本推广和用户运营。",
+              "impact": "需要比较新增付费与获客成本，线下联动的门店数无法代替游戏收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "发行方 · 新年版本公告",
+                  "url": "https://www.gamespress.com/en-GB/GODDESS-OF-VICTORY-NIKKE-RINGS-IN-2027-WITH-THE-RETURN-OF-DOROTHY-NEW-"
+                },
+                {
+                  "name": "发行方 · 开发与发行分工",
+                  "url": "https://www.levelinfinite.com/game/goddess-of-victory-nikke/"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "发行方 · 新年版本公告",
+              "url": "https://www.gamespress.com/en-GB/GODDESS-OF-VICTORY-NIKKE-RINGS-IN-2027-WITH-THE-RETURN-OF-DOROTHY-NEW-"
+            },
+            {
+              "name": "苹果日本区 · 游戏畅销榜（动态）",
+              "url": "https://itunes.apple.com/jp/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "苹果韩国区 · 游戏畅销榜（动态）",
+              "url": "https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "SHIFT UP · 2025年报",
+              "url": "https://financialfilings.com/filings/shift-up-corporation/annual-report/2026/32974462/"
+            },
+            {
+              "name": "SHIFT UP · 2026年前三季财报",
+              "url": "https://financialfilings.com/filings/shift-up-corporation/interim-quarterly-report/2026/76204477/"
+            },
+            {
+              "name": "ChosunBiz · 周年活动与三季度销售",
+              "url": "https://biz.chosun.com/it-science/ict/2026/11/10/FARVQK5PKBFS3CHHE4QH2WARX4/"
+            },
+            {
+              "name": "SHIFT UP · 日线与成交量",
+              "url": "https://stockanalysis.com/quote/krx/462870/history/"
+            },
+            {
+              "name": "SHIFT UP · 市值",
+              "url": "https://stockanalysis.com/quote/krx/462870/financials/ratios/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "比亚迪｜城市领航免费，能让海豚少打多少折？",
+          "summary": "5月预告、27日晚开始分批推送，天神之眼C的城市辅助驾驶按计划落地。所谓150亿元是按300万辆、每套5,000元估算的选装价值，不能当成新增收入或已损失利润。",
+          "chain": "老车主免费升级。对新买家，若同样预算能多一项实用功能，经销商就可能少让价也能成交。要验证的是单车利润能否改善，不能把整车销量直接当成软件付费人数。",
+          "valuation": "25日比亚迪收74.70元，滚动市盈率21.52倍，略高于长城汽车的20.29倍。比亚迪三季度扣非利润同比增25.25%，前三季仅增2.51%，还要看改善能否延续。",
+          "sentiment": "截至25日近20日跌1.88%，近5日涨0.34%，长城近5日涨2.97%。比亚迪25日成交量为此前5日均量的1.11倍，发布前未见明显抢跑。兑现的是功能承诺，股价反应要等今天开盘。",
+          "trigger": "本周对比首批海豚、宋Pro与后续批次车型在同城的实际优惠，剔除置换补贴。1月初查12月产销，11月新能源车销量50.02万辆只是基准，月底才升级，整月销量不能归功于它。",
+          "invalid": "若同款车仍靠扩大折扣换订单，或车主很少使用城市领航，就不能指望免费升级改善定价。现有车型也不能靠这次升级实现L3自动驾驶。",
+          "entities": [
+            {
+              "name": "比亚迪",
+              "code": "002594.SZ",
+              "product": "海豚智驾版、宋Pro、天神之眼C",
+              "business": "向消费者销售新能源汽车，给符合条件的车辆分批推送辅助驾驶软件。",
+              "impact": "首批车型能否在少降价的情况下卖得动，比功能覆盖多少老车主更重要。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "比亚迪 · 海豚智驾版",
+                  "url": "https://prod2.byd.com/cn/ocean-home/models/haitun/haitun-zhijia"
+                },
+                {
+                  "name": "每日经济新闻 · 车型和升级批次",
+                  "url": "https://www.nbd.com.cn/articles/2026-12-27/4688549.html"
+                },
+                {
+                  "name": "比亚迪 · 11月产销快报",
+                  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120103291.pdf"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "财联社 · 5月承诺与12月发布",
+              "url": "https://www.cls.cn/detail/2573784"
+            },
+            {
+              "name": "每日经济新闻 · 车型和升级批次",
+              "url": "https://www.nbd.com.cn/articles/2026-12-27/4688549.html"
+            },
+            {
+              "name": "比亚迪 · 11月产销快报",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120103291.pdf"
+            },
+            {
+              "name": "比亚迪 · 三季度报告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF"
+            },
+            {
+              "name": "比亚迪 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002594/history/"
+            },
+            {
+              "name": "比亚迪 · 估值",
+              "url": "https://stockanalysis.com/quote/she/002594/"
+            },
+            {
+              "name": "长城汽车 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/601633/history/"
+            },
+            {
+              "name": "长城汽车 · 估值",
+              "url": "https://stockanalysis.com/quote/sha/601633/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-28 08:39",
+  "generatedAt": "2026-12-28 08:39"
+}
