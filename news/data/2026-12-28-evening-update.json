@@ -1,0 +1,146 @@
+{
+  "issue": "2026-12-28-evening",
+  "baseGeneratedAt": "2026-12-28 17:11 CST",
+  "label": "夜间增补",
+  "note": "《超自然行动组》再预告一款时装，苹果中国区游戏畅销榜20:36仍排第42，与16:36相同。未核到京芯追加采购或韩国工作室自费续订数据，保留原三项判断。社区只收录可核对的公开原帖。",
+  "sections": [
+    {
+      "id": "extra",
+      "title": "晚间跟进｜算力、游戏与金油",
+      "items": [
+        {
+          "title": "美国数据中心许可记录增83%，一栋楼就可能有19笔",
+          "summary": "20:24，Tom’s Hardware援引MLQ统计，截至12月24日有2,080笔记录，去年为1,138笔。达拉斯一栋四层机房从8月起就有至少19笔，布线、管道、冷却可分别申报。弗吉尼亚州劳登县11月还暂缓了部分项目表决。判断设备需求要看接电和装机进度。",
+          "sources": [
+            {
+              "name": "Tom’s Hardware · 统计范围与达拉斯案例",
+              "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects"
+            },
+            {
+              "name": "劳登县 · 申请仍可提交，部分表决暂缓",
+              "url": "https://www.loudoun.gov/Archive/ViewFile/Item/15495"
+            }
+          ]
+        },
+        {
+          "title": "《超自然行动组》又公开一套时装，档期仍是31日零点",
+          "summary": "17:40后复查官网，新增“无心·无面之子”的设计展示，官网标注28日，未列发布时分。它和“埃及女王”同在绘梦厅登场。两套时装可能争同一笔预算，先看活动后的畅销榜能否连续走强。",
+          "sources": [
+            {
+              "name": "游戏官网 · 无面之子",
+              "url": "https://www.chaoziran.com/news/956"
+            },
+            {
+              "name": "游戏官网 · 埃及女王",
+              "url": "https://www.chaoziran.com/news/954"
+            },
+            {
+              "name": "苹果中国区游戏畅销榜 · 动态",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            }
+          ]
+        },
+        {
+          "title": "海湾遇袭统计覆盖七艘船，布油仍在90.80美元附近",
+          "summary": "18:25，OilPrice汇总24日以来海湾及周边海域七艘遇袭船只，含此前报道，不能累加。21:25布油近月连续报价90.72美元，较24日结算低0.08美元。21:24纽约明年2月期金报每盎司3,601.40美元，跌1.24%。两者均为盘中价，尚缺装船量持续下降的证据。",
+          "sources": [
+            {
+              "name": "OilPrice · 事件统计范围",
+              "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html"
+            },
+            {
+              "name": "金融时报 · 布伦特连续合约",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=Brent+Crude+Oil"
+            },
+            {
+              "name": "InsiderFinance · 期金分合约报价",
+              "url": "https://insiderfinance.io/commodity-prices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "horizon",
+      "title": "前沿跟进｜AI、游戏与数学",
+      "items": [
+        {
+          "title": "强版BSD猜想有了独立机器核查，覆盖到哪一步？",
+          "summary": "昨晚跟踪的是预印本。Shoal团队28日披露，截至27日23:26，已比对OpenAI这组11个目标中的3个，检查命题和所用公理，并用Nanoda检查这三份导出的证明。Lean默认内核当次完整重跑未完成，数学界对整篇证明的审查仍待跟进。",
+          "sources": [
+            {
+              "name": "Shoal · 28日核查说明",
+              "url": "https://shoal.club/news/strong-bsd-replay/"
+            },
+            {
+              "name": "Shoal · 三项检查记录",
+              "url": "https://shoal.club/shoal/birch-swinnerton-dyer?stage=387"
+            },
+            {
+              "name": "OpenAI · 预印本及配套文件",
+              "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026"
+            }
+          ]
+        },
+        {
+          "title": "PlayStation写入AI训练用途，能否推断玩家语音已被使用？",
+          "summary": "补查今天09:10的报道。索尼日本站把修订日期列为9月29日，美日政策均写明可能用个人信息开发和训练模型。条款没有列出实际训练集。游戏团队想复用玩家语音，还得逐项核对自己的采集说明和授权范围。",
+          "sources": [
+            {
+              "name": "索尼日本 · 修订通知",
+              "url": "https://www.playstation.com/ja-jp/legal/update-notice/"
+            },
+            {
+              "name": "PlayStation · 日本政策",
+              "url": "https://www.playstation.com/ja-jp/legal/privacy-policy/"
+            },
+            {
+              "name": "PlayStation · 美国政策",
+              "url": "https://www.playstation.com/en-us/legal/privacy-policy/"
+            },
+            {
+              "name": "机核 · 28日报道",
+              "url": "https://www.gcores.com/articles/224079"
+            }
+          ]
+        },
+        {
+          "title": "三星电竞面板标出1,100Hz，高分辨率下是多少？",
+          "summary": "三星显示27日预告，今晚20:50外媒跟进。将于明年1月CES展示的27英寸面板有两档，高分辨率模式600Hz，高刷新模式1,100Hz。后者对应的分辨率尚待确认。看射击游戏实测时，记得同时看显卡实际帧率和输入延迟。",
+          "sources": [
+            {
+              "name": "三星显示 · 双模式规格",
+              "url": "https://global.samsungdisplay.com/31509"
+            },
+            {
+              "name": "Tom’s Hardware · 28日报道",
+              "url": "https://www.tomshardware.com/monitors/samsung-preps-first-1-100-hz-qd-oled-panel-for-ces-2027-new-lineup-also-includes-5k-and-ultrawide-displays"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区观点核对｜光纤和光缆的利润差距",
+      "items": [
+        {
+          "title": "锋芒研社谈光纤反弹，行业利润能说明哪一步？",
+          "summary": "补录17:16韭研公社盘后帖。作者认为还要看集采价格、出货量和回款。国家统计局在27日09:30已公布，前11个月光纤制造利润同比增长6.6倍，光缆制造增长1.7倍。两者利润增速差距很大，核对公司业绩时要先拆出它卖的是光纤还是成品光缆。",
+          "sources": [
+            {
+              "name": "锋芒研社 · 28日原帖",
+              "url": "https://www.jiuyangongshe.com/a/k25gt6hndv"
+            },
+            {
+              "name": "国家统计局 · 27日工业利润解读",
+              "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261227_1966159.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-28 21:39",
+  "generatedAt": "2026-12-28 21:39"
+}
