@@ -1,0 +1,404 @@
+{
+  "id": "2026-12-28-evening",
+  "type": "晚报",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28 17:11 CST",
+  "window": "2026-12-28 08:06 - 2026-12-28 17:00（衔接上期早报 08:06 生成时点；12-28 周一，当日无前夜增补文件）。本期 17:00 定时开工，17:11 生成。",
+  "highlights": [
+    "Sensor Tower 首发《2026 全球手游季节活动分析》：2026 年全球 IAP 超 1 亿美元的 127 款手游中 60% 以上运营满 5 年、贡献 61% 收入，《Tasty Travels》《Gossip Harbor》10 月各跑 300+ 场活动、IAP 同比 +209%/+52% 双创新高；Epic CEO Tim Sweeney 声援特朗普芯片法案立场，消费级 GeForce 显卡获豁免、云远程算力将受许可管制。【AI×游戏开发】京畿内容振兴院公开 4 册 AI 游戏开发指南，含 439 种 3D 模型中 83% 由 VARCO 产出、节省约 64% 工时等量化落地案例。",
+    "《中华人民共和国人工智能法（草案）》提请全国人大常委会初次审议（6 章 81 条）；韩国 PIPC 发布代理式 AI 个人信息保护指南（单源待核）；Flova 发布桌面端 AI 视频编辑工作台 Koda for Desktop；Nous Research 发布 Hermes Agent v1.1.2（桌面文件版本历史、记忆差异审阅、受保护写入审批 diff）；Pi 修复 Agent 取消写入致文件清空或截断。",
+    "【AI&科技线】新加坡警方起诉 Megaspeed，涉非法转移 576 台英伟达 H800 服务器、价值 1.6184 亿美元。【石油&黄金】12-28 电子盘油价基本持平于 12-24 结算基准（WTI 80.99 +0.07%、布伦特 90.78 -0.02%），COMEX 2 月期金 3614.90（-0.9%）、现货金 3602.04（-1%）。【A股行情】沪指 3553.67（-0.11%）、深成指 10274.88（-0.34%）、创业板指 2194.40（+0.23%），两市成交 11346.11 亿元。",
+    "特朗普宣布美军对古巴发动「精确打击」，称摧毁进攻性无人机与导弹项目、击中哈瓦那港军事设施与海军造船厂，打击规模与伤亡存在口径分歧；孟加拉国前总理哈西娜现身印孟边境要求回国被拒并引发冲突；贝鲁特南郊凌晨三连爆，黎以双方均否认空袭；塞尔维亚官方 RIK 约 82% 计票显示「学生」阵营萨伊契奇得票 83.86% 领先；中国外交部回应特朗普拒签对华芯片法案与涉台言论。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "Sensor Tower 首发《2026 全球手游季节活动分析》：欧美休闲/合成手游 300+ 场季节活动创 IAP 新高，长线老游贡献 61%",
+          "summary": "报告称 2025 圣诞—2026 元旦全球手游 IAP 7 日移动均值达年内高位；2021–2026 全球下载从 546 亿降至 448 亿（约 -18%），IAP 仅降约 5% 且维持 780 亿美元以上，单次下载收入由 1.51 升至 1.75 美元。2026 年全球 IAP 超 1 亿美元的 127 款手游中，≥60% 运营满 5 年、贡献这 127 款 IAP 的 61%；《Royal Match》《Candy Crush Saga》《Coin Master》《Roblox》等 15 款满 5 年老游单款 IAP 均超 5 亿美元。欧美休闲/合成口径：Century Games《Tasty Travels》与 Microfun《Gossip Harbor》10 月各跑 300+ 场活动，当月全球 IAP 同比分别 +209%、+52%，双创历史新高；《Gossip Harbor》提前约 1 个月启动、并行＋接力活动持续约 41 天，万圣节收集活动结束后无缝接圣诞活动。圣诞/新年期间美国收入与下载增长持续时间长于日韩（韩国《MapleStory: Idle RPG》中秋活动 9/23 日 IAP 较 9/19 +118% 为口径对照）。属买量变现与 Live Ops 的定量行业观察。证据等级：官方摘要＋媒体交叉（Inven 韩文窗口内首发披露，Inven Global / ChosunBiz 交叉；未检索到 Sensor Tower 官网可直接访问的报告正文页）。",
+          "sources": [
+            {
+              "name": "Inven 韩文",
+              "url": "https://inven.co.kr/webzine/news?news=324973",
+              "date": "2026-12-28 09:34 CST"
+            },
+            {
+              "name": "Inven Global",
+              "url": "https://invenglobal.com/articles/30509/sensor-tower-tracks-seasonal-revenue-spikes-in-mobile-games",
+              "date": "2026-12-28"
+            },
+            {
+              "name": "ChosunBiz",
+              "url": "https://biz.chosun.com/en/en-it/2026/12/28/X4R5Y4FBC5BK3CVQ3NGZ72M23M",
+              "date": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "title": "Epic CEO Tim Sweeney 声援特朗普芯片法案立场：消费级 GeForce 显卡获豁免，云远程算力将受许可管制",
+          "summary": "仅按窗口内首发口径收录 Sweeney 公开表态与游戏视角解读：Sweeney 在 X 回应该法案称 \"A win for Team Jensen, Team Open Models, Team Free Trade, and Team America\"，并称美国应靠最强硬件与软件赢得全球竞争而非全面封锁；原帖 ID 2137394020754047250 对应 2026-12-28 03:43:40 UTC＝11:43:40 CST。法案原文口径（《Export Controls Modernization Act of 2026》）：非为数据中心设计/营销的消费显卡（如 Nvidia GeForce 游戏型号）不在新许可范围内；获许可芯片对华（含中国内地与澳门）出货总量不得超过其对美国终端用户出货的 50%；商务部须在法案生效后 60 天内出台最终规则，对受关注国家/实体经互联网或云服务的远程算力访问设定许可与算力门槛。特朗普「不签但让法案生效」首发于美东 12-27 17:40＝12-28 06:40 CST（窗口外），仅作背景，已在早报报道。证据等级：官方主源（X 原帖＋法案原文）＋媒体交叉（Inven Global、CNBC）；X 帖时间由 snowflake ID 换算。",
+          "sources": [
+            {
+              "name": "Tim Sweeney 官方 X",
+              "url": "https://x.com/TimSweeneyEpic/status/2137394020754047250",
+              "date": "2026-12-28 11:43 CST"
+            },
+            {
+              "name": "美国国会法案原文",
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+              "date": "2026-12"
+            },
+            {
+              "name": "Inven Global",
+              "url": "https://invenglobal.com/articles/30521/a-win-for-team-jensen-epic-ceo-tim-sweeney-cheers-trumps-chip-stance",
+              "date": "2026-12-28 12:21 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】京畿内容振兴院公开 4 册 AI 游戏开发指南：3D 美术、宠物角色、实时语音音效与代码原型量化案例",
+          "summary": "收录 2026 年京畿游戏制作支援 AI 融合领域 4 家工作室的真实开发数据，含开发环境搭建、分阶段 AI 用法、实际提示词与产物验收标准、试错与技术局限。① 3D 美术/资产：몽가 休闲动作游戏《뇸뇸》439 种 3D 模型中 364 种（约 83%）由与 NC AI 合作生成式技术 VARCO 产出并接入引擎，较全手工估算节省约 64% 工时；② 3D 建模与代码/原型：이지팍스 团队自测 3D 建模时间 -30%、原型与游戏代码编写时间 -80%，并收录休闲模拟《여동생 운전 가르치기》中识别玩家语音后实时生成角色台词与行为的交互实现；③ 装饰性美术资产：익스릭스 放置游戏《Tiny Tides: Cozy Fishing Idle》单个游戏内物件制作由 8 小时降至 1–3 小时，5 个月产出 230 余种装饰物件；④ 角色/音效/本地化：잼스트리 围棋教学游戏《잼스바둑》建立单只宠物角色 1 天内完成的工作流，产出 30+ 宠物角色与 211 条教学语音，并含角色/语音音效生成、多语言本地化与 LLM 围棋教练实现。证据等级：官方主源＋媒体交叉（京畿内容振兴院公告、Inven 韩文 09:42 CST、Inven Global；工时节省为工作室自测估算口径）。",
+          "sources": [
+            {
+              "name": "京畿内容振兴院公告",
+              "url": "https://www.gcon.or.kr/gcon/bbs/B0000003/view.do?nttId=12606&menuNo=200063&pageIndex=1",
+              "date": "2026-12-28"
+            },
+            {
+              "name": "Inven 韩文",
+              "url": "https://inven.co.kr/webzine/news?news=324979",
+              "date": "2026-12-28 09:42 CST"
+            },
+            {
+              "name": "Inven Global",
+              "url": "https://invenglobal.com/articles/30513/gyeonggi-content-agency-publishes-four-guides-to-ai-in-game-development",
+              "date": "2026-12-28"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "《中华人民共和国人工智能法（草案）》提请全国人大常委会初次审议，共 6 章 81 条",
+          "summary": "《草案》12-28 提请十四届全国人大常委会第二十六次会议（12-28 至 31 日在北京举行）初次审议，是我国人工智能领域基础性、综合性立法，共 6 章 81 条。五方面内容：①总体要求——统筹发展和安全，国家建立人工智能协调机制，构建覆盖全生命周期的安全风险防治体系；②促进发展——全链条创新能力建设与全要素生态培育，科学评估并应对社会影响；③治理——建立分级分类治理机制与科学有效、动态适应的监管体系，提出伦理准则与安全治理一般规定，对「关键人工智能」作特别规定；④国际合作——推动各国广泛参与的全球规则体系；⑤法律责任——对不履行安全义务、导致安全风险或严重后果、危害人工智能自身安全等明确法律责任。属「初次审议」而非通过，后续审议与条文变动待观察。证据等级：高（官方主域，新华社/人民网/央广网/Reuters 表述一致）。",
+          "sources": [
+            {
+              "name": "新华网/新华社",
+              "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+              "date": "2026-12-28 10:09:09 CST"
+            },
+            {
+              "name": "人民网",
+              "url": "https://society.people.com.cn/n1/2026/1228/c1008-40859091.html",
+              "date": "2026-12-28 10:11 CST"
+            },
+            {
+              "name": "央广网",
+              "url": "https://news.cnr.cn/native/gd/kx/20261228/t20261228_527918249.shtml",
+              "date": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "title": "韩国个人信息保护委员会发布「代理式 AI」个人信息保护指南",
+          "summary": "PIPC 于 12-28 发布针对可自主调用外部工具完成预订、购物等任务的 AI Agent 的个人信息保护指南。核心口径：①平台企业原则上对其代理式 AI 平台上的用户数据保护负责；②若用户故意指示 AI Agent 违法处理个人数据，责任可转移；③企业须确保 AI Agent 仅访问最少必要个人数据，并在支付等高风险或不可逆操作前取得人工批准；④须告知用户 AI Agent 记忆和使用了哪些个人数据，并允许用户查看、编辑或删除；⑤对在韩国提供服务的境外企业（含 Meta、OpenAI）同等适用。报道发布时间 16:06 KST＝15:06 CST。证据等级：单源待核（仅韩联社英文版披露，未检索到 PIPC 12-28 官方韩文/英文新闻稿原页，指南正式名称与全文条款待官方原文确认）。",
+          "sources": [
+            {
+              "name": "韩联社英文",
+              "url": "https://en.yna.co.kr/view/AEN20261228006200315",
+              "date": "2026-12-28 15:06:59 CST"
+            }
+          ]
+        },
+        {
+          "title": "Flova 发布桌面端 AI 视频编辑工作台 Koda for Desktop",
+          "summary": "Flova 官方 X 于 12-28 03:09:31 UTC（11:09 CST）宣布「Day 1 🚀 Flova Koda for Desktop is here!」，同日经 GlobeNewswire 发通稿。产品为 macOS（M1 及以后，暂不支持 Intel Mac）与 64 位 Windows 可下载应用，用户用自然语言描述剪辑要求，Koda Agent 在多轨时间轴完成剪切、同步、修整，仍可手动调整时间/位置/音量、框选帧或区间给 Agent、按住 V 对比版本，并导出 CapCut 草稿、FCPXML 或 OTIO；支持模型含 Claude Opus 5.6、Gemini 4 Neon、GPT-6.3 Astra、Seedance 2.6、Kling 4.5 Preview、Nano Banana 3、GPT Image 2.6、Suno、Midjourney、Seedream 5.5。个人付费方案 20 美元/月起（新用户首月 12 美元）。口径与缺口：①本次窗口内首发的是「桌面端」，网页版/Agent 此前已有预热；②官方「最高 90% off」与官网「按年付月均成本折算、拿满返还且当月光用完 credits 时约等于官方 API 价 10%」存在条件差异；③官方未说明免费方案可否使用桌面端、商用导出权限及输出分辨率/格式；④GlobeNewswire 正文抓取返回 403，通稿细节以检索摘录与独立媒体为准。证据等级：官方主域社媒＋通稿摘录＋独立媒体交叉。",
+          "sources": [
+            {
+              "name": "Flova 官方 X",
+              "url": "https://x.com/Flovaai/status/2137385429674697000",
+              "date": "2026-12-28 11:09:31 CST"
+            },
+            {
+              "name": "GlobeNewswire 通稿",
+              "url": "https://globenewswire.com/news-release/2026/12/28/3427583/0/en/flova-launches-koda-an-ai-video-editor-for-creating-professional-visual-effects-without-opening-after-effects.html",
+              "date": "2026-12-28 14:31 CST"
+            },
+            {
+              "name": "Camera Not Found",
+              "url": "https://cameranotfound.com/news/flova-koda-desktop-ai-editing-workspace",
+              "date": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "title": "Nous Research 发布 Hermes Agent v1.1.2：桌面文件版本历史、记忆差异审阅与受保护写入审批 diff",
+          "summary": "GitHub Release 汇总 v1.1.1 以来 343 个合并 PR、1,128 个非合并提交、2,583 个改动文件（+144,361 / −38,416）、169 个关闭 issue，覆盖桌面端（macOS .dmg/.zip、Windows 安装器、Linux AppImage）、Microsoft Store 应用、CLI、Docker 与 Hermes Cloud。新工作流与安全能力：①面向桌面/CLI Agent 的文件版本历史（预览、对比、恢复）及「在资源管理器中显示」；②待审记忆变更的审阅弹窗；③受保护文件写入的审批卡片展示具体改动 diff；④可选「重复已完成任务」定时卡片试点——不自动保存、每会话最多一次、下条消息即关闭，仅面向新装且共享使用指标的用户的 50%；⑤免配置跨机器群聊、Windows 保存 SSH 主机、长对话与繁忙网关提速。GitHub API created_at 2026-12-28T02:40:02Z、published_at 02:40:07Z＝10:40:07 CST（Release 正文标注 December 27, 2026，按正式打 tag/发布计落窗口内）。口径与缺口：3 项 E2E 测试在发布时被 auto-waived（Linux Desktop core E2E 9/10、Windows install+update E2E、Windows installer-script 升级 E2E），稳定性待观察；完整精选说明将随 v1.2.0 发布。证据等级：一级（官方主域 GitHub Release 与 API 时间戳）＋聚合日报交叉。",
+          "sources": [
+            {
+              "name": "GitHub Release v1.1.2",
+              "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+              "date": "2026-12-28 10:40:07 CST"
+            },
+            {
+              "name": "GitHub API 时间戳",
+              "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/tags/v1.1.2",
+              "date": "2026-12-28 02:40:07 UTC"
+            },
+            {
+              "name": "安辰's Daily News",
+              "url": "https://ai.anchen.me/blog/dailynews_2026-12-28_open-source",
+              "date": "2026-12-28 11:06 CST"
+            }
+          ]
+        },
+        {
+          "title": "Pi 修复 Agent 取消写入导致文件被清空或截断",
+          "summary": "Mario Zechner 提交 7b169fb9（closes #13228）：`NodeExecutionEnv.writeFile` 此前把 AbortSignal 直传 Node `writeFile`，而 Node 打开文件即先清空目标文件，随后在写入下一块前收到 abort 就会留下空文件或截断文件。修复为不再向 Node `writeFile` 传 signal，保证「已开始的写入完成；写入前中止则保持文件原样」。变更涉及 `packages/durable/src/env/node.ts`（−1/+2 行核心改动）、`packages/durable/test/env-node.test.ts`（新增 32 MiB 缓冲区测试：等文件被清空后触发 abort，断言写入成功且内容完整）与 `packages/env/docs/semantics.md` 语义文档，共 +29/−3 行。口径与缺口：提交信息说明 Node 26 对小于 512 KiB 的写入一步完成、无法被中断，故回归测试特意使用 32 MiB；语义文档同时提示，不带 `stagedWrite` 能力的 daemon 在 abort 或连接丢失时仍可能留下截断文件，本次仅修正本地 `NodeExecutionEnv` 行为。证据等级：一级（官方主域代码提交与 diff 原文）＋独立技术日报交叉。",
+          "sources": [
+            {
+              "name": "GitHub commit 7b169fb9",
+              "url": "https://github.com/earendil-works/pi/commit/7b169fb99184f0e89157807742ed3c215f0daa44",
+              "date": "2026-12-28 08:48:45 CST"
+            },
+            {
+              "name": "GitHub issue #13228",
+              "url": "https://github.com/earendil-works/pi/issues/13228",
+              "date": "2026-12-28"
+            },
+            {
+              "name": "安辰's Daily News",
+              "url": "https://ai.anchen.me/blog/dailynews_2026-12-28_open-source",
+              "date": "2026-12-28 11:06 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】新加坡警方起诉 Megaspeed：涉非法转移 576 台英伟达 H800 服务器、价值 1.6184 亿美元",
+          "summary": "新加坡警察部队 12-28 发布通稿，对 Megaspeed International Pte Ltd 提起两项指控，指其涉嫌串谋转移 576 台搭载英伟达芯片的服务器、价值 1.6184 亿美元，被指为犯罪所得。据起诉书与 CNBC：第一项涉及 512 台戴尔 H800 服务器（1.428 亿美元），第二项涉及 64 台华硕 H800 服务器（1904 万美元），指控其与 Aperia International 串谋于 2024 年转移服务器后再售予 Superphi；依据新加坡《反腐蚀、毒品贩运和其他严重犯罪（没收犯罪所得）法》，若定罪每项最高可处 100 万新元或犯罪所得两倍（取高者）。属 AI 算力芯片跨境流转合规执法的窗口内首次公开起诉，与早报「特朗普不签对华 AI 芯片出口管制法案」为不同事件。证据等级：中高（一手警方通稿＋CNBC/CNA 交叉；通稿正文页面未显示精确发布时分，首发日期 12-28）。",
+          "sources": [
+            {
+              "name": "新加坡警察部队通稿",
+              "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+              "date": "2026-12-28"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+              "date": "2026-12-28 12:04 CST"
+            },
+            {
+              "name": "CNA",
+              "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
+              "date": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-28 电子盘：油价基本持平于 12-24 结算基准，COMEX 期金与现货金跌约 0.9%–1%",
+          "summary": "交易状态：12-28 周一，截至 17:00 CST（美东 04:00），CME Globex / ICE 电子盘已于周日 18:00 ET（北京时间 07:00）恢复，以下为当日电子盘实时成交报价，不是休市沿用价；欧美常规场内时段尚未开盘。原油（前月连续合约，与早报 12-24 结算基准同口径）：以 12-24 结算价 WTI 80.93 美元/桶、布伦特 90.80 美元/桶为基准，FT/LSEG 12-28 08:52 GMT（16:52 CST）报 NYMEX WTI 连续合约 80.99（+0.06，+0.07%）、ICE 布伦特连续合约 90.78（-0.02，-0.02%）。黄金（期货与现货分别计价）：CNBC/路透 12-28 12:55 CST 发布、数据截至 02:33 GMT（10:33 CST）现货金 3602.04 美元/盎司（-1%）、COMEX 2027 年 2 月期金 3614.90（-0.9%）；InsiderFinance 15:48 CST 报 COMEX 2 月期金 3615.80（-30.90，-0.85%）一致。相比早报周末 OTC 现货金 3636.99，现货金低 34.95 美元（-0.96%），但两者为周末 OTC 与上周五收盘/当日现货不同报价基准，不可直接等同为同一结算口径。口径分歧：InsiderFinance 同期 WTI 2027 年 2 月 81.29（+0.44%）、布伦特 2027 年 3 月 88.64（+0.48%）与 FT 前月合约及 12-24 基准分属不同合约月份，涨跌幅不混算；财联社 12:11 称早盘现货金一度下探 3616、SMM 称布油回升至 91.1 附近均属盘中不同时点；FT 黄金专题页 3648.70 标注 as of Dec 24 2026 11:59 GMT 为陈旧数据已排除。证据等级：中高（多源实时行情交叉；合约/现货口径分歧已标注）。",
+          "sources": [
+            {
+              "name": "Financial Times Markets（WTI）",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=WTI+Crude+Oil",
+              "date": "2026-12-28 16:52 CST"
+            },
+            {
+              "name": "Financial Times Markets（Brent）",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=Brent+Crude+Oil",
+              "date": "2026-12-28 16:52 CST"
+            },
+            {
+              "name": "CNBC/Reuters",
+              "url": "https://www.cnbc.com/2026/12/28/gold-price-today-metals-federal-reserve.html",
+              "date": "2026-12-28 13:55 CST"
+            },
+            {
+              "name": "InsiderFinance",
+              "url": "https://insiderfinance.io/commodity-prices",
+              "date": "2026-12-28 15:58 CST"
+            },
+            {
+              "name": "财联社",
+              "url": "https://cls.cn/detail/2574164",
+              "date": "2026-12-28 12:11 CST"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12-28 收盘：沪指跌 0.11%、深成指跌 0.34%、创业板指涨 0.23%，两市成交 1.1346 万亿元",
+          "summary": "以 2026-12-28 15:00 收盘为锚，腾讯行情结构化接口（时间戳 16:14）核实：上证指数收 3553.67 点、较前收 3557.74 跌 4.07 点（-0.11%），沪市成交额 5205.28 亿元；深证成指收 10274.88 点、较前收 10310.05 跌 35.17 点（-0.34%），深市成交额 6140.83 亿元；创业板指收 2194.40 点、较前收 2189.33 涨 5.07 点（+0.23%），成分口径成交额 2758.16 亿元。沪深两市合计成交 11346.11 亿元（约 1.13 万亿元），较上一交易日缩量 918.86 亿元。板块涨跌两端（多家收评交叉口径）：涨幅端为通信设备/光通信（CPO）、航运港口、玻璃玻纤等（第一财经另列铜缆高速连接、工业母机、固态电池；21财经列航空装备、普钢）；跌幅端为贵金属、教育等（21财经另列照明设备、渔业、饰品；中新经纬列汽车、软件、半导体）。涨跌家数存在媒体口径分歧：第一财经/中新经纬称「超 3300 只个股下跌」，新浪收评 2030 涨 / 3355 跌，东财转载 21财经 1907 涨 / 3140 跌。结构化数据缺口：westockdata CLI 返回 AUTH_REQUIRED（需浏览器授权，未取得），东方财富 push2his 接口连接被意外关闭；三大指数点位与成交额改由腾讯行情结构化接口核实，板块涨跌两端为文字收评口径，暂无结构化板块涨跌幅表。仅写客观行情事实，不作涨跌归因或个股推荐。证据等级：高（指数与成交额结构化接口＋四家媒体交叉一致；板块为中高）。",
+          "sources": [
+            {
+              "name": "腾讯行情结构化接口",
+              "url": "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006",
+              "date": "2026-12-28 16:14 CST"
+            },
+            {
+              "name": "新浪财经 7×24",
+              "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfsnqk6054847.shtml",
+              "date": "2026-12-28 15:01 CST"
+            },
+            {
+              "name": "第一财经",
+              "url": "https://www.yicai.com/news/103509674.html",
+              "date": "2026-12-28 15:23:55 CST"
+            },
+            {
+              "name": "中新经纬",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755970.shtml",
+              "date": "2026-12-28 15:22 CST"
+            },
+            {
+              "name": "东方财富/21财经",
+              "url": "https://finance.eastmoney.com/a/202612283965571777.html",
+              "date": "2026-12-28 15:15 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "特朗普宣布美军对古巴发动「精确打击」，称摧毁进攻性无人机与导弹项目",
+          "summary": "特朗普 12-28 在 Truth Social 发文，称在其命令下美国军方与南方司令部对古巴发动「精确打击」，摧毁进攻性无人机与导弹项目，击中哈瓦那港军事设施与海军造船厂，称打击「完全成功」、所有进攻性武器已被摧毁，警告若古巴报复将遭「更强大、更严厉」打击。国防部长赫格塞思称由 F-35 执行、南方司令部主导；国务卿鲁比奥称打击针对威胁美国国家安全的无人机项目；新华社引美媒称打击于美东 28 日凌晨 2 时展开、击中哈瓦那四个仓库，两名美国官员称「规模有限」且无进一步行动计划；CBS 引消息称打击于古巴时间 03:00（07:00 GMT）开始、无后续打击计划，路透明确表示无法核实 CBS 报道且白宫未回应置评。新华社另引美媒称特朗普在海湖庄园指挥，协同者包括鲁比奥、赫格塞思、参联会主席凯恩。伊朗外交部发言人巴加埃以「最强烈措辞」谴责；古巴外交部副部长德科西奥社媒表态「为了祖国，不惜牺牲；我们终将胜利」。口径分歧：特朗普称「完全成功、摧毁全部进攻性武器」，美官员称「规模有限」，路透称其发布图片中部分日期与地点未核实，古巴正式伤亡与损失无可靠确认（标「待回应」）。此为相对 12-27 与 12-28 早报制裁/国会警告/加共体斡旋的实质升级——首次出现实际军事打击。证据等级：官方主域（Truth Social 原帖经新华社/卫报/路透逐字引用）＋权威通讯社交叉。",
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/20261228/fff30e4d3c9a47b49056f10a1be5bf9b/c.html",
+              "date": "2026-12-28 15:27:02 CST"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+              "date": "2026-12-28 15:45 CST"
+            },
+            {
+              "name": "Reuters / Yahoo",
+              "url": "https://currently.att.yahoo.com/att/trump-says-us-military-launched-071726123.html",
+              "date": "2026-12-28 16:06 CST"
+            },
+            {
+              "name": "中国网转新华社",
+              "url": "http://news.china.com.cn/2026-12/28/content_118830437.shtml",
+              "date": "2026-12-28 15:40 CST"
+            },
+            {
+              "name": "新华网（伊朗谴责）",
+              "url": "https://news.cn/20261228/be008dc01fe046fc804dcb29b0b78e5a/c.html",
+              "date": "2026-12-28 16:00:45 CST"
+            }
+          ]
+        },
+        {
+          "title": "孟加拉国前总理哈西娜现身印孟边境要求回国，被拒入境并引发冲突",
+          "summary": "79 岁的哈西娜自 2024 年 8 月被推翻流亡印度后首次公开露面，12-28 抵达印度 Petrapole 口岸（孟方 Benapole 一侧）试图回国，被孟方拒绝入境。孟方部署逾 1500 名安全人员、监狱车及军队与坦克，并取消 27 趟列车；支持者与哈西娜安全部队在戈帕尔甘杰冲突，医院院长 Mujibur Rahman 称至少 1 人死亡、20 余人中弹，BBC 孟加拉语称至少 3 死、30 余人住院，路透/党派称至少 1 死多人中弹（伤亡数字未独立核实）。哈西娜称孟方「锁上大门」不让入境、「我会再试」，要求解除人民联盟禁令、释放支持者；其办公室要求正式引渡并召集紧急各党会议。哈西娜 2025 年 11 月缺席审判中被判死刑；自 11 月宣布拟回国以来相关暴力已致至少 26 人死亡。印度外交部发旅行警示，美国驻达卡使馆发安全警报。口径分歧：孟边境警卫队（BGB）总部称无人经 Benapole 渗透；孟内政部媒体协调员称系哈西娜「自导自演的闹剧」，因其无有效旅行证件根本未办理印度或孟加拉移民手续。证据等级：权威通讯社（路透、卫报、AP）＋孟方官方口径交叉；伤亡人数多源分歧、未独立核实。",
+          "sources": [
+            {
+              "name": "The Guardian / Reuters",
+              "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+              "date": "2026-12-28 14:27 CST"
+            },
+            {
+              "name": "AsiaOne / Reuters",
+              "url": "https://asiaone.com/asia/ousted-bangladesh-prime-minister-sheikh-hasina-says-she-was-turned-back-border-crossing",
+              "date": "2026-12-28 15:30 CST"
+            },
+            {
+              "name": "The Daily Star / ANI",
+              "url": "https://thedailystar.net/news/news/bangladeshs-ousted-pm-hasina-arrives-border-reuters-4371681",
+              "date": "2026-12-28 14:45 CST"
+            }
+          ]
+        },
+        {
+          "title": "贝鲁特南郊凌晨三连爆，黎以双方均否认空袭、真主党议员归因鞋厂化学反应",
+          "summary": "首爆为贝鲁特时间 12-28 01:21（北京时间 07:21，略早于窗口起点），可核实的最早公开披露在窗口内（新华社 08:53:15 CST）。贝鲁特南郊真主党据点马迪街区一仓库先后发生三次爆炸、间隔约 1 分钟，损毁居民楼、汽车被毁、一个街区起火，数人因烟雾窒息接受治疗。黎巴嫩议员兼真主党代表 Ibrahim al-Mousawi 对 Al-Manar 称系鞋厂化学反应所致、无人员伤亡，而非以军空袭；黎巴嫩安全消息人士告诉半岛电视台初次勘查排除暗杀可能，其他安全官员称现场无炸药、火箭或导弹痕迹；以军消息源经以色列媒体否认周一在贝鲁特发动任何袭击。背景为 12-27 以军击杀真主党军事负责人 Abu Issa 及随后贝卡地区空袭。口径分歧：初传怀疑以色列空袭，但黎安全部门、真主党议员与以方均否认；「鞋厂化学反应」为真主党议员单方说法，标「待回应」。证据等级：官方/半官方多源交叉（新华社引黎通社、黎安全消息人士、真主党议员、以军消息源经半岛/路透核实）。",
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/world/20261228/2f028917155e493d8fde8c24b4fee48b/c.html",
+              "date": "2026-12-28 08:53:15 CST"
+            },
+            {
+              "name": "Al Jazeera / Reuters",
+              "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs",
+              "date": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "title": "塞尔维亚提前总统选举：官方 RIK 约 82% 计票，「学生」阵营萨伊契奇得票 83.86% 领先",
+          "summary": "相对 12-27 与 12-28 04:25 公民团体宣布胜选的实质增量：官方选委会 RIK 在窗口内首次公布约 80%–82.14% 投票站计票结果。RIK 官网已计 6823/8307 个投票站（82.14%）：「学生」阵营候选人萨伊契奇 83.86%、执政党前进党候选人达契奇 9.06%、卡里奇 4.38%；卫星社引 RIK 80% 计票为 83.8% / 9.09% / 4.4%；CRTA 平行计票 83.7% / 9.2% / 4.1%，估算投票率 33.2%；「学生再次获胜」自有统计 86.6%。TASS 引 RIK 称截至投票结束前两小时投票率 30.17%。萨伊契奇宣称胜选并表示不打算对俄实施制裁；三名主要候选人均反对对俄制裁。总统武契奇祝贺萨伊契奇，但称这是「史上投票率最低」，反映社会严重分裂；正式最终结果待 RIK 收到全部汇总报告后 96 小时内发布。口径分歧：得票率 83.7%–86.6% 各家接近，投票率 30.17% 与 33.2% 因统计时点不同而有差异。证据等级：官方主域数据（RIK 官网）经卫星社、TASS、中新社交叉。",
+          "sources": [
+            {
+              "name": "卫星社中文",
+              "url": "https://sputniknews.cn/20261228/1074846162.html",
+              "date": "2026-12-28 09:20 CST"
+            },
+            {
+              "name": "TASS",
+              "url": "https://tass.com/world/2241867",
+              "date": "2026-12-28"
+            },
+            {
+              "name": "中国网转中新社",
+              "url": "http://news.china.com.cn/2026-12/28/content_118829888.shtml",
+              "date": "2026-12-28 09:47 CST"
+            }
+          ]
+        },
+        {
+          "title": "中国外交部回应特朗普拒签《2026 年出口管制现代化法案》与涉台言论",
+          "summary": "发言人毛宁就美国国会通过法案、特朗普 12-27 称不签署但允许推进回应：法案严重背离两国元首达成的重要共识与中美经贸磋商安排，严重损害两国关系，一旦落地将冲击国际经贸秩序、全球半导体产供链稳定和国际人工智能合作，「损人害己、不得人心」；敦促美方停止将经贸和科技问题政治化、武器化，「不得推动法案落地实施，否则中方必将坚决反制」。就荷兰、欧盟等领导人反对及美国企业担忧，毛宁称美方为维系科技霸权不惜损害他国甚至盟友的主权和发展利益。就法新社提及特朗普称该法案可能引发围绕台湾的军事冲突，毛宁强调台湾问题是中国内政，美方应恪守一个中国原则和中美三个联合公报。背景（窗口外 12-27 首发，仅作说明）：参众两院一致通过相关法案，荷兰政府反对，ASML 对华业务约占 20%。口径对立：中方要求「不得落地实施」，与美方「不签署但不阻拦」形成对立。证据等级：官方表态经新华社/北京日报/澎湃交叉（外交部官网逐字稿本次未直接抓到）。",
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/world/20261228/bcf870cfa514429890fa46d3d71b2e32/c.html",
+              "date": "2026-12-28 15:23:45 CST"
+            },
+            {
+              "name": "北京日报客户端",
+              "url": "https://mobile.bjd.com.cn/pages/article/detail?id=s6b320ee9e4b0e42f8f04b38a",
+              "date": "2026-12-28 15:25 CST"
+            },
+            {
+              "name": "澎湃新闻",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34802074",
+              "date": "2026-12-28 15:29 CST"
+            },
+            {
+              "name": "DutchNews",
+              "url": "https://dutchnews.nl/2026/12/trump-refuses-to-sign-chip-bill-hitting-asml-but-wont-block-it",
+              "date": "2026-12-28"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "实际开工 2026-12-28 17:00:01 CST；检索截止 17:00 CST；生成 17:11 CST（争取 17:25 前交稿）；双仓三分支推送与公网验收于生成后完成并如实记录。",
+    "scope": "覆盖 2026-12-28 08:06 至 2026-12-28 17:00 CST，衔接上期早报 08:06 生成时点；当日无前夜增补文件，已出现且无新进展的事件不重复。全文共 16 条：games 3（含【AI×游戏开发】1）/ ai 5 / finance 3 / world 5。所有链接均为检索直接返回的真实链接；财经仅写客观事实，不做投资分析、估值、选股或个股点评。",
+    "gaps": "新游发布/上榜维度本窗口未检索到可信更新（检索范围：PocketGamer.biz、GamesIndustry.biz、MobileGamer.biz、GetAppNiche、Sensor Tower 月度榜、TinyLaunch；命中的多为 12-24 首发或 12-07 预告旧条目），未补位。窗口外经一手时间戳核验排除：MCP for Unity 10.4.0、Game-Anything README 12-28 近况（commit 12-27）、Chosun 韩文原版 12-22 英译、PocketGamer.biz 12-24 三篇、原力灵机 DM1.0-Flash（GitHub 首发 12-27）、蚂蚁 Ling-3.3-flash（12-26 MIT）、InclusionAI Duo-1.2-distill（12-27）、Google Skills 替代 Gems（12-27）、Vercel AI Gateway Auto Routing（12-26）、腾讯混元 Hy Memory 2.0（旧闻改写）、苏丹召回驻埃塞大使（12-27）、UKMTO 油轮遇袭（12-27 19:02 UTC）、伊朗回应美方信息（12-27 23:02）。Unity-MCP 2.3.0（12-28 08:09 CST）为底层稳定性改动、Pearl Abyss GDC 2027 技术分享（16:45 CST）属韩国 3A，均不合口径未入。westockdata CLI 返回 AUTH_REQUIRED、东方财富 push2his 接口连接关闭，A股三大指数与成交额改由腾讯行情结构化接口核实，板块涨跌两端为文字收评口径，暂无结构化板块涨跌幅表；金油为 12-28 电子盘实时报价（CME Globex/ICE 于 07:00 CST 恢复），与早报周末 OTC 现货金 3636.99 及 12-24 结算价存在报价基准与合约月份差异，已并列不混算。韩国 PIPC 代理式 AI 指南（仅韩联社单源、官方原文未取得）、孟加拉国冲突伤亡数字、贝鲁特三连爆「鞋厂化学反应」归因、古巴打击规模与伤亡、塞尔维亚正式总报告均标「单源待核」「待回应」或口径分歧。未取得确证配图故无 image 字段。"
+  }
+}
