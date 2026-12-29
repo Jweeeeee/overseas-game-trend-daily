@@ -1,0 +1,186 @@
+{
+  "issue": "2026-12-29-evening",
+  "baseGeneratedAt": "2026-12-29 17:11 CST",
+  "label": "夜间更新",
+  "note": "新增清洁机器人补贴细则、腾讯小元安卓上架、鸿蒙新游下载进展和《超自然行动组》上新前榜位。未核到摩尔线程新卡售价、长鑫新增订单或弹珠赛的付费变化，保留原三项研判。社区仅列可核对的帖子，未核到口罩哥、奥特之父、mr dang 和史诗级韭菜今天相关的原帖。时间均为北京时间。",
+  "sections": [
+    {
+      "id": "extra",
+      "title": "晚间跟进｜消费、游戏与油价",
+      "items": [
+        {
+          "title": "扫地机卖3000元能补450元，卖5000元能补多少？",
+          "summary": "12月29日18:45已见政策报道。两部门公布的2027年标准把扫地、擦窗机器人列入补助范围，个人购买按售价补15%，每件最多500元，每人每类限一件。5000元的机器只能补500元，实际优惠10%。比较品牌受益程度，先看哪些主销机型能吃满15%，再看当地何时能领。",
+          "sources": [
+            {
+              "name": "国家发改委、财政部通知",
+              "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261229_1410919.html"
+            },
+            {
+              "name": "附件·品类和上限",
+              "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf"
+            },
+            {
+              "name": "东方财富·18:45",
+              "url": "https://qhweb.eastmoney.com/news/202612293966910779.html"
+            }
+          ]
+        },
+        {
+          "title": "《愤怒的小鸟》回归，鸿蒙玩家已可提前下载",
+          "summary": "19:15，IT之家确认《愤怒的小鸟：经典归来》已上架华为应用市场，实测可用华为账号登录。Rovio制作、金山世游代理的国服计划30日10:00开服。明晚可对照苹果中国区游戏免费榜和畅销榜。若只有免费榜冲高，老玩家回来尝鲜的证据更强，持续付费仍待验证。",
+          "sources": [
+            {
+              "name": "IT之家·鸿蒙登录实测",
+              "url": "https://www.ithome.com/1/049/354.htm"
+            },
+            {
+              "name": "中国区 App Store",
+              "url": "https://apps.apple.com/cn/app/id6780719132"
+            }
+          ]
+        },
+        {
+          "title": "《超自然行动组》上新前，先记下畅销榜第46位",
+          "summary": "苹果中国区 iPhone 游戏畅销榜29日20:33更新时，《超自然行动组》排第46。官网预告31日零点在绘梦厅推出“小黄·埃及女王”。届时可对照上新后首晚和次晚的同一时段，区分集中消费与持续升温。名次也受其他游戏活动影响，不能直接换算流水。",
+          "sources": [
+            {
+              "name": "苹果中国区游戏畅销榜 · 动态",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "游戏官网·绘梦厅预告",
+              "url": "https://www.chaoziran.com/news/954"
+            }
+          ]
+        },
+        {
+          "title": "美油跌回80美元下方，下午的涨幅已回吐",
+          "summary": "FT Markets 同一报价页显示，WTI原油从16:51的每桶80.93美元降至21:22的79.77美元，相差1.16美元，日涨跌幅由上涨1.30%转为下跌0.15%。这是延迟报价，单凭这段回落无法确认供应风险已解除。黄金未核到同一时点的可靠报价，沿用原刊时点。",
+          "sources": [
+            {
+              "name": "FT Markets·WTI动态报价",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=WTI+Crude+Oil"
+            },
+            {
+              "name": "当日晚报·下午行情",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-29-evening.json"
+            }
+          ]
+        },
+        {
+          "title": "补录｜Steam新作多了约六成，卖到千美元的有多少？",
+          "summary": "29日10:00，日本4Gamer整理VG Insights估算。截至20日，今年Steam新作约3.2万款，比去年全年多约58%。但仅约28%的付费新作本体销售额达到1000美元，晚发售的作品积累销售的时间更短。对用AI加快制作的团队，先看试玩后有多少人愿意付费。现有数据无法把新作激增归因于AI。",
+          "sources": [
+            {
+              "name": "4Gamer·统计口径与图表",
+              "url": "https://www.4gamer.net/games/038/G003821/20261221034/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "horizon",
+      "title": "前沿跟进｜AI应用、算力与通信",
+      "items": [
+        {
+          "title": "腾讯小元扩到安卓，订好餐厅还能不能改？",
+          "summary": "小元25日已登陆苹果商店。29日19:41报道确认，小米、华为、vivo等应用商店也已上架，仍需邀请码。腾讯在苹果端0.6.10版加入餐厅改期、取消和状态查询，下单前要用户确认。真正考验助手的是临时改期后，餐厅和手机能否同时显示正确的预约。",
+          "sources": [
+            {
+              "name": "腾讯·苹果商店版本记录",
+              "url": "https://apps.apple.com/cn/app/%E5%B0%8F%E5%85%83-%E4%BD%A0%E7%9A%84%E4%B8%AA%E4%BA%BAai/id6826061699"
+            },
+            {
+              "name": "IT之家·安卓上架进展",
+              "url": "https://www.ithome.com/1/049/362.htm"
+            }
+          ]
+        },
+        {
+          "title": "把48片硅片竖起来，离336GB显存还有多远？",
+          "summary": "东京大学12月15日披露研究，29日20:30外媒跟进。研究团队把48片测试硅片竖放，验证单条连接可跑到6.4Gb/s。单组84GB、每秒3.1TB是设计估算，336GB还要拼四组。样机未用真正的存储芯片，接下来要看带电读写、散热和量产良率。",
+          "sources": [
+            {
+              "name": "东京大学·原始披露",
+              "url": "https://www.u-tokyo.ac.jp/focus/en/press/z0508_00483.html"
+            },
+            {
+              "name": "Tom’s Hardware·样机与估算",
+              "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy"
+            }
+          ]
+        },
+        {
+          "title": "6G试验传了40公里，手机能用上50Gb/s吗？",
+          "summary": "18:12披露的中国电信研究院与中兴通讯试验中，50Gb/s指基站设备之间的光纤传输能力。北京实验室测得单个终端下行超过10Gb/s、上行超过1.4Gb/s。较远的基站有望沿用现有光模块方案，能否节省建设费用还要看外场测试和采购规格。",
+          "sources": [
+            {
+              "name": "IT之家·转述中国电信研究院",
+              "url": "https://www.ithome.com/1/049/328.htm"
+            }
+          ]
+        },
+        {
+          "title": "卫星太阳翼收起再展开，什么时候用得上？",
+          "summary": "20:22，IT之家转述昇帆科技消息，企业称已在轨验证柔性太阳翼重复展收，未披露具体试验日期。在轨维修时，收起太阳翼能给机械臂腾出空间。接下来要看反复折叠后的发电能力和机构寿命，单次任务还回答不了这两个问题。",
+          "sources": [
+            {
+              "name": "IT之家·转述昇帆科技",
+              "url": "https://www.ithome.com/1/049/391.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区观点核对｜机器人热度从哪来",
+      "items": [
+        {
+          "title": "清洁机器人有补贴，人形机器人也能算进去吗？",
+          "summary": "韭研公社“不服就干”19:08转载的观点把家庭清洁和人形机器人放在一起看。对照政策附件，科沃斯的扫地、擦窗机器人及石头科技G30S Ultra扫地机属于文件列举的品类，文件未列人形机器人。科沃斯半年报引用的国内扫地机器人零售量同比下降4.6%。补贴落地后，要看销量能否回升，同时留意商家是否收回原有折扣。",
+          "sources": [
+            {
+              "name": "不服就干·转载帖",
+              "url": "https://www.jiuyangongshe.com/a/6dc181137fc84442a0b15ca28454db35"
+            },
+            {
+              "name": "国家补助品类表",
+              "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf"
+            },
+            {
+              "name": "科沃斯半年报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225493227.PDF"
+            },
+            {
+              "name": "石头科技半年报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497305.PDF"
+            }
+          ]
+        },
+        {
+          "title": "机器人白天已走强，晚间消息能解释多少？",
+          "summary": "“腾飞进阶之旅”19:32的复盘把网络安全和机器人列为市场情绪回暖时同步走强的题材，作者披露持有相关标的。收盘报道证实两边都有多股涨停。清洁机器人补贴目前可核实到的报道时间在收盘后，无法据此解释白天涨停。下一步看消费端相关公司与工业零件股的表现是否分化。",
+          "sources": [
+            {
+              "name": "腾飞进阶之旅·原帖",
+              "url": "https://www.jiuyangongshe.com/a/k279zc9sec"
+            },
+            {
+              "name": "新华财经·收盘记录",
+              "url": "https://www.cnfin.com/yw-lb/detail/20261229/4515217_1.html"
+            },
+            {
+              "name": "政策报道时间",
+              "url": "https://qhweb.eastmoney.com/news/202612293966910779.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-29 21:37",
+  "generatedAt": "2026-12-29 21:37"
+}
