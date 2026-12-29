@@ -1,0 +1,222 @@
+{
+  "issue": "2026-12-29-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "今早最值得核实的是摩尔线程能否说清首批客户和交付时间。长鑫还缺采购方表态，做游戏广告则要先算商用授权和重做成本。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "摩尔线程｜十万卡是设计规模，首批谁付钱？",
+          "summary": "昨晚21:35已有四款新品报道，今早补看公司公告。十万卡集群仍待商业验证，四款产品都在接洽客户，尚未产生销售收入。",
+          "chain": "云厂商要训练大模型，可以采购配有 S6000 的服务器。做视频生成的团队更在意 T1000 每花一元能做出多少秒合格视频，这决定云厂商能否收回设备成本。",
+          "valuation": "按12月28日市值除以近四季收入，摩尔线程约37.5倍，低于沐曦的44.9倍。摩尔线程三季度单季扣除非经常性损益后赚了2007万元，前三季扣非仍亏1.31亿元，估值已包含很高的增长预期。",
+          "sentiment": "大会已预热多轮。28日摩尔线程跌3.90%，近5日跌9.09%，当日成交量为前5日均量的0.74倍。沐曦同期5日跌12.88%，收盘都早于晚间披露。",
+          "trigger": "今天09:30看大会开场，14:30看国产芯片部署专场。最有分量的信号是客户亲自说明采购规模、交付日期和实际使用成本。",
+          "invalid": "如果只演示峰值性能，或拿上一代 S5000 的案例说明新品销量，就不能上调收入预期。",
+          "entities": [
+            {
+              "name": "摩尔线程",
+              "code": "688795.SH",
+              "product": "MTT S6000 训练卡、T1000 推理卡",
+              "business": "向数据中心提供训练模型、生成视频等任务所需的芯片和系统。",
+              "impact": "首批客户从试用走向付费验收，才有机会贡献销售收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "摩尔线程新品公告",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+                },
+                {
+                  "name": "摩尔线程三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636387.PDF"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "摩尔线程新品公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+            },
+            {
+              "name": "MUSA 大会议程",
+              "url": "https://www.bagevent.com/event/9290649"
+            },
+            {
+              "name": "IT之家昨晚报道",
+              "url": "https://m.ithome.com/html/1048773.htm"
+            },
+            {
+              "name": "摩尔线程三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636387.PDF"
+            },
+            {
+              "name": "摩尔线程历史行情",
+              "url": "https://stockanalysis.com/quote/sha/688795/history/"
+            },
+            {
+              "name": "摩尔线程市值与营收",
+              "url": "https://stockanalysis.com/quote/sha/688795/"
+            },
+            {
+              "name": "沐曦历史行情",
+              "url": "https://stockanalysis.com/quote/sha/688802/history/"
+            },
+            {
+              "name": "沐曦市值与营收",
+              "url": "https://stockanalysis.com/quote/sha/688802/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "长鑫存储｜移出一张名单，客户会追加内存订单吗？",
+          "summary": "北京时间28日21:45，美国联邦公报预公开文件显示，美方决定将长鑫存储移出1260H名单，同时保留重新列入的可能。文件没有给出客户恢复采购的证据。",
+          "chain": "如果服务器厂商此前因这张名单暂停评估长鑫内存，现在可能重启测试。从测试到批量采购，还要过兼容性、价格和交货能力三关。",
+          "valuation": "长鑫科技28日收36.44元，按近四季每股收益计约17.2倍市盈率。假设每股利润回落两成，股价不动，市盈率也会升至约21.5倍。这是周期压力测试，未预测内存价格。",
+          "sentiment": "美方这次调整的是6月公布的名单。28日长鑫科技跌1.46%，近5日跌10.02%，当日成交量为前5日均量的0.76倍。消息在收盘后公开，尚无盘面验证。",
+          "trigger": "先核对美国当地29日正式刊文，再看原先观望的客户是否公开恢复认证、给出采购承诺。",
+          "invalid": "若采购仍受其他条件约束，或客户原本就没停过下单，这次变化未必带来额外销量。",
+          "entities": [
+            {
+              "name": "长鑫存储技术有限公司",
+              "code": "",
+              "product": "服务器等设备使用的内存芯片",
+              "business": "参与长鑫集团的内存技术研发，是美方文件点名的企业。",
+              "impact": "移出名单可能减少部分客户的顾虑，仍需买方确认。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "美国联邦公报预公开件",
+                  "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
+                },
+                {
+                  "name": "长鑫存储中英文名称对照",
+                  "url": "https://www.cxmt.com/uploadfile/2023/0627/20230627045214432.pdf"
+                },
+                {
+                  "name": "长鑫科技披露子公司关系",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649688.PDF"
+                }
+              ]
+            },
+            {
+              "name": "长鑫科技",
+              "code": "688825.SH",
+              "product": "DDR5 内存、手机用 LPDDR 系列",
+              "business": "旗下包括全资子公司长鑫存储，集团研发和销售内存产品。",
+              "impact": "只有新增销售和实际毛利才能改善上市公司业绩。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "长鑫科技披露子公司关系",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649688.PDF"
+                },
+                {
+                  "name": "长鑫产品目录",
+                  "url": "https://www.cxmt.com/"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "美国联邦公报预公开件",
+              "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
+            },
+            {
+              "name": "长鑫存储中英文名称对照",
+              "url": "https://www.cxmt.com/uploadfile/2023/0627/20230627045214432.pdf"
+            },
+            {
+              "name": "长鑫科技披露子公司关系",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649688.PDF"
+            },
+            {
+              "name": "长鑫产品目录",
+              "url": "https://www.cxmt.com/"
+            },
+            {
+              "name": "长鑫科技历史行情",
+              "url": "https://stockanalysis.com/quote/sha/688825/history/"
+            },
+            {
+              "name": "长鑫科技滚动市盈率",
+              "url": "https://stockanalysis.com/quote/sha/688825/"
+            },
+            {
+              "name": "长鑫科技三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649723.PDF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "游戏广告｜MAGI-2 能下载，游戏公司能免费用吗？",
+          "summary": "今天凌晨公开的许可写明，营利机构即使只在内部评测 MAGI-2，也需要另行取得书面授权。游戏团队不能直接把它按零授权费算进买量预算。",
+          "chain": "游戏发行商为能投放的广告付费。做十个版本只选中两条，另外八条的算力和美术返工也得摊进这两条。",
+          "valuation": "比较新旧工具时，用授权分摊、算力和人工的总成本除以通过审核的成片数。授权报价和合格率都未知，暂时无法估计能为游戏公司增加多少利润。",
+          "sentiment": "同日适配让人看到了降本空间，但实测有局限。vLLM 用8张 B300 生成同一段10秒视频，换低精度后显存峰值降约48%，耗时仅从113.36秒降到111.58秒，每种配置只测一次。",
+          "trigger": "下次看游戏团队用同一脚本反复测试后，能否在角色不走样、审核通过率不降的前提下，降低每条可投广告的成本。",
+          "invalid": "若授权费和废片重做吃掉节省的算力费用，显存降幅再大，广告预算也省不下来。",
+          "entities": [
+            {
+              "name": "Sand AI",
+              "code": "",
+              "product": "MAGI-2 视频生成与编辑模型",
+              "business": "提供能按文字和参考画面生成视频的模型权重。",
+              "impact": "企业自建服务要谈授权，实际付费客户和价格尚待披露。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Sand AI 模型卡与许可",
+                  "url": "https://huggingface.co/sand-ai/MAGI-2"
+                }
+              ]
+            },
+            {
+              "name": "Higgsfield",
+              "code": "",
+              "product": "在线生成视频的 MAGI-2.5",
+              "business": "提供另一版本的在线创作工具，供创作者直接生成视频。",
+              "impact": "比较外购与自建成本时需单独核对平台费用和广告使用权，不能套用 MAGI-2 权重条款。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Higgsfield 产品页",
+                  "url": "https://higgsfield.ai/magi/2-5"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "Sand AI 模型卡与许可",
+              "url": "https://huggingface.co/sand-ai/MAGI-2"
+            },
+            {
+              "name": "vLLM 实测与限制",
+              "url": "https://vllm.ai/blog/2026-12-29-magi2-day0"
+            },
+            {
+              "name": "Higgsfield 产品页",
+              "url": "https://higgsfield.ai/magi/2-5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-29 08:40",
+  "generatedAt": "2026-12-29 08:40"
+}
