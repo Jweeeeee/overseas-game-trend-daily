@@ -1,0 +1,410 @@
+{
+  "id": "2026-12-29-morning",
+  "type": "早报",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29 08:07 CST",
+  "window": "2026-12-28 17:11 - 2026-12-29 08:00（衔接上期晚报 17:11 生成时点，并核对 12-28 前夜增补 cutoff 21:39）。本期 08:00 定时开工，08:07 生成。",
+  "highlights": [
+    "Cypher Games 完成 7,500 万美元 B 轮（2026 土耳其最大单笔融资）；PocketGamer.biz《Mobile Mavens 2027 预测》指向获客/留存与 DTC 商店；Supersonic CEO 首次详述 4,000 万美元出售逻辑与 AI 供应暴涨下的测试经济；【AI×游戏开发】turntable-person 两段转台视频直出带骨骼/表情/LOD 的 GLB 角色，HKUDS/Game-Anything 合并为 19 工具统一 Harness。",
+    "Sand AI 开源 482B 参数 MAGI-2 视频模型（vLLM Day-0）且 Higgsfield 同步独家上线 MAGI-2.5；Reflection AI 公布 Beam 1.0 推理效率方案，1M 上下文最小部署由 8×B300 降至 4×B300；OpenAI 推出 iPhone/iPad 版 Codex Cloud 预览；Claude Desktop 移除 Umber Finch 设备元数据扫描模块，公司称系打击账号转售的小范围测试、未读聊天内容。",
+    "【AI&科技线】美国防部将长鑫存储 CXMT 移出 Section 1260H 清单（程序性移出、采购禁令仍自 2027-12-23 生效）；摩尔线程盘后公告拟在 MUSA 开发者大会发布四款新产品（尚未形成销售收入）。【石油&黄金】12-29 07:00 电子盘复市，WTI 80.14–80.17（较 12-28 结算 79.89 +0.31%～+0.35%）、布伦特 3 月 87.90（较 88.22 -0.36%）、现货金 3605.72（较 3594.45 +0.31%）；westock CLI AUTH_REQUIRED，改由具名通讯社与行情页抓取。早报无【A股行情】。",
+    "古巴宣布与美国断交、正式通报 1 人受伤无死亡，特朗普称「远未结束」；安理会定于 12-29 就古巴召开紧急会议（中俄请求），美国会「事前是否获通知」引爆战争权力争议；普京承认俄巡航导弹因技术故障误入芬兰领空并致歉；加沙战争死亡人数达 75,000；也门摩卡港据报遭沙特空袭，胡塞两方口径 10+ 死与 3 死冲突。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "Cypher Games 完成 7,500 万美元 B 轮，目标 2027 年三款游戏进全球 Top 50",
+          "summary": "伊斯坦布尔休闲/物理消除手游工作室 Cypher Games 宣布完成 7,500 万美元 B 轮，The Raine Group 与 MIT Investment Company（MITIMCo）领投/共同领投，Play Ventures、e2vc 参投；累计融资 1.19 亿美元（2025-10 A 轮 3,000 万美元）。主力产品为物理击碎解谜《Royal Smash》与《Angry Birds Smash》，另有社交三消《Match Squad》；《Royal Smash》近期排美国 Google Play 前 3、App Store 前 15（未给具体日期与榜别）。员工一年内由 55 人增至 95 人；CEO Anıl Şimşek 称资金用于扩队与扩张现有游戏，目标 2027 年至少 3 款进全球 Top 50。Dealroom 称其为 2026 年土耳其最大融资轮（超过 2026-05 Grand Games 的 7,000 万美元 B 轮）。证据等级：二级域四方交叉（Swipeline 独家首发＋Dealroom＋Mobidictum＋交易律所 Wilson Sonsini）；公司主域未见独立公告，排名与「最大轮」为「近期」/数据库口径。",
+          "sources": [
+            {
+              "name": "Swipeline（首发独家）",
+              "url": "https://swipeline.co/ozel-haber-cypher-games-seri-b-turunda-75-milyon-dolar-yatirim-aldi/",
+              "date": "2026-12-28 18:46 CST"
+            },
+            {
+              "name": "Dealroom News",
+              "url": "https://dealroom.co/news/185076-cypher-games-raises-75m-series-b-t-rkiye-s-biggest-2026-round/",
+              "date": "2026-12-28 19:39 CST"
+            },
+            {
+              "name": "Mobidictum",
+              "url": "https://mobidictum.com/cypher-games-75m-series-b-the-raine-group-mit/",
+              "date": "2026-12-28 20:29 CST"
+            }
+          ]
+        },
+        {
+          "title": "PocketGamer.biz《Mobile Mavens 2027 预测·第二部分》：欧美休闲大厂高管集中指向获客/留存与 DTC 商店",
+          "summary": "Zynga 移动 EVP Yaron Leyvand 判断开发门槛下降使常青产品更重要；King 首席商务官 Rodrigo Vaz da Silva 称行业从「试验 AI」转向用 AI 做玩家体验；SayGames CTO Andrei Sokal 预计 AI 驱动开发量数倍增长、发行商价值转向分发与识别；Nordcurrent CMO Ada Mockute Jaime 称广告产能过剩但用户注意力仍只有约 3 秒；Appcharge CSO David Stelzer 给出 2025 年移动 DTC 约 170 亿美元、占全球移动内购约 15%，预计 2027 年升至约 25%、头部 live-ops 发行商超 50%，解谜/休闲/策略正快速接入网页商店；Values Value 称可玩广告业务受「Claude 分钟级生成 HTML5 playable」冲击。证据等级：二级域全文（具名高管预测，非既成事实；DTC 数字出自 Appcharge 一方，单源厂商口径待核）。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/the-mobile-mavens-games-industry-predictions-for-2027-part-2/",
+              "date": "2026-12-28 18:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "Supersonic CEO 首次详述 4,000 万美元出售逻辑：AI 供应暴涨下休闲手游测试经济与回本周期改变",
+          "summary": "Deconstructor of Fun 播客发布对 Supersonic CEO Igor Bereslavski 的 56 分钟专访：Unity 以 4,000 万美元现金将 Supersonic（150 款游戏、60 亿下载、约 2 亿美元年收入）卖给 Tripledot，而 2026-02 Scopely 对仅 1 款早期游戏、20 人的 Loom Games 估值超 10 亿美元；Bereslavski 归因于平台公司 P&L 与游戏发行「按用户批次先投入后回收」的结构冲突。AI 使近 6 个月 iOS 新游发布量增约 120%、Android 增约 70%、首次发行商增 80%，预计 2027 年测试原型数增至 4 倍，但日收入 10 万美元级爆款命中率约 1/1,000；分成账为每 100 美元收入商店 15、UA 约 60、发行商约 15、开发者约 10；回本周期由超休闲时代 3–7 天拉长至 90–180 天，规模化时 CPI 可能突然升至 35 美元。证据等级：一手访谈（节目分发页＋逐字稿摘要交叉）；Unity→Tripledot 交易本身为年内旧闻，经营数字系 CEO 单人口述、未经财报核实，标「单源待核」。",
+          "sources": [
+            {
+              "name": "Deconstructor of Fun（Podfollow）",
+              "url": "https://podfollow.com/deconstructor-of-fun/episode/d174404c07e6b5682fd744f2fde6c7863f0bad45/view",
+              "date": "2026-12-28 23:00 CST"
+            },
+            {
+              "name": "Pod by Fabulous 逐字稿摘要",
+              "url": "https://www.thefabulous.co/pod/deconstructor-of-fun/why-unity-sold-supersonic-for-only-40-million/",
+              "date": "2026-12-29 00:21 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】turntable-person：两段 360° 转台视频直出带骨骼/表情/LOD 的游戏可用 GLB 角色",
+          "summary": "MIT 开源项目 kesusugar/turntable-person（源自真实游戏项目生产技能）把两段 360° 转台视频（身体/面部各约 12 秒、3:4）转为引擎可用 GLB：近景 48,000–55,000 三角形、含骨骼、6 个动作、14 个表情、眨眼，远景 `_low` 版 ≤8,700 三角形，单文件 ≤5.6 MB。工作流 12 阶段写入 SKILL.md：Google GNM Head 拟合头部 → 贴合正面照片线条（误差 1 像素内）→ 铺正面照片作皮肤 → 顺发向发片 → 在真实游戏场景（小尺寸、阴影、夜间）判定通过；Godot 4.5.1 为可选集成而非强依赖。GitHub API 显示窗口内首个提交 0fdb019（00:30 CST）与第二个提交 564f8a8（00:41 CST，引擎无关化）。落地环节：角色概念/转台设定 → 3D 头模与贴图 → 骨骼绑定、动作与表情、远近景 LOD 性能预算。证据等级：官方主域全文（README/SKILL.md＋API 提交时间戳）；三角形数/表情数/体积为作者自报，未见第三方复测。",
+          "sources": [
+            {
+              "name": "GitHub 主仓库",
+              "url": "https://github.com/kesusugar/turntable-person",
+              "date": "2026-12-29 00:30 CST"
+            },
+            {
+              "name": "GitHub Commits API",
+              "url": "https://api.github.com/repos/kesusugar/turntable-person/commits",
+              "date": "2026-12-29 00:41 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】HKUDS/Game-Anything 19 工具统一 Harness，接入 WebGL2 特效、操作绑定与增量构建",
+          "summary": "香港大学数据智能实验室（HKUDS/Game-Anything，MIT）README_zh.md 标「2026-12-29」更新，将 12-28 新增的 5 项 Workshop 工具与 8 项专业制作工具合并为 19 项工具统一 Harness：①特效设计提供 30 种 WebGL2 特效按需自动选取（如给已有游戏加流星雨并保留原操作）；②UI/交互自动绑定 Web 触控按钮与重置回调；③音效/配音与本地化交接（台词时长、缺字、字幕溢出、录音驱动口型、对白压低环境声）；④关卡/数值与玩法验证（限时活动、NPC 行为树、3D 物理 12 次撞击 1,000 分并在 30/60/120 Hz 复测、云存档）；⑤`ga project bind` 支持 Godot/Unity/Unreal 预览与回滚，10,000 项资产构建仅重编 4 项，《山谷邮差》分区剔除使提交三角形减少 38%。12-28 记录另含 24 款游戏实测与同种子 416 局对照（玩法优化 AI 392 胜 vs 原策略 376 胜）。注意 Unreal 侧仅验证源码修改与回滚、尚未编译运行，所有实测数字为项目自报。证据等级：官方主域全文（README_zh.md＋主分支提交时间戳 00:10–00:29 CST）。",
+          "sources": [
+            {
+              "name": "GitHub 主仓库",
+              "url": "https://github.com/HKUDS/Game-Anything",
+              "date": "2026-12-29 00:25 CST"
+            },
+            {
+              "name": "README_zh.md",
+              "url": "https://github.com/HKUDS/Game-Anything/blob/main/README_zh.md",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Commits API",
+              "url": "https://api.github.com/repos/HKUDS/Game-Anything/commits?since=2026-12-28T09:11:00Z&per_page=30",
+              "date": "2026-12-29 00:29 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Sand AI 开源 482B 参数 MAGI-2 视频模型，vLLM Day-0 与 Higgsfield 商业版同步落地",
+          "summary": "Sand AI 官方 X 于 12-29 00:00:12 CST 宣布开源 MAGI-2，Hugging Face 权重库 00:00:00 CST 上线，官方称其为首个「统一任务、统一架构」视频生成模型，统一处理文生/图生/视频生视频与视频编辑，原生多模态指令与动作控制。vLLM 官方博客给出架构与 Day-0 数字：482.26B 参数含 463.86B 路由专家（2 dense + 36 MoE + 2 dense，16 路由头×256 专家 top-8，Qwen3.5-27B 文本编码，16 Euler 步无 CFG），8×B300 上 NVFP4 使峰值内存降 48.4%（113.36→111.58 秒），Sol-Attn 单算子 4.89×，8×RTX PRO 6000 三类 4s 请求几何均值 1.53×，但 H100/H200/B200 混合参考反而变慢（B200 0.68×），属厂商自测。支持 540p/720p、12.5/25fps、最长 30s；vLLM 与 LMArena 于 02:00–02:07 CST 宣布 Day-0 上线。同窗口 00:00 CST Higgsfield 独家上线 Sand AI MAGI-2.5（1080p、最长 30s、原生音频、多参考图，官方提示词工作流含 15s 拆段与 MCP 接 Claude/ChatGPT，自列复杂运镜仅大致遵循、群像/水景易崩等局限）。口径：MAGI-2 与 MAGI-2.5 为不同版本/发布主体，不可混同。证据等级：官方主域全文＋官方 X 首发＋二级媒体交叉；性能数字厂商自测、未独立复现。",
+          "sources": [
+            {
+              "name": "Hugging Face 权重库",
+              "url": "https://huggingface.co/sand-ai/MAGI-2",
+              "date": "2026-12-29 00:00 CST"
+            },
+            {
+              "name": "vLLM 官方博客",
+              "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Higgsfield MAGI-2.5",
+              "url": "https://higgsfield.ai/magi/2-5",
+              "date": "2026-12-29 00:00 CST"
+            },
+            {
+              "name": "Higgsfield 官方 X",
+              "url": "https://x.com/higgsfield/status/2137579325780271563",
+              "date": "2026-12-29 00:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "Reflection AI 公布 Beam 1.0 推理效率方案：FP8/NVFP4 量化将 1M 上下文最小部署降至 4×B300",
+          "summary": "Reflection AI 官方 X 于 12-29 01:03:44 CST 首发 Beam 1.0 推理效率工程方案（官方博客标 12-28 美国日期）。Beam-1.0-501B-A23B（501B 总参/23B 激活，BF16 934 GiB，8×B300 服务 1M 上下文）经 vLLM LLM Compressor W8A8 量化为 FP8（469 GiB，-50%，22 项基准中位分保留 99.93%），再用 NVFP4 仅量化路由专家至 ~274 GiB（-71%，保留 98.98%，仅 Blackwell），两者使 1M 上下文最小副本从 8×B300 降到 4×B300。DFlash2 为 1.93B 参数块扩散草稿模型（每轮一次提 7 token，单请求解码 1.96–3.03×，32 并发 1.89–2.75×；草稿模型权重早于本窗口发布，非新发）；SGLang Unified Memory 64 段 coding-agent 回放 TTFT 中位 -33%、P90 -58%；实验性 4-bit KV cache 多装 1.78× token 但 DeepSWE 掉 5.3 分，DeepSWE 得分 44% 低于 Mistral Large 4 preview 的 62%（效率优化不等于能力领先）。证据等级：官方主域全文＋官方 X 首发＋二级媒体交叉；性能倍数系厂商自测、未经独立验证。",
+          "sources": [
+            {
+              "name": "Reflection AI 官方博客",
+              "url": "https://reflection.ai/blog/beam-inference-efficiency",
+              "date": "2026-12-28（美国日期）"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus",
+              "date": "2026-12-29 04:44 CST"
+            },
+            {
+              "name": "Hugging Face DFlash2",
+              "url": "https://huggingface.co/reflection/Beam-1.0-501B-A23B-DFlash2",
+              "date": "2026-10-14"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI 在 iPhone/iPad 推出 Codex Cloud 移动应用预览，手机端可审批云端代理任务",
+          "summary": "OpenAI 官方 X 于 12-29 03:12:40 CST 宣布「Codex Cloud is now available as a preview on iPhone and iPad」。所有代码执行仍在云端进行，移动应用不是本地 IDE 替代品，而是让用户在通勤或离开电脑时给云端代理派活、查看进度与差异、审批权限与后续动作；支持推送通知、锁屏 Live Activities、附图片/文件到任务、直接在移动端分叉新的云端环境；需 ChatGPT Plus/Pro/Business/Enterprise/Edu 订阅及 Codex 额度，US/EU 数据驻留与 SOC 2 Type 2 合规沿用云端配置。官方帮助页已更新但未给发布时间；媒体称支持语音/文本下达任务与审批，公司官方文档未见完整功能清单，属媒体转述部分以官方帮助页为准。证据等级：官方 X 首发＋官方帮助页＋9to5Mac/MacRumors/IT之家交叉。",
+          "sources": [
+            {
+              "name": "OpenAI 官方 X",
+              "url": "https://x.com/openai/status/2137625964947789960",
+              "date": "2026-12-29 03:12:40 CST"
+            },
+            {
+              "name": "OpenAI 帮助页",
+              "url": "https://help.openai.com/en/articles/12413550-codex-on-mobile",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/28/openai-codex-cloud-iphone-ipad-app/",
+              "date": "2026-12-29 02:52 CST"
+            },
+            {
+              "name": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/28/openai-codex-cloud-iphone-app/",
+              "date": "2026-12-29 04:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "Claude Desktop 移除 Umber Finch 设备元数据扫描模块，公司员工称系打击账号转售的小范围测试",
+          "summary": "严格区分窗口外首发与窗口内增量：最早 12-27 11:32:50 CST 由 X 用户点名，12-28 03:55 CST Anthropic 员工 @addyosmani 回应称「test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude」「didn't read your chats」，BleepingComputer 12-28 23:23 CST 首报模块已移除。窗口内新增报道：XDA 00:55 CST（Claude Desktop 20.3155.2 已移除该模块）、The Register 06:03 CST、The Information 06:59 CST、SiliconANGLE 07:14 CST。机制：Windows/macOS/Linux 存在名为 Umber Finch 的加密文件，后端下发解密指令后采集 >130 个数据点（国家码/时区/语言/网络配置/是否监听 7890 端口/TPM 与 Secure Boot/进程与硬件信息）；公司称仅小范围测试、不读聊天内容，但安全研究者指出模块加密且按需激活、普通用户无法检查源码，隐私口径存在分歧。Anthropic 未发正式公告，仅员工 X 表态，标「单方解释待正式回应」。",
+          "sources": [
+            {
+              "name": "XDA",
+              "url": "https://www.xda-developers.com/people-are-accusing-claude-of-spying-on-their-computers-as-anthropic-removes-test-code-to-catch-resellers/",
+              "date": "2026-12-29 00:55 CST"
+            },
+            {
+              "name": "The Register",
+              "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+              "date": "2026-12-29 06:03 CST"
+            },
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+              "date": "2026-12-28 23:23 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】美国防部将长鑫存储（CXMT）移出 Section 1260H 中国军工企业清单",
+          "summary": "美国国防部《Notice of Removal of Designated Chinese Military Company》（Docket ID DOD-2026-OS-2740）决定将 ChangXin Memory Technologies, Inc.（CXMT）从 2026-06-10 公布的 Section 1260H 清单移除，依据为 2026-08-18 哥伦比亚特区巡回上诉法院在 Hesai v. DoD 案中的裁决（列名前须告知非涉密证据并给予申辩机会），并明确「without prejudice」保留基于新增理由重新列名的权利。文件落款 12-23，[FR Doc. 2026-26493] 于美东 12-28 08:45（北京 21:45 CST）提交《联邦公报》公开查阅、预定公布日 12-29。口径：1260H 清单本身不禁止私人销售；据 VLSI Korea 核对 FY2023 NDAA 第 5949 条，针对 CXMT 半导体产品的联邦采购禁令仍自 2027-12-23 生效，故系程序性移出而非出口管制放松（该法条日期为 C 级辅证）。路透称美光与美股 SK 海力士周一跌 2%–4%，仅作客观背景、不作个股点评。证据等级：A（官方文件）＋B/C（路透、VLSI Korea 辅）。",
+          "sources": [
+            {
+              "name": "Federal Register 原文",
+              "url": "https://www.federalregister.gov/public-inspection/raw_text/202/626/493.txt",
+              "date": "2026-12-28 21:45 CST"
+            },
+            {
+              "name": "Reuters（Yahoo 转载）",
+              "url": "https://www.yahoo.com/news/politics/articles/us-removes-cxmt-pentagons-list-152355213.html",
+              "date": "2026-12-29 04:16 CST"
+            },
+            {
+              "name": "VLSI Korea",
+              "url": "https://www.vlsi.kr/en/cxmt-pentagon-1260h-delisting-en/",
+              "date": "2026-12-29 05:40 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】摩尔线程盘后公告拟发布四款基于 MUSA 架构的新产品",
+          "summary": "摩尔线程（688795）12-28 盘后发布《关于发布新产品的自愿性披露公告》（2026-048），拟在 12-29 至 12-30 北京摩尔线程 MUSA 开发者大会发布四款产品：MTT S6000（新一代旗舰云端大模型训练/推理 GPU，十万卡级智算集群技术方案以超节点为基本扩展单元）、MTT T1000（数据中心级 AI 推理 GPU）、MTT S180（面向个人智算/创作/娱乐的全功能显卡）、MTT X500（面向制造业 CAD/CAE、BIM 与端侧推理的专业显卡）。公告明确新产品尚处客户技术对接与订单需求沟通阶段，尚未形成销售收入；2026 前三季度营收 32.89 亿元属旧财务信息，不做股价、估值或个股评价。证据等级：A（公司公告 PDF）＋B（上证报/IT之家/每经全文转引）。",
+          "sources": [
+            {
+              "name": "巨潮资讯网公告 PDF",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF",
+              "date": "2026-12-28 盘后（归档 12-29）"
+            },
+            {
+              "name": "经济观察网/上证报",
+              "url": "http://www.eeo.com.cn/2026/1229/1143507.shtml",
+              "date": "2026-12-29 00:00 CST"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://m.ithome.com/html/1048773.htm",
+              "date": "2026-12-28 21:35 CST"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-29 07:00 电子盘复市：WTI 小幅回升、布伦特活跃合约微跌、现货金反弹约 0.3%",
+          "summary": "CME Globex/ICE 于美东 12-28 18:00（北京 12-29 07:00）恢复，对比基准统一取 12-28 常规交易结算/收盘价，与 12-28 早晚报盘中基准并列不混算。WTI（NYMEX 2 月/连续 CONC）：12-28 结算 79.89（-1.3%，彭博），08:00 CST 电子盘 80.14–80.17，较 79.89 涨 0.25–0.28 美元（+0.31%～+0.35%）；金十 07:01 报「收跌 1.0% 报 80.12」属不同数据源结算价。布伦特（ICE 3 月活跃/连续 BZ）：12-28 结算约 87.99–88.22，08:00 CST 报 87.90，较 88.22 跌 0.32（-0.36%）；2 月合约结算 90.15/90.25 与 3 月价差约 2.1–2.3 美元系换月，FCNMAX 报 BZ -3.01% 为跨月表观跌幅已排除。现货金（XAU/USD）：12-28 收 3594.34–3594.49（-1.16%～-1.42%），08:02:55 CST 报 3605.72，较 3594.45 涨约 11.27 美元（+0.31%）；COMEX 期金 12-28 结算 3607.00（-1.09%），08:02 CST 连续合约 3619.10（+0.44%）。数据缺口：westock CLI 返回 AUTH_REQUIRED，改用具名通讯社与行情页，FXBus/FCNMAX 自述可能为做市商报价或有延迟。",
+          "sources": [
+            {
+              "name": "金十期货隔夜行情",
+              "url": "https://flash.jin10.com/detail/20261229070121084800",
+              "date": "2026-12-29 07:01 CST"
+            },
+            {
+              "name": "彭博/新浪财经大宗商品综述",
+              "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftuiw1427859.shtml",
+              "date": "2026-12-29 05:51 CST"
+            },
+            {
+              "name": "FXBus 全球行情页",
+              "url": "https://www.fxbus.com/cn/markets/master",
+              "date": "2026-12-29 08:02:55 CST"
+            },
+            {
+              "name": "今日油价",
+              "url": "https://youjia.abapi.cn/international-price",
+              "date": "2026-12-29 08:00 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "古巴宣布与美国断交，正式通报「1 人受伤、无死亡」；特朗普称「远未结束」",
+          "summary": "古巴外长布鲁诺·罗德里格斯在发布会宣布，鉴于美方「卑鄙军事侵略」，古巴与美国断绝外交关系，要求美国外交人员立即撤离并暂停古巴移民遣返航班。此前其声明给出正式伤亡口径：当地时间 12-28 约 3:10（北京 15:10），美军飞机袭击哈瓦那一处军事企业设施（国际港口附近人口稠密区，属「有限袭击」），仅 1 人受伤、无死亡报告，消防已扑灭小规模火灾；半岛电视台引述古巴总统迪亚兹-卡奈尔亦称 1 人受伤，美方未公布伤亡。特朗普于美东 12-28 10:00（北京 23:00）在海湖庄园称古巴构成「对本土的直接威胁」、打击「完全成功」，但承认「没有发现古巴计划 imminent 袭击的声明」；参联会主席丹·凯恩披露特朗普于 1:25 a.m. ET 下令、1:57 执行，出动 4 架 F-35A 投小直径炸弹（32 枚数仅见《海峡时报》转述）。特朗普称只给古巴「很短一段时间」谈判，「若答不出正确答案，我们还没结束」；鲁比奥称「距我海岸 90 英里处拥有可威胁美国的武器无法容忍」。古巴否认该地点有进攻性武器，称美方借口「完全是诽谤与虚假」。证据等级：官方主域全文（新华网刊载古巴外长声明与断交公告）＋一级媒体现场全文（CNBC 记者会实录）。",
+          "sources": [
+            {
+              "name": "新华网（袭击与伤亡）",
+              "url": "https://www.xinhuanet.com/20261228/35fb83c1f50b4796bcafcb66b99447c4/c.html",
+              "date": "2026-12-28 20:58 CST"
+            },
+            {
+              "name": "新华网（断交）",
+              "url": "https://news.cn/world/20261228/35a30b2f0bb947989a613d7b0ccb4ce3/c.html",
+              "date": "2026-12-28 22:16 CST"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+              "date": "2026-12-28 23:00 CST"
+            },
+            {
+              "name": "半岛电视台",
+              "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+              "date": "2026-12-28 21:03 CST"
+            }
+          ]
+        },
+        {
+          "title": "安理会定于 12-29 就古巴召开紧急会议（中俄请求），美国会「事前是否获通知」引爆战争权力争议",
+          "summary": "俄罗斯常驻联合国代表团声明，安理会将于 12-29 纽约时间 10:00（北京 23:00）应俄罗斯与中国请求举行紧急会议，议题为「美国对古巴非法使用武力」，联合国媒体通告确认议程为「对国际和平与安全的威胁」。古巴常驻联合国代表索贝隆·古斯曼 12-28 在联合国总部要求安理会与联大举行紧急会议并「断然否认」古巴曾研发或获取用于攻击美国的进攻性军事装备。美国国内方面：此次打击未经国会授权，参议院多数党领袖舒默称国会事前未获通知，特朗普在记者会上反驳「我们通知了国会」；民主党誓言下周以限制战争权力、扣压军费乃至弹劾反制，众议院民主党计划就古巴问题采取行动，加州众议员罗·康纳呼吁弹劾，鲁比奥被指向「八人帮」作简报。证据等级：官方摘要＋媒体交叉（俄代表团声明与联合国通告经塔斯社、新华社交叉）；国会通知争议与弹劾/战争权力动议为媒体转述（Politico、Axios 仅得摘要，单源条目标「单源待核」）。",
+          "sources": [
+            {
+              "name": "塔斯社",
+              "url": "https://tass.com/world/2242491",
+              "date": "2026-12-29 04:18 CST"
+            },
+            {
+              "name": "新华社英文",
+              "url": "https://english.news.cn/20261229/dc92cc83dc6940138b042faa1afa1235/c.html",
+              "date": "2026-12-29 06:02 CST"
+            },
+            {
+              "name": "Politico",
+              "url": "https://politico.com/news/2026/12/28/cuba-democrats-trump-impeachment-01228397",
+              "date": "2026-12-29 00:06 CST"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/28/trump-cuba-congress-war-powers",
+              "date": "2026-12-29 01:23 CST"
+            }
+          ]
+        },
+        {
+          "title": "普京承认俄巡航导弹误入芬兰领空并致歉，归因「技术故障」",
+          "summary": "芬兰总统府 12-28 声明，普京主动致电芬兰总统斯图布，承认一枚俄巡航导弹因技术故障进入芬兰领空；斯图布要求俄方给出完整说明并配合调查，强调事件危险性与俄方责任、不得重演；通话后斯图布向媒体表示普京已致歉，通话 45 分钟由普京发起，芬方事先已通报关键盟友与伙伴。普京同日据俄新社称，该枚 Kh-101 巡航导弹于 12-23 因技术故障偏航误入芬兰领空，俄军发现后曾下令击落，但距芬兰边界太近来不及拦截；据克里姆林宫实录，普京称「我们理解自身责任与事件的严重性」，承诺调查到底。该导弹 12-23 晨越过芬兰东部边界后被芬兰战机在中部皮赫蒂普达斯附近击落，为俄乌战争以来北约国家首次在本国领土击落俄巡航导弹；芬警方 12-24 发现残骸，两国边境官员定于 12-29 会商。证据等级：官方摘要＋媒体交叉（芬兰总统府声明经新华社英文、法《世界报》、海峡报交叉；俄方说法经俄新社与克里姆林宫实录转述，未取得芬兰总统府原站全文）。",
+          "sources": [
+            {
+              "name": "新华社英文",
+              "url": "https://english.news.cn/20261229/80c32ad41d8145de9c257abcb220fff1/c.html",
+              "date": "2026-12-29 06:30 CST"
+            },
+            {
+              "name": "Le Monde 英文",
+              "url": "https://lemonde.fr/en/international/article/2026/12/28/putin-admits-responsibility-for-missile-entering-finland_6814942_4.html",
+              "date": "2026-12-28"
+            },
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/world/europe/putin-blames-technical-malfunction-for-missile-entering-finland-stubb",
+              "date": "2026-12-29 05:53 CST"
+            }
+          ]
+        },
+        {
+          "title": "加沙战争死亡人数达 75,000 人，以方暂未就「第 75,000 名死者」置评",
+          "summary": "加沙卫生部门 12-28 宣布，自 2023-10-07 哈马斯袭以引发的战争以来，加沙巴勒斯坦死亡人数已达 75,000；第 75,000 名死者为加沙城北部兰提西医院 43 岁护士 Anwar Abu Riala，于 12-28 中弹身亡。该部门隶属哈马斯主导政府、由医疗专业人员运营并保存详细记录，被联合国机构与独立专家普遍视为可靠，但不区分平民与武装人员，称妇女儿童约占死者一半。2025-10 停火生效后已有 1,850 名巴勒斯坦人死亡；自 12-10 艾森科特政府就职以来 84 名巴勒斯坦人死亡、4 人死于低温；停火以来以军 5 名士兵死亡。以色列称行动针对构成威胁的武装人员并回应停火违规，对第 75,000 名死者未立即置评；以新外长拉皮德称加沙人道危机「无助于以色列安全」，埃及表示欢迎但要求具体举措。约 200 万巴勒斯坦人挤在约 40% 未被以军控制的领土内，面临食物、燃料、药品与越冬物资短缺。证据等级：官方摘要＋媒体交叉（AP／《印度教徒报》、RTÉ）；以方对具体个案待回应。",
+          "sources": [
+            {
+              "name": "The Hindu / AP",
+              "url": "https://thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
+              "date": "2026-12-29 01:05 CST"
+            },
+            {
+              "name": "RTÉ",
+              "url": "https://rte.ie/news/world/2026/1228/1604186-gaza-israel-attacks",
+              "date": "2026-12-29 03:27 CST"
+            },
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/world/middle-east/palestinian-death-toll-from-gaza-war-reaches-75000",
+              "date": "2026-12-29 05:53 CST"
+            }
+          ]
+        },
+        {
+          "title": "也门摩卡港据报遭沙特空袭，胡塞口径称逾 10 人死亡、两方数字明显冲突",
+          "summary": "胡塞武装运营的萨巴通讯社 12-28 报道，沙特战机空袭红海港口城市摩卡（Taiz 省，靠近曼德海峡），初步统计逾 10 人死亡、多人受伤（含儿童），称袭击先直接打击海岸工人、随后袭击赶往救援的人员。路透社明确表示无法立即独立核实；沙特政府媒体办公室未即时回应置评请求，沙特主导联军此前称已采取一切必要措施避免平民伤亡。口径分歧：另一胡塞系也门新闻社（YPA）报道为 3 人死亡、11 人受伤，称空袭针对工人聚集点；萨巴自身快讯最初仅称「有居民伤亡」。背景为 2022 年联合国斡旋停火后，胡塞与沙特支持政府军于 2026 年 7 月再度交火、局势恶化。证据等级：媒体转述，单源待核／待回应（伤亡完全来自胡塞系媒体且两方数字冲突，路透无法独立核实，沙特方面未回应）。",
+          "sources": [
+            {
+              "name": "The Straits Times / Reuters",
+              "url": "https://www.straitstimes.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-in-reported-saudi-strike-on-yemens-mocha",
+              "date": "2026-12-29 07:42 CST"
+            },
+            {
+              "name": "萨巴通讯社",
+              "url": "https://www.saba.ye/en/news3870604.htm",
+              "date": "2026-12-29 00:17 CST"
+            },
+            {
+              "name": "也门新闻社 YPA",
+              "url": "https://en.ypagency.net/415445",
+              "date": "2026-12-28（时区未标明）"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "实际开工 2026-12-29 08:00:01 CST；检索截止 08:00 CST；生成 08:07 CST（争取 08:25 前交稿）；双仓三分支推送与公网验收于生成后完成并如实记录。",
+    "scope": "覆盖 2026-12-28 17:11 至 2026-12-29 08:00 CST，衔接上期晚报 17:11 生成时点并核对 12-28 前夜增补（cutoff 21:39），已出现且无新进展的事件不重复。全文共 17 条：games 5（含【AI×游戏开发】2） / ai 4 / finance 3 / world 5。所有链接均为检索直接返回的真实链接；财经仅写客观事实，不做投资分析、估值、选股或个股点评。",
+    "gaps": "前夜增补 2026-12-28-evening-update.json 已读取（只读不写），其中美国数据中心许可增 83%、《超自然行动组》新时装、海湾七艘遇袭与布油 90.72/期金 3601.40、强版 BSD 猜想 Shoal 核查、索尼 PlayStation 隐私条款 AI 训练、三星显示 1,100Hz 面板、光纤/光缆利润差距等已报且窗口内无新进展，未重复。12-29 07:00 电子盘复市，现货/期货/不同数据源结算价口径分歧已并列；westock CLI 因 AUTH_REQUIRED 未授权，价格改由具名通讯社与行情页抓取，FXBus/FCNMAX 自述可能为做市商报价或有延迟。窗口外一次性排除：中国《人工智能法（草案）》初审、OpenAI Q4 业绩、SK 海力士 HBM4E 量产（均 12-27/12-28 17:11 前首发）、Kimi K3.2 Flash、Vercel AI Gateway Auto Routing、Garawell 腾讯投资、Unity-MCP 2.3.0 等；Umber Finch 模块首发在窗口外，仅窗口内新增报道与移除进展入条；安理会古巴会议与国会通知争议、DTC 数字、Supersonic 经营数字、MAGI-2/Beam 性能倍数、也门摩卡伤亡与塞尔维亚计票推进等均按证据等级标注「单源待核」或排除；未取得确证配图故无 image 字段。"
+  }
+}
