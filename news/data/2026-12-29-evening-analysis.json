@@ -1,0 +1,202 @@
+{
+  "issue": "2026-12-29-evening",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "明天10点看国产显卡能否拿出同画质实测。长鑫还要过订单这一关。今晚另有一个游戏案例，主播不再带玩家开赛可能比差评更影响收入。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "摩尔线程｜能跑《黑神话》，玩家愿意花多少钱换卡？",
+          "summary": "早报追问的首批采购量和交付时间，今天仍没核实到。据11:20的现场报道，摩尔线程展示了96GB显存的 S180 运行《黑神话：悟空》等游戏的视频。",
+          "chain": "同一张卡，做本地AI的工作室可能愿为装下更大的模型付费。普通玩家买卡要看同样的钱能换来多少流畅度，尤其是打斗时会不会卡顿。",
+          "valuation": "按29日市值除以近四季收入，摩尔线程约37.6倍，低于沐曦的45.7倍。前三季扣除非经常损益仍亏1.31亿元，新卡售价、销量和毛利都缺，暂难说便宜。",
+          "sentiment": "今天股价盘中最高359.98元，收320.82元，仅涨0.22%，弱于沐曦的1.81%。成交量为前5日均量的1.36倍，近5日仍跌4.22%，高位涨幅没能保住。",
+          "trigger": "12月30日10:00看画质与性能专场。若公布同一游戏、同一画质下关闭补帧后的帧率、卡顿和零售价，就能跟同价位显卡比较。",
+          "invalid": "如果仍是剪辑视频，或只公布插入额外画面后的帧率，就无法判断玩家的换卡动力。十万卡集群方案也不能算作已售订单。",
+          "entities": [
+            {
+              "name": "摩尔线程",
+              "code": "688795.SH",
+              "product": "MTT S180 显卡、S6000 数据中心芯片",
+              "business": "向个人用户卖显卡，也向算力中心提供训练大模型的芯片和系统。",
+              "impact": "游戏适配能扩大潜在用户群，兑现为收入还需零售上架和实际成交。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "摩尔线程新品公告",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+                },
+                {
+                  "name": "IT之家现场记录",
+                  "url": "https://www.ithome.com/1/048/936.htm"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "摩尔线程新品公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+            },
+            {
+              "name": "IT之家现场记录",
+              "url": "https://www.ithome.com/1/048/936.htm"
+            },
+            {
+              "name": "大会日程及讲者",
+              "url": "https://www.bagevent.com/event/9290649"
+            },
+            {
+              "name": "摩尔线程三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636387.PDF"
+            },
+            {
+              "name": "摩尔线程日线",
+              "url": "https://stockanalysis.com/quote/sha/688795/history/"
+            },
+            {
+              "name": "摩尔线程市值及收入",
+              "url": "https://stockanalysis.com/quote/sha/688795/"
+            },
+            {
+              "name": "沐曦市值及收入",
+              "url": "https://stockanalysis.com/quote/sha/688802/"
+            },
+            {
+              "name": "科创板收盘交叉核对",
+              "url": "https://www.zhunshangshi.com/hq/?b=kc&s=amt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "长鑫科技｜内存还在涨价，客户会不会少买？",
+          "summary": "昨晚是长鑫存储移出名单的消息，今天多了一条相反的需求线索。集邦咨询预计明年一季度常规内存合约价环比仍涨3%至8%，但部分云厂商下调服务器采购计划。",
+          "chain": "云厂商少装服务器，就可能少买长鑫的 DDR5 内存。假设单价涨5%，出货量降5%，两者相乘，收入反而小降0.25%。这只演示量价关系。",
+          "valuation": "长鑫科技29日收36.67元，按近四季利润算市盈率约17.3倍。三季度集团净利润环比增19.4%，归属上市公司股东的利润只增3%，部分高增长子公司的利润还要分给其他股东。",
+          "sentiment": "长鑫今天涨0.63%，近5日跌3.98%，成交量仅为前5日均量的0.66倍。今天的收盘表现还不能证明新订单正在涌入。",
+          "trigger": "未来一周先看服务器厂商是否恢复认证或追加订单。再对照长鑫10月业绩会上对服务器需求的乐观判断，核实实际交货量和成交价。",
+          "invalid": "如果客户继续削减采购，涨价抵不过销量下滑，就不能仅凭名单变化提高盈利预期。集邦的数据覆盖整个行业，长鑫自身订单仍待核实。",
+          "entities": [
+            {
+              "name": "长鑫科技",
+              "code": "688825.SH",
+              "product": "服务器 DDR5 内存、手机 LPDDR 内存",
+              "business": "向服务器、手机等设备厂商提供运行程序时临时存放数据的内存。",
+              "impact": "卖价、出货量和高端产品占比共同决定收入，上市公司股东能分到多少还受股权结构影响。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "长鑫产品目录",
+                  "url": "https://www.cxmt.com/"
+                },
+                {
+                  "name": "长鑫科技业绩说明会",
+                  "url": "https://dataclouds.cninfo.com.cn/shgonggao/investor/2026/20261031/28d024d8253df5d5c750e701ae616b97.pdf"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "集邦咨询12月29日研究",
+              "url": "https://www.trendforce.cn/presscenter/news/20261229-13375.html"
+            },
+            {
+              "name": "长鑫科技业绩说明会",
+              "url": "https://dataclouds.cninfo.com.cn/shgonggao/investor/2026/20261031/28d024d8253df5d5c750e701ae616b97.pdf"
+            },
+            {
+              "name": "长鑫科技三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649723.PDF"
+            },
+            {
+              "name": "美方名单调整原文",
+              "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
+            },
+            {
+              "name": "长鑫存储与上市公司的关系",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649688.PDF"
+            },
+            {
+              "name": "长鑫科技日线",
+              "url": "https://stockanalysis.com/quote/sha/688825/history/"
+            },
+            {
+              "name": "长鑫滚动市盈率",
+              "url": "https://stockanalysis.com/quote/sha/688825/"
+            },
+            {
+              "name": "金融界收盘记录",
+              "url": "https://summary.jrj.com.cn/stock/sh/688825"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "AI游戏美术｜省下几张宣传图，可能丢掉一个直播间",
+          "summary": "《Marbles on Stream》开发商披露用AI辅助制作赛季美术、加载画面和推广图。12月27日已有主播公开表示停用，今天复查，Steam 近30天456条评测中只有10%好评。",
+          "chain": "主播开一场弹珠赛，观众在聊天区打出指令就能参赛，游戏免费并提供内购。主播停用，工作室可能一次失去一整群接触新赛季的玩家。",
+          "valuation": "算这笔账，需要把省下的外包和返工费，与主播流失后少赚的内购毛利放在一起比较。开发商未披露这两项金额，暂时无法判断净收益。",
+          "sentiment": "口碑已经受损，收入损失还没证实。Steam Charts 近30天平均同时在线约167人，11月约159人。前者包含争议前的大量天数，也不代表直播间观众数。",
+          "trigger": "接下来7天看宣布停用的主播是否重新开赛，并对照圣诞活动前同一星期几的开播频道数、参赛人数和新增评价。",
+          "invalid": "如果只是短期集中差评，主播和参赛者很快回流，就不应把口碑下滑直接折算成收入跌幅，更不能推及所有使用AI的游戏。",
+          "entities": [
+            {
+              "name": "Pixel by Pixel Studios",
+              "code": "",
+              "product": "《Marbles on Stream》直播互动弹珠赛",
+              "business": "开发和发行这款免费游戏，通过主播组织比赛吸引观众参与，提供游戏内购买。",
+              "impact": "主播兼任获客渠道。若主要主播长期停用，新增付费玩家可能减少。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Steam 商店与开发者披露",
+                  "url": "https://store.steampowered.com/app/1170970/Marbles_on_Stream/?l=english"
+                },
+                {
+                  "name": "开发商圣诞更新",
+                  "url": "https://steamcommunity.com/app/1170970/allnews/"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "Steam 商店与开发者披露",
+              "url": "https://store.steampowered.com/app/1170970/Marbles_on_Stream/?l=english"
+            },
+            {
+              "name": "开发商圣诞更新",
+              "url": "https://steamcommunity.com/app/1170970/allnews/"
+            },
+            {
+              "name": "Dexerto 整理的主播及开发商发言",
+              "url": "https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510/"
+            },
+            {
+              "name": "韩国 GameMeca 29日复核",
+              "url": "https://www.gamemeca.com/view.php?gid=1786540"
+            },
+            {
+              "name": "Steam Charts 在线记录",
+              "url": "https://steamcharts.com/app/1170970"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-29 17:40",
+  "generatedAt": "2026-12-29 17:40"
+}
