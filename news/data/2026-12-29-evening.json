@@ -1,0 +1,472 @@
+{
+  "id": "2026-12-29-evening",
+  "type": "晚报",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29 17:11 CST",
+  "window": "2026-12-29 08:07 - 2026-12-29 17:00（衔接上期早报 08:07 生成时点）。本期 17:00 定时开工，17:11 生成。",
+  "highlights": [
+    "【AI×游戏开发】OP Nova「星启」v0.3.2 两步 AI 配置向导＋角色/3D 美术生成并新增 5 个创作入口；PICO XR 联合 WaytoAGI、影眸 Hyper3D 启动「AIGC 空间造物主计划」（200 免费席＋100 邀请席、UGC 播放分成）；AppMagic 2026 头部手游 Top10 净收入 84 亿美元同比 -13.5% 的中文深度归因首发；《Hadean Tactics》手游版开放预注册；《Mongle Tower》v1.0.9 官方新闻稿重绘 25 英雄全进化外观并开放免安装浏览器试玩。",
+    "智平方开源 4.8B 类脑具身模型 AlphaBrain 2.0（34 MB 快权重记忆、约 2.4 小时连续运行）；Qwen Code v0.34.0 上线 Managed Git 引擎、ACP 会话回退与 MCP 自动重连；Diffusers v0.44.0 新增一行命令 HTTP 推理服务与 Ideogram 4.6 dev；三星电子首次披露办公 AI 智能体「SPICA」；Anthropic 官方补漏确认 Claude iOS/Android 亦含设备检查代码，已全平台关闭并删除采集数据。",
+    "【AI&科技线】摩尔线程 MDC 2026 正式发布 MTT S6000、MTT C256 超节点与全国产化「庐山」工程；上海印发「模塑申城 2.0」实施方案（2028 年产业规模超 8500 亿元、攻关十万亿参数级模型）。【石油&黄金】17:02 CST WTI 81.03（较昨收 +1.43%）、布伦特 3 月 88.85（+0.97%）、现货金 3617.12（+0.63%）。【A股行情】沪指 3562.50（+0.25%）、深成指 10317.81（+0.42%）、创业板 2199.48（+0.23%），沪深两市成交 11645.60 亿元，网络安全/软件开发/旅游酒店涨幅居前，电池/机场航运/煤炭跌幅居前。",
+    "王毅、毛宁同日密集就古巴局势表态，要求美方立即停止军事行动与胁迫施压；英国外交大臣米利班德称「不能支持」美国打击古巴、未见国际法依据且英方未获事前通报；伊朗革命卫队称 3 艘油轮在霍尔木兹海峡触雷起火，直接顶撞特朗普「完全控制海峡」说法；特朗普涉台与芯片言论引发台湾方面密集回应；至少 4 架美军机凌晨仍在古巴近海上空，限飞致哈瓦那机场逾八成进港航班取消。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "【AI×游戏开发】OP Nova「星启」v0.3.2 发布：两步 AI 配置向导＋角色/3D 美术生成，新增 5 个创作入口",
+          "summary": "ZSeven-W 在 GitHub 发布 OP Nova · 星启 v0.3.2（commit 193ce3f，MIT、Rust 游戏创作工具，系 12-23 开源后的迭代；页面显示「29 Dec 08:39」，按 GitHub UTC 折算为 2026-12-29 16:39 CST，落在窗口内，字面误作 CST 则落窗口外，故标注时区口径）。AI 落地开发环节：空项目按 F5 离线试玩射击游戏《星潮突围》，Esc 回编辑器把脚本公开目标数从 12 调到 3 再 F5，无需账号、不调用模型；两步「配置 AI」向导检查本机工具、登录状态与任务分工，由用户主动触发生成；脚本最多公开 4 个整数参数，编辑器/CLI/MCP 读写同一项目，恢复默认值保留已绑定图片与模型；美术与角色生成新增可变截面曲面（机翼/鱼身）、glTF 导入保留顶点色、鱼身从头到尾摆动动画与自定义 HUD，`game bind` 将素材库文件绑定现有任务；提供 `game starter`/`game tune`/`game bind` 与 16 个 MCP 工具、18 种界面语言。平台侧保留抖音小站、小红书小工具、微信小游戏、B 站 Toy、TapTap 小游戏 5 渠道，新增 YouTube Playables Builder、Google Playground、Unity Spark、Roblox Build、Meta Horizon 5 个创作入口；创作包默认本地生成，登录/导入/审核/上线由创作者完成。证据等级：官方主源（GitHub Release＋仓库文档＋CI），时区折算已说明。",
+          "sources": [
+            {
+              "name": "GitHub Release v0.3.2",
+              "url": "https://github.com/ZSeven-W/op-nova/releases/tag/v0.3.2",
+              "date": "2026-12-29 16:39 CST（UTC 折算）"
+            },
+            {
+              "name": "GitHub Releases 列表",
+              "url": "https://github.com/ZSeven-W/op-nova/releases",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "GitHub v0.3.2 README",
+              "url": "https://github.com/ZSeven-W/op-nova/blob/193ce3fc36698430b9c9a07a9628abfa5b21363e/README.md",
+              "date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】PICO XR 联合 WaytoAGI、影眸 Hyper3D 启动「AIGC 空间造物主计划」，设 3D 空间游戏与 VR 叙事双赛道",
+          "summary": "PICO XR 联合 WaytoAGI 社区、影眸科技 Hyper3D 发起「AIGC 空间造物主计划」，12-29 09:32:56 CST 通过微博活动长文首发，映维网同日报道。周期 2026-12 至 2027-03、25 天共创，公开招募 200 席＋定向邀请 100 席。空间游戏及应用赛道以 PICO CLI + PICO Vibe Lab 做 AI 辅助空间开发与美术/交互，评创意性、界面视觉、交互体验、功能设计、完成度；VR 叙事赛道做互动叙事或 5–10 分钟 3D 空间视频。两赛道一等奖各 5 万元（税前），空间游戏第 1 名另获价值 15,999 元 PICO Space Pro；Hyper3D 权益分档（前 10 名 Business Plan 3 个月、11–20 名 2 个月、21 名起 Creator 3 个月，前 20 名获 Inception 名额）；入围者得 PICO SGS Token 与 Hyper3D 3D 模型创作 Token。UGC 基金每满 1 万次有效播放奖 500 元、单件最高 5 万元，需带指定话题发布于抖音/小红书/B站/视频号。报名截至 2027-01-07 23:59:59，2 月 15–19 日评审、3 月 12 日前发奖。证据等级：行业媒体转述主办方活动规则＋微博同步长文，非 PICO 官网独立公告；具体权益细则标「单源待核」。",
+          "sources": [
+            {
+              "name": "映维网",
+              "url": "https://news.nweon.com/144964",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "映维网日报",
+              "url": "https://news.nweon.com/144965",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "微博活动长文",
+              "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405381394850775087?domain=digital",
+              "date": "2026-12-29 09:32:56 CST"
+            }
+          ]
+        },
+        {
+          "title": "AppMagic 2026 头部手游净收入 Top10 合计 84 亿美元同比 -13.5%：《王者荣耀》略超 12 亿美元登顶",
+          "summary": "36氪 12-29 刊发《2026头部手游氪金量大跌，AI短剧负全责？》，文娱价值官网易号同日 11:08:56 CST 转载。AppMagic 截至 12-22 双端净收入 Top10 合计 84 亿美元、同比 -13.5%，全球手游大盘 445 亿美元、同比 -3.9%；《王者荣耀》略超 12 亿美元、同比 +3.9% 居首（海外 Google Play 仅 1,140 万美元），中国厂商占 6 席但仅 2 款破 10 亿美元（去年 6 款）；《大富翁 GO》-27.4%、《罗布乐思》-14.6%；安卓 CPI 从 0.45 涨至 0.77 美元。Aream & Co Q3：内购 -7%、下载 -10%，Top20 中 13 款（65%）运营超 4 年，2026 新游无一进前 20；国内小程序游戏 720.12 亿元 +34.51%；Newzoo 2026 全球游戏 2,169 亿美元 +7.6%、移动 1,221 亿 +7.7%。报道解释含 D2C 官网直充（如《大富翁 GO》官网约占收入 1/3）、SLG 买量降温、小程序分流与 AI 短剧抢时长，属多维归因而非官方定论。口径：底层 AppMagic 数据 12-23 10:22:55 CST 已由 Game Dev Wire 首发（窗口外），12-29 为中文深度分析/归因首发。证据等级：二级媒体转载＋第三方数据机构引用，缺 AppMagic 官方报告原文，中文归因标「单源待核」。",
+          "sources": [
+            {
+              "name": "36氪",
+              "url": "https://36kr.com/p/4132731821057545",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "网易号·文娱价值官转载",
+              "url": "https://www.163.com/dy/article/LFAGNRED0517MLTR.html",
+              "date": "2026-12-29 11:08:56 CST"
+            },
+            {
+              "name": "Game Dev Wire（底层数据首发对照）",
+              "url": "https://gamedevwire.com/articles/1-2bn-honor-of-kings-reclaims-mobile-crown-as-top-10-spend-falls-13-5",
+              "date": "2026-12-23 10:22:55 CST"
+            }
+          ]
+        },
+        {
+          "title": "EmberFish Games《Hadean Tactics》手游版开放 iOS/Android 预注册：买断制＋一次性 DLC",
+          "summary": "PocketGamer.com 12-29 首发报道，EmberFish Games 将 2023-08 上线的 PC Roguelike 卡牌构建＋自动战斗游戏《Hadean Tactics》移植手游并开放 iOS/Android 预注册；实时战斗可随时暂停出牌，34+ 可招募单位、约 45 个联盟、260+ 卡牌、95+ 遗物、9 个 Boss、50+ 怪物、3 英雄 6 变体及自创英雄，Weekly Hero 与 Eternal Rift 排行榜、20 级 Corruption 难度；完整基础游戏离线可玩，Moonhunter DLC 为一次性付费加第四英雄 Selene 与 60 余张卡；暗黑手绘 2D 美术，故事设定地狱边境村庄。口径分歧：PocketGamer 称无确切发售日、基础游戏＋一次性付费 Moonhunter DLC；App Store 显示预计 2027-01-26 上线、7.99 美元及内购；App4Phone 称将登陆 Apple Arcade 订阅（单源待核，与买断说法冲突），并给出约 986 MB、iOS 15+。证据等级：游戏媒体首发＋官方商店页交叉，定价/发行模式口径分歧已标注。",
+          "sources": [
+            {
+              "name": "PocketGamer.com",
+              "url": "https://www.pocketgamer.com/hadean-tactics/pre-registration-ios-android/",
+              "date": "2026-12-29 11:00 CST（索引）"
+            },
+            {
+              "name": "App4Phone",
+              "url": "https://www.app4phone.fr/article-224078/hadean-tactics-ios-preinscription",
+              "date": "2026-12-29 12:48 CST"
+            },
+            {
+              "name": "App Store",
+              "url": "https://apps.apple.com/us/app/hadean-tactics/id6840990106",
+              "date": "页面无发布时间"
+            },
+            {
+              "name": "Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.EmberFishGames.HadeanTactics",
+              "date": "页面无发布时间"
+            }
+          ]
+        },
+        {
+          "title": "韩国单人工作室 MongleStudio 发布《Mongle Tower》v1.0.9 官方新闻稿：25 英雄全进化外观重绘与免安装浏览器试玩",
+          "summary": "GamesPress 12-29 刊发官方新闻稿，韩国单人开发者 MongleStudio 的 iPhone 放置 RPG《Mongle Tower》（12-12 上线）发布 v1.0.9 更新：全部 25 名英雄的 100 种进化形态获新卡面、立绘与战斗形象，武器/护甲/技能图标同步重绘；第 4 天登录送传说角色、第 7 天送神话装备；开放免安装浏览器试玩（含 10 连抽、与游戏同概率、无需注册），2027-01-01 至 01-20 新年活动。核心玩法：三人小队爬 1 万层、离线最多 4 小时收益、每 50 层 Boss、1000 层转生、公会/好友/竞技场；广告仅在玩家主动观看时展示，支持 12 种语言含英日韩，Android 版准备中。口径分歧：新闻稿 12-29 在窗口内发布并首次公开英文更新与浏览器试玩，但文中注明 v1.0.9 实际上线为 12-24（代码更新在窗口外）；按「窗口内发布/首次公开报道」收录并明示版本日期口径。证据等级：官方新闻稿。",
+          "sources": [
+            {
+              "name": "GamesPress 官方新闻稿",
+              "url": "https://www.gamespress.com/Solo-developed-idle-RPG-Mongle-Tower-gives-all-25-heroes-a-brand-new-l",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "浏览器试玩",
+              "url": "https://mongletower.github.io/en/play/",
+              "date": "页面无发布时间"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "智平方开源 4.8B 类脑具身模型 AlphaBrain 2.0：34 MB 快权重记忆、约 2.4 小时连续运行",
+          "summary": "智平方（AI² Robotics）12-29 发布新一代类脑架构具身大模型 AlphaBrain 2.0 技术报告并宣布同步开源。模型约 4.8B 参数，以 80 维统一动作空间适配 20 余种本体，训练数据含真机遥操作、手持 UMI、第一视角与仿真四类；既可联动 GPT 等通用大模型协同规划，也可独立作业。长程记忆由 SynapMem 承担：以固定 850 万数值（34 MB）的快权重替代 Token 缓存、测试时在线更新；在约 2.4 小时连续运行测试中多帧历史延迟 <1 分钟，而 Token 记忆约 14 分钟已超实时预算。动作头可在 DiT 与 SNN 间切换，SNN 采用 R-STDP 在线更新，脉冲脊髓约 20 ms 延迟、0.4 W；CUSUM 失败前报警在九种设置下平均检出率 0.69、真机双臂 0.94。截至 12-23，RoboCasa 64.7、RoboTwin 2.0 93.22%、RoboDojo 50.87 均列第一；整体错误率较上代下降 40%（企业自报口径，RoboCasa 为 XLab 内部测试）。口径：PChome 称论文已公开、GitHub 与 Hugging Face 标注「即将上线」，代码/权重落地状态待确认；GitHub 上 AlphaBrainGroup/AlphaBrain（starVLA 分叉社区工具包）并非智平方模型，勿混用。证据等级：企业发布＋多家主流媒体交叉。",
+          "sources": [
+            {
+              "name": "科创板日报/东方财富",
+              "url": "https://finance.eastmoney.com/a/202612293966708068.html",
+              "date": "2026-12-29 14:06 CST"
+            },
+            {
+              "name": "PChome",
+              "url": "https://pchome.tech/article/news/zhipingfang-alphabrain-2-robot-memory",
+              "date": "2026-12-29 11:15 CST"
+            },
+            {
+              "name": "36氪快讯",
+              "url": "https://36kr.com/newsflashes/4132983757579782",
+              "date": "2026-12-29 15:42 CST"
+            }
+          ]
+        },
+        {
+          "title": "Qwen Code v0.34.0 发布：Managed Git 引擎、ACP 会话回退与 MCP 自动重连",
+          "summary": "阿里开源编码智能体 QwenLM/qwen-code 于 2026-12-29 01:00 UTC（09:00 CST，窗口内）在 GitHub 发布 v0.34.0（commit ac7a7ae），含 55 项新功能、37 项缺陷修复、5 项性能改进，无已知破坏性变更。核心变化：`qwen serve` 引入独立 Managed Git 引擎（分支/远端管理、预览/暂存/提交、READY worktree 快照绑定补丁导出、PR/CI 按需加载）；Harness 支持的 ACP 服务端新增会话回退（session rewind）、目标控制、后台 fork 子智能体及 VS Code 直连 ACP 扩展方法；`qwen serve` 与 ACP 会话中断连 MCP 服务器自动重连并恢复工具与事件订阅；默认单轮最多 1000 次工具调用，解析器与 bash 不一致的命令须审批；定时任务加密备份与阿里云 OSS 支持；Desktop 新增原生托盘任务中心，ja-JP CLI 覆盖率升至 98.7%。证据等级：官方主源（GitHub Release 原文）＋AICoder 交叉核对 01:00 UTC。",
+          "sources": [
+            {
+              "name": "GitHub 官方 Release v0.34.0",
+              "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+              "date": "2026-12-29 09:00 CST"
+            },
+            {
+              "name": "AICoder",
+              "url": "https://aicoder.com/news/news-20261229-qwen-code-v0-34-0-managed-git-acp-mcp-reconnect",
+              "date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "title": "Hugging Face Diffusers v0.44.0：新增 `diffusers serve` HTTP 推理服务、Ideogram 4.6 dev 与混合并行",
+          "summary": "Hugging Face `diffusers` 于 2026-12-29 05:29:41 UTC（13:29:41 CST，窗口内）发布 v0.44.0（tag v0.44.0，commit 20acd92，发布者 sayakpaul）。要点：新增 Ideogram 4.6 dev 支持（默认 12 步、单 transformer pass、`snapback=True` 保留未改像素）；实验性 `diffusers serve` HTTP 服务（默认监听 127.0.0.1:8000、无内置鉴权，支持 `--remote` 部署到 HF Jobs，遵循 Generative Media Spec alpha）；Comfy 预量化加载（INT8 ConvRot / FP8 / NVFP4 混合）；EntroPack 加载时压缩（EntroPackConfig `target_bpp=3.5`，无需校准集）；单一 ParallelConfig 组合张量并行与上下文并行（Ring/Ulysses，8 卡 4×2 配置）、Cosmos3 原生张量并行；Comfy Kitchen INT8/Sol-Attn 后端、MiniMax-H3-Image VAE 分块批量解码、LTX-2.5 关键帧潜在传入解码器；弃用 `diffusers-cli`、xFormers 专用方法、Mochi 与 Shap-E、remote VAE。证据等级：官方主源（GitHub Release 原文＋GitHub API 时间戳）。",
+          "sources": [
+            {
+              "name": "GitHub 官方 Release v0.44.0",
+              "url": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0",
+              "date": "2026-12-29 13:29 CST"
+            },
+            {
+              "name": "Local Model Watch",
+              "url": "https://localmodelwatch.tsuchitsuchi.com/en/2026/12/29/diffusers-0-44-0-released",
+              "date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "title": "三星电子首次在办公场景部署自研 AI Agent「SPICA」，窗口内首次媒体报道",
+          "summary": "据韩国联合通讯社、首尔经济日报等 12 月 29 日下午 14:37–16:03 CST 集中报道，三星电子首次引入自研办公用 AI Agent「스피카（SPICA）」，在负责终端产品的 DX（Device eXperience）部门使用；形态为桌面端应用（自动化 PC 重复事务）与浏览器扩展（辅助网页业务）两类，员工以自然语言下达指令处理信息分析与重复性办公任务。三星自 12 月 1 日起向 DX 员工分发，计划评估向 DS 部门及主要子公司扩大；今年 6 月已宣布引入外部生成式 AI 服务（Gemini、Claude、ChatGPT 等），李在镕在新年致辞中要求「把 AI 嵌入研发、生产、营销、支持等全部业务价值链」。韩国 SK 的「A.X Biz」、LG 的「LGenie」已先行部署内部办公 Agent。重要口径：实际分发起始日 12 月 1 日在窗口外，窗口内成立的是首次媒体披露，非「12 月 29 日部署」；三星无官方公告。证据等级：多家权威媒体交叉（联合通讯社＋首尔经济日报＋韩国经济新闻＋Newspim）。",
+          "sources": [
+            {
+              "name": "联合通讯社（韩文）",
+              "url": "https://www.yna.co.kr/view/AKR20261229151300003",
+              "date": "2026-12-29 16:03 CST"
+            },
+            {
+              "name": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/business/2026/12/29/samsung-electronics-rolls-out-first-workplace-ai-agent",
+              "date": "2026-12-29 14:53 CST"
+            },
+            {
+              "name": "Newspim",
+              "url": "https://newspim.com/news/view/20261229000889",
+              "date": "2026-12-29 14:37 CST"
+            },
+            {
+              "name": "韩国经济新闻（英文版）",
+              "url": "https://mk.co.kr/en/business/12245132",
+              "date": "2026-12-29 15:05 CST"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic 官方补漏：Claude iOS/Android 亦含同类设备检查代码，Umber Finch 测试已在全平台关闭并删除采集数据",
+          "summary": "早报已载 Claude Desktop 移除「Umber Finch」元数据扫描模块；窗口内实质新进展：Anthropic 官方 Claude Help Center 文章《Removing a fraud prevention test from Claude》（页面标「Updated today」，检索引擎收录 `?date=20261229`）新增披露 iOS 与 Android 应用也包含类似测试代码，现已全部关闭、停止采集并删除相关数据，手机端代码待后续 App 更新移除。官方同时完整公布机制：测试仅覆盖 12 月 15–27 日的 <10% Free/Pro/Max/Ultra 个人账户，不覆盖 Team/Enterprise、API、终端 Claude Code、第三方安装或 Claude for Government；采集字段包括机器 ID、硬件序列号、TPM 公钥（本地哈希）、CPU/内存/GPU/磁盘型号、OS 版本、磁盘加密与杀毒状态、VPN/代理、时区语言国家、远程/雇主管理状态、是否安装伪装设备工具；未读取聊天、文档或输入内容。Anthropic 承认「代码范围超出测试所需，本可能访问我们未采集的数据」，给出移除代码版本 stable 20.3155.2、latest 20.9373.0+、staggered 19.39161.8+；Linux apt 用户需手动升级；「Umber Finch」文件存在不等于数据采集。证据等级：官方主源；时间口径分歧——官方页面只写「Updated today」，第三方给出 09:10 CST 精确时刻为单源待核；早报已载桌面端部分不重复计入。",
+          "sources": [
+            {
+              "name": "Anthropic Claude Help Center",
+              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Mashable ME",
+              "url": "https://me.mashable.com/tech/79579/anthropic-removes-fraud-prevention-test-from-claude-desktop-was-it-checking-your-computer",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "ashutoshai AI Compass（时刻单源）",
+              "url": "https://ashutoshai.com/ai-compass/2026/12/28/anthropic-claude-umber-finch-test-removal",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】摩尔线程 MDC 2026 发布 MTT S6000、MTT C256 超节点与全国产化「庐山」工程",
+          "summary": "2026-12-29，摩尔线程（688795）在 MUSA 开发者大会（MDC 2026）发布多项算力硬件与生态进展，属早报「盘后公告拟发四款 MUSA 产品」在窗口内的实质落地：旗舰数据中心 GPU MTT S6000 原生支持 FP4–FP64 全精度、AI 算力为上代 S5000 的 3 倍；单机 16 卡服务器 MTT SGX6000H 整机训练性能为 SGX5000 的 5 倍。MTT C256 超节点单层全互联 256 颗 GPU、液冷整机柜、可扩展至十万卡，同等规模 Kimi K3.1 Pro 训练吞吐为 GB300 NVL72 的 106%；夸娥（KUAE）十万卡级智算集群方案 AI 总算力 240 EFLOPS、系统内存 25 PB、存储 350 PB，系统稳定性预计 95%+；宣布贯穿芯片设计、晶圆制造、封测、加速卡、整机、超节点到集群的全国产化「庐山」工程。另发布数据中心级 AI 推理 GPU MTT T1000（PCIe、192 GB 显存、原生 FP4）、32 卡超节点 MTT C32（28 PFLOPS、6 TB 统一编址显存）、全功能显卡 MTT S180 与 MUSA 6 全栈软件方案（称国内首发支持 Windows 与 WSL）；公司口径称 MUSA 开发者 100 万+、Top 500 CUDA 开源项目全兼容、支持 1 万+ AI 模型。仅陈述客观发布事实，不做股价、估值或个股点评。证据等级：权威媒体现场一手报道＋多家财经媒体交叉；性能指标多为企业发布会口径、未附第三方基准测试报告。",
+          "sources": [
+            {
+              "name": "澎湃新闻",
+              "url": "https://thepaper.cn/newsDetail_forward_34806615",
+              "date": "2026-12-29 11:08 CST"
+            },
+            {
+              "name": "东方财富网",
+              "url": "https://finance.eastmoney.com/a/202612293966316700.html",
+              "date": "2026-12-29 11:17 CST"
+            },
+            {
+              "name": "新浪科技/IT之家 MUSA 6",
+              "url": "https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfs1914381.shtml",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "新浪科技/IT之家 MTT T1000",
+              "url": "https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfq1283098.shtml",
+              "date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】上海市印发「模塑申城 2.0」实施方案，部署智算芯片、超节点与十万亿参数模型攻关",
+          "summary": "上海市人民政府办公厅印发《上海市关于深入推进「模塑申城」加快智能经济发展的实施方案》（沪府办发〔2026〕31 号；落款 2026-12-08、印发 2026-12-14，政府官网 12-29 发布），12-29 上午市政府新闻通气会正式对外发布，共部署 16 项重点任务。到 2028 年量化目标：重点领域智能体应用普及率 85%，培育标志性智能原生产品和服务 100 个以上，推动 2 万台具身智能机器人实景应用，孵化 AI 相关创新企业 3,000 家以上，多款新型智能终端出货量超千万台，带动人工智能产业规模超 8,500 亿元。算力/芯片：支持「云边端」智算芯片技术攻关，开展近存计算、存算一体、光计算等前沿架构创新；加快高性能服务器与标准化超节点研发迭代（高密度液冷、高压直流供电）；优化大规模集群高速互连架构并推动互连协议标准研制；面向下一代模型攻关自主高性能算子库、集合通信库、编译器、框架与推理引擎；建设词元（Token）工厂，加大算力券、模型券、语料券支持。模型侧：实施前沿模型「攀峰」计划，攻关十万亿参数级基础模型；发展物理智能与世界模型体系，探索持续学习、递归自我改进、隐空间表征学习等训练新范式。证据等级：官方政府文件＋市政府新闻通气会与权威财经媒体交叉。",
+          "sources": [
+            {
+              "name": "上海市人民政府官网",
+              "url": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html",
+              "date": "2026-12-29 发布"
+            },
+            {
+              "name": "每日经济新闻",
+              "url": "https://nbd.com.cn/articles/2026-12-29/4689919.html",
+              "date": "2026-12-29 10:03 CST"
+            },
+            {
+              "name": "澎湃新闻",
+              "url": "https://thepaper.cn/newsDetail_forward_34807005",
+              "date": "2026-12-29 11:55 CST"
+            },
+            {
+              "name": "财联社电报",
+              "url": "https://m.cls.cn/telegraph?time=202612290941",
+              "date": "2026-12-29 10:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】17:02 CST 油价金价双双上行：WTI 81.03（+1.43%）、布伦特 3 月 88.85（+0.97%）、现货金 3617.12（+0.63%）",
+          "summary": "观测时点 2026-12-29 17:01–17:02 CST；对比基准一为 12-28 昨收/结算，基准二为上期早报 12-29 08:00 电子盘观测值。WTI 纽约原油近月（腾讯行情 hf_CL，CFD/电子盘口径）81.03 美元/桶，较昨收 79.89 +1.14 美元（+1.43%）、较早报 80.14–80.17 约 +1.07%～1.11%；布伦特 2027 年 3 月（腾讯行情 hf_OIL，Investing.com 同标注「3 月实时 CFD」）88.85 美元/桶，较昨收 87.99 +0.86 美元（+0.97%）、较早报 3 月 87.90 +1.08%；现货黄金 XAU/USD（伦敦金，腾讯行情 hf_XAU）3617.12 美元/盎司，较昨收 3594.45 +22.67 美元（+0.63%）、较早报 3605.72 +0.32%；COMEX 黄金期货（hf_GC）3630.94（较昨收 3603.10 +0.77%）。盘中区间：WTI 高 81.11/低 79.91，布伦特 3 月高 89.15/低 88.06，现货金高 3623.95/低 3589.92。交叉核验：财联社 09:20 与每经 09:21:37 均报布伦特期货涨 1% 报 88.871，与 3 月口径一致；FT Markets（LSEG，16:51 CST）WTI 80.93（+1.30%，隐含昨收 79.89）；上海黄金交易所 Au99.99 收 778.90 元/克（+0.38%）。口径分歧：FT 与 CNBC/Reuters 所引 90.15/90.56/90.77 为布伦特近月（2 月）期货，与 3 月合约存在约 1.9 美元跨期价差，不可混用；WTI 昨收点位各源一致为 79.89，但 12-28 跌幅表述分歧（-1.29% vs -0.92%）。westockdata/westock CLI 全线返回 AUTH_REQUIRED，改用东方财富与腾讯行情接口及具名通讯社并写明口径。",
+          "sources": [
+            {
+              "name": "腾讯行情接口",
+              "url": "https://qt.gtimg.cn/q=hf_XAU,hf_CL,hf_OIL,hf_GC,hf_SI",
+              "date": "2026-12-29 17:01–17:02 CST"
+            },
+            {
+              "name": "FT Markets / LSEG",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=WTI+Crude+Oil",
+              "date": "2026-12-29 16:51 CST"
+            },
+            {
+              "name": "CNBC/Reuters 油价",
+              "url": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html",
+              "date": "2026-12-29 12:06 CST"
+            },
+            {
+              "name": "每日经济新闻",
+              "url": "https://nbd.com.cn/articles/2026-12-29/4689849.html",
+              "date": "2026-12-29 09:21 CST"
+            },
+            {
+              "name": "上海黄金交易所每日行情",
+              "url": "https://sge.com.cn/sjzx/quotation_daily_new?end_date=2026-12-29&inst_ids=Au99.99&start_date=2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12 月 29 日三大指数集体收涨，沪深两市成交 11645.60 亿元、网络安全板块涨幅居前",
+          "summary": "2026-12-29 交易日收盘：上证指数 3562.50 点、+0.25%（+8.83 点），成交额 5281.68 亿元；深证成指 10317.81 点、+0.42%（+42.93 点），成交额 6363.92 亿元；创业板指 2199.48 点、+0.23%（+5.08 点）；科创 50 1216.62 点、+0.38%；北证 50 770.11 点、+0.11%（新华财经另报科创综指 1410.94 点、+0.64%）。成交额两种口径并列：沪深两市合计 11645.60 亿元（较前一交易日 +299.49 亿元）；沪深京三市/全市场约 11716 亿元 ≈ 1.17 万亿元（较上日放量 305 亿元）。全市场上涨约 3472–近 3500 只、下跌 1954 只、平盘 159 只，涨停 69 只、跌停 30 只。板块涨跌两端（仅列客观排名，不做归因）：涨幅居前为网络安全、电子身份证、数字货币、数据安全、软件开发、计算机设备、旅游及酒店；跌幅居前为电池、机场航运、煤炭开采加工、房地产、光伏设备。口径分歧：创业板指成交额东方财富接口 2848.54 亿元、中国经济网 2825.84 亿元；东方财富板块涨跌排行接口两次 HTTP 502，板块仅有名称无具体涨跌幅百分比。仅陈述行情事实，不做涨跌归因、炒作判断或个股推荐。证据等级：交易所/指数行情结构化接口（东方财富）＋权威财经媒体收评交叉。",
+          "sources": [
+            {
+              "name": "东方财富行情结构化接口",
+              "url": "https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&secids=1.000001,0.399001,0.399006,1.000688,0.399005&fields=f1,f2,f3,f4,f6,f12,f14,f104,f105",
+              "date": "2026-12-29 收盘"
+            },
+            {
+              "name": "中国经济网",
+              "url": "https://finance.ce.cn/stock/gsgdbd/202612/t20261229_3346286.shtml",
+              "date": "2026-12-29 15:21 CST"
+            },
+            {
+              "name": "新京报贝壳财经",
+              "url": "https://www.bjnews.com.cn/detail/1798527879129592.html",
+              "date": "2026-12-29 15:07 CST"
+            },
+            {
+              "name": "新华财经",
+              "url": "https://www.cnfin.com/yw-lb/detail/20261229/4515217_1.html",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "王毅、毛宁同日密集就古巴局势表态：反对美方「任意使用武力」，要求立即停止军事行动与胁迫施压",
+          "summary": "12-29 上午中国国际问题研究院主办的「2026 年国际形势与中国外交」研讨会在北京开幕，外长王毅出席并发表主旨演讲。中国常驻联合国代表团官网 13:24 发布全文，引述王毅「霸道强权失道寡助，滥用武力不得人心，脱钩断链没有未来」，并明确「中方反对美国任意对古巴使用武力，谴责一切公然违反国际法的行径，支持古巴捍卫国家主权和尊严」（《卫报》13:34 CST 亦引述同一演讲）。演讲系统总结 2026 年中国外交七大亮点并提出 2027 年八个「做」；中美部分提及「300 亿对 300 亿」对等降税框架、贸易理事会／投资理事会、AI 对话，以及青少年交流「5 年 5 万」提前完成、「5 年 10 万」接力。12-29 下午外交部例行记者会，发言人毛宁表示中方第一时间阐明严正立场，包括拉美国家在内许多国家公开谴责美国动武；美方应当立即停止对古巴军事行动、停止一切形式的胁迫施压，避免把古巴推向更危险境地、损害拉美和加勒比和平区地位。证据等级：官方主源（中国常驻联合国代表团官网全文、新华社通稿）＋国际媒体交叉（《卫报》）；涉古表态与答问均为窗口内首次公开。",
+          "sources": [
+            {
+              "name": "中国常驻联合国代表团",
+              "url": "https://un.china-mission.gov.cn/zgyw/202612/t20261229_12087840.htm",
+              "date": "2026-12-29 13:24 CST"
+            },
+            {
+              "name": "新华社/人民网",
+              "url": "http://politics.people.com.cn/n1/2026/1229/c1001-40859987.html",
+              "date": "2026-12-29 15:54 CST"
+            },
+            {
+              "name": "新华社",
+              "url": "https://www.news.cn/20261229/efffa1347575408db5d03e1c792b2066/c.html",
+              "date": "2026-12-29 15:19 CST"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+              "date": "2026-12-29 13:34 CST"
+            }
+          ]
+        },
+        {
+          "title": "英国外交大臣米利班德：「不能支持」美国打击古巴，称未见国际法依据、英方未获事前通报",
+          "summary": "12-29 下午（英国当地时间 8:46–8:59 BST，即北京 16:46–16:59 CST），外交大臣埃德·米利班德在肯辛顿附近 Chevening 对记者表示，英国政府「不能支持」此次美国对古巴军事行动，理由是「没有看到可在国际法上为这次军事行动辩护的证据」；认为古巴问题不能靠军事手段解决，呼吁降级、外交与对话。口径变化：英国政府 12-28 仅表示「关切」、未谴责，12-29 首次升级为明确「不支持」；米利班德承认英国未获美方事前通报，透露周一晚已与美国务卿鲁比奥通话；称特朗普所谓古巴无人机威胁缺乏依据，古巴需要政治经济改革，同时应解除经济制裁；英国外交部已建议公民避免一切赴古巴旅行，在古者远离军事设施与大型集会。英国国内压力：Sky News 政治直播称 40 余名工党议员与贵族联署致信要求政府「毫无保留地」谴责美方打击（正文受限、依据搜索摘要，单源待核）。证据等级：官方表态经 PA Media／Yahoo News UK 首发＋财联社中文交叉。",
+          "sources": [
+            {
+              "name": "PA Media via Yahoo News UK",
+              "url": "https://uk.news.yahoo.com/miliband-says-uk-government-cannot-083013603.html",
+              "date": "2026-12-29 16:46 CST"
+            },
+            {
+              "name": "财联社",
+              "url": "https://m.cls.cn/detail/2575720",
+              "date": "2026-12-29 16:31 CST"
+            },
+            {
+              "name": "Sky News Politics live（单源待核）",
+              "url": "https://news.sky.com/story/politics-latest-wes-streeting-doctors-strike-labour-keir-starmer-iran-war-12593360?postid=4732316",
+              "date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "title": "伊朗革命卫队称 3 艘油轮在霍尔木兹海峡触雷爆炸起火，直接顶撞特朗普「完全控制海峡」说法",
+          "summary": "12-29 上午（德黑兰时间；中文媒体 13:16 起首发），伊朗伊斯兰革命卫队（IRGC）海军发表声明：3 艘油轮同时试图经霍尔木兹海峡「捏造且未经许可的航线」通行时触水雷，发生剧烈爆炸与大火；其中 1 艘位于阿曼塞卜港（Khasab）以北，另 2 艘位于海峡西部。声明称事发时船只处于美军战机「空中掩护」之下且未察觉水雷，警告船东与航运公司遵守既有航行警告；并反驳美方称美军中央司令部（CENTCOM）通报是「掩盖美方在海峡绝望处境的行动简报」。口径冲突并列：特朗普称美国已「完全控制」霍尔木兹海峡、伊朗处于「最后阶段」、美国「现在没与伊朗交战」且「不让任何石油通过海峡」；CENTCOM 称周一摧毁一架疑似企图布雷的伊朗海上无人艇；英国海事贸易行动署（UKMTO）12-28 连续警报记录的是油轮遭「不明投射物」击中（如 276-26 号：阿曼塞卜港以北 7 海里），与伊方「触雷」表述不一致；BBC 统计 12 月 14–20 日至少 13 艘船只在海峡及周边遇袭。证据等级：伊朗官方声明经 Tasnim 原文发布、新华社／央视／Iran International／CNBC／Anadolu 多源转述交叉；「触雷」成因系伊方单方声明、尚无独立机构核实，美方截至 17:00 CST 未见针对「3 艘触雷」的直接回应，均标「待独立核实／待回应」。",
+          "sources": [
+            {
+              "name": "Tasnim News Agency（IRGC 声明全文）",
+              "url": "https://tasnimnews.ir/en/news/2026/12/29/3783739/three-tankers-hit-mines-in-strait-of-hormuz",
+              "date": "2026-12-29 13:57 CST"
+            },
+            {
+              "name": "新华社",
+              "url": "https://news.cn/20261229/e65454e11fee4d409c96dd70e82c8870/c.html",
+              "date": "2026-12-29 15:50 CST"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+              "date": "2026-12-29 11:59 CST"
+            },
+            {
+              "name": "UKMTO Warning 276-26",
+              "url": "https://ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_276_26.pdf",
+              "date": "事件 2026-12-29 02:18 CST"
+            }
+          ]
+        },
+        {
+          "title": "特朗普涉台／芯片言论发酵：国民党、台「行政院」与赖清德 12-29 密集回应，担忧美国对台政策转向",
+          "summary": "窗口内实质新进展（根源发言在窗口外）：特朗普 12-27 在 Truth Social 称「几乎所有芯片都是中国（台湾！）制造的」，并拒绝签署 AI 芯片出口管制法案；12-29 台湾方面集中回应，路透社与美联社于窗口内首发报道由此引发的政策转向担忧。12-29 中国国民党文传会主委陈以信发表声明，质疑赖清德、林佳龙是否掌握美国对台政策「根本转变」，要求说明；台湾「行政院长」卓荣泰称台湾身份与全球角色不应由地理界定，推动「非红」供应链；台「外交部首长」萧光伟表示「『Made in Taiwan』就是『Made in Taiwan』」，并称特朗普「不当言论」无助于民主半导体供应链领导地位；民进党立委王定宇称美国国会限制芯片出口恰证明台湾非中国一部分；赖清德周二会见美国众议员 Young Kim，强调「台湾是台湾」。背景争议：本月早些时候 G20 佛罗里达晚宴后中美对特朗普涉台表述口径冲突，中方称其称不支持台湾领导人观点与行动，美国务院称该说法「不准确」、政策不变。证据等级：路透社／美联社首发＋《联合早报》《纽约时报中文网》交叉；各方表态为具名官方发言，「对台政策根本转变」属台湾政治人物解读、非美方正式政策宣示。",
+          "sources": [
+            {
+              "name": "Reuters via Yahoo News",
+              "url": "https://news.yahoo.com/trumps-taiwan-remarks-raise-concerns-032837534.html",
+              "date": "2026-12-29 11:28 CST"
+            },
+            {
+              "name": "联合早报",
+              "url": "https://www.zaobao.com.sg/news/china/story20261229-10217348",
+              "date": "2026-12-29 09:44 CST"
+            },
+            {
+              "name": "AP via Yahoo News",
+              "url": "https://news.yahoo.com/us/articles/taiwan-pushes-back-against-trump-084842661.html",
+              "date": "2026-12-29 16:48 CST"
+            }
+          ]
+        },
+        {
+          "title": "古巴危机窗口内实况：至少 4 架美军机凌晨仍在古巴近海上空，限飞致哈瓦那机场逾八成进港航班取消",
+          "summary": "均为早报「断交＋1 伤」之外的新增窗口内事实。美军机仍在巡航：新华社华盛顿 12-29 电，据 24 小时航班追踪网实时数据，至少 4 架美军机 29 日凌晨在古巴附近海域上空飞行，包括 2 架 KC-46A「飞马」加油机、1 架 KC-135「同温层」加油机、1 架 P-8A「海神」海上巡逻机；与美军参联会主席凯恩 12-28 称「一些美军机仍在空中待命」相呼应（新华社单源、依据公开航班追踪网，标「单源待核」）。航空中断扩大：新华社北京 12-29 电汇总——FAA 因哈瓦那「持续军事活动」将飞行限制延长至美东 12-29 9 时（北京 21 时），禁止美国航司／商业运营商／持照飞行员及注册民航机进入「哈瓦那飞行情报区」任何高度；EASA 12-28 公告建议航班在 2027-01-04 前避开古巴空域；睿思誉（Cirium）数据显示 12-28 原定 31 架次飞古巴定期航班，航班跟踪统计显示超过 80% 原定 12-28 抵达哈瓦那何塞·马蒂国际机场的进港航班取消、该机场 60% 出港航班取消；美国航空取消当天及至 2027-01-01 赴古计划航班，西班牙欧罗巴航空、汉莎集团、加航、墨航亦取消或绕飞；12 月初古巴领空平均每日 863 架次飞越，牙买加旅游部长称赴牙买加航空交通 92% 需飞越古巴领空。证据等级：新华社引用 FAA／EASA 公告、Cirium、FlightAware 与航空公司声明（官方公告＋权威数据交叉）。",
+          "sources": [
+            {
+              "name": "新华社（美军机巡航）",
+              "url": "http://www.xinhuanet.com/20261229/5edd3e4bd64743c2ac5280f4bd1249a7/c.html",
+              "date": "2026-12-29 15:04 CST"
+            },
+            {
+              "name": "新华社（航班取消）",
+              "url": "https://www.news.cn/20261229/7581d0d9cfdc4a9c9886dac13ac155f5/c.html",
+              "date": "2026-12-29 16:14 CST"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "实际开工 2026-12-29 17:00:00 CST；检索截止 17:00 CST；生成 17:11 CST（争取 17:25 前交稿）；双仓三分支推送与公网验收于生成后完成并如实记录。",
+    "scope": "覆盖 2026-12-29 08:07 至 2026-12-29 17:00 CST，衔接上期早报 08:07 生成时点，已出现且无新进展的事件不重复。全文共 19 条：games 5（含【AI×游戏开发】2） / ai 5 / finance 4 / world 5。所有链接均为检索直接返回的真实链接；财经仅写客观事实，不做投资分析、估值、选股或个股点评。",
+    "gaps": "安理会古巴紧急会议本体为纽约时间 12-29 10:00（北京 23:00），在窗口外，仅计入窗口内会前表态与实况；窗口内未见决议草案文本；欧盟 27 国（除斯洛伐克）呼吁降级与基辅「只会助长普京」属会前表态，已并入相关条目背景或省略以免重复。伊朗「3 艘触雷」成因系伊方单方声明、与 UKMTO「不明投射物」警报口径冲突、美方待回应；Sky News「40 余名议员致信」、美军机数量与机型、Umber Finch 精确更新时刻均标「单源待核」。摩卡港伤亡、加沙 75,000、塞尔维亚选举初步结果、凯恩打击时间线、民主党战争权力动议、特朗普 12-30 会见「美洲之盾」国家领导人、伊朗外长涉美表态、古巴总统「没人投降」讲话与哈瓦那游行、苏丹—埃塞边境冲突、俄乌 700 人换俘等均属窗口外首发或早报已报，未重复。AppMagic 底层数据 12-23 首发，12-29 为中文深度归因首发；Mongle Tower v1.0.9 代码更新 12-24、12-29 首次公开英文新闻稿，版本日期口径已注明；OP Nova v0.3.2 时间按 GitHub UTC 折算 CST 已明示。westockdata/westock CLI 全线 AUTH_REQUIRED，金油与 A股改由东方财富与腾讯行情接口及具名通讯社抓取；东方财富板块涨跌排行接口 HTTP 502 致板块仅有名称无百分比，A股细项口径分歧已并列；布伦特 3 月与近月 2 月跨期价差约 1.9 美元不得混用。Unity Spark、Meta Horizon Create/Studio、KLab《BLEACH Brave Souls》1.1 亿下载、NC 收购 Scrambly、ForgeGUI、vime v0.4.0、英国 FCA 警告、韩国 PIPC 指南、印度 MeitY 咨询文件等经时间戳核对属窗口外首发，均排除；未取得确证配图故无 image 字段。"
+  }
+}
