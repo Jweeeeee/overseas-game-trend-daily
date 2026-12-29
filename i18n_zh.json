@@ -1686,5 +1686,29 @@
   "crazygames:highway-drive": {
     "title": "高速公路驾驶",
     "desc": ""
+  },
+  "crazygames:butterfly-shimai": {
+    "title": "蝶姬双子",
+    "desc": ""
+  },
+  "crazygames:2048-merge-blocks-vno": {
+    "title": "2048合并方块",
+    "desc": "进入终极数字合并拼图游戏。连接并合并匹配的数字方块以创建更高的数值。"
+  },
+  "crazygames:idle-billionaire-tycoon": {
+    "title": "闲置亿万富翁大亨",
+    "desc": ""
+  },
+  "crazygames:dust-off-mars-oos": {
+    "title": "火星除尘",
+    "desc": ""
+  },
+  "crazygames:rummicombo": {
+    "title": "TileRemix",
+    "desc": ""
+  },
+  "kongregate:/en/games/DragonsOfTheVoid/dragons-of-the-void": {
+    "title": "虚空巨龙",
+    "desc": "在 Kongregate 的浏览器中直接游玩《虚空巨龙》。免费在线游戏——无需注册或额外下载。"
   }
 }
