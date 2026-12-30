@@ -1,0 +1,200 @@
+{
+  "issue": "2026-12-30-evening",
+  "baseGeneratedAt": "2026-12-30 17:11 CST",
+  "label": "夜间增补",
+  "note": "今晚新增《雨之城》版号，追问玩家用AI做的短片能否帮游戏找到新玩家。巨人网络上新前榜位接近昨晚，千问缺游戏团队同口径实测，清洁机器人缺新增销量，保留原三项研判。未核到口罩哥、奥特之父、MR Dang、史诗级韭菜今天相关的公开原帖。下文时间均为北京时间。",
+  "sections": [
+    {
+      "id": "extra",
+      "title": "晚间跟进｜游戏、消费与金油",
+      "items": [
+        {
+          "title": "《雨之城》拿到版号，米哈游让玩家用AI拍短片",
+          "summary": "12月29日获批、30日公布。今晚19:05已有报道，本批国产226款、进口7款。米哈游《雨之城》、腾讯《遗落灯塔》、网易《风华决战》都在名单里。补看今天11:15的采访，《雨之城》征稿奖池10万元，玩家能用HoYoArc调用官方素材。米哈游表示，未来投放还要取得创作者授权。1月20日零点截稿后，先看多少作品获得官方采用，再看拉来一个新玩家要花多少钱。",
+          "sources": [
+            {
+              "name": "国家新闻出版署·国产名单第205项",
+              "url": "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/202612/t20261230_1022065.html"
+            },
+            {
+              "name": "国家新闻出版署·进口名单",
+              "url": "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/jkwlyxspxx/202601/t20260126_947910.html"
+            },
+            {
+              "name": "上海证券报·本批统计",
+              "url": "https://finance.eastmoney.com/a/202612303968148265.html"
+            },
+            {
+              "name": "北京日报·米哈游回应",
+              "url": "https://kandian.sina.cn/article_1893892941_70e2834d020025r04.html"
+            },
+            {
+              "name": "IT之家·征稿日期",
+              "url": "https://www.ithome.com/1/046/489.htm"
+            }
+          ]
+        },
+        {
+          "title": "《超自然行动组》上新前排第45，和昨晚只差一位",
+          "summary": "苹果中国区iPhone游戏畅销榜20:27更新，巨人网络这款游戏从16:30的第50回到第45，昨晚20:33是第46。31日零点才开新活动，25日至30日的充值也算回馈。明晚和元旦晚间可用第45作对照。另一边，《愤怒的小鸟：经典归来》仍居免费榜第一，畅销榜前100未见。两张榜都无法直接换算收入。",
+          "sources": [
+            {
+              "name": "苹果·游戏畅销榜（动态）",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "苹果·游戏免费榜（动态）",
+              "url": "https://itunes.apple.com/cn/rss/topfreeapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "巨人网络·上新时间",
+              "url": "https://www.chaoziran.com/news/961"
+            },
+            {
+              "name": "巨人网络·充值规则",
+              "url": "https://www.chaoziran.com/news/945"
+            },
+            {
+              "name": "昨晚榜位记录",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-29-evening-update.json"
+            }
+          ]
+        },
+        {
+          "title": "《传奇》开发商易主还差一笔尾款",
+          "summary": "补录韩国GameMeca今天15:45的报道。娱美德股东大会通过六名董事人选，任命须等交易完成才生效。买方NeoPulse累计付了约47.4%，剩余4839亿韩元的付款日第二次延后，改到1月8日。届时查尾款和股份过户，不能从换董事推断国内游戏授权已经变更。",
+          "sources": [
+            {
+              "name": "GameMeca·付款与生效条件",
+              "url": "https://www.gamemeca.com/view.php?gid=1786654"
+            },
+            {
+              "name": "IT之家·交易背景",
+              "url": "https://www.ithome.com/1/049/980.htm"
+            }
+          ]
+        },
+        {
+          "title": "一张外卖满减券，谁来出钱？",
+          "summary": "据20:06报道，市场监管总局要求平台至少提前7天公开补贴金额、构成和起止时间等主要规则，不得强制或变相强制商户、骑手承担成本。下一轮活动可对照消费者实付和商家结算单，看折扣到底由谁承担。",
+          "sources": [
+            {
+              "name": "IT之家·公告全文",
+              "url": "https://www.ithome.com/1/050/008.htm"
+            }
+          ]
+        },
+        {
+          "title": "美油跌破77美元，今晚23:30看美国库存",
+          "summary": "金融时报延迟报价显示，美油近月期货从16:52的每桶78.22美元降到21:22的76.94美元。路透报道的行业数据指向美国上周原油库存增加850万桶，调查均值却是减少约52.5万桶。等美国能源信息署周报核对。纽约黄金近月期货19:58报每盎司3529.90美元，较昨结跌0.60%，与午后现货分开看。",
+          "sources": [
+            {
+              "name": "金融时报·美油近月",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=WTI+Crude+Oil"
+            },
+            {
+              "name": "路透·库存预期",
+              "url": "https://www.lse.co.uk/news/oil-falls-more-than-2-on-rising-us-inventories-7ua1z6l21eq0r2b.html"
+            },
+            {
+              "name": "美国能源信息署·日程",
+              "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+            },
+            {
+              "name": "金融时报·纽约黄金近月",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=COMEX+Gold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "horizon",
+      "title": "前沿跟进｜游戏设计、视频模型与芯片",
+      "items": [
+        {
+          "title": "玩家可以随便问，剧情一定要让AI现编吗？",
+          "summary": "日本媒体今天重访大阪大学12月15日发布的研究。推理游戏《Inverted Angel》让玩家自由打字，系统只匹配语义最接近的预写分支。报告还讨论《燕云十六声》中玩家通过对话不当获得奖励的风险。给策划的启发是把对话和发奖拆开，先测同一诉求换十种说法会不会绕过任务条件。",
+          "sources": [
+            {
+              "name": "大阪大学·研究说明",
+              "url": "https://elsi.osaka-u.ac.jp/research/4785"
+            },
+            {
+              "name": "Steam·开发者说明",
+              "url": "https://store.steampowered.com/app/2894960/Inverted_Angel/"
+            },
+            {
+              "name": "AUTOMATON·案例解读",
+              "url": "https://automaton-media.com/articles/newsjp/20261230-487841/"
+            }
+          ]
+        },
+        {
+          "title": "字节否认Seedance收入传闻，也澄清了用什么芯片",
+          "summary": "19:05起可见的报道中，字节跳动否认Seedance年化收入接近45亿美元。另据IT之家转述，字节称近期取得的国产算力没有用于该模型推理，现阶段主要用旧型号芯片。因此，即便视频生成量上升，也缺少将它换算为新芯片订单的依据。",
+          "sources": [
+            {
+              "name": "凤凰网科技·字节回应",
+              "url": "https://tech.ifeng.com/c/8zHYyizcMkw"
+            },
+            {
+              "name": "IT之家·推理用芯说明",
+              "url": "https://www.ithome.com/1/050/001.htm"
+            }
+          ]
+        },
+        {
+          "title": "摩尔线程S180有了现场跑分，还缺零售卡游戏实测",
+          "summary": "接昨晚的展示视频。18:37，IT之家转述现场体验者的测试，展示机在3DMark Speed Way中得到3461分。单次跑分还回答不了长时间玩游戏会不会卡顿。等零售版价格和第三方在同分辨率、同画质下测出最低帧表现，再判断游戏玩家会不会买单。",
+          "sources": [
+            {
+              "name": "IT之家·体验区测试转述",
+              "url": "https://www.ithome.com/1/049/982.htm"
+            },
+            {
+              "name": "摩尔线程·新品公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+            }
+          ]
+        },
+        {
+          "title": "把内存叠在计算芯片上，芯动展示的带宽有多快？",
+          "summary": "21:20，Tom’s Hardware 报道在慕尼黑看到芯动科技展示的芯片。现场标称内存带宽最高每秒32TB，记者明确保留了数字可能有误的疑问。厂商称已有实际产品，未公布客户和用途。先等独立测试确认持续带宽、功耗和散热，再谈能否替代现有方案。",
+          "sources": [
+            {
+              "name": "Tom’s Hardware·现场报道",
+              "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区观点核对｜网安股能连续走强吗？",
+      "items": [
+        {
+          "title": "昨天一起涨，今天两只网安股都没守住高点",
+          "summary": "淘股吧作者“连板龙头作手”15:23复盘认为，网安股的强势在不同公司间轮换。天融信盘中最高11.28元，收10.43元，仍涨1.76%。电科网安收跌1.11%。两只样本能说明表现分化，无法证明资金去了哪里。明天若两只收盘都超过今天高点，再检查上涨是否扩展到更多同行。",
+          "sources": [
+            {
+              "name": "淘股吧·作者盘后原帖",
+              "url": "https://tgb.cn/a/2xWRim4Y22N"
+            },
+            {
+              "name": "天融信·日线",
+              "url": "https://stockanalysis.com/quote/she/002212/history/"
+            },
+            {
+              "name": "电科网安·日线",
+              "url": "https://stockanalysis.com/quote/she/002268/history/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-30 21:35",
+  "generatedAt": "2026-12-30 21:35"
+}
