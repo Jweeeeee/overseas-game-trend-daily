@@ -1,0 +1,417 @@
+{
+  "id": "2026-12-30-evening",
+  "type": "晚报",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30 17:11 CST",
+  "window": "2026-12-30 08:07 - 2026-12-30 17:00（衔接上期早报 08:07 生成时点）。本期 17:00 定时开工，17:11 生成。",
+  "highlights": [
+    "Meta Facebook Canvas 未迁移网页游戏 12-30 正式对终端用户不可访问，MGA《Make It Mini》NFC 实体卡联动手游同日停服；AJU PRESS 原创调查披露 AI 复刻游戏成欧美工作室新威胁（Roblox 仿作、DMCA 与平台护栏同步升温）。【AI×游戏开发】Show HN 开源 Godot 4.8 双阶段 AI 开发流水线；Steam 抢先体验新作《While The Fallen Sleep》披露 3D 模型/UI/音频/动画/15 语种本地化全链路 AI 工作流。",
+    "阿里同日发布 Qwen-Audio-4 全双工语音系列与 Qwen-Image-3.5 生编一体图像模型（后者 Arena 单图编辑榜 1481 分、国产第一）；月之暗面 Kimi 上线约 20 个科研 Skills 的生命科学套件；小米发布 Xiaomi-Robotics-2 具身基座模型博客（尚未开源权重）；华为 openPangu × 昇腾六大代码仓集中开源；韩国 MSIT 发布《高影响 AI 信赖性检·认证活用指南》。",
+    "【AI&科技线】甲骨文安排向博通借款至多 157 亿美元采购 OpenAI 定制推理芯片 Jalapeño；SK 海力士披露拟斥资 65.3 亿欧元向 ASML 采购 DUV 设备。【石油&黄金】16:52 WTI 2 月 78.22（-0.90%）、16:38 布伦特近月 87.92（-1.62%）、14:23 现货金 3571.78（+0.81%）。【A股行情】沪指 3583.57（+0.59%）、深成指 10324.18（+0.06%）、创业板指 2195.34（-0.19%），两市成交 1.25 万亿元。",
+    "土耳其国防部宣布俄制 S-400 已运离土耳其、去向未公开；沙特主导联军称拦截胡塞 2 架无人机与 2 枚巡航导弹并誓言回应；尼日利亚奥约州地方选举执政阵营盟友 APM 横扫全部 33 席主席与 351 席议员；美国民主党联邦议员集体施压以色列释放被扣巴勒斯坦裔美国公民；解放军南部战区 12-30 在黄岩岛周边组织战备警巡。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "Meta Facebook Canvas 未迁移网页游戏 12-30 正式对终端用户不可访问，休闲社交游戏端服生命周期收尾",
+          "summary": "Meta 开发者文档《从 Canvas 游戏迁移》规定，对在 2026-08-31 前证明处于活跃迁移的游戏，修订后时间表为 2026-12-01 关闭网页 Canvas 应用内购（IAP）、2026-12-30 未迁移网页游戏对 Facebook 终端用户不可访问；未迁移常规截止为 9-01（IAP）/9-30（关停），仅上述活跃迁移游戏获例外。迁移要求上传 SDK 8.0 Instant Games 包并绑定已迁移应用 ID。巴西游戏媒体 Zigg 举例：Wooga《June's Journey》2026 年末终止网页版、引导至 play.junesjourney.com 续进度；Playrix《Gardenscapes》FB 版自 11-30 起不支持，须用二维码/ID 转至移动版；Zynga《FarmVille》《Zynga Poker》《Top Eleven》《Words With Friends》按 9-01/9-30 期限停服且进度绑定 FB 登录；截至 12-25 Candy Crush 在巴西无相关公告。口径：Meta 文档仅写「Dec 30, 2026」无小时，Zigg 明确称无确切关停时间。证据等级：官方主域政策时间表＋二级媒体影响面；「12-30 实际关停时点」未见官方小时级公告，标单源待核。政策首发与文档更新在 8-31/10-29（窗口外），窗口内增量为 12-30 截止日正式生效。",
+          "sources": [
+            {
+              "name": "Meta for Developers 迁移文档",
+              "url": "https://developers.facebook.com/documentation/games/build/zero-permissions/onboarding-and-migration/canvas-game-migration/",
+              "date": "2026-12-30 生效"
+            },
+            {
+              "name": "Zigg（巴西）",
+              "url": "https://www.zigg.com.br/noticia/jogos-web-facebook-acabam-30-dezembro/",
+              "date": "2026-12-25"
+            }
+          ]
+        },
+        {
+          "title": "MGA Entertainment 休闲＋NFC 实体卡联动手游《Make It Mini》12-30 正式停服，内购与卡牌扫描解锁同步终止",
+          "summary": "美国玩具厂商 MGA Entertainment 旗下 Miniverse 休闲/放置室内设计手游《Make It Mini》（Google Play，包名 com.mgae.makeitmini，50K+ 下载，2026-11-06 更新）商店页公告：「Make It Mini will shut down on December 30, 2026. After that date the game can no longer be played, and scanning Make It Mini collectible cards will no longer unlock items. In-app purchases are no longer available; gems you already have can still be spent until then.」版本说明含告别消息并移除内购。机制：游戏把实体 NFC 收藏卡扫描与虚拟道具解锁绑定，停服后实体卡的数字权益同步失效；停服前已购钻石仍可消耗；无 MAU/收入披露。仅公布日期无小时，且无单独新闻稿。证据等级：Google Play 官方商店页开发商公告（单源待核）。公告首发 11-06 在窗口外，窗口内增量为 12-30 停服执行节点。",
+          "sources": [
+            {
+              "name": "Google Play 官方商店页",
+              "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.mgae.makeitmini",
+              "date": "2026-12-30 停服"
+            }
+          ]
+        },
+        {
+          "title": "AJU PRESS 12-30 原创调查：AI 复刻游戏成欧美工作室新威胁，Roblox 仿作、DMCA 与平台护栏同步升温",
+          "summary": "韩国通讯社 AJU PRESS 记者 Kim Dong-young 首发英文调查（SEOUL, December 30，12:58 CST），核心案例：① Bluespy Studios 在 X 用户用 Claude 复刻其派对纸牌游戏《Draw a Lie》（Steam 1-14 上线）后，于 12-27 发布官方 Roblox 版；② 土耳其 GamesMrkt《Fart Together》在 Roblox 出现超 1,300 万次访问仿作并于 11 月下架，CEO Emrah Islek 11 月又在 Google Play 发现 15 款仿作、已启动商标注册；③ Nexon 10 月对 KartRider 类 Roblox 游戏《Drift Universe》发 DMCA；④ Take-Two 针对泄露的 GTA VI PC 构建，对超 16,000 个 GitHub 仓库发 DMCA，非官方版本 VODKA 12-24 停运；⑤ 西班牙 Digital Sun 10-19 推迟《ReVamp》公开试玩、韩国 Garage Arts 10-19 取消《Oh! Robot: Legendary Mechanic》Demo；⑥ 主播 xQc 12-21 用 Claude 约 20 分钟做出《Basement to the Sky》可玩仿作，开发者 Orange3000K 表示「really disappointed and stressed out」，一名独立开发者 12-18 宣布 2 月离开行业；⑦ Anthropic 10-30 在 Claude Code 指令中加入禁止复刻既有游戏条款、11 月初修订为建议开发同类型原创游戏，Valve 10-27 釜山开发者活动称暂不新增 AI 复制规则；⑧ KOCCA 12-29 发布 10 国 1 万人调查（7-14 至 8-21 执行）：56.8% 认为 AI 进入开发会改善体验、13.8% 持负面。口径：Claude 20 分钟复刻与 1,300 万访问等数字来自 AJU 单一报道，未见独立复核，标「单源待核」；KOCCA 调查与底层事件（10-19 至 12-27）在窗口外，窗口内增量为 12-30 原创汇总报道与当事方表态。证据等级：通讯社原创采访汇总（二级域一手采访）。",
+          "sources": [
+            {
+              "name": "AJU PRESS",
+              "url": "https://www.ajupress.com/view/20261230134219020",
+              "date": "2026-12-30 12:58 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Show HN 开源 Godot 4.8 模板：Gemini 做 Planner、Antigravity 做 Builder 的双阶段 AI 开发流水线",
+          "summary": "用户 sanjsanj 于 2026-12-30 14:25:29 CST 在 Hacker News 发布 Show HN，仓库 sanjsanj/godot-gemini-antigravity（MIT，3 commits，2 stars；HN 2 points、0 comments）。落地机制：先写 SEED.md 定义玩法/约束 → Gemini 生成 plans/HANDOFF.md 实施计划（对 AGENTS.md/HANDOFF.md 设字节上限以控制上下文）→ Antigravity IDE 按计划编码；自检 tools/run_tests.py 运行 headless Godot，解析输出中的 SCRIPT ERROR 而非仅看进程退出码（退出码 0 仍可能有脚本错误）；tests/test_focus_graph.gd 用 BFS 验证控制器焦点可达性、并禁止 UI 出现原始开发字符串；tools/capture_screenshots.py 多画幅 GPU 截图；tools/build_brand_assets.py 从 brand.json 生成品牌素材；最后由人做 5–15 分钟试玩并回写 PLAYTEST_NOTES.md 形成迭代闭环。对应具体开发环节＝代码生成/UI 文案校验/品牌与美术素材生成/自动化验收；属早期个人项目，社区采用度与生产可用性标「单源待核」。证据等级：GitHub 官方主域全文＋HN/Algolia 精确时间戳核验；仓库与 Show HN 均在窗口内首次公开。",
+          "sources": [
+            {
+              "name": "Hacker News Show HN",
+              "url": "https://news.ycombinator.com/item?id=51115188",
+              "date": "2026-12-30 14:25 CST"
+            },
+            {
+              "name": "GitHub 仓库",
+              "url": "https://github.com/sanjsanj/godot-gemini-antigravity",
+              "date": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Steam 12-30 抢先体验新作《While The Fallen Sleep》披露 3D 模型/UI/音频/动画/15 语种本地化全链路 AI 工作流",
+          "summary": "独立开发者 Yevgeniy Ivanov 自研自发的昼夜循环 RTS《While The Fallen Sleep》（AppID 5822630）于 2026-12-30 以抢先体验发售（首发价 7.99 美元、限时 15% 折 6.79 美元至 1-13；15 种语言文本、英语/俄语配音），商店页「AI Generated Content Disclosure」披露可复用流程：① 角色/敌人/建筑 3D 模型由自有概念图经 AI 生成，再进 Blender 做清理、绑定（rigging）、LOD 与贴图；② 概念图、界面美术、图标、开场插画、Logo、部分纹理与商店素材由自有草图/游戏渲染经 AI 图生图产出；③ 音乐、音效、配音由本地运行的 AI 音频模型生成，配音按文字描述设计、未复制真人声音；④ 动画部分来自 Mixamo 动捕库、部分 AI 生成，全部重定向并手工调整以适配角色；⑤ 游戏文本 AI 辅助写作、15 语种翻译由 AI 完成（英/俄以外翻译仍在改进）；⑥ 预告片使用真实实机与自有模型渲染，未用 AI 视频；⑦ 运行时不生成任何 AI 内容。背景：AI Transparency Index 12-30 新增/核验该披露，全站累计 29,798 条 Steam 披露（本周 +2,557），其中 21,612 条涉及游戏内资产、3,730 条仅商店/营销、797 条运行时 AI、1,608 条未披露 AI 内容；76% 为视觉 AI、43% 用于 2 种以上用途；该指数为自动分类统计，明确声明「不代表 Steam 整体 AI 使用率」。证据等级：Steam 商店页开发者披露原文＋appdetails 发布日期（官方主域全文）；指数统计属二级自动分类。发售与披露核验均在 12-30 窗口内。",
+          "sources": [
+            {
+              "name": "Steam 商店页",
+              "url": "https://store.steampowered.com/app/5822630/?l=english&cc=us",
+              "date": "2026-12-30"
+            },
+            {
+              "name": "Steam appdetails API",
+              "url": "https://store.steampowered.com/api/appdetails?appids=5822630&l=english",
+              "date": "2026-12-30"
+            },
+            {
+              "name": "AI Transparency Index",
+              "url": "https://aitransparencyindex.com/",
+              "date": "2026-12-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "阿里同日发布 Qwen-Audio-4 全双工语音系列与 Qwen-Image-3.5 生编一体图像模型",
+          "summary": "（A）Qwen-Audio-4：12-30 上线千问 AI 平台 API，含 Live / TTS / ASR 三款。Live 为原生全双工语音（可边听边说、被语音打断并即时响应），Full-Duplex-Bench 六项指标五项第一，支持语音补充/修改/取消编程任务；TTS 支持 138 种语言＋24 种方言＋7 种中英文口音，DRAMA-Eval 中文 CER 2.16%、英文 WER 3.69%，Artificial Analysis 语音合成与声音复刻两项第一；ASR 支持 153 种语言、实时多说话人分离、16 个重点语种平均错误率较前代降 42.2%、可引入 PPT/文档等视觉上下文；Live 定价每分钟低至 0.18 元。三款模型部分后训练在平头哥「真武 810E」自研 AI 芯片上完成，单卡每小时 465 万 token＋60 小时语音。口径分歧：ChipDispatch 称家族支持 138 种语言，与 IT之家「ASR 153 语言」不同，应为 TTS 与 ASR 语言数混用；官方博客 qwen.ai/blog?id=qwen-audio-4 为纯 JS 渲染、抓取正文为空，参数以媒体转述官微为准。（B）Qwen-Image-3.5：据千问大模型官方微信公众号 12-30 公告，文生图/图生图/多轮连续编辑一体，连续编辑上百轮仍保留早先字迹、人物面貌与背景细节；单次最多 10 张参考图；直出带透明通道 RGBA 图像并可从实景提取主体；原生渲染数十种语言及多语种混排，智能体模式可结合联网搜索；Arena 单图编辑榜 1,481 分，国产第一、全球第二。HF Qwen 官方组织 API 核查显示最新模型仍为 2026-12-03 的 Qwen4-35B-A3B，两款均未上架 Hugging Face，属 API/体验平台发布而非权重开源。证据等级：B+（多家独立媒体同日转述官方公告，官方博客无精确时钟）；均为 12-30 当日首发、无窗口外首发。",
+          "sources": [
+            {
+              "name": "IT之家·Qwen-Audio-4",
+              "url": "https://www.ithome.com/1/049/656.htm",
+              "date": "2026-12-30 12:20 CST"
+            },
+            {
+              "name": "IT之家·真武 810 后训练",
+              "url": "https://www.ithome.com/1/049/674.htm",
+              "date": "2026-12-30 13:39 CST"
+            },
+            {
+              "name": "TechNode",
+              "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+              "date": "2026-12-30 14:15 CST"
+            },
+            {
+              "name": "IT之家·Qwen-Image-3.5",
+              "url": "https://www.ithome.com/1/049/815.htm",
+              "date": "2026-12-30 16:04 CST"
+            }
+          ]
+        },
+        {
+          "title": "月之暗面 Kimi 上线生命科学套件：约 20 个科研 Skills 与湿实验闭环基础设施",
+          "summary": "Kimi 在 Kimi Work 与 Kimi.com 同步上线生命科学套件，整合约 20 个科研 Skills 与 10+ 生物医学数据库（PubMed、Open Targets、ClinicalTrials.gov、ChEMBL、RCSB PDB、AlphaFold DB、UniProt），由 Agent 按任务自动调用；生信分析可连接用户自有服务器与 Slurm 集群，蛋白设计接入 BoltzGen / Chai-1 / Boltz-2 / ESM 并与本机 ChimeraX 联动。与 Benchling、Applied Compute、NVIDIA 合作，用 2,000 项真实湿实验任务做两周后训练 Kimi K3：自建 BenchBench-Protocol（覆盖 9 个生物学实验领域）得分由 46.9% 提至 71.8%，实验排错表现比同期 Claude Opus 5.5 高 11.3 个百分点。Periodic Labs 基于 Kimi K2.6 训练内部模型 Neon，FrontierXRD 134 个真实样本的 XRD 结构解析成功率由 2.7% 升至 55.3%（约 20 倍），已部署自动化实验室。同期公开基础设施：MoonEP（MoE 专家并行通信）、Checkpoint Engine（千卡规模约 20 秒完成万亿参数权重热更新）、AgentENV（与清华 MADSys 联合，microVM 隔离、单节点 400 沙箱、内存超售约 10×、百毫秒级快照/恢复）、Mooncake（PD 分离＋跨节点 KV Cache 共享，日处理超 1,000 亿 Token，已集成 verl / TorchTitan / SGLang / vLLM）。官方同时坦承高难科研任务与前沿模型仍有明显差距；数值多为官方/合作方口径。证据等级：A-/B+（官方首发页＋IT之家同日详述交叉；官方页未给分钟级时间戳）；套件上线与官方披露为 12-30 窗口内增量。",
+          "sources": [
+            {
+              "name": "Kimi 官方新闻页",
+              "url": "https://www.kimi.com/news/open-model-for-science",
+              "date": "2026-12-30"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/575.htm",
+              "date": "2026-12-30 11:28 CST"
+            }
+          ]
+        },
+        {
+          "title": "小米发布 Xiaomi-Robotics-2 具身基座模型技术博客并更新开源仓库 README：单一权重零微调覆盖 200+ 类任务，权重尚未开放",
+          "summary": "小米机器人团队公布 Xiaomi-Robotics-2，主打「单一权重、零微调」完成开放世界 200+ 类操作任务。官方评测：48 个开放任务、96 次试验平均进度 78.1%±2.8、成功率 54.2%±5.1，分项为 Relocation 85.4%/70.8%、Alignment 76.3%/50.0%、Reorientation 80.6%/50.0%、Articulation 85.0%/70.0%、Reshaping 75.0%/66.7%、Tool Use 65.3%/27.8%；另设 7 项未见环境与物体任务（从 3D 打印机取成品、推车、开水龙头、梳头、用电热水壶、拖地、取包裹；训练数据无 3D 打印机操作）。六项复杂操作任务平均每项不足 2 小时微调数据，平均成功率 >2× Xiaomi-Robotics-1 与 π0.5，并可达两者 5 倍数据量的表现。产业验证：小米汽车超级工厂折盒连续 20 小时，家庭洗衣收纳 >25 分钟无人干预。重要口径：仓库 Initial commit 为 2026-12-28，12-30 新增提交 3275555「add Xiaomi-Robotics-2 README」，README [2026-12-30] 记录发布技术博客并「计划开源模型、提供 API」，但截至窗口末权重、技术报告、HF/ModelScope 与 API 链接均未放出，仅代码仓可用——窗口内落地的是技术报告与文档/代码更新，不是权重开放；数值为官方自评、尚无第三方复现。证据等级：A-/B+（官方技术博客＋GitHub 仓库双一手源，分钟级时间戳缺失）。",
+          "sources": [
+            {
+              "name": "小米机器人官方技术博客",
+              "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+              "date": "2026-12-30"
+            },
+            {
+              "name": "GitHub Xiaomi-Robotics-2",
+              "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+              "date": "2026-12-30"
+            },
+            {
+              "name": "东方财富转界面新闻",
+              "url": "https://finance.eastmoney.com/a/202612303967879248.html",
+              "date": "2026-12-30 14:02 CST"
+            }
+          ]
+        },
+        {
+          "title": "华为 openPangu × 昇腾训推全链路实践六大代码仓集中开源",
+          "summary": "「昇腾 CANN」微信公众号 12-30 宣布 openPangu × 昇腾训推全链路实践开源，自 11-19 至 12-28 约 40 天落地 openPangu/Pangu-Infra 组织下六个仓：openPangu-training-system、openPangu-inference-system、openPangu-RL-system、openPangu-sandbox-system、openPangu-op、openPangu-genrec-Infer。关键数字：昇腾 950 上 1,024 Rank、openPangu V2 505B MoE、MXFP8 训练整网 MFU 51.0%、吞吐较 BF16 +24.0%；1T token 训练 Loss 平均相对偏差 0.16%，MXFP4 QAT Loss 差异约 0.173%；系统优化再 +10.9%，Step 级快恢检查点由约 15 分钟压至 1 分钟以内。昇腾 A3 上 505B、512K 序列 SFT 用 HSDP 替代流水线并行，die 数减约 36%、集群吞吐 +约 120%、MFU 为基线 3.2 倍；全局数据重排步时 -24.60%；MoonEP 在 505B EP128 样本吞吐 +79.83%；LEGO 将 CP 8→4 吞吐 +约 33%、显存 -约 17GB。推理侧 TPOT 9.55ms→4.80ms，Work TTFT 2504ms→460ms，前缀缓存命中约 94%；W4A8C8 量化使权重约 517GB→约 270GB。口径：底层代码开发为 11-19–12-28（窗口外），窗口内增量是 12-30 的集中开源公告、六仓对外可见与文档说明，不得写成「12-30 首次提交代码」。证据等级：官方公众号首发＋IT之家同日详述（B+）。",
+          "sources": [
+            {
+              "name": "IT之家（引昇腾 CANN）",
+              "url": "https://www.ithome.com/1/049/681.htm",
+              "date": "2026-12-30 14:03 CST"
+            },
+            {
+              "name": "GitCode openPangu 组织页",
+              "url": "https://gitcode.com/openpangu/",
+              "date": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "title": "韩国 MSIT 发布《高影响 AI 信赖性检·认证活用指南》，明确证书无固定到期日与自检路径",
+          "summary": "韩国科学技术信息通信部（MSIT）12-30 在官网发布「고영향 인공지능 신뢰성 검·인증 활용안내서」，面向企业自主落实《AI 框架法》下的高影响 AI 信赖性验证/认证要求。据韩媒披露：通过认证后证书不设固定到期日（「无有效期」），但企业获证证书按 3 年管理；关于公共机构采购是否须优先选用获证产品存在报道口径分歧；指南系 2026 年 9–11 月 6 个试点项目成果，相关文档保存 5 年；违反高影响 AI 义务罚则最高 3,000 万韩元，合规宽限期至 2027-01-22。时间戳口径：MSIT 官网页面仅标 2026-12-30 无时分，附件文件名为「261231 조간（보도）」（供 12-31 晨报刊发），但韩媒已于 12-30 上午集中首发报道，故「首次报道」落在窗口内。证据等级：A-（政府官网一手源＋ZDNet Korea/News1/Dailian/MLex 同日报道；官网无分钟时间戳、附件标 12-31 晨报）。底层《AI 框架法》实施与 9–11 月试点为窗口外背景，窗口内增量是指南文本发布与媒体首次解读。",
+          "sources": [
+            {
+              "name": "韩国 MSIT 官方公告",
+              "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188167&sCode=user",
+              "date": "2026-12-30"
+            },
+            {
+              "name": "ZDNet Korea",
+              "url": "https://zdnet.co.kr/view/?no=20261230114332",
+              "date": "2026-12-30 10:43 CST"
+            },
+            {
+              "name": "MLex",
+              "url": "https://www.mlex.com/mlex/articles/2571341/south-korea-issues-guide-on-high-impact-ai-safety-verification-certification",
+              "date": "2026-12-30 11:12 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】甲骨文安排向博通借款至多 157 亿美元，用于采购 OpenAI 定制推理芯片 Jalapeño",
+          "summary": "据 The Information 援引两名知情人士报道，甲骨文（Oracle）正安排向博通（Broadcom）借款至多 157 亿美元，用于采购 OpenAI 与博通联合开发的定制 AI 推理芯片 Jalapeño；甲骨文可能取得芯片所有权后再租赁给 OpenAI，总采购规模或超过贷款额。甲骨文与博通各自向美国 SEC 提交的文件披露了相互匹配的融资条款，但未点名交易对手及芯片型号：可提款期限至 2029-03-29、固定年利率 5.5%、每笔提款 5 年内按 20 个季度等额偿还，截至 2026-11-30 尚无未偿借款。Jalapeño 为 OpenAI 与博通联合开发的首款定制 AI 推理芯片，2026 年 6 月发布。另据披露，甲骨文截至 11-30 新增租赁承诺约 2,630 亿美元，几乎全部与数据中心相关。中文转述将 157 亿美元折合约 1,049.11 亿元人民币属汇率折算；「OpenAI 拟对外出售 Jalapeño 芯片」为同题材另一角度，未并入。证据等级：B+（CNBC 引 The Information，SEC 文件条款可交叉印证；交易对手与芯片型号未被公司直接点名，属报道层面）。",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+              "date": "2026-12-30 14:23 CST"
+            },
+            {
+              "name": "东方财富转财中社",
+              "url": "https://finance.eastmoney.com/a/202612303967958386.html",
+              "date": "2026-12-30 15:17 CST"
+            },
+            {
+              "name": "中央社",
+              "url": "https://cna.com.tw/news/ait/202612300107.aspx",
+              "date": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】SK 海力士披露拟斥资 65.3 亿欧元向 ASML 采购 DUV 光刻设备，2028 年底前分批交付",
+          "summary": "SK 海力士在最新提交的监管文件中披露，计划于 2028-12-31 前向荷兰半导体设备制造商 ASML 采购价值 65.3 亿欧元（约 9.3135 万亿韩元，按披露汇率约合 70 亿美元/464.56 亿元人民币）的深紫外（DUV）光刻设备。金额不仅包括 DUV 光刻设备本身，还涵盖设备导入和投入运行所需的新机械设备、安装及改造费用；相当于 SK 海力士截至 2025 年末合并资产总额的 5.3%。公司计划未来两年分批采购，按每台设备交付分期付款。背景对照：2026-03-24 曾披露计划向 ASML 采购约 69.134 亿欧元 EUV 设备、预计 2027 年底前交付（窗口外历史背景）。口径：各源 9.31 万亿韩元/65.3 亿欧元/约 69 亿美元属汇率折算差异，非数据冲突。证据等级：A-/B+（SK 海力士监管文件原始依据＋财联社、IT之家、路透、韩媒多源一致）。",
+          "sources": [
+            {
+              "name": "财联社电报",
+              "url": "https://m.cls.cn/detail/2577131",
+              "date": "2026-12-30 16:02 CST"
+            },
+            {
+              "name": "IT之家（引监管文件）",
+              "url": "https://www.ithome.com/1/049/822.htm",
+              "date": "2026-12-30 16:15 CST"
+            },
+            {
+              "name": "亚洲经济英文版",
+              "url": "https://asiae.co.kr/en/article/2026123017224060715",
+              "date": "2026-12-30 16:22 CST"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】油价日内下跌、现货黄金盘中反弹：WTI 2 月 78.22（-0.90%）、布伦特近月 87.92（-1.62%）、现货金 3571.78（+0.81%）",
+          "summary": "原油（期货口径，美元/桶，FT Markets/LSEG 延迟≥10 分钟，抓取于 16:52–17:02 CST）：WTI Crude Oil（近月，按昨结 78.93 校验对应 2027 年 2 月合约，与上期同合约）16:52 报 78.22，日内 -0.71 / -0.90%，对比基准为 12-29 结算价 78.93（-1.20%），较上期 08:00 观测 78.53 再跌 0.31 / -0.39%。Brent Crude Oil（近月期货，按昨结 89.37 校验对应 2027 年 2 月合约，与上期 3 月合约不同）16:38 报 87.92，日内 -1.45 / -1.62%，对比基准为 12-29 结算 89.37（-0.87%）；因上期为 3 月合约 87.09，跨合约不直接计算对上期涨跌幅，仅记录同向走低。黄金（现货与期货分列）：现货黄金 XAU/USD 14:23 财联社报 3,571.78 美元/盎司、日内 +0.81%（对比基准 12-29 现货收盘 3,542.93），较上期 08:00 观测 3,540.15 高 31.63 / +0.89%；盘中同向印证 13:10 东方财富 Choice「突破 3,560、+0.54%」、13:57 金投网 3,561.79（高 3,565.49、低 3,530.79）；COMEX 黄金期货（非现货）16:00 FT Markets 报 3,562.50、+11.20 / +0.32%。口径分歧：油价源间因时点与布伦特合约月份不同存在分歧（中财网 15:11 报 78.11/约 88.5、中国基金报报 78.100/86.207）；现货金为 14:23 快照而非 17:00 整点实时价，与 COMEX 期货口径不同。证据等级：A-（FT/LSEG 结构化行情＋财联社具名快讯＋多源交叉）；westock CLI AUTH_REQUIRED 未重试。",
+          "sources": [
+            {
+              "name": "FT Markets·WTI",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=WTI+Crude+Oil",
+              "date": "2026-12-30 16:52 CST"
+            },
+            {
+              "name": "FT Markets·Brent",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=Brent+Crude+Oil",
+              "date": "2026-12-30 16:38 CST"
+            },
+            {
+              "name": "财联社·现货金",
+              "url": "https://m.cls.cn/detail/2576928",
+              "date": "2026-12-30 14:23 CST"
+            },
+            {
+              "name": "东方财富 Choice",
+              "url": "https://finance.eastmoney.com/a/202612303967854440.html",
+              "date": "2026-12-30 13:10 CST"
+            },
+            {
+              "name": "FT Markets·COMEX Gold",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=COMEX+Gold",
+              "date": "2026-12-30 16:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】12-30 沪指涨 0.59% 收 3583.57 点，深成指微涨 0.06%，创业板指跌 0.19%，两市成交 1.25 万亿元",
+          "summary": "2026-12-30（周三）A股收盘客观行情：上证指数报 3,583.57 点，涨 0.59%（+21.07 点，昨收 3,562.50）；深证成指报 10,324.18 点，涨 0.06%（+6.37 点，昨收 10,317.81）；创业板指报 2,195.34 点，跌 0.19%（-4.14 点，昨收 2,199.48）；科创综指报 1,396.35 点，跌 1.03%。成交额：沪深两市合计 1.25 万亿元（东方财富 push2 接口沪市 f6=571,047,234,441.4 元＋深市 f6=679,158,683,705.75 元＝1,250,205,918,147.15 元；财联社收评称 1.25 万亿元、较上一交易日放量 856 亿元）；沪深京三市口径 1.26 万亿元、放量 861 亿元；全市场超 4,100 只个股下跌。板块涨跌两端（客观列举，不作归因或推荐）：上涨端——红利股表现活跃（中国外运、交通银行、青岛港、瀚蓝环境等创历史新高），固态电池概念盘中异动、锂电池概念全天走强，中字头、网络安全概念走高，海运、石化、煤炭、汽车、酒类、保险、油气、银行等板块上涨；下跌端——人形机器人概念集体下挫，教育、通信设备、餐饮旅游、电子元器件、航天军工、互联网、软件、发电设备、房地产、半导体等板块下跌。口径：两市 1.25 万亿与三市 1.26 万亿为统计范围差异；报道提及个股名称仅用于客观转述板块现象，不构成个股点评或推荐。证据等级：A（东方财富结构化行情接口＋财联社/新华财经/中新经纬多源一致，无数据缺口）。",
+          "sources": [
+            {
+              "name": "东方财富行情接口 push2",
+              "url": "https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&secids=1.000001,0.399001,0.399006&fields=f1,f2,f3,f4,f6,f12,f14,f18",
+              "date": "2026-12-30 收盘后"
+            },
+            {
+              "name": "财联社收评",
+              "url": "https://www.cls.cn/detail/2576979",
+              "date": "2026-12-30 15:01 CST"
+            },
+            {
+              "name": "新华财经收评",
+              "url": "https://www.cnfin.com/yw-lb/detail/20261230/4515835_1.html",
+              "date": "2026-12-30"
+            },
+            {
+              "name": "中新经纬",
+              "url": "http://www.chinanews.com.cn/cj/2026/12-30/10757323.shtml",
+              "date": "2026-12-30 15:56 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "土耳其国防部宣布：俄制 S-400 防空系统已运离土耳其，去向未公开",
+          "summary": "土耳其国防部 12-30 发表声明并经部长亚萨尔·居莱尔（Yaşar Güler）致函美国「战争部长」皮特·赫格塞思（Pete Hegseth），明确「S-400 远程防空导弹系统已离开我国，相关信函已由部长致送美国战争部长」。土方未披露目的地，称 12-31 提供进一步信息。路透指出，埃尔多安近几周曾点名印尼为可能买家，但雅加达多次否认采购。该移动发生在土耳其因持有 S-400 被美国依据 CAATSA 排除出 F-35 项目、且国务卿鲁比奥仍需向国会完成认证的背景之下；土方寻求解禁 F-35 与采购 F-16 的交换条件。口径冲突：目的地埃尔多安暗示印尼 vs 印尼官方否认；土方只确认「已离境」，未确认接收国；美方未就信函内容公开置评。证据等级：官方（土耳其国防部声明＋部长致美方信函）＋路透/AP/The National 媒体交叉；全为 12-30 窗口内首报。",
+          "sources": [
+            {
+              "name": "Reuters（Yahoo 转载）",
+              "url": "https://yahoo.com/news/articles/turkey-says-russian-400-defence-083409074.html",
+              "date": "2026-12-30 16:34 CST"
+            },
+            {
+              "name": "AP / WGN Radio",
+              "url": "https://www.wgnradio.com/news/ap-nation/turkey-says-russian-s-400-air-defense-systems-left-country-ap-topline",
+              "date": "2026-12-30 16:24 CST"
+            },
+            {
+              "name": "The National",
+              "url": "https://thenationalnews.com/news/mena/2026/12/30/turkey-says-russian-s-400-defence-systems-have-left-country/",
+              "date": "2026-12-30 16:35 CST"
+            }
+          ]
+        },
+        {
+          "title": "沙特主导联军宣布拦截胡塞武装 2 架无人机与 2 枚巡航导弹，誓言军事回应",
+          "summary": "沙特主导的也门联军 12-30 发声明，称拦截/摧毁胡塞武装射向沙特境内的 2 架无人机和 2 枚巡航导弹，未报告人员伤亡或设施损失，并称将采取军事回应。沙特通讯社（SPA）经沙特《Gazette》发布，半岛/阿拉比亚/安纳多卢/阿什拉克同步。口径冲突：早期快讯（Al Arabiya English X 帖）仅提及「2 架无人机朝沙特南部/西部」，后续联军正式通报为「2 架无人机＋2 枚巡航导弹」；胡塞方面截至检索时未见认领或回应，标「待回应」；以方/美方未介入声明。此为也门战事在去重清单「摩卡港空袭」之外的新一轮跨境袭击，窗口内首发。证据等级：官方（联军/SPA 声明）＋5 家媒体交叉。",
+          "sources": [
+            {
+              "name": "Saudi Gazette（引 SPA）",
+              "url": "https://saudigazette.com.sa/article/667322/saudi-arabia/coalition-intercepts-two-drones-and-two-cruise-missiles-launched-by-houthis",
+              "date": "2026-12-30 16:24 CST"
+            },
+            {
+              "name": "Al Arabiya",
+              "url": "https://www.alarabiya.net/saudi-today/2026/12/30/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D8%AD%D8%A8%D8%A7%D8%B7-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A",
+              "date": "2026-12-30 16:10 CST"
+            },
+            {
+              "name": "Iran International",
+              "url": "https://iranintl.news/en/202612302932",
+              "date": "2026-12-30 16:27 CST"
+            }
+          ]
+        },
+        {
+          "title": "尼日利亚奥约州地方选举：执政阵营盟友 APM 横扫全部 33 个地方政府主席与 351 个议员席位",
+          "summary": "奥约州独立选举委员会（OYSIEC）主席阿费斯·阿德尼伊（Dr. Afees Adeniyi）在 12-29 投票后统票，于 12-29 深夜／30 日公布结果：全联盟人民运动党（APM）赢得全州 33 个地方政府主席席位与全部 351 个议员席位，覆盖伊巴丹、奥格博莫索、奥克奥贡、伊巴拉帕四大选区。样本票数（主席）：Ibadan South-East 77,190（PDP 8,203、Accord 5,437、APC 5,029）；Ona-Ara 73,707（APC 658、Accord 540、NDP 399、ADC 207、PDP 8）；Ido 93,005（APC 1,459、PDP 684）；Akinyele 36,021；Ogbomoso South 36,296；Ibadan North 31,285。OYSIEC 称赞安全机构配合并宣布选举和平。口径与风险：News Central 此前报道投票「低投票率」，OkayNews 明确提示「合并后的官方结果表尚未获独立核实」，APM 对 APC/PDP 悬殊票差须标注「依 OYSIEC 公布口径」，反对党质疑与最终司法复核尚未见报。证据等级：官方（OYSIEC 主席宣布）＋6 家媒体交叉；票数明细尚待官方汇总表独立核实。投票日 12-29 在窗口外，结果宣布与首报（06:41 CST）在窗口内。",
+          "sources": [
+            {
+              "name": "News Central TV",
+              "url": "https://newscentraltv.com/apm-sweeps-oyo-state-local-government-elections/",
+              "date": "2026-12-30 06:41 CST"
+            },
+            {
+              "name": "TVC News",
+              "url": "https://tvcnews.tv/oyo-lg-elections-apm-sweeps-all-33-chairmanship-351-councillorship-seats",
+              "date": "2026-12-30 15:15 CST"
+            },
+            {
+              "name": "Punch",
+              "url": "https://punchng.com/oyo-lg-poll-apm-wins-all-33-councils-351-councillorship-seats",
+              "date": "2026-12-30 16:32 CST"
+            }
+          ]
+        },
+        {
+          "title": "美国人热议议题：民主党联邦议员集体施压以色列释放被扣巴勒斯坦裔美国公民，美国务院称正在跟踪",
+          "summary": "路透 12-30 11:40 CST 报道：马里兰民主党参议员克里斯·范霍伦（Chris Van Hollen）与加州民主党众议员罗·卡纳（Ro Khanna）等要求以色列释放哈特姆·莫赫塔塞布（Hatem Mohtaseb）——其妻珍娜·哈桑（Jenna Hassan，同为美国公民）称他于 12-27 在耶路撒冷探亲后返美途中被以色列「非法扣押」，未获告知理由、被拒见律师与家人，关押于约旦河西岸奥弗监狱（Ofer Prison）。范霍伦称正在探访亲属；卡纳在 X 写「Release him now」；候任首位穆斯林参议员阿卜杜勒·埃尔-赛义德及 CAIR、ADC 等倡议团体亦要求放人。美国国务院 12-29 回应称「知悉有美国人被以色列政府拘留的报道」，特朗普政府正跟踪局势。以色列驻华盛顿使馆未立即回应置评请求（待回应）。莫赫塔塞布为南加州太阳能项目高级经理，与妻子育有 2 岁女儿、第二个孩子数月后出生。背景：以色列新总理加迪·艾森科特政府试图与 11 月中期选举后接管国会的民主党重设关系。口径：以方未公布拘捕理由，美方仅称「跟踪」未定性。证据等级：路透单篇但含美国务院、议员 X 帖、家属、以馆多方口径；以方部分标「单源待核/待回应」。扣押发生窗口外，议员集体公开施压＋美国务院回应报道为窗口内首发。",
+          "sources": [
+            {
+              "name": "Reuters（Yahoo 转载）",
+              "url": "https://www.yahoo.com/news/us/articles/democratic-lawmakers-israel-release-palestinian-234909985.html",
+              "date": "2026-12-30 11:40 CST"
+            }
+          ]
+        },
+        {
+          "title": "解放军南部战区 12-30 在黄岩岛及周边海空域组织战备警巡，海警同步执法巡查；菲方称 12 月行动加密",
+          "summary": "中国国防部英文官网 12-30 10:08:43 发布南部战区消息：12 月 30 日，南部战区海军、空军兵力在黄岩岛（Scarborough Shoal/Panatag）领海领空及周边区域组织战备警巡，称此举「是对各类不合法、挑衅性动作的有效反制」，并重申「黄岩岛是中国固有领土」；自 12 月以来战区持续加强相关海空兵力警巡。新加坡《联合早报》英文版报道解放军与海警同步开展战备警巡与执法巡查。菲律宾《询问者报》引述海上监测机构 SeaLight 称，12-24 有 3 艘中国政府船只出现在巴丹群岛马武利斯岛附近，并指 12 月以来中方在争议海域行动加密。口径冲突：中方定性为「固有领土主权范围内的战备警巡、反制挑衅」，菲方及监测机构定性为「在菲主张海域/邻近巴丹群岛施压、行动升级」，双方对海域法律地位主张对立；SeaLight 船只计数为第三方监测口径。12-24 事件属窗口外背景，12-30 战备警巡为窗口内官方发布。证据等级：官方（中国国防部/南部战区）＋联合早报/菲律宾询问者报交叉。",
+          "sources": [
+            {
+              "name": "中国国防部英文官网",
+              "url": "http://eng.mod.gov.cn/2025xb/N/T/16508576.html",
+              "date": "2026-12-30 10:08 CST"
+            },
+            {
+              "name": "联合早报英文版",
+              "url": "https://www.zaobao.com.sg/en/news/china/chinese-military-conducts-final-combat-readiness-patrol-year-scarborough-shoal",
+              "date": "2026-12-30 12:06 CST"
+            },
+            {
+              "name": "Philippine Daily Inquirer",
+              "url": "https://www.inquirer.net/500385/china-claims-intensified-naval-air-patrols-off-panatag-in-december/",
+              "date": "2026-12-30 16:27 CST"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "生成 2026-12-30 17:11 CST；实际开工 17:00:00，检索与数据构建截止 17:11，交稿 17:13 前后。时间均为北京时间。",
+    "scope": "窗口 2026-12-30 08:07 - 2026-12-30 17:00，衔接上期早报 08:07 生成时点；正文 19 条（游戏 5 含【AI×游戏开发】2 / AI 5 / 财经 4 含【A股行情】1 / 时政 5）。财经仅写客观事实，不含投资分析、估值、选股或个股点评。",
+    "gaps": "①窗口外/去重排除：前几期已报且无窗口内新进展的 Garawell 腾讯领投、HypeHype Badland 回归、CAS.AI 复盘、Unity Spark《Mourning Light》、Marbles on Stream AI 披露、MiniCPM-o 5.5、字节 SeedWorld、vLLM-Omni Cloud TPU、Google 圣诞入侵、FCA AI 代理警示、超颖电子/TCL 中环/生益科技公告、TrendForce 台积电涨价、金正恩讲话、1400 战俘交换、伊朗警告韩国、海湖庄园会议、Truth API 裁定等均不重复；蚂蚁 LLaDA3.0-Live（arXiv v1 12-28 20:01 CST）、微软 SMAT（arXiv 12-21）、Meshy T3（12-28 23:00 CST）、Higgsfield for Roblox Studio（08:03 CST）、GamerSheet（08:00 CST）等中文媒体 12-30 集中报道项经官方原始时间戳核查确属窗口外或早于窗口起点，全部排除。②口径与时点：Meta Canvas 未迁移游戏关停无官方小时级公告、MGA《Make It Mini》仅商店页公告，均标单源待核；AJU PRESS AI 复刻调查的 20 分钟复刻与 1,300 万访问为单一报道口径、底层案例 10-19 至 12-27 在窗口外，窗口内增量为 12-30 原创汇总；Qwen-Audio-4 官方博客纯 JS 渲染无精确时钟，参数以媒体转述官微为准；小米 Xiaomi-Robotics-2 仅技术博客与 README 更新，权重与 API 未开放；华为 openPangu 六仓底层代码 11-19–12-28 开发、12-30 集中公告；韩国 MSIT 指南官网无时分且附件标 12-31 晨报，以韩媒 12-30 上午首测定档；油价主口径 FT 近月期货，与上期布伦特 3 月合约不同不直接算对上期涨跌，现货金 14:23 快照非 17:00 整点、与 COMEX 期货口径不同；A股两市 1.25 万亿与三市 1.26 万亿为统计范围差异；尼日利亚 OYSIEC 票数明细待官方汇总表独立核实；民主党议员施压报道中路透单源、以方「待回应」。③westock CLI 已知 AUTH_REQUIRED 未重试，行情改用东方财富 push2 接口、腾讯/FT Markets 与具名财经媒体；社区声音因预算与 Reddit 403 本轮省略；未取得确证配图，故无 image 字段；全文只写客观事实，不做投资分析、估值、选股或个股点评。"
+  }
+}
