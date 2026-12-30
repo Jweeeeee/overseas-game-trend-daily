@@ -1,0 +1,361 @@
+{
+  "id": "2026-12-30-morning",
+  "type": "早报",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30 08:07 CST",
+  "window": "2026-12-29 17:08 - 2026-12-30 08:00（衔接上期晚报 17:08 生成时点，并核对 12-29 前夜增补 cutoff 21:37）。本期 08:00 定时开工，08:07 生成。",
+  "highlights": [
+    "土耳其休闲手游厂 Garawell Games 获腾讯领投少数股权（自述累计下载超 10 亿）；HypeHype 把 Apple Arcade 独占《Badland Party》与《Badland 2》带回 Google Play；【AI×游戏开发】Unity 官方披露用 Unity Spark 以碎片时间做出 2D 叙事游戏《Mourning Light》的完整工作流，《Marbles on Stream》Steam 增补生成式 AI 披露后 CEO 拒绝弃用。",
+    "面壁智能开源 35B-A3B 全双工全模态 Agent 模型 MiniCPM-o 5.5；字节跳动 Seed 正式发布 SeedWorld 世界模型 1.0 Preview 并开放企业邀测；vLLM-Omni 扩散与视频生成登陆 Google Cloud TPU v7x；Google 首次公开披露圣诞期间入侵致 Gemini 4 Hydrogen/Carbon 代码副本被窃；英国 FCA 就 AI 代理自主投资发布消费者警示与调研。",
+    "【AI&科技线】12-29 晚多家 A 股公司披露 AI 算力/半导体产业链投资与采购公告（超颖电子泰国 70.4 亿元、TCL 中环 82 亿元、生益科技 68.8 亿元等，均为拟投资计划）；TrendForce 20:01 转述台积电拟自 2027Q1 调涨先进制程晶圆报价 5%–10%（底层《工商时报》03:00 在窗口外、台积电未证实）。【石油&黄金】12-30 08:00–08:01 电子盘 WTI 2 月 78.53（较昨结 78.93 -0.51%）、布伦特 3 月 87.09（较 87.99 -1.02%）、现货金 3540.15（较 3543.09 -0.08%）；早报无【A股行情】。",
+    "金正恩在最高人民会议讲话称对特朗普仍有「好感」并谴责美轰炸古巴、升级核与对韩强硬姿态；俄乌确认 12-30/31 在白俄罗斯交换 1,400 名战俘并拟启动新年 48 小时停火；伊朗警告韩国扩大「清海部队」至阿曼以南海域须承担后果；特朗普与鲁比奥在海湖庄园主持「美洲之盾」14 国会议、墨西哥缺席并爆发争执；纽约联邦法官裁定特朗普媒体向华尔街付费提前开放 Truth API「很可能违宪」。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "土耳其休闲手游厂 Garawell Games 获腾讯领投少数股权投资，自述累计下载超 10 亿",
+          "summary": "伊斯坦布尔手游工作室 Garawell Games 宣布获得腾讯领投、Laton Ventures 参与的少数股权投资（金额与条款未披露）。代表作包括《Loop Sort》《Bridge Race》，公司自称旗下游戏累计下载量超过 10 亿次（自述口径，非第三方监测）。创始人兼 CEO Nebih Başaran 称 2017 年以小团队起步、已测试数百款原型，本轮资金用于扩队、把新作从原型推进到上线与长线运营，并继续自主发行；Başaran 保留多数股权并继续领导公司。证据等级：二级行业媒体全文（PocketGamer.biz RSS pubDate 2026-12-29 15:50 UTC = 23:50 CST，严格窗口内）；未见厂商官网同步公告，标单源待核。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/garawell-games-receives-investment-from-tencent-and-laton-ventures/",
+              "date": "2026-12-29 23:50 CST"
+            }
+          ]
+        },
+        {
+          "title": "Supercell 旗下 HypeHype 回归 Badland IP：《Badland Party》登陆 Google Play，《Badland 2》同月回归",
+          "summary": "Supercell 持股的芬兰开发商 HypeHype（2012 年以 Frogmind 创立、2021 年更名，Supercell 于 2021-09 收购 51% 股权并追加 1,500 万美元投资）将 2022 年 Apple Arcade 独占、2025 年下架的横版物理合作解谜《Badland Party》带上 Google Play，主打在线多人协作解谜；免费版含关卡间广告，可一次性付费去广告并解锁全部关卡与角色，也可通过游玩或可选视频解锁。《Badland 2》本月亦回归 Google Play。Badland 系列累计玩家超 1.5 亿。背景：工作室近年重心 UGC 平台 HypeHype 已于 2026 年初关闭。证据等级：二级行业媒体全文（RSS pubDate 12:29 UTC = 20:29 CST，窗口内首发）；单源待核。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/hypehype-returns-to-its-roots-as-badland-party-comes-to-google-play/",
+              "date": "2026-12-29 20:29 CST"
+            }
+          ]
+        },
+        {
+          "title": "CAS.AI CEO 复盘 2026 移动增长：混合变现成默认，2027 年 ASO 将转向「推荐引擎优化」",
+          "summary": "移动增长平台 CAS.AI CEO Oleg Shlyamovych 在 PocketGamer.biz 发表署名复盘，将 2026 年移动游戏增长归纳为 ASO、用户获取、变现、广告聚合与发行能力的一体化系统：Google Play 引入 AI 驱动的应用推荐与商店描述、Apple 扩大个性化发现；混合变现（激励视频＋IAP＋订阅＋战令＋活动）成为默认，主张按 blended LTV 而非单一 IAP ROAS 优化；竞价侧强调动态底价与展示级收入数据（ILRD）。其称发布商级技术栈在同等流量下可带来 5%–20% 更高 ARPDAU（厂商自述口径，非独立研究），并判断 2027 年 ASO 将演变为「推荐引擎优化」，D1/D7 留存成为排序因子。证据等级：署名行业观点文章（RSS 11:00 UTC = 19:00 CST，窗口内）；数字属厂商口径，按行业观点使用。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/how-mobile-games-growth-evolved-in-2026-and-what-to-expect-in-2027/",
+              "date": "2026-12-29 19:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Unity 官方披露 Unity Spark 实操案例：小说家用碎片时间做出 2D 叙事游戏《Mourning Light》",
+          "summary": "Unity 高级技术产品经理、小说家 Jesse Reiter-Skolnick 在 Unity 官方博客详述用 AI 驱动游戏创作工具 Unity Spark（closed beta，限 18+、部分地区）制作 2D 叙事平台游戏《Mourning Light》（原代号 Flicker）的完整工作流：主角是手持蜡烛的 10 岁男孩，蜡烛既是光源也是能量，点亮灯盏推进关卡、收集回忆进剪贴簿，暗影怪会灭火或直接冲屏。他预先写好 prompt，交由 Unity Spark 在开会、接送孩子等每日 1–2 小时碎片时间自动生成并返回内容，偏差处小改；加入敌人后卡顿时，Unity Spark 自行审计项目、清理并恢复流畅；按风格指南生成色调与音频，还生成管理文本、敌人与玩家参数（如每秒光耗）的编辑器工具，并具备自行 playtest、读取截图纠错的能力。属 AI 在关卡/美术/音频/数值参数编辑器与 tooling 多环节落地的可复用案例。来源：Unity 官方博客（标 December 29, 2026，4 Min read）、GameDev.net 同日转载、Unity Play 可玩页；按 UTC/美东换算 CST 均在 12-29 22:32 至 12-30 03:32 窗口内。证据等级：官方主域全文＋二级转载交叉。",
+          "sources": [
+            {
+              "name": "Unity 官方博客",
+              "url": "https://unity.com/blog/jesse-mourning-light-game-unity-spark",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Unity Play 可玩页",
+              "url": "https://play.unity.com/en/games/f2afac5d-fa24-4500-ab31-8f7f53417e87/mourning-light",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "GameDev.net 转载",
+              "url": "https://gamedev.net/news/8085-how-jesse-a-fiction-writer-built-his-story-as-a-game-with-unity-spark",
+              "date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】《Marbles on Stream》Steam 增补生成式 AI 披露，6 人团队拒因 Twitch 抵制弃用",
+          "summary": "面向 Twitch 观众互动的免费派对竞速游戏《Marbles on Stream》（Pixel by Pixel Studios）近期在 Steam 页新增生成式 AI 披露，明确列出落地环节：用于季节性美术、加载画面与宣传图创作，团队负责指挥、审核与精修。争议后游戏近期 Steam 评价跌至「差评如潮」、总体仍为「多半好评」，Twitch 主播 murph 等宣布停用（抵制首发 12-27，窗口外）。CEO（X 代号 Unknown Marbler）12-29 发长帖《Where We Go From Here》回应：团队仅 6 人、已开发 8 年，认为 AI 是小团队最有赋能力的技术之一，尊重玩家选择但不会因压力弃用工具。Eurogamer 于 12-29 15:52 GMT = 23:52 CST 首次报道具体使用环节与回应。证据等级：官方摘要（Steam 披露与 CEO 原帖由媒体逐字引用）＋媒体交叉；主播抵制属窗口外背景，窗口内增量为 CEO 回应与具体 AI 环节首次披露。",
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+              "date": "2026-12-29 23:52 CST"
+            },
+            {
+              "name": "CEO 回应原帖",
+              "url": "https://x.com/UnknownMarbler/status/2137721302991425648",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "面壁智能开源 MiniCPM-o 5.5：35B-A3B 原生全双工全模态 Agent 模型",
+          "summary": "ModelBest/OpenBMB 开源 MiniCPM-o 5.5，定位「全球首个原生全双工全模态 Agent 模型」。架构为 35B-A3B MoE（Qwen3.5-35B-A3B 40 层 Thinker 主干/256 专家 top-8、每 token 约 3B 激活，配视觉/音频编码器与 20 层 Talker）。Omni-Flow 升级为 OmniAgent-Flow，用时分复用在统一时间轴交错持续音视频感知、语音生成、变长推理与工具执行，以 1 秒为单位流式处理，工具执行期间继续感知与对话，支持打断与意图切换；DuFlex 允许用轻量上下文流与工具 schema 调控主动发声或静默行动；CPM-o Desktop 通过 AgentBus 与共享内存调度 Codex、Claude Code 等编码 Agent。端侧 LES 2.0 把前瞻专家调度扩展到 prefill，显存 42.4→7.58 GiB（-82%）、P95 帧级决策延迟 2.28→0.88 秒，可在 M4 iPad 本地实时全双工。权重 Apache 2.0 无门控，提供 BF16/GGUF/GPTQ/AWQ，Day-0 适配昇腾、Intel、沐曦、后摩 AI 及 vLLM/SGLang/llama.cpp-omni。HF 官方口径基准 Omni-StreamingEval 76.6、FDB v1.5 86.4、FDB v3 60.0；同日 vLLM-Omni 博客另给 75.1 与 88.3，评估快照不同。GitHub 开源提交 2026-12-29T15:10:08Z = 23:10:08 CST、PR #1182 合并 23:15:22 CST，为窗口内首次开源可用（12-23/28 的 Coming Soon 与预建仓库属预告）。证据等级：官方 HF 模型卡＋GitHub 提交时间（A）。",
+          "sources": [
+            {
+              "name": "Hugging Face 官方模型卡",
+              "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5/raw/main/README.md",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "GitHub OpenBMB/MiniCPM-o",
+              "url": "https://github.com/OpenBMB/MiniCPM-o",
+              "date": "2026-12-29 23:10 CST"
+            },
+            {
+              "name": "vLLM 工程博客",
+              "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+              "date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "title": "字节跳动 Seed 正式推出 SeedWorld 世界模型，1.0 Preview 开放企业邀测",
+          "summary": "字节跳动 Seed 团队 12-29 晚宣布正式推出 SeedWorld 世界模型，提出「可编程世界模型」范式：可生成带原生音效、几何结构清晰的高真实感动态世界，支持基于图像、视频、草图与三维几何体构建 4D 世界并做新视角与「子弹时间」；用户可通过键鼠与自然语言实时交互，精准控制空间布局、物体运动轨迹、相机视角与事件逻辑，模拟重力、惯性、碰撞并同步生成视频、环境音、对白与音乐，控制能力可开放为接口供下一代世界模型使用。官方称在物理预测、视听物理、相机控制、交互导航、长时模拟五项公开基准超过此前公开最佳（榜单截至 2026-12-15）；落地方向包括作为 VLA 策略强化学习的训练环境。SeedWorld 1.0 Preview 已面向受邀企业开放，项目主页上线候补名单。时间口径：官方博客仅标 2026-12-29，页面素材时间戳换算 23:31:31 CST、PANews 报道 23:53 CST，一致落在窗口内；非官方站点标 12-16、火山方舟文档约 12-26 可见，说明底层预览早于本次正式公开发布。证据等级：官方博客与项目主页＋媒体晚间首发交叉（A-）。",
+          "sources": [
+            {
+              "name": "字节跳动 Seed 官方博客",
+              "url": "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83",
+              "date": "2026-12-29 晚"
+            },
+            {
+              "name": "SeedWorld 项目主页",
+              "url": "https://seed.bytedance.com/seedworld",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "澎湃新闻",
+              "url": "https://thepaper.cn/newsDetail_forward_34811926",
+              "date": "2026-12-29 晚"
+            }
+          ]
+        },
+        {
+          "title": "Google 与 Inferact 推出 vLLM-Omni Cloud TPU Backend，扩散与视频生成跑上 TPU v7x",
+          "summary": "vLLM 官方博客宣布 vLLM-Omni 的扩散/视频生成能力登陆 Google Cloud TPU：扩散引擎、worker、model runner、调度器与 OpenAI 兼容 API server 无需修改即可运行在 TPU v7x（Ironwood），首批支持 FLUX（1 schnell/dev、2 klein 4B）、Qwen-Image（含 Edit、-2511）、Wan（2.1 T2V 1.3B/14B、I2V 480P/720P、VACE 1.3B、2.2 I2V A14B、TI2V 5B）与 LTX-2 四个模型家族。注意力采用 Pallas flash attention（SDPA 回退），Wan 使用融合 QK-norm+RoPE kernel；单机最多 8 卡，支持张量并行、CFG 并行、Ulysses 序列并行与 Ring attention（暂不支持多机），提供 /v1/videos/sync 同步生成端点；要求 Python 3.12 与 vllm-torchtpu==0.34.0 / vllm-omni-torchtpu==0.34.0。路线图包括 MiniMax-H3、HunyuanVideo 1.5、TPU v6e recipe、FP8 与语音模型。官方站点仓库 PR #470 合并时间 2026-12-29T21:08:33Z = 12-30 05:08:33 CST，为窗口内正式对外发布（12-16 开立 PR 属内部预演）。证据等级：官方博客＋GitHub 提交时间（A）。",
+          "sources": [
+            {
+              "name": "vLLM 官方博客",
+              "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+              "date": "2026-12-30 05:08 CST"
+            },
+            {
+              "name": "vLLM 官方站点仓库 PR #470",
+              "url": "https://github.com/vllm-project/vllm-project.github.io/pull/470",
+              "date": "2026-12-30 05:08 CST"
+            }
+          ]
+        },
+        {
+          "title": "Google 首次公开披露圣诞期间遭入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃",
+          "summary": "Google 官方安全博客披露，2026 年 12 月 24–25 日发生网络入侵：攻击者利用涉及员工凭证的漏洞进入承载 Gemini 模型的独立云端测试环境，取得 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分版本代码副本。Google 已阻断访问，称没有迹象表明模型被篡改、存在内部人员参与、客户/用户或训练数据被访问，也没有迹象表明攻击者接触其他模型（含未发布下一代模型）；产品运营正常，正配合执法机构调查。文章由安全工程副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 署名，称观察到针对自身及其他 AI 公司的模型代码提取、蒸馏与外泄企图，措施包括自动化检测、抗蒸馏采样、快速账号处置及 Secure AI Framework（SAIF），呼吁行业协同防御。CNBC 报道 Google 已在 SEC 8-K 中披露。时间口径：入侵发生于窗口外，官方博客 RSS pubDate「Tue, 29 Dec 2026 14:00:00 +0000」= 22:00 CST，属窗口内首次公开披露。证据等级：官方博客＋RSS 精确时间（A）；8-K 内容经 CNBC 转述。",
+          "sources": [
+            {
+              "name": "Google 官方安全博客",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+              "date": "2026-12-29 22:00 CST"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "9to5Google",
+              "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+              "date": "2026-12-29 23:57 CST"
+            }
+          ]
+        },
+        {
+          "title": "英国 FCA 警告 AI 代理自主投资：调研称 12% 英国成年人愿让代理未经逐笔批准代投",
+          "summary": "英国金融行为监管局（FCA）发布消费者警示与调研：12%（约 1/8）英国成年人愿意让个人 AI 代理在未经逐笔批准的情况下代为投资 100 英镑，其中 8% 仅在自设额度内、4% 无额度或批准限制；34% 认为 AI 在金融研究上省时；19% 愿让代理在获批后切换金融产品、18% 愿让其代为购买，但 50% 不愿让其账户间转账、48% 不愿让其代付账单或向朋友付款。18–24 岁群体中 30% 已使用过个人 AI 代理（全体成年人 16%）；32% 预计代理投资亏损将得不到保护、18% 不知适用何种保护；76% 计划 2027 年投入更多精力管理个人财务。调查由 Attest 于 2026 年 12 月实地执行，覆盖 667 名 18 岁以上英国成年人。FCA 跨领域政策主管 Charlotte Clark 提醒消费者保持控制、从小额起步、管理访问权限、绝不分享银行密码或登录凭据并设定明确限额。FCA 官方新闻稿 RSS 时间「Tuesday, December 29, 2026 - 10:00 GMT」= 18:00 CST，窗口内首发。证据等级：监管机构官网＋RSS 精确时间与样本口径（A）。",
+          "sources": [
+            {
+              "name": "英国 FCA 官方新闻稿",
+              "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+              "date": "2026-12-29 18:00 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】12 月 29 日晚多家 A 股公司披露 AI 算力与半导体产业链拟投资、采购公告",
+          "summary": "据东方财富 2026-12-29 20:34 CST 汇总的当晚上市公司公告：超颖电子（603175）拟投资 70.4 亿元人民币或等值外币，由子公司泰国超颖在巴真府 304 工业园建设 AI 算力高阶 PCB 项目第二期；TCL 中环（002129）控股子公司中环领先拟投资约 82 亿元在合肥建设 12 英寸集成电路用半导体大硅片及配套项目（规划抛光片 40 万片/月、外延片 20 万片/月，合资公司注册资本 31 亿元、中环领先出资 17 亿元）；生益科技（600183）全资子公司苏州生益拟投资约 68.8 亿元建设「科创东区第二工厂」（规划年产覆铜板 6,500 万平方米、商品粘结片 8,400 万米）；富创精密（688409）拟以底价 5.51 亿元公开摘牌收购大基金二期挂牌的江苏镨芯 12.7481% 股权；粤万年青（301111）控股子公司万宏智算签署 2.46 亿元（含税）算力综合服务协议、服务期自计费日起 60 个月。另据《每日经济新闻》数智早参 12-30 07:00:05 CST，浦江中国 12-29 晚公告称股权集中问题已解决并拓展 AI 推理服务，AI Token 业务月产量目标 7 万亿至 8.4 万亿词元。以上均为公告披露的投资/交易计划，是否实施及进度以公司后续公告为准；未逐条回查交易所原文。证据等级：公告汇总媒体转述（B）。",
+          "sources": [
+            {
+              "name": "东方财富·晚间公告汇总",
+              "url": "https://finance.eastmoney.com/a/202612293967012135.html",
+              "date": "2026-12-29 20:34 CST"
+            },
+            {
+              "name": "每日经济新闻·数智早参",
+              "url": "https://www.nbd.com.cn/articles/2026-12-29/4690831.html",
+              "date": "2026-12-30 07:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】TrendForce 转述台积电拟自 2027Q1 调涨先进制程晶圆报价 5%–10%，公司未证实",
+          "summary": "TrendForce 于 2026-12-29 20:01:48 CST 发布英文报道，援引台湾《工商时报》《经济日报》称台积电先进制程产能供不应求，业界预估自 2027 年第一季度起对先进制程晶圆报价调涨约 5%–10%，对 HPC 客户超出原承诺数量的追加订单可能另行加收费用；台积电对定价政策不予评论。报道列出：整体产能利用率约 97%，3nm/5nm 在 2026Q3 分别占晶圆营收 33%/28%，7nm 及以下合计 79%；2nm 量产不到一年占约 8%、单片晶圆约 2.5 万美元；公司此前指引 2026 年资本支出 600 亿–640 亿美元，并将于 1 月 14 日法说会公布 2027 年展望。窗口与口径：底层《工商时报》首发为 12-29 03:00 CST（窗口外），窗口内增量为 TrendForce 英文转述与法说会前瞻；涨价与附加费属「业界预估/据传」而非公司公告，不能写作已落地价格；文中机构对 2027 年资本支出 800 亿–850 亿美元属预测值，不作事实引用。证据等级：产业链媒体引述供应链、公司拒绝评论（B）。",
+          "sources": [
+            {
+              "name": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call/",
+              "date": "2026-12-29 20:01 CST"
+            },
+            {
+              "name": "工商时报（底层首发，窗口外）",
+              "url": "https://www.ctee.com.tw/news/20261229700041-439901",
+              "date": "2026-12-29 03:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-30 08:00 电子盘 WTI 2 月 78.53（-0.51%）、布伦特 3 月 87.09（-1.02%）、现货金 3540.15（-0.08%）",
+          "summary": "主口径取腾讯行情 qt.gtimg.cn 外盘实时报价，观测时点 2026-12-30 08:00–08:01 CST，对比基准为各品种「昨结」（12-29 常规时段结算/收盘价）：WTI 原油 2027 年 2 月期货 CFD（hf_CL）78.53 美元/桶，较昨结 78.93 跌 0.40 美元或 -0.51%；布伦特 2027 年 3 月期货实时报价（hf_OIL）87.09 美元/桶，较昨结 87.99 跌 0.90 美元或 -1.02%；伦敦金现货 CFD（hf_XAU）3540.15 美元/盎司，较昨结 3543.09 跌 2.94 美元或 -0.08%；COMEX 黄金主力电子盘（hf_GC）3552.62，较昨结 3564.20 跌 11.58 美元或 -0.32%。相对上一观测周期（12-29 17:02 CST：WTI 81.03、布伦特 3 月 88.85、现货金 3617.12），三者分别再跌 2.50 美元/-3.09%、1.76 美元/-1.98%、76.97 美元/-2.13%。交叉核验：每日经济新闻 06:38:59 CST 载 12-29 NYMEX WTI 2 月结算 78.93（-1.20%）、ICE 布伦特 2 月结算 89.37（-0.87%）、COMEX 金收跌 1.3% 报 3556.20；金十数据约 07:00 载美油主力 78.75、布油主力 86.91、COMEX 金 3556.20 及 API 原油库存增超 800 万桶；汇通财经 07:25:44 载亚市早盘现货金约 3544.50。口径分歧：布伦特 2 月约 88.90–89.37 与 3 月约 87.09–87.13 相差约 2 美元属不同到期月价差，不可混作同一合约涨跌；现货 CFD 与 COMEX 期货及各家「主力」定义不同。westock CLI AUTH_REQUIRED，未重试，改用行情接口与具名财经媒体交叉。证据等级：实时行情＋多源交叉（A；英为财情直连 403，仅摘要）。",
+          "sources": [
+            {
+              "name": "腾讯行情 qt.gtimg.cn（08:00–08:01 抓取）",
+              "url": "https://qt.gtimg.cn/q=hf_CL,hf_OIL,hf_XAU,hf_GC",
+              "date": "2026-12-30 08:01 CST"
+            },
+            {
+              "name": "每日经济新闻",
+              "url": "https://www.nbd.com.cn/articles/2026-12-30/4690960.html",
+              "date": "2026-12-30 06:38 CST"
+            },
+            {
+              "name": "金十数据·期货早餐",
+              "url": "https://xnews.jin10.com/details/238802",
+              "date": "2026-12-30 约07:00 CST"
+            },
+            {
+              "name": "汇通财经·财经早餐",
+              "url": "https://fx678.com/202612300528002467.shtml",
+              "date": "2026-12-30 07:25 CST"
+            },
+            {
+              "name": "FT Markets·WTI",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=WTI%20Crude%20Oil",
+              "date": "2026-12-30 07:51 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "金正恩在最高人民会议讲话：对特朗普仍有「好感」，谴责美轰炸古巴并宣布核与对韩强硬升级",
+          "summary": "朝鲜最高人民会议全体会议 12-29 于平壤举行（会议本体约 CST 08:00–16:00，窗口外）；窗口内增量是朝中社刊发的金正恩讲话全文经外媒于 12-30 06:53、07:50 CST 首次报道。金正恩称对特朗普仍抱「好感」，若美国尊重朝鲜宪法所载现状并放弃敌对政策则没有理由不能好好相处，并引述特朗普多次提及朝鲜拥核；同时猛烈抨击美军 12-28 轰炸哈瓦那港仓库与船厂，称美国「再次越过国际关系不应逾越的界线」，要求撤回非法用武及制裁封锁。军事宣示：今年已在三个地区部署机动式与地下洲际弹道导弹系统，两个新组建战略导弹部队自明年 1 月起执行「战斗警戒值班」；将韩国称为「敌国」，要求「彻底无视」首尔并继续强化边境设防，指韩美本月核磋商小组会议表明两国是对朝最具敌意国家；重申拥核为核心利益。韩国统一部未即时置评。证据等级：官方（朝中社讲话）＋Reuters/AP/The Hindu 媒体交叉。",
+          "sources": [
+            {
+              "name": "Reuters（Yahoo 转载）",
+              "url": "https://www.yahoo.com/news/politics/articles/north-koreas-kim-says-good-223248426.html",
+              "date": "2026-12-30 06:53 CST"
+            },
+            {
+              "name": "AP / PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
+              "date": "2026-12-30 07:50 CST"
+            }
+          ]
+        },
+        {
+          "title": "俄乌确认 12-30/31 在白俄罗斯交换 1,400 名战俘，并拟启动新年 48 小时停火",
+          "summary": "俄总统助理兼首席谈判代表梅金斯基与乌克兰执政党议会党团主席阿拉哈米亚均于 12-29 在 Telegram 确认，双方各交还 700 人，12-30 与 12-31 在白俄罗斯完成交换。特朗普在 Truth Social 称这是其团队 12 月初在阿布扎比与俄方谈判达成的协议最后一批，「将完成这场战争规模最大的一次战俘交换」，本月累计交换已逾 3,400 人，美方特使库什纳与威特科夫监督交换并感谢卢卡申科。安排在拟议的新年 48 小时停火（周三至周五）之前；另有 1 月 5–7 日东正教圣诞节 48 小时停火计划。口径与风险：泽连斯基警告俄方正为下次停火前囤积导弹、准备新一轮大规模打击，并指责普京借停火前后升级袭击破坏美方外交努力；此前圣诞停火结束后双方互指违约。证据等级：官方（俄乌谈判代表 Telegram＋特朗普 Truth Social）＋Reuters/ABC/AP/Kyiv Independent/RTÉ 交叉；窗口内首次披露交换与新年停火安排。",
+          "sources": [
+            {
+              "name": "Reuters（Yahoo 转载）",
+              "url": "https://news.yahoo.com/russia-ukraine-exchange-1-400-170153220.html",
+              "date": "2026-12-30 01:01 CST"
+            },
+            {
+              "name": "ABC News（Yahoo 转载）",
+              "url": "https://www.yahoo.com/news/politics/articles/trump-touts-us-brokered-russia-212730000.html",
+              "date": "2026-12-30 05:27 CST"
+            },
+            {
+              "name": "AP / PBS NewsHour",
+              "url": "https://pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+              "date": "2026-12-30 02:25 CST"
+            }
+          ]
+        },
+        {
+          "title": "伊朗警告韩国：扩大「清海部队」至阿曼以南海域须承担后果",
+          "summary": "韩国国会以 215 票赞成、14 票反对、5 票弃权通过延长「清海部队」部署至 2027-12-31，并将行动范围自 2009 年以来的亚丁湾扩大至阿曼以南海域；增配海上巡逻机与无人扫雷装备，人员上限 395 人，2027 年预算约 405 亿韩元（3,025 万美元）。韩国政府议案称伊朗封锁霍尔木兹海峡导致联盟兵力撤离索马里反海盗、海盗活动激增，并称扫雷仅在敌对结束等条件允许时实施。伊朗外交部发言人巴加埃 12-29 在 X 发文称该决定违反国际法、助长美国好战行径，「参与美国非法『选择之战』引发的危机，不能以『海上安全』之名伪装成『中立』」，要求韩国政府为这一短视决定的后果承担责任。韩国执政党共同民主党议员金炳周否认「借道派兵或派往霍尔木兹海峡」，进步党议员尹钟悟批评可能把韩国拖入冲突。背景：韩国 60–70% 原油进口经霍尔木兹海峡。时间口径：韩国会表决本体约窗口外，窗口内计入伊朗警告与朝野/海湾争议外电集中披露（阿文稿更新 12-30 07:24 CST）。证据等级：官方（国会表决数据＋伊朗外交部发言人 X）＋Al Jazeera/Reuters 交叉。",
+          "sources": [
+            {
+              "name": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Al Jazeera Arabic",
+              "url": "https://aljazeera.net/news/2026/12/30/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%B3%D9%8A%D9%88%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A-%D9%84%D8%A7-%D9%8A%D8%A8%D8%B1%D8%B1",
+              "date": "2026-12-30 07:24 CST"
+            }
+          ]
+        },
+        {
+          "title": "特朗普与鲁比奥在海湖庄园主持「美洲之盾」14 国会议，墨西哥缺席并爆发美墨争执",
+          "summary": "特朗普与国务卿鲁比奥 12-29 晚在海湖庄园主持「美洲之盾」（Shield of the Americas）14 国领导人/代表会议，该联盟成立于 2026 年 3 月，标榜打击贩毒与有组织犯罪。已确认出席者含阿根廷总统米莱及玻利维亚、萨尔瓦多、巴拿马领导人，洪都拉斯 Asfura、多米尼加 Abinader、特立尼达和多巴哥 Persad-Bissessar；哥伦比亚、厄瓜多尔、巴拉圭、秘鲁、哥斯达黎加派高级代表；CNN en Español 称不到一半受邀国家元首确认出席。墨西哥总统辛鲍姆缺席并谴责美军空袭，巴西同样谴责违反国际法，加拿大、巴西、墨西哥 12-28 发表联合声明呼吁克制。特朗普称「墨西哥完全被贩毒集团控制」并暗示可能开展陆地打击贩毒；辛鲍姆向 Newsweek 提供 2024-10-01 至 2026-11-30 数据反驳：逾 77,000 人逮捕、39,000 余支枪支查获、90 余名有组织犯罪嫌疑人移交美方，强调愿「协调而不从属」。会议于美东 12-29 18:30（CST 12-30 07:30）开始，截稿时仅约 30 分钟，尚无联合声明或实质成果可核。证据等级：Newsweek、CNN en Español、The Hill 媒体交叉（部分引白宫官员与匿名消息）。",
+          "sources": [
+            {
+              "name": "Newsweek（Yahoo 转载）",
+              "url": "https://www.yahoo.com/news/politics/articles/trump-rubio-host-latin-american-172424324.html",
+              "date": "2026-12-30 01:24 CST"
+            },
+            {
+              "name": "CNN en Español",
+              "url": "https://cnnespanol.cnn.com/2026/12/29/latinoamerica/trump-ausencias-escudo-americas-cuba-orix",
+              "date": "2026-12-30 01:53 CST"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6307030-trump-shield-americas-leaders-meet",
+              "date": "2026-12-30 07:07 CST"
+            }
+          ]
+        },
+        {
+          "title": "纽约联邦法官裁定特朗普媒体向华尔街付费提前开放 Truth API「很可能违宪」",
+          "summary": "纽约联邦地区法官 J. Paul Oetken 于 12-29 作出书面裁定，认定特朗普媒体科技集团（TMTG）自 2026 年 8 月起向华尔街机构收取最高每月 10 万美元的「Truth API」订阅费、让付费客户比公众提前数毫秒获取特朗普关于战争、关税等市场影响帖文的做法「很可能违反宪法」，驳回被告「毫秒之差无害」的抗辩，援引约 40 年前联邦上诉法院关于「政府垄断公共信息传播之弊」的判例。法官拒绝原告要求全面禁止特朗普在 Truth Social 发帖的救济，明确救济将限于政府公告类内容；未立即颁布禁令，要求双方于 2027-01-15 前提交补充书面论证，同时驳回被告撤案动议。案件由 The Intercept 与 Freedom of the Press Foundation 于 8 月提起。FPF 的 Seth Stern 指出，裁定前一天特朗普在 Truth Social 宣布轰炸古巴并威胁再次打击，付费订户先于公众得知。美国证监会拒绝置评，双方律师未即时回应。证据等级：法院书面裁定＋Guardian/AP、Bloomberg Law、CNN 交叉；属初步裁定，尚非终局且无立即禁令。",
+          "sources": [
+            {
+              "name": "The Guardian / AP",
+              "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+              "date": "2026-12-30 05:59 CST"
+            },
+            {
+              "name": "Bloomberg Law",
+              "url": "https://news.bloomberglaw.com/litigation/selling-early-access-to-trump-posts-likely-illegal-judge-says",
+              "date": "2026-12-30 06:32 CST"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "生成 2026-12-30 08:07 CST；实际开工 08:00:00，检索与数据构建截止 08:07，交稿 08:10 前后。时间均为北京时间。",
+    "scope": "窗口 2026-12-29 17:08 - 2026-12-30 08:00，衔接上期晚报 17:08 生成时点；正文 18 条（游戏 5 含【AI×游戏开发】2 / AI 5 / 财经 3 / 时政 5）。财经仅写客观事实，不含投资分析、估值、选股或个股点评。",
+    "gaps": "①前夜增补：已读取 data/2026-12-29-evening-update.json（cutoff 2026-12-29 21:37），其中清洁机器人补贴细则、腾讯小元安卓上架、鸿蒙《愤怒的小鸟》提前下载、《超自然行动组》上新前第 46 位、FT Markets 21:22 WTI 79.77、Steam 新作约 3.2 万款、东京大学 48 片硅片、中国电信 6G 40 公里试验、昇帆科技太阳翼与社区观点帖均已在该文件出现且窗口内无新进展，不重复写入。②窗口外排除：Silver Lake 出售约 2.07 亿美元 Unity 股份（底层 SEC 12-14）、台积电涨价《工商时报》03:00 底层（仅取窗口内 TrendForce 20:01 转述并明示）、AI 五巨头 2 月 9 日国会听证（与既往 Axios 国会 AI 同簇）、安理会 12-29 古巴紧急会议（未产生决议或表决）、USGS 萨尔瓦多 5.4 级地震、鲁比奥与卡斯特罗之孙通话争议（官方否认冲突且底层 12-28）、伊州 AI 安全法与四州起诉 AI 公司等。③口径与证据：Garawell 10 亿下载与 CAS.AI 5%–20% ARPDAU 为厂商自述口径；Unity Spark 案例官方博客仅标日期，按 UTC/美东换算均在窗口内；MiniCPM-o 5.5 HF 官方与 vLLM-Omni 基准快照不同已并列；SeedWorld 官方页面无精确 pubDate，以素材时间戳与媒体晚间首发交叉定档，底层预览/文档早于 12-29 正式公布；Google 入侵与金正恩讲话、伊朗警告、韩国会表决、海湖庄园会议的底层事件部分在窗口外，正文均标注窗口内增量；金油存在 2 月/3 月合约与现货/CFD/期货口径分歧，已并列不同来源；westock CLI AUTH_REQUIRED，行情改用腾讯行情接口＋具名财经媒体；未取得确证配图，故无 image 字段。社区声音因预算与站点限制（Reddit 403）本轮省略。"
+  }
+}
