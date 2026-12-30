@@ -1,0 +1,250 @@
+{
+  "issue": "2026-12-30-evening",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "今晚先看巨人网络的新时装能否带来额外付费。早报跟进的《愤怒的小鸟》10点开服后，截至16:30仍居苹果中国区游戏免费榜第一，畅销榜前100未见，等晚间再看。海外开发者披露了AI美术流程，尚缺同口径成本实测。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "巨人网络｜今晚零点上新，老玩家会多花钱吗？",
+          "summary": "《超自然行动组》24日上了博物馆地图，31日零点再开“埃及女王”绘梦厅。今天17:33复核官网，新增看点是累计参加20次能领小满新装。明晚看这份奖励能否让玩家多花钱。",
+          "chain": "累计参加20次不等于付费20次，每人要额外花多少还不清楚。元旦充值回馈也把25日至30日的金额算在内，明天领到奖励的人可能早就付过钱。",
+          "valuation": "按30日收盘价除以近四季每股收益，巨人约11.2倍，恺英网络约14倍。巨人前三季扣除一次性损益后利润同比增109%，单看第三季增27%。若未来一年每股收益回落两成，按现价也是约14倍。",
+          "sentiment": "苹果中国区iPhone游戏畅销榜上，这款游戏从昨晚20:33第46到今天16:30第50，时段不同，暂未看出提前升温。巨人收18.92元，涨0.91%，近5日跌1.36%，成交量是此前5日均量的85%。",
+          "trigger": "用今晚20:00的名次作对照。若31日和元旦同一时段都比今晚更靠前，再看假期结束后能否守住。若开场前就大幅上升，需先排除提前充值。",
+          "invalid": "若仅首晚短暂冲高，次晚就回到活动前水平，更像集中消费。榜单还受其他游戏影响，不能用名次反推收入。",
+          "sources": [
+            {
+              "name": "绘梦厅·小满获取条件",
+              "url": "https://www.chaoziran.com/news/961"
+            },
+            {
+              "name": "元旦回馈·提前充值规则",
+              "url": "https://www.chaoziran.com/news/945"
+            },
+            {
+              "name": "苹果中国区游戏畅销榜 · 动态",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "昨晚·活动前榜位记录",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-29-evening-update.json"
+            },
+            {
+              "name": "巨人网络三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645387.PDF"
+            },
+            {
+              "name": "巨人·日线和成交量",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "巨人·滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002558/"
+            },
+            {
+              "name": "恺英·滚动市盈率",
+              "url": "https://stockanalysis.com/quote/she/002517/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》博物馆地图、绘梦厅时装",
+              "business": "玩家组队探险，游戏靠时装等虚拟道具收费。地图吸引人回来，时装检验他们愿不愿意付钱。",
+              "impact": "若活动主要消耗已有余额，参与人数增加也可能没有多少新增充值。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "巨人网络半年报·游戏业务",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225514014.PDF"
+                },
+                {
+                  "name": "24日·博物馆地图",
+                  "url": "https://www.chaoziran.com/news/946"
+                },
+                {
+                  "name": "游戏官网·31日零点开放",
+                  "url": "https://www.chaoziran.com/news/960"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "AI做游戏｜改100张图标，千问新版能省多少钱？",
+          "summary": "今天发布的千问图像3.5可以直接输出透明背景。对做游戏活动图标的人，值钱的地方可能是省下抠图时间。按官方单价测算，同样改100张图，1K省7元，2K反而多花1元。",
+          "chain": "按中国内地标价，每次输入一张参考图、输出一张同分辨率新图，不重试。3.0标准版两档都是20元。3.5输入共5元，生成1K花8元、2K花16元。只比较出图价会高估节省。",
+          "valuation": "30日阿里港股滚动市盈率约11.8倍，腾讯也约11.8倍。阿里9月季度云业务外部经常性收入同比增67%，集团自由现金流仍净流出约345亿元。低单价要靠更多付费调用和更低算力成本才能增厚利润。",
+          "sentiment": "继语音模型后，16:04已有图像新版报道。阿里收涨0.87%，近5个交易日涨0.12%，成交量为此前5日均量的1.13倍，比较期含半日市。不能把全天涨幅归因于尾盘消息。",
+          "trigger": "元旦活动素材集中换版时，看外部团队用同一批图标连续改三轮，记录透明边缘、文字和角色一致性，算上重做次数与人工修图时间，再比每张合格图的总成本。",
+          "invalid": "若透明边缘仍要逐张修，或反复换图才能保持角色一致，接口便宜也未必省钱。尚未核到国内上市游戏公司付费采用这款新模型。",
+          "sources": [
+            {
+              "name": "16:04·发布报道",
+              "url": "https://www.ithome.com/1/049/815.htm"
+            },
+            {
+              "name": "千问3.5·输入和出图价格",
+              "url": "https://www.qianwenai.com/models/qwen-image-3.5"
+            },
+            {
+              "name": "千问3.0·标准版价格",
+              "url": "https://www.qianwenai.com/models/qwen-image-3.0"
+            },
+            {
+              "name": "Steam·开发者AI使用披露",
+              "url": "https://store.steampowered.com/app/5822630/?l=english&cc=us"
+            },
+            {
+              "name": "阿里巴巴·9月季度业绩",
+              "url": "https://www.alibabagroup.com/zh-CN/document-2060147792046718976"
+            },
+            {
+              "name": "阿里港股·估值",
+              "url": "https://stockanalysis.com/quote/hkg/9988/"
+            },
+            {
+              "name": "阿里港股·日线",
+              "url": "https://stockanalysis.com/quote/hkg/9988/history/"
+            },
+            {
+              "name": "腾讯港股·估值",
+              "url": "https://stockanalysis.com/quote/hkg/0700/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "阿里巴巴",
+              "code": "09988.HK",
+              "product": "千问图像3.5、透明底游戏图标",
+              "business": "向开发者提供图像生成和编辑服务，按输入及输出图片计费。",
+              "impact": "新工具如果减少返工，有机会吸引团队长期使用。实际毛利还要扣除推理成本。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "千问3.5·输入和出图价格",
+                  "url": "https://www.qianwenai.com/models/qwen-image-3.5"
+                },
+                {
+                  "name": "阿里巴巴·9月季度业绩",
+                  "url": "https://www.alibabagroup.com/zh-CN/document-2060147792046718976"
+                }
+              ]
+            },
+            {
+              "name": "Yevgeniy Ivanov",
+              "code": "",
+              "product": "《While The Fallen Sleep》图标和界面",
+              "business": "这位独立开发者在Steam出售策略游戏，用自己的草图和游戏截图生成美术素材，再亲自筛选修改。",
+              "impact": "可用来理解实际工作量。开发者没有确认使用千问，不能把游戏列为阿里客户。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "Steam·开发者AI使用披露",
+                  "url": "https://store.steampowered.com/app/5822630/?l=english&cc=us"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "清洁机器人｜科沃斯率先放量，补贴能带来多少新订单？",
+          "summary": "昨天公布补贴标准，今天国家发改委确认首批400亿元消费品以旧换新资金已下达。汽车等品类也要分这笔钱。科沃斯率先放量，新增销量还没法核实。",
+          "chain": "扫地、擦窗机器人按售价补15%，每件上限500元。假设某款原价3000元，原本能领300元店券。若新补贴不能叠加且店券撤掉，到手价只从2700降至2550元，实际仅省150元。",
+          "valuation": "按30日收盘价除以近四季每股收益，科沃斯约18.8倍，石头科技约23.4倍。三季度扣除一次性损益后，科沃斯利润同比降46.77%，石头增20.25%。存储涨价仍可能吃掉科沃斯的销量红利。",
+          "sentiment": "科沃斯收55.68元，涨4.21%，成交量为前5日均量的2.12倍。石头收162.66元，涨1.66%，成交量为前5日均量的0.94倍。两家近5日分别涨1.13%、跌0.36%，近20日却都涨逾13%。",
+          "trigger": "元旦前后看地方申领细则。优先对比同店同款补贴前后的实付价和实际销量，再看节后是否仍有增量。",
+          "invalid": "若优惠被撤、销量只在假期短暂冲高，先把今天的上涨理解为政策预期。不能把首批资金直接计入企业收入。",
+          "sources": [
+            {
+              "name": "国家发改委·资金下达",
+              "url": "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html"
+            },
+            {
+              "name": "补贴附件·适用品类",
+              "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf"
+            },
+            {
+              "name": "科沃斯三季报",
+              "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2026/2026-10/2026-10-31/12684664.PDF"
+            },
+            {
+              "name": "石头科技三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646590.PDF"
+            },
+            {
+              "name": "科沃斯·估值",
+              "url": "https://stockanalysis.com/quote/sha/603486/"
+            },
+            {
+              "name": "石头·估值",
+              "url": "https://stockanalysis.com/quote/sha/688169/"
+            },
+            {
+              "name": "科沃斯·日线",
+              "url": "https://stockanalysis.com/quote/sha/603486/history/"
+            },
+            {
+              "name": "石头·日线",
+              "url": "https://stockanalysis.com/quote/sha/688169/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "科沃斯",
+              "code": "603486.SH",
+              "product": "地宝扫地机器人、窗宝擦窗机器人",
+              "business": "上半年科沃斯品牌的国内扫地机器人线上零售额份额第一，扫地和擦窗两类都符合补贴品类。",
+              "impact": "渠道覆盖有利于争取新订单，毛利能否改善还取决于零部件成本和促销力度。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "科沃斯半年报·产品与份额",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225493227.PDF"
+                },
+                {
+                  "name": "补贴附件·适用品类",
+                  "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf"
+                }
+              ]
+            },
+            {
+              "name": "石头科技",
+              "code": "688169.SH",
+              "product": "石头G30S Ultra扫地机器人",
+              "business": "销售扫地机器人等智能清洁设备，还经营洗地机和割草机业务。",
+              "impact": "国内扫地机有机会增加销量，海外和其他品类不能一并计算。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "石头科技半年报·产品线",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497305.PDF"
+                },
+                {
+                  "name": "补贴附件·适用品类",
+                  "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-30 17:35",
+  "generatedAt": "2026-12-30 17:37"
+}
