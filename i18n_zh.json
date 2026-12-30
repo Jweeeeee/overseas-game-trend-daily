@@ -1710,5 +1710,29 @@
   "kongregate:/en/games/DragonsOfTheVoid/dragons-of-the-void": {
     "title": "虚空巨龙",
     "desc": "在 Kongregate 的浏览器中直接游玩《虚空巨龙》。免费在线游戏——无需注册或额外下载。"
+  },
+  "crazygames:snowball-rush-tcp": {
+    "title": "雪球冲刺",
+    "desc": ""
+  },
+  "crazygames:food-truck-chef": {
+    "title": "美食餐车大亨™：趣味烹饪游戏",
+    "desc": ""
+  },
+  "crazygames:babel-brick-tycoon": {
+    "title": "巴别塔积木大亨",
+    "desc": ""
+  },
+  "crazygames:gold-digger-frvr": {
+    "title": "淘金者FRVR",
+    "desc": ""
+  },
+  "crazygames:red-ball-4-abm": {
+    "title": "红球4",
+    "desc": ""
+  },
+  "crazygames:critters-snack": {
+    "title": "小动物零食",
+    "desc": ""
   }
 }
