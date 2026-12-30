@@ -1,0 +1,294 @@
+{
+  "issue": "2026-12-30-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "先看清洁机器人补贴能否带来新订单。游戏看10点开服后的付费，AI工具看外部团队复用。核到海外开发案例，尚缺国内付费证据。芯片扩产计划未核到配套客户订单，黄金和石油暂缺能直接改变企业盈利判断的新证据。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "扫地机补贴落地前，科沃斯和石头谁更占优？",
+          "summary": "科沃斯的优势是国内线上份额第一，石头科技的优势是扣除一次性损益后利润仍在增长。29日18:45已见补贴报道，今天是消息公开后首个交易日。",
+          "chain": "2027年个人买扫地或擦窗机器人可补15%，每件最多500元，每人每类限一件。以3000元机型为例，若原优惠不变，买家省450元。厂商想多赚钱，还得让原本不打算买的人下单。",
+          "valuation": "按29日收盘价除以过去四季每股收益，科沃斯约18倍，石头约23倍。三季度扣除一次性损益后，前者利润同比降46.8%，后者增20.3%。存储涨价和汇率已压低科沃斯毛利，低倍数未必便宜。",
+          "sentiment": "截至29日，两家近5个交易日分别跌8.2%、7.8%，当天成交量仅为此前5日均量的55%、53%。但近20日仍涨11.3%、16.7%，短线降温，这轮上涨还没全数回吐。",
+          "trigger": "今天先记下两家主销机型叠券后的实付价。元旦前后查地方领补细则，再对比同店同款到手价和销量。若两家销量同时回升，补贴拉动需求的解释更有力。",
+          "invalid": "若商家撤回优惠，或补贴后只是高价款挤掉低价款、总销量没起色，就下调对新增需求的预期。人形机器人不在这张补贴表里。",
+          "sources": [
+            {
+              "name": "两部门·补助标准原表",
+              "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf"
+            },
+            {
+              "name": "政策报道·29日18:45",
+              "url": "https://qhweb.eastmoney.com/news/202612293966910779.html"
+            },
+            {
+              "name": "科沃斯三季报",
+              "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2026/2026-10/2026-10-31/12684664.PDF"
+            },
+            {
+              "name": "石头科技三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646590.PDF"
+            },
+            {
+              "name": "科沃斯·市盈率",
+              "url": "https://stockanalysis.com/quote/sha/603486/"
+            },
+            {
+              "name": "石头科技·市盈率",
+              "url": "https://stockanalysis.com/quote/sha/688169/"
+            },
+            {
+              "name": "科沃斯·日线",
+              "url": "https://stockanalysis.com/quote/sha/603486/history/"
+            },
+            {
+              "name": "石头科技·日线",
+              "url": "https://stockanalysis.com/quote/sha/688169/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "科沃斯",
+              "code": "603486.SH",
+              "product": "地宝扫地机器人、窗宝擦窗机器人",
+              "business": "两类产品都在补贴范围内。上半年科沃斯品牌在国内扫地机器人线上零售额中排名第一。",
+              "impact": "渠道覆盖广，新增订单可能先反映在销量上。芯片采购成本高企时，利润回升会慢一些。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "科沃斯半年报·零售份额",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225493227.PDF"
+                },
+                {
+                  "name": "科沃斯三季报",
+                  "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2026/2026-10/2026-10-31/12684664.PDF"
+                },
+                {
+                  "name": "两部门·补助标准原表",
+                  "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf"
+                }
+              ]
+            },
+            {
+              "name": "石头科技",
+              "code": "688169.SH",
+              "product": "石头 G30S Ultra 扫地机器人",
+              "business": "靠销售扫地机器人等智能清洁设备赚钱。",
+              "impact": "国内扫地机能受益，不能把海外销售、洗地机和割草机也算进这笔补贴。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "石头科技半年报·产品线",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497305.PDF"
+                },
+                {
+                  "name": "石头科技三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225646590.PDF"
+                },
+                {
+                  "name": "两部门·补助标准原表",
+                  "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "AI做游戏｜做完第一关，开发者愿意付费再做一关吗？",
+          "summary": "Unity在12月15日展示员工比赛的五款作品，29日又披露《Mourning Light》制作过程。作者有20年游戏行业经验，也是Unity员工。最值得看的是他加了敌人后游戏变卡，Spark能帮忙排查和优化。",
+          "chain": "这里的付费者是做游戏的人。Spark用点数结算AI回答和素材生成。开发者若在免费额度用完后还愿意买点数改第二关，Unity才有机会从反复调试中赚钱。",
+          "valuation": "截至北京时间30日05:00美股收盘，Unity市值约为过去四季收入的10.9倍，高于去年底的10.2倍，近四季仍亏损。三季度营收增长主要靠广告，尚无依据给Spark单独加价。",
+          "sentiment": "Unity收跌0.43%，近5个交易日跌1.05%，成交量为此前5日均量的75%。员工样片接连出现，未见股价放量走强，也未核到国内游戏公司付费接入。",
+          "trigger": "下一步找外部团队公开同一关卡改三轮的工时、点数和返工记录。字节29日发布的SeedWorld可控制镜头与物体轨迹，可对比它能省下多少分镜预演时间。",
+          "invalid": "Spark官网目前列明中国大陆不可用，项目也暂不能转入Unity编辑器。若正式开发仍得重做，原型省下的时间就难转成客户预算。",
+          "sources": [
+            {
+              "name": "Unity·作品制作过程",
+              "url": "https://unity.com/blog/jesse-mourning-light-game-unity-spark"
+            },
+            {
+              "name": "Unity·12月15日内部比赛",
+              "url": "https://unity.com/blog/unity-spark-internal-game-jam-2026"
+            },
+            {
+              "name": "Spark·地区与导出限制",
+              "url": "https://unity.com/spark"
+            },
+            {
+              "name": "Unity·点数计费规则",
+              "url": "https://docs.unity.com/en-us/unity-spark/intro/credits"
+            },
+            {
+              "name": "字节跳动·SeedWorld发布说明",
+              "url": "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83"
+            },
+            {
+              "name": "Unity·美国证监会三季报",
+              "url": "https://www.sec.gov/Archives/edgar/data/1810806/000181080626000055/unity-20260930.htm"
+            },
+            {
+              "name": "Unity·历年市销率",
+              "url": "https://stockanalysis.com/stocks/u/financials/ratios/"
+            },
+            {
+              "name": "Unity·日线与成交量",
+              "url": "https://stockanalysis.com/stocks/u/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "Unity",
+              "code": "U.US",
+              "product": "Unity Spark、《Mourning Light》",
+              "business": "提供游戏开发工具和广告服务。Spark能把文字描述做成浏览器里可玩的游戏。",
+              "impact": "外部创作者持续付费迭代，才可能增加工具收入。员工演示无法证明续费。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Unity·作品制作过程",
+                  "url": "https://unity.com/blog/jesse-mourning-light-game-unity-spark"
+                },
+                {
+                  "name": "Unity·点数计费规则",
+                  "url": "https://docs.unity.com/en-us/unity-spark/intro/credits"
+                },
+                {
+                  "name": "Spark·地区与导出限制",
+                  "url": "https://unity.com/spark"
+                }
+              ]
+            },
+            {
+              "name": "字节跳动",
+              "code": "",
+              "product": "SeedWorld 1.0 Preview",
+              "business": "开发能按指定路线移动角色、切换镜头的世界模型，当前面向受邀企业开放。",
+              "impact": "适合先验证关卡镜头，规模化付费还缺价格与外部客户证据。两款工具没有已核实的合作关系。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "字节跳动·SeedWorld发布说明",
+                  "url": "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "《愤怒的小鸟》开服前登顶免费榜，金山能收回多少？",
+          "summary": "北京时间30日07:33更新的苹果中国区iPhone游戏榜上，《愤怒的小鸟：经典归来》免费榜第一，畅销榜前100未见。计划10:00才开服，眼下能确认的是下载热度，付费还没到检验时间。",
+          "chain": "玩家免费下载，可在游戏里买复活礼包、代金券。金山世游负责大陆独家发行运营，Rovio提供原作。渠道费用、推广支出和双方分成都会影响金山最终赚到的钱。",
+          "valuation": "29日金山软件收19.47港元，集团市值约为过去四季收入的2.28倍，低于去年底的3.64倍。三季度网络游戏及其他收入同比少约2.26亿元人民币，若只靠一款新游填平同等季度缺口，平均每月要确认约7500万元收入。",
+          "sentiment": "从1月官宣合作、11月定档到昨天开放鸿蒙下载，已经过三轮预热。截至29日，金山近5个交易日跌6.12%，同期网易港股涨3.75%。金山昨成交量为此前5日均量的1.23倍，基期含半日市。",
+          "trigger": "30日和31日20:00看同一游戏畅销榜。若连续两晚进入前100且次晚名次提升，再核对元旦后留存。苹果榜单只覆盖一个渠道。",
+          "invalid": "若免费榜仍靠前，畅销榜两晚都未进入前100，就暂时撤回靠这款游戏扭转收入下滑的假设。榜单名次不能直接换算成公司收入。",
+          "sources": [
+            {
+              "name": "苹果中国区·游戏免费榜（动态）",
+              "url": "https://itunes.apple.com/cn/rss/topfreeapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "苹果中国区·游戏畅销榜（动态）",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "IT之家·预下载和开服时间",
+              "url": "https://www.ithome.com/1/049/354.htm"
+            },
+            {
+              "name": "北京日报·定档时间",
+              "url": "https://xinwen.bjd.com.cn/content/s6b0ea208e4b0e42f8f03966e.html"
+            },
+            {
+              "name": "金山软件·港交所三季报",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500559_c.pdf"
+            },
+            {
+              "name": "金山软件·历年市销率",
+              "url": "https://stockanalysis.com/quote/hkg/3888/financials/ratios/"
+            },
+            {
+              "name": "金山软件·日线与成交量",
+              "url": "https://stockanalysis.com/quote/hkg/3888/history/"
+            },
+            {
+              "name": "网易港股·同期日线",
+              "url": "https://stockanalysis.com/quote/hkg/9999/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "金山世游",
+              "code": "",
+              "product": "《愤怒的小鸟：经典归来》",
+              "business": "在中国大陆发行并运营这款弹弓闯关游戏，负责把玩家吸引回来并留住。",
+              "impact": "自然下载有望节省推广费，付费能否延续还要看活动和关卡设计。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Rovio·1月21日合作公告",
+                  "url": "https://www.rovio.com/articles/angry-birds-games-return-to-china-strategic-partnership-between-kingsoft-shiyou-and-rovio/"
+                },
+                {
+                  "name": "苹果商店·游戏和内购",
+                  "url": "https://apps.apple.com/cn/app/id6780719132"
+                }
+              ]
+            },
+            {
+              "name": "Rovio",
+              "code": "",
+              "product": "《愤怒的小鸟2》",
+              "business": "原作开发商，和金山世游合作让系列重返中国大陆。",
+              "impact": "回流用户扩大品牌触达，具体能分得多少收入未披露。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Rovio·1月21日合作公告",
+                  "url": "https://www.rovio.com/articles/angry-birds-games-return-to-china-strategic-partnership-between-kingsoft-shiyou-and-rovio/"
+                },
+                {
+                  "name": "苹果商店·游戏和内购",
+                  "url": "https://apps.apple.com/cn/app/id6780719132"
+                }
+              ]
+            },
+            {
+              "name": "金山软件",
+              "code": "03888.HK",
+              "product": "WPS Office、金山世游旗下游戏",
+              "business": "金山世游的母公司，三季度集团收入约七成来自办公软件及服务。",
+              "impact": "游戏回暖有助弥补业务下滑，但一款游戏对集团的贡献要看实际确认收入。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "Rovio·1月21日合作公告",
+                  "url": "https://www.rovio.com/articles/angry-birds-games-return-to-china-strategic-partnership-between-kingsoft-shiyou-and-rovio/"
+                },
+                {
+                  "name": "金山软件·港交所三季报",
+                  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500559_c.pdf"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-30 08:36",
+  "generatedAt": "2026-12-30 08:36"
+}
