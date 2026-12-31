@@ -1,0 +1,336 @@
+{
+  "id": "2026-12-31-morning",
+  "type": "早报",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31 08:08 CST",
+  "window": "2026-12-30 17:11 - 2026-12-31 08:00（衔接上期晚报 17:11 生成时点，并核对 12-30 前夜增补 cutoff 21:35）。本期 08:00 定时开工，08:08 生成。",
+  "highlights": [
+    "ASGC 创始人 Amir Satvat 发布 2027 年裁员起始预测 2 万人（2026 年民间统计 13,924 人）；乐高全球游戏业务负责人 Fredrik Löving 确认出席 PGC London 2027；Epic CEO Tim Sweeney 称 AI 已成传统游戏开发「可行替代」并披露 UE6 转向 Verse + Scene Graph。【AI×游戏开发】Wet Pixels v0.2.0-alpha.1 以 MIT 许可发布面向 AI Agent 的像素美术＋Godot 光照工作流；韩国 ActionFit 获 50 亿韩元政府 AI 研发经费，用六年休闲手游数据构建玩家行为预测工具。",
+    "美国《2026 年出口管制现代化法》(ECMA, S.6088) 将于 1 月 1 日无需特朗普签署自动生效；CBS 独家披露股东诉讼称英伟达检视员被「收买」、约 25 亿美元 AI 芯片走私至中国（指控未定罪）；NEJM AI 2027 年起将至少 1 名外部审稿人＋常规 AI 辅助审稿设为新标准；Pixelcut 发布自研 Background Remover v4 并将标准 API 价格下调 60%；AgentOS 发布 v2026.12.30.post1 安全更新。",
+    "【AI&科技线】Sharon AI 同日签 9.2 亿美元 GPU 算力合同并完成 3.3 亿美元战略融资，用于澳洲 Albury 首批 80 MW 算力基础设施；京东方A 公告控股股东北京电控拟 6 个月内增持 15 亿至 30 亿元。【石油&黄金】12-31 08:02 WTI 2 月 77.27（较昨收 76.36 +1.19%）、布伦特近月 85.70（较昨收 87.18 -1.69%）、现货金 3519.10（较昨收 3526.40 -0.21%）；EIA 商业原油库存意外增加 496 万桶（预期减少 210 万桶）。早报无【A股行情】。",
+    "白宫公布特朗普 12-30 签署 103 项法案、否决 3 项，含加速对台军售的《豪猪法案》与 FISA Title VII 延期；以媒称以色列安全机构进入高度戒备、特朗普召集国安团队讨论是否重启对伊打击（待官方证实）；普京与特朗普通话，克宫称最早 1 月可能在阿布扎比举行新一轮俄乌和谈；NSA 首次公开点名 P-256、DSA 与配对椭圆曲线易受 AI 辅助破解威胁；特朗普正式书面通知国会古巴打击，共和党参议员 Tillis 警告「选择性战争」或酿 2028 年选举灾难。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "ASGC 创始人 Amir Satvat 发布 2027 年游戏业裁员起始预测 2 万人，2026 年统计 13,924 人",
+          "summary": "就业支持社区 Always Supporting the Games Community（ASGC）创始人 Amir Satvat 在 LinkedIn 发布 2027 年「起始预测」：全球游戏业 2027 年可能裁员 20,000 人、95 家拟关闭公司中 83 家关门，为 ASGC 五个模型的中位数。其 2026 年汇总为 232 起裁员事件、13,924 人受影响、67 家游戏公司关闭，最大 5 起占全年裁员 29%；北美占事件 58%、受影响员工约 66%，欧洲占事件 34%，美国占全球事件 44%（仅加州 26%）、加拿大 13%。2022 年以来累计约 57,752 人失业，最差为 2024 年（15,631 人）；若 2027 年预测成真，六年累计将达 77,752 人。Satvat 另引用 GICC 估算行业约 75 万从业者，称 2017–2022 年净增约 15 万岗位、2022–2026 年仅净增约 5,000 个。口径提示：属民间统计与模型预测，非官方就业数据。证据等级：行业媒体一手报道＋RSS 精确时间戳（PocketGamer.biz 12-30 15:38 UTC = 23:38 CST，窗口内英文首发）。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/amir-satvat-games-industry-layoffs-could-hit-20000-in-2027/",
+              "date": "2026-12-30 23:38 CST"
+            }
+          ]
+        },
+        {
+          "title": "乐高全球游戏业务负责人 Fredrik Löving 确认出席 PGC London 2027，议题聚焦跨媒体 IP 游戏化",
+          "summary": "LEGO Group 高级副总裁兼全球游戏业务负责人 Fredrik Löving 确认出席 2027 年 1 月 18–19 日 PGC London，将于 1 月 19 日「Beyond Games: Transmedia Summit」与 Skybound 管理合伙人 Dan Murray、游戏业高管 David Fernandez 对话《The Walking Dead and Invincible - Transmedia from Page to Screen to Games》。Löving 于 2025 年 7 月出任现职，旗下组合包括与 Epic 合作的《LEGO Fortnite》、《LEGO Party》、《LEGO Voyagers》；此前在 EA DICE 任职 10 年，曾任 Rovio 董事、Spin Master 数字游戏总裁（关联 Toca Boca World）。乐高自 1995 年起已推出 200 多款游戏；PGC London 预计约 3,000 名从业者参会。证据等级：行业媒体一手报道＋RSS 精确时间戳（12-30 11:30 UTC = 19:30 CST，窗口内首次报道）。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/fredrik-lving-to-speak-at-pgc-london/",
+              "date": "2026-12-30 19:30 CST"
+            }
+          ]
+        },
+        {
+          "title": "Epic CEO Tim Sweeney 称 AI 已成传统游戏开发「可行替代」，开发者适应期只有数月而非数年",
+          "summary": "Epic Games CEO Tim Sweeney 发文称「3 个月前，AI 成为传统游戏开发的可行替代；现在开发者只有几个月去适应，不是几年」，并在后续帖中批评低质量 vibe-coded 游戏留不住玩家，称看好「10 倍以上生产力提升」（预测，非实测数据）。引擎路线方面，UE6 计划移除 Blueprints / Actor Gameplay Framework，转向 Verse + Scene Graph；官方称已用 AI 将 20,000+ 个 Fortnite Blueprints 移植为约 300 万行 Verse 原型，性能、内存与架构仍在验证，UE6 Early Access 目标 2027 年底；UE5.9 已提供实验性 Unreal MCP（改材质、场景分析、玩法测试）。报道同时对比 GDC 2026-11 调查（40% 从业者使用 genAI、55% 认为对行业有负面影响）及 Unity CEO Matt Bromberg、Take-Two CEO Strauss Zelnick（「Generative AI has zero part in what Rockstar Games is building」）、Larian CEO Swen Vincke 的不同立场。口径提示：AI 替代论属个人观点与预测，非行业实测结论。证据等级：行业媒体全文＋两媒体交叉（80.lv 12-30 20:01 UTC = 12-31 04:01 CST，TweakTown 05:03 CST）。",
+          "sources": [
+            {
+              "name": "80.lv",
+              "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years",
+              "date": "2026-12-31 04:01 CST"
+            },
+            {
+              "name": "TweakTown",
+              "url": "https://www.tweaktown.com/news/115498/ai-is-now-a-viable-substitute-for-game-creation-and-studios-have-months-not-years-to-adapt-epic-ceo-says/index.html",
+              "date": "2026-12-31 05:03 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Wet Pixels v0.2.0-alpha.1 以 MIT 许可发布：面向 AI Agent 的像素美术＋Godot 实时光照工作流",
+          "summary": "GitHub 项目 DeadInternetStudios/wet-pixels（作者署名 numbers）于 CST 12-31 01:21 建仓、01:56 发布 v0.2.0-alpha.1（Python 3.10+ / Pillow 10+，带光照捕捉需 Godot 4.8 稳定版与图形设备）。核心机制是让同一批像素在画布上为真实 2D 像素画，进入 Godot 等引擎后作为智能对象接受实时 3D 光照与天气控制（灯笼/剑/钓竿手部挂点、脚步印、水面反光、动态光影与天气），并支持像素溯源、改错预览与撤销、精灵表及帧数据导出；提供面向 AI Agent 的可复用技能 skills/pixel/SKILL.md，把项目页链接发给 Agent 即可安装执行 /pixel（Codex 用 $pixel），覆盖美术生成、动画校验、跨引擎精灵表导出三个具体开发环节。本次发版具体增量为「改为 MIT 许可」的打包与文档更新（提供 pixel.zip 项目技能、wet-pixels.zip 命令行、wet-pixels-godot.zip 插件、源码包与 SHA256SUMS），编译器/渲染器/示例场景未变，pixel --version 仍报 Wet Pixels 0.2.0，不应夸大为功能首发。证据等级：官方仓库＋Release API 精确时间戳，实用效果尚无第三方复现，标单源待核。",
+          "sources": [
+            {
+              "name": "GitHub 仓库",
+              "url": "https://github.com/DeadInternetStudios/wet-pixels",
+              "date": "2026-12-31 01:21 CST"
+            },
+            {
+              "name": "GitHub Release v0.2.0-alpha.1",
+              "url": "https://github.com/DeadInternetStudios/wet-pixels/releases/tag/v0.2.0-alpha.1",
+              "date": "2026-12-31 01:56 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】韩国休闲手游厂 ActionFit 获 50 亿韩元政府 AI 研发经费，用六年游玩数据构建玩家行为预测工具",
+          "summary": "韩国手游工作室 ActionFit 入选韩国 2026 Global TIPS 一般赛道，取得 50 亿韩元（约 380 万美元）政府研发资金，用于开发分析与预测手机游戏玩家行为的 AI 工具。落地环节：基于近六年积累的游玩数据，分析玩家玩法风格、内容偏好与游戏时长，服务于休闲手游的玩家理解、留存与内容匹配；CEO Park In-hoo 称「过去六年在全球市场推出各类游戏积累的数据与运营经验是最重要资产」。公司 2020 年成立，已发行 150+ 款手游、累计 5,500 万用户，2026 年 10 月曾融资 1,120 万美元。金额属政府研发资助而非股权融资；底层韩文首发为 12-22（窗口外），窗口内增量为 PocketGamer.biz 英文首次报道及新增 AppMagic 口径数据，主体非欧美但属 AI 在休闲手游研发/运营环节的具体落地。证据等级：行业媒体一手报道＋RSS 精确时间戳（12-30 15:36 UTC = 23:36 CST）。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://pocketgamer.biz/mobile-studio-actionfit-secures-38m-to-develop-ai-tools/",
+              "date": "2026-12-30 23:36 CST"
+            },
+            {
+              "name": "NBNTV（底层韩文首发）",
+              "url": "https://nbntv.co.kr/en/news/articleView.html?idxno=4029524",
+              "date": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "美国《2026 年出口管制现代化法》(ECMA, S.6088) 将于 1 月 1 日无需特朗普签署自动生效",
+          "summary": "CBS News 12-31 05:40 CST 报道，ECMA 由国会两院 12 月一致通过，因立法时点安排，即使总统不签署也将于 2027 年 1 月 1 日成为法律，是 2018 年《出口管制改革法》以来美国出口管制法最大调整之一。核心机制：要求 BIS 禁止向中国及白俄罗斯、古巴、伊朗、朝鲜、俄罗斯等「关注国家」实体发放先进 AI 处理器出口许可（H200 等较低档芯片仍可销售）；要求 BIS 出台最终规则监管外国客户对先进算力的远程访问；出口海外的数据中心芯片与服务器须一年内内置防不当转运核验机制；违规罚金由每次约 37.4 万美元升至 120 万美元、追诉时效由 5 年延至 10 年。特朗普 12-27 在 Truth Social 称不签署但「允许其推进」，理由是「不必要且严重损害对华关系」；Eurasia Group 12-26 报告评估台湾受袭概率低；Dan Ives 认为对英伟达属情绪冲击而非 AI 建设重置。口径提示：CBS 正文同时出现「become law on Friday」与「set to become law on Jan. 1」；白宫未发布正式签署/不签署法律文件。证据等级：B+（CBS 一线报道＋国会法案文本可核）。窗口外基线：国会通过、特朗普 12-27 帖文与 12-23 稀土报道均在窗口外，窗口内增量为 CBS 首次明确自动生效时点与完整条款梳理。",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+              "date": "2026-12-31 05:40 CST"
+            },
+            {
+              "name": "Congress.gov S.6088 法案文本",
+              "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/text",
+              "date": "2026-12"
+            }
+          ]
+        },
+        {
+          "title": "CBS 独家：股东诉讼称英伟达检视员被「收买」，纵容约 25 亿美元 AI 芯片走私至中国",
+          "summary": "CBS News Investigative Unit 12-31 03:42 CST 首发（05:50 CST 更新），援引一份股东证券集体诉讼，称一名英伟达员工在亚洲数据中心检查中收受贿赂、无视芯片被走私进中国的证据；被告 Super Micro Computer（超微电脑）被控误导投资者及违反证券法。匿名举报人为该公司前销售总监，诉状代号「FE-4」，称中间人向超微员工支付每笔约 5 万–10 万美元现金以撮合受限服务器走私；联邦检方 2026 年 3 月起诉书指控公司高管经东南亚空壳公司转运约 25 亿美元服务器，并以假服务器填满仓库、用吹风机撕下英伟达标签贴到假硬件上欺骗审计员与商务部检查员。联合创始人 Liaw（CBS 拼写）否认指控，台湾经理 Ruei-Tsang「Steven」Chang 被视为在逃，经纪人 Ting-Wei「Willy」Sun 已认罪并配合调查。股东称股价因隐瞒走私一度虚高至 2024-03 的 118 美元，本月联邦指控公开后跌至 21 美元、起诉书解封次日跌 33%。超微尚未提交答辩并向 CBS 否认不当行为。口径提示：「贿赂英伟达检视员」及现金金额均为原告主张，未经法院认定，全部相关方否认。证据等级：B+（CBS 独家一手＋司法部 2026-03 起诉书可核，指控未定罪）；窗口内增量为诉状上述细节首次披露。",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/",
+              "date": "2026-12-31 03:42 CST"
+            },
+            {
+              "name": "美国司法部起诉书新闻稿",
+              "url": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+              "date": "2026-03"
+            }
+          ]
+        },
+        {
+          "title": "NEJM AI 2027 年起将「至少 1 名外部审稿人＋常规 AI 辅助审稿」设为同行评议新标准",
+          "summary": "医学 AI 期刊 NEJM AI 自 2027 年起把原创研究最低外部审稿人数由 2 人降至 1 人（部分稿件另加统计审稿人），并将 AI 辅助稿件检查常规化。编辑在借助 AI 前须亲自审阅每篇稿件，且须咨询不止一个 AI 系统；AI 用于标记统计错误、被忽略的混杂因素及其他潜在问题，但禁止提出录用/拒稿建议；是否退稿或要求修改由人类编辑决定，每篇录用稿须经主编签字。目标是在不设硬性审稿期限前提下加速同行评议，新规仅适用于 NEJM AI、不覆盖 NEJM 主刊；背景为来稿激增与审稿人短缺。护栏设置为「人工先审＋多模型交叉＋禁止建议」，期刊强调并非用 AI 自动化专家判断。底层社论 Isaac S Kohane《A New Standard for AI-Augmented Peer Review at NEJM AI》（doi:10.1056/AIe2601578）Epub 为 12-23（窗口外），窗口内增量为 The Decoder 12-31 02:17 CST 首次完整披露新审稿流程与护栏。证据等级：B+（原始社论可核＋专业媒体窗内完整转述）。",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+              "date": "2026-12-31 02:17 CST"
+            },
+            {
+              "name": "NEJM AI 社论",
+              "url": "https://ai.nejm.org/doi/full/10.1056/AIe2601578",
+              "date": "2026-12-23"
+            }
+          ]
+        },
+        {
+          "title": "Pixelcut 发布自研抠图模型 Background Remover v4，标准 API 单价下调 60%",
+          "summary": "Pixelcut 于 CST 12-31 05:37（美东 12-30 16:37）通过 PR Newswire 发布自研 AI 抠图模型 Background Remover v4，重点改进发丝/毛发飞边、项链链节与自行车辐条等复杂细节，减少边缘色边（color fringing）。标准 API 单价由每张 0.05 美元降至 0.02 美元（降幅 60%），支持最高 10,000×10,000 像素输入，网页端批量一次最多 10,000 张，已在 Web、iOS、Android 上线。联合创始人 Dominique Yahyavi 称自研模型使 API 成本下降；Pixelcut 成立 6 年（2020 年），自称用户超 7,000 万。未公布参数规模、基准分数或独立评测，性能提升与「自研」表述均来自公司新闻稿。证据等级：厂商官方通稿一手发布，性能宣称未经独立验证；纯窗口内首发。",
+          "sources": [
+            {
+              "name": "PR Newswire（Pixelcut）",
+              "url": "https://www.prnewswire.com/news-releases/pixelcut-launches-background-remover-v4-and-cuts-api-pricing-by-60-302976635.html",
+              "date": "2026-12-31 05:37 CST"
+            }
+          ]
+        },
+        {
+          "title": "AgentOS 发布 v2026.12.30.post1 安全更新：工作区隔离、密钥防泄漏与成本统计",
+          "summary": "智能体运行时 AgentOS 于 CST 12-30 18:56（UTC 10:56）发布安全版 v2026.12.30.post1（对应 PR #4691、#4700）。安全机制：非用户发起或 workspace_strict=true 的轮次中，git 与 glob_search 被限制在工作区内；git_status/diff/commit 排除凭据与 .env 类文件；外部记忆召回须遵守 MEMORY.md 规则；后台进程与包管理器不得携带网关密钥；配对设备下载链接在撤销、重新配对或令牌轮换时立即失效。新增 agentos cost --daily / --by-agent（近 7 天或任意区间）与 Web 控制台「Subagents at once」并发设置（#4692、#4696）。升级注意：git_commit 若需 hooks/filters/signing 将拒绝受限提交，需 git ≥2.26；无权限模式的定时任务只读工作区；list_dir 首屏上限 5,000 条；OpenAI 兼容 API 改为严格参数类型（类型错误返回 400，拒绝音频输出、非文本模态与 web_search_options）。修复含网关搜索独立进程 10 秒上限、子智能体重试/锁与排队轮次权限继承。基础版 v2026.12.30 于 15:12 CST 发布（窗口外），本条仅覆盖 post1 增量。证据等级：A（官方 GitHub Release 精确时间戳与 PR 编号）。",
+          "sources": [
+            {
+              "name": "GitHub Releases（use-agent-os/agent-os）",
+              "url": "https://github.com/use-agent-os/agent-os/releases/tag/v2026.12.30.post1",
+              "date": "2026-12-30 18:56 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】Sharon AI 同日签 9.2 亿美元 GPU 算力合同并完成 3.3 亿美元战略融资，用于澳洲 Albury 80 MW 基础设施",
+          "summary": "纳斯达克上市 Neocloud 公司 Sharon AI Holdings Inc.（NASDAQ: SHAZ）于美东 12-30 07:00（CST 20:00）发布两份公告。合同：与一家美国 AI 原生公司签署 4.75 年 GPU 算力容量协议，规模约 10.6 MW、总合同价值（TCV）约 9.20 亿美元（年均约 1.93 亿美元、约合每 MW 每年 1,820 万美元），客户须预付合同价值 25%（约 2.30 亿美元），公司计划用预付款偿还该 GPU 集群优先债。按 BIS 先进 AI 算力出口管制临时最终规则，公司已终止所有受影响客户关系（低于预计 2027 年底上线 212 MW 的 18%）；TCV 由 11 月 16 日披露的 96 亿美元/129 MW 变为 89 亿美元，新签及修订合同合计新增超 25 亿美元 TCV 用于替换。融资：签署 3.30 亿美元战略融资证券购买协议，由 Oaktree Capital Management 管理基金及账户领投，以 8,652,334 个单位、每单位 38.14 美元发行（较 12-29 收盘溢价约 25%），每单位含 1 股 A 类普通股（或预融资认股权证）及 1 份五年期、行权价 61.02 美元可分离认股权证，预计 2027 年 1 月初交割。交割后为 Albury 科技园首批 80 MW 订购网络设备与长周期算力基础设施，首批 80 MW 预计 2027 年下半年投入使用。证据等级：A（公司原始新闻稿全文＋财联社、Investing.com/Yahoo 交叉）；TCV 为公司运营指标、非 US GAAP 已确认收入，2027 年交付为公司预期；SEC Form 8-K 附件直抓 403，以 PR Newswire 全文为准。",
+          "sources": [
+            {
+              "name": "PR Newswire（9.2 亿美元合同）",
+              "url": "https://www.prnewswire.com/news-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years-302976349.html",
+              "date": "2026-12-30 20:00 CST"
+            },
+            {
+              "name": "PR Newswire（3.3 亿美元融资）",
+              "url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+              "date": "2026-12-30 20:00 CST"
+            },
+            {
+              "name": "财联社",
+              "url": "https://www.cls.cn/detail/2577552",
+              "date": "2026-12-30 20:06 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】京东方A 公告控股股东、实际控制人北京电控拟 6 个月内增持 15 亿至 30 亿元 A 股",
+          "summary": "京东方科技集团股份有限公司（000725.SZ）12-30 盘后披露《关于控股股东、实际控制人增持公司股份计划的公告》：公司当日收到控股股东、实际控制人北京电子控股有限责任公司通知，北京电控计划自公告披露日起 6 个月内通过深交所集中竞价增持社会公众 A 股，金额不低于 15 亿元、不超过 30 亿元，资金来源为自有及自筹资金，不设固定价格及价格区间。截至公告披露日，北京电控直接持有约 53.45 亿股（53.45281096 亿股），占公司总股本 14.56%；12-30 收盘价 4.07 元/股。前次增持已于 10-13 实施完毕：7-29 至 10-13 累计增持约 1.86 亿股（占当时总股本 0.50%），金额约 9.998 亿元（不含交易费用）；本次上下限均为前次计划 3 倍。背景为 12-29 国务院国资委有关负责人就健全中央企业常态化稳市机制答记者问（窗口外）。证据等级：A（上市公司公告经中国证券报·中证网、每日经济新闻、北京日报、新浪财经、21 财经多家独立转述，核心数字一致）；仅作科技公司资本动作客观记录。",
+          "sources": [
+            {
+              "name": "每日经济新闻",
+              "url": "https://nbd.com.cn/articles/2026-12-30/4691521.html",
+              "date": "2026-12-30 17:27 CST"
+            },
+            {
+              "name": "东方财富转中国证券报·中证网",
+              "url": "https://finance.eastmoney.com/a/202612303968075773.html",
+              "date": "2026-12-30 17:29 CST"
+            },
+            {
+              "name": "北京日报客户端",
+              "url": "https://news.bjd.com.cn/2026/12/30/12087194.shtml",
+              "date": "2026-12-30 18:17 CST"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】12-31 早盘油价自隔夜结算反弹、金银小幅走低；EIA 商业原油库存意外大增 496 万桶",
+          "summary": "主观测时点 2026-12-31 08:02 CST，腾讯行情 qt.gtimg.cn 快照（涨跌幅基准为页面「昨收」，即上一交易日结算/收盘基准）：WTI 2 月期货（hf_CL）08:02 报 77.27 美元/桶，昨收 76.36，+0.91（+1.19%）；对比上期 12-30 16:52 的 78.22 低 0.95 美元，对比前夜增补 21:22 FT 76.94 高 0.33 美元。布伦特近月期货（hf_OIL）06:59 报 85.70，昨收 87.18，-1.48（-1.69%）；对比上期 16:38 的 87.92 低 2.22 美元。现货黄金 XAU/USD（hf_XAU，现货/CFD 口径）08:01 报 3519.10 美元/盎司，昨收 3526.40，-7.30（-0.21%）；对比上期 14:23 的 3571.78 低 52.68 美元，12-30 盘中低点约 3513.57–3513.68（五周低位）。COMEX 黄金期货（hf_GC）08:01 报 3529.28，昨收 3533.60，-4.32（-0.12%），与前夜增补 19:58 的 3529.90 基本持平。EIA 周报（截至 12-25 当周，北京时间 12-30 23:30 公布）：商业原油库存实际增加 496.0 万桶，路透调查预估减少 210.0 万桶、前值增加 82.8 万桶，库存升至约 4.283 亿桶，为 8 月初以来最大单周增幅且连续第二周累库；馏分油增加 438.3 万桶（预估 +256.2 万桶），汽油减少 46.3 万桶（预估 +325.8 万桶），战略石油储备减少 370 万桶至 2.557 亿桶、为 1982 年有周度纪录以来最低。口径分歧：不同来源 12-30 WTI/布伦特结算价与涨跌幅差异较大（路透/StockAnalysis 76.36 / 87.03 vs 金十 77.43 / 85.47），源于合约月份、结算截点与盘后电子盘报价差异；FT 布伦特页「Today's Change」基准 84.32 与腾讯昨收 87.18 方向相反且页内自相矛盾，故以腾讯昨收为单一主基准；现货金与 COMEX 黄金价差约 10–20 美元不可混用。证据等级：A-（腾讯行情＋FT Markets＋央广/Wind＋金十＋财联社＋StockAnalysis＋钜亨多源交叉；EIA 官网 PDF 直抓 403，数据由财联社与 StockAnalysis 引路透核验）。",
+          "sources": [
+            {
+              "name": "腾讯行情 qt.gtimg.cn",
+              "url": "https://qt.gtimg.cn/q=hf_CL,hf_OIL,hf_GC,hf_XAU",
+              "date": "2026-12-31 08:02 CST"
+            },
+            {
+              "name": "财联社（EIA 库存）",
+              "url": "https://c.m.163.com/news/a/LFEDP2I305198CJN.html",
+              "date": "2026-12-30 23:34 CST"
+            },
+            {
+              "name": "StockAnalysis（引路透与 EIA 周报）",
+              "url": "https://stockanalysis.com/news/oil-falls-us-crude-inventories-build-december-2026",
+              "date": "2026-12-31 05:08 CST"
+            },
+            {
+              "name": "FT Markets WTI",
+              "url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=WTI+Crude+Oil",
+              "date": "2026-12-31 07:51 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "特朗普年末签署 103 项法案、否决 3 项：《豪猪法案》加速对台军售，FISA Title VII 延期",
+          "summary": "白宫 12-30 发布声明称，特朗普当日共签署 103 项国会法案、行使 3 次否决权。签署项目包括 S.1744《为区域同伴提供险恶环境下的升级保护法》（PORCUPINE Act，即「豪猪法案」），加速对台军售、比照北约及主要盟友待遇，超过一定金额的军售须在 15 天内完成国会认证程序，并取消对台已售武器第三方移转须经总统同意的限制；S.1353 延长《涉外情报监视法》(FISA) Title VII；S.5985 将美国进出口银行授权延至 2031 年；另含 S.4009（法轮功与强迫器官摘取制裁）、S.3321（FAIR Leave Act）等。3 项否决为 H.R.5682（Pechanga 部落土地）、S.296（Finish the Arkansas Valley Conduit Act）、S.5848（两院一致通过的《两党可负担性与就业法》许可法技术修正，Politico 口径）。另据 CBS News 12-31 05:40 CST 更新，AI 芯片出口管制法 S.6088（详见 AI 分区）将于 2027 年 1 月 1 日无须签字生效。证据等级：官方（白宫签署清单）＋媒体交叉（中央社 06:52 CST、CBS、Politico）。窗口外排除：特朗普 12-27 就 ECMA 表态、Eurasia Group 12-26 报告等仅作背景。",
+          "sources": [
+            {
+              "name": "白宫官方声明",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes",
+              "date": "2026-12-30"
+            },
+            {
+              "name": "中央社（Yahoo 台湾转载）",
+              "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E7%B0%BD%E7%BD%B2%E8%B1%AA%E8%B1%AC%E6%B3%95%E6%A1%88-%E5%8A%A0%E9%80%9F%E5%B0%8D%E5%8F%B0%E8%BB%8D%E5%94%AE%E6%B5%81%E7%A8%8B-215256620.html",
+              "date": "2026-12-31 06:52 CST"
+            },
+            {
+              "name": "Politico（Yahoo 转载）",
+              "url": "https://yahoo.com/news/politics/articles/trump-vetoes-bipartisan-fixes-landmark-211759236.html",
+              "date": "2026-12-31 05:17 CST"
+            }
+          ]
+        },
+        {
+          "title": "以媒称以色列安全机构进入高度戒备，特朗普召集国安团队讨论是否重启对伊朗军事打击",
+          "summary": "据 CBS News 披露并经多家以媒转引，特朗普正召集高级官员与顾问开会讨论伊朗选项，包括是否恢复对伊军事打击；海湾国家与美国内部评估认为美方可能很快重启打击。以色列国防军保持持续戒备，以方也为「伊朗先发制人打击」等误判情形做准备。以色列国家安全顾问、退役少将 Nitzan Alon 于周二（12-29，窗口外）携两名以军高级军官赴俄亥俄州与副总统 JD Vance 会谈约三小时，旨在建立美以协调机制；周三（12-30）以安全内阁召开特别会议，听取军情局与摩萨德简报，余下讨论推迟至周四待 Alon 返回。以方评估最终决定权在特朗普手中；美军已准备多套方案，但区域兵力部署未见足以独立表明已决定开战的显著变化，安全官员强调持续数周高戒备不代表华盛顿已决定立即进攻。以方另披露国防部因 40 天「咆哮雄狮行动」欠军工企业约 170 亿谢克尔（约 47 亿美元）未付，申请未来六年每年 1,850 亿谢克尔（约 510 亿美元）预算、财政部尚未同意讨论；2027 年 38 亿美元美援尚未到位。Haaretz、Israel Hayom 还称「国际外交消息人士」判断 1 月 3 日前可能作出是否再打击的决定。证据等级：媒体交叉（CBS 首发，Ynet/Haaretz/ToI/Israel.com 转引；多为匿名安全官员与外交消息人士，白宫、五角大楼、以军均未正式确认，标「待官方证实」）。窗口内增量：12-30 CBS 披露会议、以安全内阁特别简报会及以媒集中报道。",
+          "sources": [
+            {
+              "name": "Ynetnews",
+              "url": "https://www.ynetnews.com/article/sjzjkj7mqx",
+              "date": "2026-12-30"
+            },
+            {
+              "name": "The Times of Israel",
+              "url": "https://timesofisrael.com/liveblog_entry/israel-on-high-alert-as-trump-huddles-with-aides-on-whether-to-renew-iran-strikes",
+              "date": "2026-12-30"
+            },
+            {
+              "name": "Israel.com Newsroom",
+              "url": "https://israel.com/news/trump-meets-senior-advisers-on-iran-as-israels-security-forces-go-on-high-alert",
+              "date": "2026-12-31 04:39 CST"
+            }
+          ]
+        },
+        {
+          "title": "普京与特朗普通话，克宫称最早 1 月可能在阿布扎比举行新一轮俄乌和谈",
+          "summary": "路透社报道，克里姆林宫助手尤里·乌沙科夫 12-30 对记者表示，特朗普与普京当日通了电话，通话由克宫发起、具「实质且建设性」，特朗普方面予以确认；美方特使 Steve Witkoff 与 Jared Kushner 正推动最早于 2027 年 1 月在阿布扎比举行新一轮俄乌和平会谈。乌沙科夫称普京向特朗普强调俄方要的是「全面和平解决」而非短期停火；2026 年 11 月首轮阿布扎比和谈未取得突破。两人还谈及古巴：普京转达古巴领导人 Díaz-Canel 12-29 与普京通话的立场，克宫谴责美方对哈瓦那的打击为无端侵略、违反国际法。停火期限口径冲突须明示：该路透稿称停火为「周三（12-30）21:00 GMT 起的三轮短期假期停火中的第二轮，持续至 1 月 2 日」，而 Euronews/AFP/Anadolu 称 48 小时停火至 1 月 1 日（Anadolu 称 21:01 GMT 生效）。证据等级：媒体交叉（路透引克宫官方表态＋特朗普方面确认；「1 月阿布扎比新和谈」属推进中安排，非已敲定会期）。窗口外排除：12-30 的 1,400 人换俘与停火本身已报，窗口内增量为元首通话与克宫首次给出「最早 1 月阿布扎比」公开口径。",
+          "sources": [
+            {
+              "name": "Reuters（The Hindu 转载）",
+              "url": "https://www.thehindu.com/news/international/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says/article71874046.ece",
+              "date": "2026-12-31 04:30 CST"
+            }
+          ]
+        },
+        {
+          "title": "美国国家安全局首次公开点名易受 AI 辅助破解威胁的加密算法：P-256、DSA 与配对椭圆曲线",
+          "summary": "路透社独家：美国国家安全局（NSA）12-30 首次公开点名其认为易受新型「AI 辅助密码发现」威胁的算法，敦促各机构尽快弃用并转向更稳健加密。被点名者包括基于椭圆曲线密码学的 P-256 系列（广泛用于互联网用户与网站之间的流量加密，是本次最具实质影响的一项）、已弃用的旧算法 DSA，以及小众非常规的基于配对的椭圆曲线算法。此前 12-02 NSA 曾含糊警告 AI 公司发现对加密的「重大威胁」但未点名；同周 Google 与 Mozilla 已宣布远离 P-256 派生算法。一名高级政府官员对记者称，此次点名只是对 12-02 声明的「补充信息」，为资源不足机构提供升级路线图，并非威胁升级，官方口径是威胁并非「即时且广泛」；该官员拒绝回答是否已观察到美国对手破解相关算法。Google、Anthropic、OpenAI 已收紧用户开展高级密码研究的权限，NSA 亦在考虑对敏感 AI 辅助破译工作设置安全许可并强制上报重大发现。比利时鲁汶大学教授 Bart Preneel 评论称，尽管本周公布的研究距对 P-256 的实际攻击仍很远，但「短时间内取得了实质性进展」。证据等级：媒体交叉/官方口径（路透独家＋NSA 声明与匿名高官电话简报；「是否已被对手破解」未获正面回答，待回应）。窗口内增量为 12-30 首次公开点名具体算法及高官说明。",
+          "sources": [
+            {
+              "name": "Reuters（Yahoo 转载）",
+              "url": "https://yahoo.com/news/science/articles/weeks-speculation-nsa-identifies-vulnerable-220154361.html",
+              "date": "2026-12-31 06:46 CST"
+            }
+          ]
+        },
+        {
+          "title": "古巴打击的美国国会授权争议升温：特朗普正式书面通知国会，共和党参议员 Tillis 警告「选择性战争」",
+          "summary": "美联社获得特朗普致参议院临时议长 Chuck Grassley 的信函（12-29 发出，12-31 07:47 CST 由 AP 经 The Hindu 披露），正式就 12-28 美军空袭哈瓦那海军造船厂向国会作出军事行动通知。特朗普称打击「有限、克制、经过筹划并以最小化平民伤亡方式执行」，并称美军仍保持部署保卫关塔那摩海军基地与美国驻古使馆。他 12-29 晚称国务卿 Rubio 已被派往「转达我方条件」，但未透露条件、国务院拒评对话对象；一名匿名知情人士称 Rubio 与劳尔·卡斯特罗之孙 Raúl Guillermo Rodríguez Castro（「Raulito」）通话简短，该细节标「单源待核」。即将卸任的北卡州共和党参议员 Thom Tillis 12-30 发表声明，抨击特朗普近期军事行动是「选择性战争」（wars of choice），称其未经国会与美国人民同意、战前无正当理由、战后无战略目标，是「行动泥潭与战略失败」以及「2028 年大选共和党另一场灾难」的配方。背景：2026 年秋季中期选举民主党大胜，1 月 3 日将以参议院 56 席多数接管两院；共和党内部对古巴打击分裂，Mike Lee 质疑未经国会授权，Vance 与 Rubio 支持。证据等级：媒体交叉＋官方文件引述（AP 获信函原文、Tillis 公开声明）；窗口内增量为正式国会通知（战争权力法层面）与 Tillis 声明，12-28 打击本身不重复。",
+          "sources": [
+            {
+              "name": "AP（The Hindu 转载）",
+              "url": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece",
+              "date": "2026-12-31 07:47 CST"
+            },
+            {
+              "name": "The Hill（Yahoo 转载）",
+              "url": "https://www.yahoo.com/news/politics/articles/tillis-trump-wars-choice-recipe-205748409.html",
+              "date": "2026-12-31 04:57 CST"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "生成 2026-12-31 08:08 CST；实际开工 08:00:00，检索与数据构建截止 08:08，交稿 08:10 前后。时间均为北京时间。",
+    "scope": "窗口 2026-12-30 17:11 - 2026-12-31 08:00，衔接上期晚报 17:11 生成时点；正文 18 条（游戏 5 含【AI×游戏开发】2 / AI 5 / 财经 3 / 时政 5）。财经仅写客观事实，不含投资分析、估值、选股或个股点评。",
+    "gaps": "①前夜增补：已读取 data/2026-12-30-evening-update.json（cutoff 2026-12-30 21:35），其中《雨之城》版号与 HoYoArc 玩家 AI 短片征稿、《超自然行动组》上新前第 45 位、娱美德/NeoPulse 尾款延至 1-08、外卖补贴新规、FT 21:22 WTI 76.94、COMEX 金 3529.90、大阪大学《Inverted Angel》研究、字节否认 Seedance 45 亿美元收入与推理用芯澄清、摩尔线程 S180 现场跑分、芯动 32TB/s 内存堆叠与社区观点帖均已在该文件出现且窗口内无新进展，不重复写入。②窗口外时间戳核验排除：蚂蚁 inclusionAI LLaDA3.0-Air-Preview（HF createdAt 16:16 CST，窗口内仅 SGLang fork 服务提交）、中国电信 TeleAI Xing4.1-Flash（HF 权重 15:27 CST，窗口内仅服务 PR）、Qwen Code v0.35.0（GitHub Release 13:02 CST）、腾讯云 AI Gateway（13:00 CST）、UnityMCP v4.6.0（12:57 CST）、新华社新年贺词公告（10:06 CST）、塞尔维亚总统选举 12-29 数据滞后转述、NEJM AI 原始社论 12-23、ECMA 国会通过/特朗普 12-27 表态、超微修订诉状 12-22 与司法部 2026-03 起诉书、行动底层韩文 12-22 首发（正文已明示窗口内英文增量）、《Dreams on a Pillow》专访（主体非欧美休闲手游商业主体）、《Reigns: The Witcher》编辑个人年度评选、Steam Best of 2026 页面无法核实发布日期与榜单，均不作为窗口内独立条目。③口径与证据：Amir Satvat 2027 裁员预测与 2026 统计属 ASGC 民间统计/模型预测；Tim Sweeney「AI 可行替代」与「10 倍生产力」属个人观点/预测；Wet Pixels 本次发版仅 MIT 许可与打包/文档更新、核心工具未变且无第三方复现；Sharon AI TCV 非 GAAP 收入；京东方A 增持为拟计划；CBS 诉状「贿赂英伟达检视员」与现金金额均未经法院认定且相关方否认；以方对伊打击讨论与 NSA 是否已被对手破解均待官方证实；俄乌停火终止日期路透与 Euronews/AFP/Anadolu 冲突已并列；古巴信函 Rubio 通话细节为匿名单源；金油结算基准跨源差异、FT 布伦特页自相矛盾与现货/期货口径分歧已并列；westock CLI AUTH_REQUIRED，行情改用腾讯行情接口＋具名财经媒体；EIA 官网 PDF 直抓 403，数据由财联社与 StockAnalysis 引路透核验；未取得确证配图，故无 image 字段。社区声音因预算与 Reddit 403 本轮省略。"
+  }
+}
