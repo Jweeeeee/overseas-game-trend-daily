@@ -1,0 +1,390 @@
+{
+  "id": "2026-12-31-evening",
+  "type": "晚报",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31 17:08 CST",
+  "window": "2026-12-31 08:06 - 2026-12-31 17:00（衔接上期早报 08:06 生成时点）。本期 17:00 定时开工，17:08 生成。",
+  "highlights": [
+    "AppLovin 年度复盘披露 Axon 广告引擎向全域效果广告扩张与 84% 调整后 EBITDA 利润率；《愤怒的小鸟：经典归来》中国区首日 24 小时 440 万用户并登顶 App Store 中国区免费总榜；Pocket Gamer 年末周推收录《Mr. Crab》时隔 13 年登 Android。【AI×游戏开发】LightSpeed Studios 发布「LAP 3D Agent」，以参考图/草图/文本生成可逐部件编辑的游戏 3D 资产并打通 UE 管线；Game UI Database 创建者指控 AI 仿冒站抓取 4 万余张游戏界面，引发 UI 素材权属争议。",
+    "xAI 向少量用户开放 Grok 5 beta，称在部分 Tesla/SpaceX 真实工程基准上超越公开前沿模型（厂商自述、无第三方复现）；Realdetector MCP 上线，为 AI Agent 提供现实核验、多模态注入防火墙与 Ed25519 签名回执；社区发布 Dory2.0-4B 纯 CPU 极速 GGUF 与 llama.cpp C++ 补丁，128K 上下文提速 6.6–6.9 倍（单机自测）；北京新增 1 款生成式 AI 服务备案、累计 337 款。",
+    "【AI&科技线】理想汽车港交所公告：芯片子公司上海马赫心科技拟获杭州经韬 2 亿元追加认购，股权融资认购总额增至 18.25 亿元（投后估值约 168 亿元为媒体按公告股权比例测算）。【石油&黄金】17:00 前后 WTI 80.47（较昨收 76.36 +5.39%）、布伦特 88.70（较昨收 84.32 +5.20%）、现货金 3558.82（较昨收 3526.40 +0.92%）、COMEX 金 3571.20（+1.06%），受《纽约时报》披露特朗普权衡重启对伊打击与胡塞袭击沙特叠加推动。【A股行情】12-31 年末最后交易日三大指数收涨，沪指 3610.97（+0.76%）、深成指 10497.77（+1.68%）、创业板指 2227.20（+1.45%），沪深两市成交额 13,093.82 亿元（约 1.31 万亿元），软件开发/IT 服务/计算机设备涨幅居前，银行/造纸/厨卫电器/房地产下跌。",
+    "特朗普签署《2026年联网汽车安全法》，中国关联车辆及车用技术禁令至少延续至 2042 年，中国外交部毛宁表示强烈不满；白宫公告自 2027-01-01 终止南非、卢旺达 AGOA 免关税待遇，同时把 AGOA 与海地 CBERA 延至 2028 年；《纽约时报》具名披露特朗普权衡重启对伊大规模打击内幕与内阁分歧，油价涨逾 4%、沙特就利雅得大厦发短时警报；印控克什米尔古雷兹雪崩约 60 人恐被埋/遇难；土耳其东部跨年旅游巴士结冰坠崖致 23 死、25–26 伤。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "AppLovin 年度复盘：移动游戏广告引擎向全域效果广告扩张，84% 调整后 EBITDA 利润率与 15 亿美元收购 Criteo 并进",
+          "summary": "Digiday 窗口内首发年度盘点，主体为美国移动游戏广告技术公司 AppLovin。财务口径（截至 2026-09-30）：2026 Q1 营收 18.4 亿美元（+59%）、Q2 19.2 亿美元（+53%）、Q3 21.9 亿美元（+55%）；滚动 12 个月营收约 76.1 亿美元、调整后 EBITDA 约 64.1 亿美元，调整后 EBITDA 利润率约 84%（2025 Q4 为营收 16.6 亿美元 +66%、EBITDA 14 亿美元 +82%）。战略机制：以 AI 广告引擎 Axon 为核心，从手游效果广告外扩至电商/开放网，拟以 15 亿美元收购 Criteo（带来约 17,000 名效果广告主及零售商、网页发布者关系），交易于 2026 年 12 月宣布。法律口径分歧：AppLovin 与 Unity 就 MAX 聚合平台数据采集互诉——AppLovin 指 Unity 不当采集广告数据用于改进竞品及训练广告模型，Unity 否认并反指其凭市场支配力压制竞争；SEC 自 2025 年 10 月起调查其数据收集，过去 12 个月内确认仍「active and ongoing」，但未指控公司或高管。证据等级：权威垂直媒体全文＋官方 WP REST API 精确时间戳（date_gmt 2026-12-31T05:01:00Z = 13:01 CST）；Q1–Q3 财报、Criteo 报价、SEC 调查起始与 Unity 互诉均为窗口外既定事实，窗口内增量为 13:01 CST 首发的年度深度盘点与竞争格局口径归纳，不作新事件。",
+          "sources": [
+            {
+              "name": "Digiday",
+              "url": "https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/",
+              "date": "2026-12-31 13:01 CST"
+            },
+            {
+              "name": "Digiday WP REST API（时间戳核验）",
+              "url": "https://digiday.com/wp-json/wp/v2/posts?slug=how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon",
+              "date": "2026-12-31 13:01 CST"
+            }
+          ]
+        },
+        {
+          "title": "Rovio《愤怒的小鸟：经典归来》中国区首日 24 小时 440 万用户，登顶 App Store 中国区免费总榜",
+          "summary": "芬兰 Rovio 旗下《愤怒的小鸟》中国大陆回归版本于 12-31 下午公布公测首日战报：上线 24 小时吸引 440 万用户，公测前累计预约 1,300 万；登顶苹果 App Store 中国区免费总榜，并在 TapTap、VIVO、鸿蒙游戏、B 站、好游快爆等平台游戏榜位列第一；系列自 2009 年问世以来全球累计下载突破 50 亿次。产品机制：保留物理弹射核心玩法，改用 3D 引擎打造动态场景，升级建筑碰撞/物理破坏/爆破效果及绿猪 BOSS 与关卡设计。口径说明：440 万、1,300 万均为发行方战报口径，未见第三方监测机构复核，数据范围为中国大陆而非全球。证据等级：媒体转述（单一发行方战报口径，多家媒体同源交叉，无官方主域战报全文）；12-30 10:00 公测上线属窗口外，窗口内增量为 12-31 14:57–15:22 CST 首次公布的首日用户数与榜单位次。",
+          "sources": [
+            {
+              "name": "新浪科技/新浪财经",
+              "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzcte8943415.shtml",
+              "date": "2026-12-31 15:02 CST"
+            },
+            {
+              "name": "财联社",
+              "url": "https://www.cls.cn/detail/2578374",
+              "date": "2026-12-31 14:59 CST"
+            },
+            {
+              "name": "TapTap 官方公告（上线时点）",
+              "url": "https://www.taptap.cn/app/35/topic?type=official",
+              "date": "2026-12-30 10:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "Pocket Gamer 年末新游周推：欧美休闲/移动新品集中亮相，《Mr. Crab》时隔 13 年登 Android",
+          "summary": "英国移动游戏媒体 Pocket Gamer 于窗口内发布每周 5 款新移动游戏推荐（其中《Badland Party》多人版已在去重清单，不予单列）。其中：①《Card Werewolf: Buzzrow Academy》——主打「给内向者的狼人杀」，单人离线卡牌推理/牌组构筑（iOS、Android）；②《Mr. Crab》——瑞典工作室 Illusion Labs 作品，iOS 首发 13 年后首次登陆 Android，6 个世界 100 关，前 14 关免费，单键跳跃操作；③《Pocket Noob》——像素风挂机宠物养成，支持离线探索；④《There Goes The Kingdom》——4 人在线合作 Survivors-like，含 4 个章节。证据等级：权威垂直媒体全文＋官方 RSS 精确时间戳（pubDate Thu, 31 Dec 2026 06:38:00 +0000 = 14:38 CST）；各游戏商店实际上架日未在文中统一给出，窗口内增量为 14:38 CST 该栏目首次收录与推荐。",
+          "sources": [
+            {
+              "name": "Pocket Gamer",
+              "url": "https://www.pocketgamer.com/new-weekly-mobile-games/december-31st-2026/",
+              "date": "2026-12-31 14:38 CST"
+            },
+            {
+              "name": "Pocket Gamer RSS（时间戳核验）",
+              "url": "https://www.pocketgamer.com/rss/",
+              "date": "2026-12-31 14:38 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】LightSpeed Studios 发布「LAP 3D Agent」：参考图/草图/文本生成可逐部件编辑的游戏 3D 资产并打通 UE 管线",
+          "summary": "发行主体为 Proxima Beta Pte. Ltd.（新加坡，LightSpeed Studios 关联主体，与腾讯 Hy/混元团队共同设计），官网 https://lap.ai/ 。机制：Agent 接收参考图、草图或文本 → 大模型理解意图并规划步骤 → 3D 生成模型产出几何与纹理 → 自研 3D 引擎直接调用场景数据，在同一工作流内完成 Extrude/Bevel、UV 展开、烘焙、绑定；以项目制作知识库约束风格与技术规范，引入可重复技术验证（UV 重复/拉伸、烘焙瑕疵、LOD 轮廓保持），并把操作历史与评审问题回灌知识库。能力规模口径：LAP DCC 覆盖 15 个领域 688 项「3D AI 原生功能」，其中 104 种内核算子，官方明确注明并非全部可由 Agent 调用。落地案例 5 类：单张 2D 参考图生成中国古建「聚贤阁」（在 UE 中檐/斗栱/柱保持一致）、机械道具、消防车、风格化街景、科幻飞行器；明确属游戏美术/3D 资产生产环节的可复用工作流而非通用大模型发布。证据等级：官方新闻稿全文（经 PR TIMES 官方发布通道，按二级官方发布源计，附官网交叉），12:02 CST 首发（PR TIMES 12-31 13:02 JST = 12:02 CST）；LAP 平台早前已存在，窗口内增量为「LAP 3D Agent」首次公开发布、688 项能力细项与 5 类验证案例。",
+          "sources": [
+            {
+              "name": "PR TIMES 官方新闻稿",
+              "url": "https://prtimes.com/main/html/rd/p/000000003.000197343.html",
+              "date": "2026-12-31 12:02 CST"
+            },
+            {
+              "name": "LAP 官网",
+              "url": "https://lap.ai/",
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Game UI Database 创建者指控 AI 仿冒站抓取 4 万余张游戏界面，「Agent 生成游戏 UI 参考库」引发素材权属争议",
+          "summary": "运营 6 年、收录超 42,000 张游戏界面（曾获吉尼斯纪录）的 Game UI Database 2.0 创建者 Edd Coates 指称，有人数月抓取其站并用 AI 改图、vibecoding 出同名「OpenGame Game UI Database」，面向「用生成式 AI 开发游戏」的开发者；其站点禁止 AI 生成资源。对方 Rishi Prasad 回应称系使用 AI agent 基于「公开可用图片」生成库，投入超 1 万美元；约 24% 在线图片源自 Coates 站点且已删除，剩余约 11,500 张（约 75%，其中约 50% 无原始参考图，其余来自 Steam、YouTube、粉丝维基）保留，并拒绝改名。Coates 称于 12-24 平安夜得知此事，并引 Gallup 5 月民调（美国民众认为 AI 弊大于利约 4:1）。口径分歧：抓取规模、图片合法来源与「AI 生成/改图」边界双方各执一词，无司法结论，标「待回应」；属游戏 UI 开发素材工作流（Agent 批量生成 UI 参考库）的落地案例与权属争议。证据等级：权威媒体全文＋双方一手公开回应交叉；PC Gamer 官方 RSS 精确时间戳（pubDate Thu, 31 Dec 2026 03:06:04 +0000 = 11:06 CST）；抓取行为与得知时点属窗口外，窗口内增量为 11:06 CST 首次全文报道及双方回应与删除/留存比例。",
+          "sources": [
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+              "date": "2026-12-31 11:06 CST"
+            },
+            {
+              "name": "PC Gamer RSS（时间戳核验）",
+              "url": "https://www.pcgamer.com/rss/",
+              "date": "2026-12-31 11:06 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "xAI 向少量用户开放 Grok 5 beta，称在部分 Tesla/SpaceX 真实工程基准上超越公开前沿模型",
+          "summary": "马斯克在 X 发帖宣布，新版 Grok 模型「在一些真实的 Tesla/SpaceX 工程基准上超过所有已公开发布的前沿模型，并仍在持续改进」，因此定名 Grok 5；已向「经过挑选的少量用户」开放 Grok 5 beta 收集「还有哪些毛边」的反馈。数字与口径：未公布参数量、上下文长度、具体基准分数、定价、开放范围或公测时间表；所谓「超越」限定为「部分真实工程基准」的公司自选内部子集，无第三方复现；xAI 公开 API 当前仍为 Grok 4.7，Grok 5 尚属限量 beta。证据等级：发帖主体与时间戳为一手高置信（ElonMuskArchive 归档 01:01 AM Dec 31 UTC = 09:01:31 CST），性能主张属厂商自述、证据等级中；12-30《纽约时报》关于 SpaceX 工程师曾用 Claude 训练 Grok 的报道仅为背景发酵，不并入本条事实。",
+          "sources": [
+            {
+              "name": "X / @elonmusk",
+              "url": "https://x.com/elonmusk/status/2138440381725319215",
+              "date": "2026-12-31 09:01 CST"
+            },
+            {
+              "name": "ElonMuskArchive（时间戳归档）",
+              "url": "https://elonmuskarchive.org/posts/2138440381725319215",
+              "date": "2026-12-31 09:01 CST"
+            },
+            {
+              "name": "Times of AI",
+              "url": "https://timesof.ai/2026/12/xai-opens-grok-5-beta-to-select-users",
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "title": "Realdetector MCP 上线：给 AI Agent 加「现实核验 + 注入防火墙 + Ed25519 签名回执」",
+          "summary": "作者以 Show HN 形式发布 Realdetector MCP（Reality check and injection firewall for AI agents），提供托管 Streamable HTTP MCP 服务 https://mcp.realdetector.ai 与确定性 REST API https://api.realdetector.ai/api/v1/agent/verify ，已上架官方 MCP Registry（ai.realdetector/mcp），并开源桥接与蓝图 https://github.com/jommas/realdetector-mcp 。机制与数字：输出确定性三态策略裁决 ALLOW / HOLD_FOR_PROOF / REJECT（6 种预设或自定义 policy_id 阈值）；提供 9 个意图驱动的 MCP 工具，覆盖 Shopify/Gorgias 退款、Ramp/Brex 费用审计、Greenhouse/Lever 面试筛查、Upwork/Aspire UGC 质检 4 类垂直连接器；两层多模态提示注入防火墙扫描发票、PDF、EXIF、OCR 与截图，L1 确定性规则 <5 ms、L2 LLM 守卫，对隐藏劫持指令强制 REJECT；每张回执约 1 ms 生成、可离线验证的 Ed25519 JWS，绑定证据 SHA-256，默认零留存、仅在 Cloudflare 边缘内存瞬时处理，只保留摘要与签名回执；支持 Claude、Cursor、OpenClaw、LangGraph、n8n 等客户端，后端同时覆盖图像、视频、音频与最长 30,000 字符 DOCX 真实性取证。证据等级：Show HN 首发＋官网/端点/MCP Registry 可核（Algolia 索引 created_at 2026-12-31T04:04:47Z = 12:04:47 CST）；<5 ms、1 ms 与检测准确率均为厂商自述、无独立评测。",
+          "sources": [
+            {
+              "name": "Hacker News（Show HN）",
+              "url": "https://news.ycombinator.com/item?id=51128500",
+              "date": "2026-12-31 12:04 CST"
+            },
+            {
+              "name": "Realdetector 官方页",
+              "url": "https://realdetector.ai/agents",
+              "date": "2026-12-31"
+            },
+            {
+              "name": "GitHub 开源桥接",
+              "url": "https://github.com/jommas/realdetector-mcp",
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "title": "社区发布 Dory2.0-4B 纯 CPU 极速 GGUF 与 llama.cpp C++ 补丁：128K 上下文提速 6.6–6.9 倍",
+          "summary": "窗口内新增 HF 仓库 MattBright/Dory2.0-4B-CPU-optimised（API createdAt 2026-12-31T08:59:45Z = 16:59:45 CST），为社区对英伟达 Dory2.0-4B 的 CPU 量化＋引擎补丁增量；底层模型 nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B 与论文 arXiv:2612.47240（《Dory2.0 4B: A Looped Language Model That Teaches Itself》）于 12-29 首发，原论文与官方权重不计入窗口内首发。基础架构为循环语言模型（Gated DeltaProduct + attention，共享循环块可跑 1–4 次，官方称 13 项基准均分随循环 1→4 由 43.3 升至 58.6、输出长度 -44%）；本次社区版将循环固定为 1 次（k=1），重打包为 Dory2.0-4B-Q2_K-ULTRAREPACK-k1.gguf（Q2_K 主体＋Q4_K 注意力输出、输出层保 Q6_K 配 Q4_0 快速词表），文件由官方 Q4_K_M 的 2.51 GiB 降至 1.46 GiB（-42%）。附 dory2-cpu-optimisations.patch（纯 C++ llama.cpp 补丁）：修复 GATED_DELTA_NET 在 4 核上重复计算最高 6 次的 bug；合并 6 个层投影与 Q/K/V 投影、每 token 减少约 380+ 次同步停顿；循环记忆缓存 FP32→FP16（92 MB→23 MB/token）；启用 Linux 2 MB HugePages 并重写 AVX2 内核。128K 上下文 KV 缓存由 3.00 GiB FP16 降至 1.22 GiB（-59%）。15W 轻薄本 Intel Core i5-10210U（4 核、DDR4、无 GPU）自测：128K 提示读取 6.1→42.2 tok/s（6.9×），生成 2.7→17.9–20.1 tok/s（6.6–7.4×），pp128 10.00→41.78 tok/s、tg32 3.57→15.23 tok/s；另附 RECIPE.md 复现步骤。证据等级：HF 原始时间戳与 GGUF/补丁/配方一手可查，加速比为作者单台机器自测、上传时 0 下载 0 赞、无第三方复现，标单源自测。",
+          "sources": [
+            {
+              "name": "Hugging Face 模型页",
+              "url": "https://huggingface.co/MattBright/Dory2.0-4B-CPU-optimised",
+              "date": "2026-12-31 16:59 CST"
+            },
+            {
+              "name": "Hugging Face README",
+              "url": "https://huggingface.co/MattBright/Dory2.0-4B-CPU-optimised/raw/main/README.md",
+              "date": "2026-12-31 16:59 CST"
+            },
+            {
+              "name": "底层论文 arXiv:2612.47240",
+              "url": "https://arxiv.org/abs/2612.47240",
+              "date": "2026-12-29"
+            }
+          ]
+        },
+        {
+          "title": "北京市新增 1 款已完成备案的生成式人工智能服务，累计 337 款",
+          "summary": "依据《生成式人工智能服务管理暂行办法》，截至 2026-12-31，北京市新增 1 款已完成备案的生成式人工智能服务，累计已完成 337 款生成式人工智能服务备案。口径限制：各家通稿均未披露新增服务的名称、主体企业或备案编号，也未说明此前累计基数变化细节；属备案名录的当日数量增量，而非新规发布或执法处罚。证据等级：多家主流财经媒体同口径同步引述监管通报、时间戳互证（每日经济新闻 16:33:58 CST、金十 16:33:51 CST、新浪财经 16:32 CST），具体服务名单未公开。",
+          "sources": [
+            {
+              "name": "每日经济新闻",
+              "url": "https://www.nbd.com.cn/articles/2026-12-31/4692764.html",
+              "date": "2026-12-31 16:33 CST"
+            },
+            {
+              "name": "金十数据",
+              "url": "https://flash.jin10.com/detail/20261231163351278800",
+              "date": "2026-12-31 16:33 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】理想汽车港交所公告：芯片子公司马赫心科技拟获 2 亿元追加认购，股权融资认购总额增至 18.25 亿元",
+          "summary": "12-31 理想汽车（02015.HK）在港交所发布须予披露交易公告，旗下芯片子公司上海马赫心科技有限公司拟获 2 亿元追加投资。公告显示，12-30 杭州经韬通过其关联基金部分行使此前获得的认购权，以 2 亿元认购马赫心科技新增注册资本；假设两项股权激励计划的授权额度均被全部使用，此次新增认购部分占交易完成后扩大后注册资本约 1.19%，据此媒体测算投后估值约 168 亿元（为按公告股权比例测算、非公告直接披露的确定估值）。行权后杭州经韬剩余 3 亿元认购权已失效；额外认购在认购款全部支付后完成，交易完成后马赫心科技不再为理想汽车全资子公司但仍为控股子公司。结合 10-16 首轮股权融资协议认购总额 16.25 亿元（理想汽车出资 10 亿元、外部投资者合计 6.25 亿元），追加后股权融资认购总额增至 18.25 亿元、外部投资者认购增至 8.25 亿元，杭州经韬及其关联基金合计认购 4 亿元。天眼查显示马赫心科技成立于 2026-08-12、注册资本 5 亿元、法定代表人王扬，经营范围含集成电路芯片设计及服务、制造。证据等级：A（港交所公告经多家具名财经媒体转述，认购金额、股权比例与估值测算口径一致）；窗口内增量是 12-31 港交所公告及每经 09:58 CST、新浪香港 16:24 CST 报道，12-30 行权通知与 10-16 首轮协议为窗口外背景；仅作科技公司资本动作客观记录，不作估值研判。",
+          "sources": [
+            {
+              "name": "每日经济新闻",
+              "url": "https://www.nbd.com.cn/articles/2026-12-31/4692229.html",
+              "date": "2026-12-31 09:58 CST"
+            },
+            {
+              "name": "东方财富转 21 财经",
+              "url": "https://finance.eastmoney.com/a/202612313968537890.html",
+              "date": "2026-12-31 07:06 CST"
+            },
+            {
+              "name": "新浪香港",
+              "url": "https://portal.sina.com.hk/finance/sina/2026/12/31/2030226/%E7%90%86%E6%83%B3%E6%B1%BD%E8%BB%8A%E8%8A%AF%E7%89%87%E5%AD%90%E5%85%AC%E5%8F%B8%E5%86%8D%E7%8D%B22%E5%84%84%E5%A2%9E%E8%B3%87/",
+              "date": "2026-12-31 16:24 CST"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】17:00 前后原油涨逾 5%、现货金涨约 0.9%；《纽约时报》对伊打击报道与胡塞袭击叠加",
+          "summary": "主观测时点 2026-12-31 16:59–17:00 CST，腾讯行情 qt.gtimg.cn 快照（涨跌幅基准为各源页面「昨收」）：WTI 纽约原油（hf_CL，期货/CFD 口径）17:00:08 报 80.47 美元/桶，昨收 76.36，+5.39%；布伦特原油（hf_OIL，近月期货/CFD 口径）17:00:09 报 88.70，昨收 84.32，+5.20%；纽约黄金（hf_GC，COMEX 期货口径）17:00:09 报 3571.20 美元/盎司，昨收 3533.60，+1.06%；伦敦金现货黄金（hf_XAU，现货/CFD 口径）16:59 报 3558.82，昨收 3526.40，+0.92%。相对上期 12-31 08:02 观测的变动：WTI 77.27→80.47（+3.20 美元/+4.14%），布伦特 85.70→88.70（+3.00 美元/+3.50%），现货金 3519.10→3558.82（+39.72 美元/+1.13%），COMEX 金 3529.28→3571.20（+41.92 美元/+1.19%）。多源交叉：TickerProfile 16:56–17:00 现货金 3557.83–3558.72（+1.04%–1.07%，前收标 3521.12）、WTI 80.25–80.31（+5.25%–5.33%）、布伦特 88.37–88.40（+4.87%–4.90%）；MarketVeo 17:00 NYMEX CL1! 80.25（+5.09%）、ICE Brent BRN1! 88.39（+4.83%）、COMEX GC1! 3569.40（+1.01%）；CNBC 16:40 CST 引截至 15:30 CST 报价近月布伦特 87.88（+4.3%）、WTI 79.75（+4.4%）；路透 15:33 CST 报布伦特 87.96（+4.3%）、WTI 79.86（+4.6%）。驱动事实：《纽约时报》披露特朗普权衡重启对伊大规模打击，叠加胡塞武装对沙特袭击，路透称两基准有望创 2021 年以来最大年涨幅。口径分歧：布伦特昨收在腾讯/MarketVeo/路透为 84.32–84.26，与早报 08:02 所记 87.18 不一致（不同合约/结算时点口径），现货金前收 TickerProfile 3521.12 与腾讯 3526.40 相差 5.28 美元，现货金与 COMEX 期货升水约 10–20 美元，各源抓取时点不同不可互换。证据等级：A-（结构化行情＋CNBC/路透/TickerProfile/MarketVeo/中国基金报多源交叉，方向与幅度一致；日内逐笔时点报价属 B 级）。",
+          "sources": [
+            {
+              "name": "腾讯行情 qt.gtimg.cn",
+              "url": "https://qt.gtimg.cn/q=hf_CL,hf_OIL,hf_GC,hf_XAU",
+              "date": "2026-12-31 17:00 CST"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+              "date": "2026-12-31 16:40 CST"
+            },
+            {
+              "name": "TickerProfile 商品页",
+              "url": "https://tickerprofile.com/commodities",
+              "date": "2026-12-31 16:56 CST"
+            },
+            {
+              "name": "MarketVeo 商品页",
+              "url": "https://marketveo.com/commodities/",
+              "date": "2026-12-31 17:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】2026 年末最后交易日三大指数收涨，沪深两市成交约 1.31 万亿元，软件开发等涨幅居前",
+          "summary": "2026-12-31（周四，年末最后交易日）收盘：东方财富结构化接口 push2 显示上证指数收 3610.97 点、涨 +0.76%（+27.40 点），深证成指收 10497.77 点、涨 +1.68%（+173.59 点），创业板指收 2227.20 点、涨 +1.45%（+31.86 点）；上证成交额 6041.22 亿元、深证 7052.60 亿元，沪深两市合计 13,093.82 亿元（约 1.31 万亿元），较上一交易日放量约 591.76 亿元。腾讯行情给出昨收 3583.57 / 10324.18 / 2195.34（与早报 12-30 收盘一致），今开 3578.37 / 10301.85 / 2188.27，最高 3616.71 / 10517.38 / 2233.71，最低 3577.32 / 10301.85 / 2186.64。板块涨跌两端（东方财富行业板块接口 17:01 取值）：涨幅端横向通用软件 +11.54%、软件开发 +7.67%、铜 +6.82%、视频媒体 +6.17%、计算机 +6.10%、垂直应用软件 +6.08%；跌幅端火电设备 -2.33%、长材 -2.28%、国有大型银行Ⅲ -1.81%、教育运营及其他 -1.75%、水产饲料 -1.49%、银行Ⅱ -1.46%。媒体文字口径：第一财经 15:20 报数据安全、网络安全、云计算、量子科技涨幅居前，银行、餐饮下挫，全市场超 4700 只个股上涨；中新经纬 15:12 报网络安全、互联网、软件、贵金属上涨，银行、造纸、港口运输少数板块下挫。口径分歧：沪深两市结构化加总 1.3094 万亿元与媒体 1.32 万亿元（或含北交所/统计范围不同）存在约 100 亿元差异；创业板指成交额东财 3128.30 亿元 vs 腾讯 3102.25 亿元；行业板块（东财分类）与概念板块（媒体文字）分类体系不同，分别列示不合并。证据等级：A（东方财富与腾讯结构化接口点位一致，板块涨跌幅来自东方财富接口，多家媒体收评交叉）；仅写客观行情事实，不做涨跌归因炒作判断或个股推荐。",
+          "sources": [
+            {
+              "name": "东方财富结构化接口",
+              "url": "https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&secids=1.000001,0.399001,0.399006&fields=f1,f2,f3,f4,f6,f12,f13,f14",
+              "date": "2026-12-31 16:14 CST"
+            },
+            {
+              "name": "腾讯行情 qt.gtimg.cn",
+              "url": "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006",
+              "date": "2026-12-31 16:14 CST"
+            },
+            {
+              "name": "东方财富网收评",
+              "url": "https://finance.eastmoney.com/a/202612313969153565.html",
+              "date": "2026-12-31"
+            },
+            {
+              "name": "中国经济网收评",
+              "url": "https://finance.ce.cn/stock/gsgdbd/202612/t20261231_3349027.shtml",
+              "date": "2026-12-31 15:15 CST"
+            },
+            {
+              "name": "第一财经",
+              "url": "https://www.yicai.com/news/103515504.html",
+              "date": "2026-12-31 15:20 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "特朗普签署《2026年联网汽车安全法》，中国关联车辆及车用技术禁令至少至 2042 年，中国外交部表强烈不满",
+          "summary": "特朗普于当地时间 12-30 签署《Connected Vehicle Security Act of 2026》，由白宫官员向路透社证实、法案共同提出者参议员 Bernie Moreno 在 X 上确认。核心条款：禁止进口、制造、销售与中国有关联的车辆及车用技术，至少 15 年、至 2042 年；商务部长可无限期延长；中国产重型卡车与客车禁令延至 2032 年。此前拜登政府 2025 年初规则已实质禁售多数中国乘用车，中国电动车另面临 100% 以上关税；立法最后关头提高中资少数股权触发门槛，使奔驰不受影响得以过关。Moreno 称「出卖美国工业换取廉价中国商品的时代正式结束」；民主党参议员 Slotkin 称其为「对本国汽车业灭绝级事件」；代表通用、丰田、大众、现代等的 Alliance for Automotive Innovation 支持；批评者指禁令把低价优质电动车挡在市场外。中国外交部发言人毛宁周四表示强烈不满、坚决反对，指美方违背市场经济规律、泛化国家安全、将经贸问题政治化武器化，中方将坚定维权；据路透，北京近日已约谈通用等车企。口径冲突：国会通过日期法新社/《印度教徒报》称 12-17、CNBC 称众议院 12-09 通过；签署日 12-30 无分歧。证据等级：媒体交叉（路透首发 11:11 CST＋CNBC 13:07 CST/彭博法律 11:59 CST/法新社 DW 16:22 CST），签署事实源自白宫官员与法案作者确认、未见白宫正式文本；「已签署」及中方回应均于窗口内 11:11 CST 首次报道。",
+          "sources": [
+            {
+              "name": "路透社（Investing.com 转载）",
+              "url": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445",
+              "date": "2026-12-31 11:11 CST"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
+              "date": "2026-12-31 13:07 CST"
+            },
+            {
+              "name": "DW（法新社）",
+              "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155",
+              "date": "2026-12-31 16:22 CST"
+            }
+          ]
+        },
+        {
+          "title": "白宫公告：2027-01-01 起终止南非、卢旺达 AGOA 免关税待遇，同时把 AGOA 与海地 CBERA 延至 2028 年",
+          "summary": "白宫 12-30 公告《To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes》，依据《1974 年贸易法》第 506A(a)(3) 条认定南非、卢旺达不再符合资格，自 2027-01-01 终止两国「撒哈拉以南非洲受益国」指定（第 4、5、6 条）；同时 AGOA 免税待遇、区域服装与第三国面料项目延至 2028-12-31（第 1、2 条），海地 CBERA 待遇延至 2028-12-31（第 7 条），以色列部分农产品免税配额延至 2027-12-31（第 8 条）。美国贸易代表 Jamieson Greer 上月已通知国会，理由为人权、腐败与对美利益威胁，涉及南非汽车零部件、柑橘、葡萄酒与卢旺达咖啡、矿产；南非是 AGOA 最大受益国、2025 年对美出口约 17 亿美元。特朗普政府另指控南非政府迫害白人南非人，比勒陀利亚否认；南非、卢旺达、海地贸易部均未即时回应路透置评请求（待回应）。证据等级：官方（白宫公告原文，落款 2026-12-30）＋路透 11:56 CST 交叉；窗口内增量为 11:56 CST 首次报道及 AGOA 延期至 2028、海地 CBERA、以色列农产品条款，与早报「103 签 3 否」不重合。",
+          "sources": [
+            {
+              "name": "白宫公告原文",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+              "date": "2026-12-30"
+            },
+            {
+              "name": "路透社（Yahoo 转载）",
+              "url": "https://malaysia.news.yahoo.com/trump-ends-rwanda-south-africas-035609408.html",
+              "date": "2026-12-31 11:56 CST"
+            }
+          ]
+        },
+        {
+          "title": "《纽约时报》具名披露特朗普权衡重启对伊大规模打击内幕与内阁分歧，油价涨逾 4%、沙特就利雅得大厦发短时警报",
+          "summary": "仅写窗口内增量，早报已述「以媒称以色列高度戒备、特朗普讨论重启对伊打击」不重复。《纽约时报》David E. Sanger、Eric Schmitt、Ronen Bergman 联合报道（美以官员消息，08:13 CST 首发）：特朗普正认真考虑恢复对伊朗大规模军事打击，尚未最终决定，五角大楼已备多套方案、规模与时间不明；12-30 高层在海湖庄园开会，副总统万斯本周早些时候在辛辛那提会见以色列新任国安顾问 Nitzan Alon；以军过去一周逐步提高戒备。顾问团分裂：财长贝森特担心打击推高能源与通胀、冲击 AI 泡沫，万斯中期选举后曾发帖「我们输的原因就是这场战争」；12 月伊朗无人机/导弹日均击中多达 5 艘商船、每周约 30 艘，美军日均拦截约 12 架伊朗无人机，特朗普本周点名疑似地下核设施「Pickaxe Mountain」为潜在目标。国防部拒绝置评，白宫与财政部未即时回应（待回应）。市场与安全增量：路透 15:41 CST 报道，受 NYT 报道与胡塞对沙特袭击叠加推动，格林尼治时间 07:33 布伦特涨 3.64 美元/4.3% 至 87.96 美元、WTI 涨 3.50 美元/4.6% 至 79.86 美元；另沙特当局周四因胡塞要求立即疏散利雅得 Al Majdoul 大厦发出危险警报，约 10 分钟后宣布解除，胡塞宣称加强对纳季兰、吉赞能源设施及延布以东阿美泵站袭击，沙特未逐项证实。证据等级：媒体交叉（NYT 具名调查＋路透市场数据）；涉打击决定属「未证实/待白宫回应」，不可写成已决定；Axios 04:57 CST 与 USA Today 06:09 CST 关于海湖庄园会议属窗口外底层时点。",
+          "sources": [
+            {
+              "name": "《纽约时报》",
+              "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+              "date": "2026-12-31 08:13 CST"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/",
+              "date": "2026-12-31 11:36 CST"
+            },
+            {
+              "name": "路透社（Yahoo Finance 转载）",
+              "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html",
+              "date": "2026-12-31 15:41 CST"
+            }
+          ]
+        },
+        {
+          "title": "印控克什米尔古雷兹村雪崩，约 60 人恐被埋/遇难，救援进行中",
+          "summary": "12-31 当地时间清晨，印控克什米尔偏远高海拔古雷兹（Gurez）山谷 GG Sheikh 村发生雪崩，房屋疑被掩埋；该村因连续一周强降雪已与外界隔绝一周。查谟和克什米尔首席部长 Omar Abdullah 在 X 发帖称：「古雷兹传来可怕消息，雪崩造成的死亡人数尚未核实，但所有迹象显示约 60 人」；首席部长办公室称救援行动已展开、正协调地面队伍。路透称「至少五打（约 60）人恐被埋」；此前截至周三，本轮强降雪已在该地区造成至少 25 人死亡；成因为接连而来的西方扰动带来强降雪，喜马拉雅山区多发雪崩、阻断通道、数千人受困。口径冲突：「约 60 人」为首席部长估计的可能死亡数，尚未核实；路透/ABC 表述为「至少 60 人恐被埋」，Euronews 标题为「至少 60 人恐遇难」，死亡与失踪/被埋口径混用，须以「恐」字标注，不写成确认死亡 60 人。证据等级：媒体交叉（路透 15:37 CST＋AFP/Euronews 16:37 CST＋ABC 16:38 CST＋当地首席部长官方 X 帖），伤亡数字「待核实/官员估计」。",
+          "sources": [
+            {
+              "name": "路透社（Devdiscourse 转载）",
+              "url": "https://www.devdiscourse.com/article/international/4027418-dozens-feared-buried-under-avalanche-in-indian-kashmir-official-says",
+              "date": "2026-12-31 15:37 CST"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+              "date": "2026-12-31 16:37 CST"
+            },
+            {
+              "name": "ABC News（澳）",
+              "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572",
+              "date": "2026-12-31 16:38 CST"
+            }
+          ]
+        },
+        {
+          "title": "土耳其东部跨年旅游巴士结冰坠崖，至少 23 人死亡、25–26 人受伤",
+          "summary": "一辆载 48 人的旅游巴士从东南部迪亚巴克尔驶往格鲁吉亚首都第比利斯欢度新年，行至埃尔祖鲁姆省 Tortum 区结冰公路时失控冲出路面、坠落约 50 米悬崖。埃尔祖鲁姆省长 Aydin Barus 向记者表示，事发路段有黑冰，系「驾驶与路况天气条件不适应」，至少 23 死、25 伤，伤者送埃尔祖鲁姆医院、1 人危重；内政部长 Mustafa Ciftci 在 X 上同样称 23 死 25 伤。该巴士是同日从迪亚巴克尔出发的 7 辆赴格鲁吉亚车队之一。口径冲突：伤者人数路透引省长与内政部长、法新社、RTÉ 为 25 人，美联社引土耳其国家媒体为 26 人，死亡人数各源一致为 23 人。证据等级：媒体交叉（路透 13:54 CST＋美联社 14:04 CST＋法新社 15:15 CST，含省长与内政部长官方表态）；事故发生于当地时间约 02:24（折合北京时间 07:24，早于窗口约 42 分钟），各通讯社首发均在窗口内，按「窗口内首次报道」纳入。",
+          "sources": [
+            {
+              "name": "路透社（Internazionale 转载）",
+              "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/31/23-dead-more-than-two-dozen-injured-in-turkey-bus-accident",
+              "date": "2026-12-31 13:54 CST"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88",
+              "date": "2026-12-31 14:04 CST"
+            },
+            {
+              "name": "法新社（Al Arabiya）",
+              "url": "https://english.alarabiya.net/News/middle-east/2026/12/31/at-least-23-dead-as-new-year-tour-bus-plunges-off-road-in-northeast-turkey",
+              "date": "2026-12-31 15:15 CST"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "生成 2026-12-31 17:08 CST；实际开工 17:00:00，检索与数据构建截止 17:08，交稿 17:10 前后。时间均为北京时间。",
+    "scope": "窗口 2026-12-31 08:06 - 17:00，衔接上期早报 08:06 生成时点；正文 17 条（游戏 5 含【AI×游戏开发】2 / AI 4 / 财经 3 / 时政 5）。财经仅写客观事实，不含投资分析、估值、选股或个股点评。",
+    "gaps": "①去重：早报已报 ECMA 1 月 1 日自动生效、CBS 超微股东诉讼、NEJM AI 审稿新标准、Pixelcut v4、AgentOS post1、Amir Satvat 2027 裁员预测、乐高 Löving、Epic Sweeney AI 与 UE6、Wet Pixels、ActionFit、Sharon AI、京东方A、EIA 库存、白宫 103 签 3 否、以媒称以方高度戒备与特朗普讨论对伊打击、普京特朗普通话与阿布扎比和谈、NSA 点名 P-256/DSA、特朗普对古巴国会通知等均无窗口内实质新进展而未重复；时政第 3 条仅写 NYT 具名调查、内阁分歧、油价涨逾 4% 与沙特短时警报等窗口内增量，12-30 海湖庄园会议属窗口外底层时点。②窗口外时间戳核验排除：Qwen-Image-3.5 / Qwen-Audio-4（07:29 CST）、蚂蚁 LLaDA3.0-Live（HF 12-28）、Lyber Ling 3.3 Flash Cyber（HF 12-30 12:54）、Vercel AI Gateway Kimi K3.2 Flash（07:23 CST）、AWS SageMaker HyperPod（07:30 CST）、Dario Amodei X 帖（07:32 CST）、Google Gemini 代码窃取官方博客（12-30）、NSA/CISA/DNI/NIST 联合密码警告（12-30 美东）、加州 AB 853/SB 1000（12-30）、Anthropic Claude Desktop 集体诉讼（Filed 12-30）、韩国 4.645 万亿韩元前沿 AI 公司（12-30 16:22 CST）、arXiv 12-31 公告批次 v1 提交多为 12-29/30、Wet Pixels（12-30）、PC Gamer WoW mod（07:15 CST）、Game Dev Wire/VGC/Eurogamer/GamesIndustry.biz 12-30 及更早报道（Bonfire 关停、Sony 隐私政策 AI 训练、Silver Lake 减持 Unity、GTA 6 圣诞周 2.039 亿美元、Netflix 关停 Night School/Moonloot 等）、AP 内塔尼亚胡旧闻（05:03 CST）与印度选区重划（02:47 CST）均不列为窗口内首发。③口径与证据：AppLovin 年度盘点所引财报/Criteo 报价/SEC 调查为窗口外既定事实、窗口内增量为盘点本身；愤怒的小鸟 440 万与 1,300 万为单一发行方战报口径、无第三方复核；Grok 5 性能主张为公司自选内部子集、无独立基准；Realdetector <5 ms/1 ms 为厂商自述；Dory2.0 CPU 加速为作者单机自测、无第三方复现；北京备案新增服务名称与主体未公开；马赫心科技「约 168 亿元投后估值」为媒体按公告约 1.19% 股权比例及激励授权全部使用假设测算、非公告确定估值；布伦特昨收 84.32–84.26 与早报 87.18 不一致、现货金前收 3521.12 与腾讯 3526.40 相差 5.28 美元、现货与 COMEX 升水 10–20 美元，均已并列；A股沪深成交额结构化加总 1.3094 万亿元与媒体 1.32 万亿元口径差、创业板成交额东财与腾讯差异已注明；联网汽车法国会通过日期各媒体冲突已注明，未见白宫正式文本；南非/卢旺达/海地贸易部与美方对伊打击决定均待回应；克什米尔「约 60 人」为官员估计、死亡/被埋口径混用；土耳其事故伤者 25/26 两口径并列；westock CLI AUTH_REQUIRED，行情改用腾讯行情接口＋东方财富接口＋具名财经媒体；cn.investing.com 与 fxstreet.com 直抓 403；社区声音因预算与 Reddit 403 本轮省略；未取得确证配图，故无 image 字段。全文只写客观事实，不做投资分析、估值、选股或个股点评。"
+  }
+}
