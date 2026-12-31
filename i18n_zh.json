@@ -1734,5 +1734,57 @@
   "crazygames:critters-snack": {
     "title": "小动物零食",
     "desc": ""
+  },
+  "crazygames:designville-merge-design": {
+    "title": "设计小镇：合并与设计",
+    "desc": ""
+  },
+  "crazygames:messy-mart": {
+    "title": "杂乱超市",
+    "desc": ""
+  },
+  "crazygames:1-jump---obby-escape-keyboard": {
+    "title": "+1跳跃障碍逃生键盘",
+    "desc": ""
+  },
+  "crazygames:extreme-duck-hunting": {
+    "title": "极限鸭子狩猎",
+    "desc": ""
+  },
+  "crazygames:cups---water-sort-puzzle": {
+    "title": "杯子 - 水排序谜题",
+    "desc": ""
+  },
+  "crazygames:mist-rpg-survival": {
+    "title": "迷雾：RPG生存",
+    "desc": ""
+  },
+  "crazygames:obby-grow-the-dragon-tbj": {
+    "title": "Obby: 培养巨龙",
+    "desc": ""
+  },
+  "crazygames:hamdoku-sudoku-logic-puzzle": {
+    "title": "汉多库：数独逻辑谜题",
+    "desc": ""
+  },
+  "crazygames:open-world-car-theft-simulator": {
+    "title": "开放世界汽车盗窃模拟器",
+    "desc": ""
+  },
+  "crazygames:shadow-survivors": {
+    "title": "暗影幸存者",
+    "desc": ""
+  },
+  "crazygames:bridge-race": {
+    "title": "桥面竞速",
+    "desc": ""
+  },
+  "crazygames:hold-the-wall": {
+    "title": "坚守防线",
+    "desc": ""
+  },
+  "crazygames:army-hero-city-strike": {
+    "title": "军队英雄：城市打击",
+    "desc": ""
   }
 }
