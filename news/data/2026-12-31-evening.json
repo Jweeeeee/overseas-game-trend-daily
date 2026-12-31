@@ -2,8 +2,8 @@
   "id": "2026-12-31-evening",
   "type": "晚报",
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31 17:08 CST",
-  "window": "2026-12-31 08:06 - 2026-12-31 17:00（衔接上期早报 08:06 生成时点）。本期 17:00 定时开工，17:08 生成。",
+  "generatedAt": "2026-12-31 17:07 CST",
+  "window": "2026-12-31 08:06 - 2026-12-31 17:00（衔接上期早报 08:06 生成时点）。本期 17:00 定时开工，17:07 生成。",
   "highlights": [
     "AppLovin 年度复盘披露 Axon 广告引擎向全域效果广告扩张与 84% 调整后 EBITDA 利润率；《愤怒的小鸟：经典归来》中国区首日 24 小时 440 万用户并登顶 App Store 中国区免费总榜；Pocket Gamer 年末周推收录《Mr. Crab》时隔 13 年登 Android。【AI×游戏开发】LightSpeed Studios 发布「LAP 3D Agent」，以参考图/草图/文本生成可逐部件编辑的游戏 3D 资产并打通 UE 管线；Game UI Database 创建者指控 AI 仿冒站抓取 4 万余张游戏界面，引发 UI 素材权属争议。",
     "xAI 向少量用户开放 Grok 5 beta，称在部分 Tesla/SpaceX 真实工程基准上超越公开前沿模型（厂商自述、无第三方复现）；Realdetector MCP 上线，为 AI Agent 提供现实核验、多模态注入防火墙与 Ed25519 签名回执；社区发布 Dory2.0-4B 纯 CPU 极速 GGUF 与 llama.cpp C++ 补丁，128K 上下文提速 6.6–6.9 倍（单机自测）；北京新增 1 款生成式 AI 服务备案、累计 337 款。",
@@ -383,7 +383,7 @@
     }
   ],
   "footer": {
-    "time": "生成 2026-12-31 17:08 CST；实际开工 17:00:00，检索与数据构建截止 17:08，交稿 17:10 前后。时间均为北京时间。",
+    "time": "生成 2026-12-31 17:07 CST；实际开工 17:00:00，检索与数据构建截止 17:07，交稿 17:10 前后。时间均为北京时间。",
     "scope": "窗口 2026-12-31 08:06 - 17:00，衔接上期早报 08:06 生成时点；正文 17 条（游戏 5 含【AI×游戏开发】2 / AI 4 / 财经 3 / 时政 5）。财经仅写客观事实，不含投资分析、估值、选股或个股点评。",
     "gaps": "①去重：早报已报 ECMA 1 月 1 日自动生效、CBS 超微股东诉讼、NEJM AI 审稿新标准、Pixelcut v4、AgentOS post1、Amir Satvat 2027 裁员预测、乐高 Löving、Epic Sweeney AI 与 UE6、Wet Pixels、ActionFit、Sharon AI、京东方A、EIA 库存、白宫 103 签 3 否、以媒称以方高度戒备与特朗普讨论对伊打击、普京特朗普通话与阿布扎比和谈、NSA 点名 P-256/DSA、特朗普对古巴国会通知等均无窗口内实质新进展而未重复；时政第 3 条仅写 NYT 具名调查、内阁分歧、油价涨逾 4% 与沙特短时警报等窗口内增量，12-30 海湖庄园会议属窗口外底层时点。②窗口外时间戳核验排除：Qwen-Image-3.5 / Qwen-Audio-4（07:29 CST）、蚂蚁 LLaDA3.0-Live（HF 12-28）、Lyber Ling 3.3 Flash Cyber（HF 12-30 12:54）、Vercel AI Gateway Kimi K3.2 Flash（07:23 CST）、AWS SageMaker HyperPod（07:30 CST）、Dario Amodei X 帖（07:32 CST）、Google Gemini 代码窃取官方博客（12-30）、NSA/CISA/DNI/NIST 联合密码警告（12-30 美东）、加州 AB 853/SB 1000（12-30）、Anthropic Claude Desktop 集体诉讼（Filed 12-30）、韩国 4.645 万亿韩元前沿 AI 公司（12-30 16:22 CST）、arXiv 12-31 公告批次 v1 提交多为 12-29/30、Wet Pixels（12-30）、PC Gamer WoW mod（07:15 CST）、Game Dev Wire/VGC/Eurogamer/GamesIndustry.biz 12-30 及更早报道（Bonfire 关停、Sony 隐私政策 AI 训练、Silver Lake 减持 Unity、GTA 6 圣诞周 2.039 亿美元、Netflix 关停 Night School/Moonloot 等）、AP 内塔尼亚胡旧闻（05:03 CST）与印度选区重划（02:47 CST）均不列为窗口内首发。③口径与证据：AppLovin 年度盘点所引财报/Criteo 报价/SEC 调查为窗口外既定事实、窗口内增量为盘点本身；愤怒的小鸟 440 万与 1,300 万为单一发行方战报口径、无第三方复核；Grok 5 性能主张为公司自选内部子集、无独立基准；Realdetector <5 ms/1 ms 为厂商自述；Dory2.0 CPU 加速为作者单机自测、无第三方复现；北京备案新增服务名称与主体未公开；马赫心科技「约 168 亿元投后估值」为媒体按公告约 1.19% 股权比例及激励授权全部使用假设测算、非公告确定估值；布伦特昨收 84.32–84.26 与早报 87.18 不一致、现货金前收 3521.12 与腾讯 3526.40 相差 5.28 美元、现货与 COMEX 升水 10–20 美元，均已并列；A股沪深成交额结构化加总 1.3094 万亿元与媒体 1.32 万亿元口径差、创业板成交额东财与腾讯差异已注明；联网汽车法国会通过日期各媒体冲突已注明，未见白宫正式文本；南非/卢旺达/海地贸易部与美方对伊打击决定均待回应；克什米尔「约 60 人」为官员估计、死亡/被埋口径混用；土耳其事故伤者 25/26 两口径并列；westock CLI AUTH_REQUIRED，行情改用腾讯行情接口＋东方财富接口＋具名财经媒体；cn.investing.com 与 fxstreet.com 直抓 403；社区声音因预算与 Reddit 403 本轮省略；未取得确证配图，故无 image 字段。全文只写客观事实，不做投资分析、估值、选股或个股点评。"
   }
