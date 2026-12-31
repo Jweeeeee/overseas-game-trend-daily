@@ -1,0 +1,406 @@
+{
+  "issue": "2026-12-31-evening",
+  "baseGeneratedAt": "2026-12-31 17:07 CST",
+  "label": "夜间增补 · 元旦前的两次核对",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "巨人网络通过首晚榜位检验，明晚仍要再看一次。光子工具已有更早演示，京东方缺新订单证据。海外核对了模型定价和数学证明进展，金油暂缺当晚黄金基金净申购及原油出口持续减少的证据。未核到口罩哥、奥特之父、MR Dang、史诗级韭菜当日相关公开原帖。时间均为北京时间。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "巨人网络｜首晚第10，明晚再看玩家是否继续付费",
+          "summary": "《超自然行动组》在苹果中国区 iPhone 游戏畅销榜上，昨晚20:27排第45。今天零点上线“埃及女王”，07:29排第16，16:39排第11，20:29排第10。今晚守住了白天的升幅。",
+          "chain": "玩家愿意为新时装多充值，巨人才有机会多赚钱。12月25日至30日的充值也算进本次回馈，不能把活动累计金额都算成今天的新收入。",
+          "valuation": "按12月31日收盘和过去一年利润，巨人市盈率11.41倍，恺英14.20倍。巨人前三季扣非净利润同比增109%，单看第三季增27%，增速放缓时，较低的市盈率未必代表低估。",
+          "sentiment": "早报约定看开盘强弱。巨人高开1.53%，恺英高开0.83%。收盘巨人19.34元，涨2.22%，仅领先0.44个百分点。成交量约为此前5日均量的1.23倍，近5日只涨0.36%，还看不出连续抢跑。",
+          "trigger": "按早报约定，今晚和元旦两晚都要好于第45。第二次看1月1日20:30前后。即使刚过线，若已从前十滑到四十名附近，假期消费的后劲仍然存疑。1月4日复市前再核一次。",
+          "invalid": "若元旦晚回到第45或更后，连续两晚的条件就落空。榜位受其他游戏活动影响，安卓和小游戏的付费还没有同口径数据，暂不据此上调收入预期。",
+          "sources": [
+            {
+              "name": "苹果 · 游戏畅销榜（动态）",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "本期早报 · 历史榜位与开盘验证条件",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-31-morning-analysis.json"
+            },
+            {
+              "name": "本期盘后记录 · 16:39榜位",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-31-evening-analysis.json"
+            },
+            {
+              "name": "深交所 · 元旦休市安排",
+              "url": "https://www.szse.cn/disclosure/notice/general/t20261223_624535.html"
+            },
+            {
+              "name": "Stock Analysis · 巨人日线",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "Stock Analysis · 巨人估值",
+              "url": "https://stockanalysis.com/quote/she/002558/statistics/"
+            },
+            {
+              "name": "Stock Analysis · 恺英日线",
+              "url": "https://stockanalysis.com/quote/she/002517/history/"
+            },
+            {
+              "name": "Stock Analysis · 恺英估值",
+              "url": "https://stockanalysis.com/quote/she/002517/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》小黄的“埃及女王”时装",
+              "business": "运营多人探险游戏，靠玩家购买时装等虚拟物品获得收入。",
+              "impact": "活动若能让老玩家持续多付钱，才有望抬高平日收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "巨人网络 · 三季度经营数据",
+                  "url": "https://www.hngiant.com/news/006-1793-005bd-278196.html"
+                },
+                {
+                  "name": "游戏官网 · 零点上新",
+                  "url": "https://www.chaoziran.com/news/963"
+                },
+                {
+                  "name": "游戏官网 · 充值回馈规则",
+                  "url": "https://www.chaoziran.com/news/945"
+                }
+              ]
+            },
+            {
+              "name": "恺英网络",
+              "code": "002517.SZ",
+              "product": "“传奇”系列游戏业务",
+              "business": "开发、发行和运营网络游戏，主打品类包括“传奇”类游戏。",
+              "impact": "用来区分游戏股普涨和单款产品的额外反应，未见参与这次活动的证据。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "恺英网络 · 三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634330.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "title": "机会发现"
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "腾讯光子｜只改屋檐、保留整栋楼，AI能省多少返工？",
+          "summary": "12月23日的国内报道里已经有消防车和古建筑演示，今天的日文稿未披露新订单。对游戏团队更有价值的检验是，改动一层屋檐后，周围斗拱和立柱能否原样保留。",
+          "chain": "如果项目组按合格模型付外包费，工具加快了贴图、检查和返修，起初省下的可能只是供应商的工时。等外包报价下降，或同样预算能交付更多可上线内容，游戏公司才更可能受益。",
+          "valuation": "12月31日收盘，腾讯与网易按过去一年利润算的市盈率分别为11.70倍、14.84倍。两家业务构成不同，没有单独披露的工具收入和节省金额，暂不给腾讯加估值。",
+          "sentiment": "23日腾讯涨4.64%，网易涨5.14%，同行涨得更多。今天港股半日市，腾讯跌0.62%，网易跌0.74%。日文稿接近收市才发，不能用当天跌幅判定市场态度。",
+          "trigger": "下一次项目复盘看一组同规格道具。建议用10件、每件改3轮作对照，算到引擎验收为止的总工时、合格率和算力费。目前缺这组实测。",
+          "invalid": "若初稿快了，人工修穿模、贴图和性能问题却更费时，单件合格品成本没降，就不支持降本判断。",
+          "sources": [
+            {
+              "name": "游戏日报 · 12月23日演示记录",
+              "url": "https://news.yxrb.net/mobile/index.php?a=show&c=index&catid=6&id=8054&m=mobile"
+            },
+            {
+              "name": "光子 · 日本新闻稿",
+              "url": "https://prtimes.com/main/html/rd/p/000000003.000197343.html"
+            },
+            {
+              "name": "光子 · 韩国发布稿",
+              "url": "https://www.newswire.co.kr/newsRead.php?no=1050595"
+            },
+            {
+              "name": "港交所 · 半日市安排",
+              "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/MO_DT_247_26_c.pdf"
+            },
+            {
+              "name": "Stock Analysis · 腾讯日线",
+              "url": "https://stockanalysis.com/quote/hkg/0700/history/"
+            },
+            {
+              "name": "Stock Analysis · 腾讯估值",
+              "url": "https://stockanalysis.com/quote/hkg/0700/statistics/"
+            },
+            {
+              "name": "Stock Analysis · 网易日线",
+              "url": "https://stockanalysis.com/quote/hkg/9999/history/"
+            },
+            {
+              "name": "Stock Analysis · 网易估值",
+              "url": "https://stockanalysis.com/quote/hkg/9999/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "腾讯控股",
+              "code": "00700.HK",
+              "product": "光子工作室群的 LAP 3D Agent、《PUBG MOBILE》",
+              "business": "光子参与开发《PUBG MOBILE》，也把游戏美术经验做成可编辑三维模型的工具。",
+              "impact": "若多款游戏能重复使用并减少返工，研发团队才可能持续受益。未核实该游戏实际采用了这套工具。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "光子官网 · 联合开发关系",
+                  "url": "https://www.lightspeed-studios.com/m/gamedetail/pubg-mobile.html"
+                },
+                {
+                  "name": "光子 · 日本新闻稿",
+                  "url": "https://prtimes.com/main/html/rd/p/000000003.000197343.html"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "title": "潜伏观察"
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "京东方A｜3.19%的反弹，开盘就已经给了",
+          "summary": "昨收4.07元，今天开盘4.20元，最低4.15元，收盘仍是4.20元。早报设的两项观察都满足了，既守住昨收，又跑赢涨0.67%的TCL科技。但按开盘价参与，到收盘没有价差。",
+          "chain": "京东方昨晚披露，控股股东北京电控拟用15亿至30亿元买股票，钱给卖股票的人。京东方靠向电视、手机厂商卖屏赚钱，这次增持不会增加面板订单。",
+          "valuation": "12月31日收盘，按最近披露的每股净资产算，京东方市净率1.17倍，TCL科技1.41倍。京东方第三季归母亏9.96亿元，剔除一次性损益后只赚约3206万元，盈利还薄。",
+          "sentiment": "今天成交量为此前5日均量的1.58倍，近5日仍跌0.94%。北京电控上轮花近10亿元买了1.86亿股，均价约5.37元。今天收盘仍低于这个价格，不能把增持价当成保底价。",
+          "trigger": "1月先查电视厂商实际采购量和面板成交价，再查股东增持进度。若价格和订单一起回升，才有理由把关注点转向盈利改善。",
+          "invalid": "若报价上调只因面板厂减少生产，客户仍在清库存，就不能认定需求回来了。后续跌回4.07元下方，连这次反弹也要重新评估。",
+          "sources": [
+            {
+              "name": "京东方 · 两轮增持披露",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001040&gather=1&id=12793549"
+            },
+            {
+              "name": "每日经济新闻 · 30日盘后消息",
+              "url": "https://www.nbd.com.cn/articles/2026-12-30/4691521.html"
+            },
+            {
+              "name": "京东方 · 三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649071.PDF"
+            },
+            {
+              "name": "群智咨询 · 1月电视面板供需预期",
+              "url": "https://cn.investing.com/news/stock-market-news/article-3731103"
+            },
+            {
+              "name": "Stock Analysis · 京东方日线",
+              "url": "https://stockanalysis.com/quote/she/000725/history/"
+            },
+            {
+              "name": "Stock Analysis · 京东方估值",
+              "url": "https://stockanalysis.com/quote/she/000725/statistics/"
+            },
+            {
+              "name": "Stock Analysis · TCL科技日线",
+              "url": "https://stockanalysis.com/quote/she/000100/history/"
+            },
+            {
+              "name": "Stock Analysis · TCL科技估值",
+              "url": "https://stockanalysis.com/quote/she/000100/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "北京电控",
+              "code": "",
+              "product": "京东方A股增持计划",
+              "business": "京东方的控股股东，计划通过集中竞价买入股票。",
+              "impact": "实际买入才增加股票需求，计划没有承诺买入价格。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "京东方 · 两轮增持披露",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001040&gather=1&id=12793549"
+                }
+              ]
+            },
+            {
+              "name": "京东方A",
+              "code": "000725.SZ",
+              "product": "液晶电视屏、柔性手机屏",
+              "business": "向电视、手机和电脑厂商供应显示面板。",
+              "impact": "客户补库存且售价能覆盖成本，工厂利润才有望改善。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "京东方 · 半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225526259.PDF"
+                }
+              ]
+            },
+            {
+              "name": "TCL科技",
+              "code": "000100.SZ",
+              "product": "TCL华星电视面板",
+              "business": "制造显示面板，同时经营光伏和半导体材料。",
+              "impact": "可用来对照面板行业的共同变化，业务差异也会影响估值。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "TCL科技 · 三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649475.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "title": "预期兑现"
+    },
+    {
+      "id": "horizon",
+      "title": "前沿跟进｜游戏对话成本与数学证明",
+      "items": [
+        {
+          "title": "元旦起，Gemini 两款 Flash 跑十万轮游戏对话要多付多少钱？",
+          "summary": "谷歌早已写明优惠期限，今天傍晚开发者重新讨论。1月1日起，3.8 和 3.6 Flash 标准付费档每百万输入从0.75升至1.50美元，输出含思考从3.75升至7.50美元。假设每轮输入1000、输出共200个词元，十万轮纯文本从150变300美元。未计缓存、批量折扣和语音，需用真实对话长度核算。",
+          "sources": [
+            {
+              "name": "谷歌 · 3.8 Flash 定价",
+              "url": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash"
+            },
+            {
+              "name": "谷歌 · 3.6 Flash 定价",
+              "url": "https://aistudio.google.com/docs/pricing#gemini-3.6-flash"
+            },
+            {
+              "name": "谷歌 · 发布时已有到期说明",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
+            },
+            {
+              "name": "Hacker News · 开发者讨论",
+              "url": "https://news.ycombinator.com/item?id=51130664"
+            }
+          ]
+        },
+        {
+          "title": "黎曼猜想的两条证明思路，独立核验查到了哪一步？",
+          "summary": "Mass Research 12月31日修订了从开源代码中梳理出的两条推导。数学家萨瑟兰30日23:40更新的核验针对代码库，8项检查中6项通过，2项因文件太大未给结论。这些检查只验证代码能否证明作者写下的命题。还要逐项对照标准定义，也不能把代码检查算作对这篇文字稿的独立审查。",
+          "sources": [
+            {
+              "name": "Mass Research · 修订稿",
+              "url": "https://massr.net/maths/two-synthetic-rh/"
+            },
+            {
+              "name": "MIT · 萨瑟兰的核验记录",
+              "url": "https://math.mit.edu/~drew/gln/"
+            },
+            {
+              "name": "原始命题与定义",
+              "url": "https://github.com/constantterm/gln/blob/main/Challenge.lean"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "晚间补充｜芯片、电子制造与召回",
+      "items": [
+        {
+          "title": "长江存储上市审核暂停，要等哪份文件？",
+          "summary": "据21财经18:21报道，长江存储控股因更新财务报告而中止科创板审核。证监会列明，财务资料过期、需要补交会触发中止。下一步看新财报和恢复审核通知，单凭这项程序变动不能推断存储芯片订单减少。",
+          "sources": [
+            {
+              "name": "21财经 · 上交所进度报道",
+              "url": "https://m.21jingji.com/article/20261231/herald/2e523e0edfee24e1aae613506ea21c1f.html"
+            },
+            {
+              "name": "证监会 · 中止情形第五项",
+              "url": "https://www.csrc.gov.cn/jiangsu/c105409/c7418343/content.shtml"
+            },
+            {
+              "name": "上交所 · 项目动态页",
+              "url": "https://star.sse.com.cn/listing/renewal/ipo/index_listing_detail.shtml?auditId=2251"
+            }
+          ]
+        },
+        {
+          "title": "电子制造业利润同比翻倍，和上月相比又变了多少？",
+          "summary": "18:51人民财讯转述工信部数据。前11个月规上电子信息制造业收入18.8万亿元，利润总额12762亿元，利润占收入约6.79%。前10个月同口径约6.70%，只提高约0.09个百分点。利润翻倍是与去年同期比较，不能套到每家芯片厂。",
+          "sources": [
+            {
+              "name": "证券时报 · 前11个月数据",
+              "url": "https://www.stcn.com/article/detail/4404347.html"
+            },
+            {
+              "name": "工信部 · 前10个月基数",
+              "url": "https://www.miit.gov.cn/jgsj/yxj/xxfb/art/2026/art_12b9d065b9984b409cd6be5ae4aef33a.html"
+            }
+          ]
+        },
+        {
+          "title": "补录｜近69万辆宝马因冷却液泵连接器隐患将召回",
+          "summary": "市场监管总局17:38公告，涉及部分国产及进口3系、5系、X1等共687952辆，2027年6月30日起实施。连接器老化进水可能引起短路。厂家将免费加装过电流保护装置并检查相关部件。具体车辆可通过召回中心核对。",
+          "sources": [
+            {
+              "name": "市场监管总局 · 两项召回范围及联系方式",
+              "url": "https://www.samr.gov.cn/zlfzj/qxcpzh/zhdt/art/2026/art_6251062ef3064e5b98383325173af840.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区复盘｜昨晚留下的网安问题",
+      "items": [
+        {
+          "title": "两只都收过昨天高点，但天融信的成交量缩了三成",
+          "summary": "淘股吧作者“作手长鞍投研”15:42复盘认为，节后要看网安强势股能否带动更多同行。按本报昨晚设的标准，天融信收11.47元、电科网安收33.04元，均超过昨日高点11.28元和31.91元。三六零也涨9.96%，但天融信成交股数比昨天少约29%。1月4日若只剩少数股票上涨，扩散判断就要打折。",
+          "sources": [
+            {
+              "name": "作者 · 盘后原帖",
+              "url": "https://tgb.cn/a/2xYxBGgep2H"
+            },
+            {
+              "name": "昨晚 · 事先约定的检验条件",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-30-evening-update.json"
+            },
+            {
+              "name": "天融信 · 两日量价",
+              "url": "https://stockanalysis.com/quote/she/002212/history/"
+            },
+            {
+              "name": "电科网安 · 两日量价",
+              "url": "https://stockanalysis.com/quote/she/002268/history/"
+            },
+            {
+              "name": "三六零 · 收盘数据",
+              "url": "https://stockanalysis.com/quote/sha/601360/history/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "match": "【AI×游戏开发】LightSpeed Studios 发布「LAP 3D Agent」：参考图/草图/文本生成可逐部件编辑的游戏 3D 资产并打通 UE 管线",
+      "item": {
+        "title": "【AI×游戏开发】光子披露 LAP 3D Agent 制作细节，国内已有更早演示",
+        "summary": "夜间校正时间线。12月31日12:02是日文新闻稿发布时间。至少在12月23日14:40，游戏日报就已具名介绍这款工具，展示了聚贤阁、消防车的分件制作。日文稿列出编辑工具的688项功能，其中104项是底层操作，并非全部能由智能体直接调用。尚未看到大规模项目的返工成本对照。",
+        "sources": [
+          {
+            "name": "游戏日报 · 12月23日演示记录",
+            "url": "https://news.yxrb.net/mobile/index.php?a=show&c=index&catid=6&id=8054&m=mobile"
+          },
+          {
+            "name": "光子 · 日本新闻稿",
+            "url": "https://prtimes.com/main/html/rd/p/000000003.000197343.html"
+          }
+        ]
+      }
+    }
+  ],
+  "cutoff": "2026-12-31 21:35",
+  "generatedAt": "2026-12-31 21:35"
+}
