@@ -1,0 +1,238 @@
+{
+  "issue": "2026-12-31-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "今早最值得复核的是巨人网络，游戏上新后的畅销榜已有反应，持续付费仍待验证。京东方要分清股东买股与客户买屏，海外算力要看新单补回多少旧单。AI抠图降价尚缺游戏团队的返工成本实测，金油波动暂缺能核实的公司盈利变化。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "巨人网络｜上新首晨冲到第16，今晚才看得出后劲",
+          "summary": "《超自然行动组》零点推出“埃及女王”。苹果中国区iPhone游戏畅销榜从昨晚20:27第45升至今早07:29第16。上周四同一时段排第45，当天更新博物馆地图后次晨排第46。这次付费排名反应更强。",
+          "chain": "新地图吸引老玩家回来，时装给了他们花钱的理由。25日至30日的充值也计入元旦回馈，今天领到奖励的人可能早已付过钱。",
+          "valuation": "按30日收盘价除以近四季每股收益，巨人11.2倍，恺英网络14.0倍。巨人第三季扣除一次性损益后利润同比增27%。若往后四季每股收益比过去四季少两成，按现价就约14倍。",
+          "sentiment": "30日巨人收18.92元，涨0.91%，近5日跌1.36%，成交量为此前5日均量的0.85倍。恺英近5日跌2.24%。上新前没见两家集中放量上涨，今早榜位变化尚未经历A股开盘检验。",
+          "trigger": "开盘看巨人能否强于恺英。今晚和元旦20:30前后都要好于第45，才算通过昨晚约定的第一关。1月4日复市前再看是否守住改善。",
+          "invalid": "若今晚就回到第45或更后，或元旦明显回落，先按集中消费看待。苹果榜只覆盖一个渠道，名次也受对手活动影响，暂不据此上调收入预测。",
+          "sources": [
+            {
+              "name": "苹果中国区游戏畅销榜·动态",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "30日晚·上新前记录",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-30-evening-update.json"
+            },
+            {
+              "name": "24日和25日·同一早间时段",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-25-morning-analysis.json"
+            },
+            {
+              "name": "巨人网络·三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645387.PDF"
+            },
+            {
+              "name": "巨人·价格与成交量",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "恺英·价格与成交量",
+              "url": "https://stockanalysis.com/quote/she/002517/history/"
+            },
+            {
+              "name": "巨人·估值",
+              "url": "https://stockanalysis.com/quote/she/002558/statistics/"
+            },
+            {
+              "name": "恺英·估值",
+              "url": "https://stockanalysis.com/quote/she/002517/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》博物馆地图、埃及女王时装",
+              "business": "经营多人组队探险游戏，靠时装等虚拟道具收费，玩家也能通过抖音小游戏等渠道参与。",
+              "impact": "如果回流玩家愿意为新时装多充值，才可能带来额外收入。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "巨人网络·产品与渠道",
+                  "url": "https://www.hngiant.com/news/006-1793-005bd-278196.html"
+                },
+                {
+                  "name": "游戏官网·零点上新",
+                  "url": "https://www.chaoziran.com/news/963"
+                },
+                {
+                  "name": "游戏官网·提前充值规则",
+                  "url": "https://www.chaoziran.com/news/945"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "京东方A｜增持上限30亿元，相当于昨天多少成交量？",
+          "summary": "30日17:27已有报道，北京电控拟出资15亿至30亿元。假设全按昨收4.07元买，约能买3.69亿至7.37亿股，相当于昨天成交量的51%至102%。计划可分六个月完成，没承诺今天买，也没设保底价。",
+          "chain": "北京电控在二级市场买股票，钱给原股东。京东方卖屏幕能否多赚钱，取决于电视、手机厂商拿多少货，面板涨价能否覆盖成本。",
+          "valuation": "按30日收盘价除以每股净资产，京东方约1.14倍，TCL科技约1.40倍。京东方第三季归母亏约9.96亿元，扣除非经常性损益后仅赚约3206万元。TCL另有光伏业务，不能把两者估值差直接当成上涨空间。",
+          "sentiment": "北京电控7月至10月已增持近10亿元。新计划公布前，京东方收跌2.40%，量为此前5日均量的1.66倍。京东方与TCL科技近5日分别跌3.55%、3.64%，没有看到同业同步抢跑。",
+          "trigger": "今天先看京东方能否守住昨收4.07元并强于TCL科技。若只有京东方反弹，先看作增持预期。1月再对照电视面板成交价与品牌采购量。",
+          "invalid": "若高开后跌回昨收以下，短期支撑待证。若工厂减产才托住价格、客户仍少拿货，即使股东真买了，也不足以确认利润回升。",
+          "sources": [
+            {
+              "name": "京东方·增持计划公告",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001040&gather=1&id=12793549"
+            },
+            {
+              "name": "每日经济新闻·盘后报道",
+              "url": "https://nbd.com.cn/articles/2026-12-30/4691521.html"
+            },
+            {
+              "name": "京东方·三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649071.PDF"
+            },
+            {
+              "name": "群智咨询·1月面板价格预期",
+              "url": "https://cn.investing.com/news/stock-market-news/article-3731103"
+            },
+            {
+              "name": "京东方·日线及成交量",
+              "url": "https://stockanalysis.com/quote/she/000725/history/"
+            },
+            {
+              "name": "TCL科技·日线及成交量",
+              "url": "https://stockanalysis.com/quote/she/000100/history/"
+            },
+            {
+              "name": "京东方·估值",
+              "url": "https://stockanalysis.com/quote/she/000725/statistics/"
+            },
+            {
+              "name": "TCL科技·估值",
+              "url": "https://stockanalysis.com/quote/she/000100/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "北京电控",
+              "code": "",
+              "product": "京东方A股增持计划",
+              "business": "作为控股股东，拟用自有和自筹资金在深交所集中竞价买入京东方A股。",
+              "impact": "实际买入才产生需求，计划可能延期或未完成。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "京东方·股东及出资安排",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001040&gather=1&id=12793549"
+                }
+              ]
+            },
+            {
+              "name": "京东方A",
+              "code": "000725.SZ",
+              "product": "液晶电视屏、柔性OLED手机屏",
+              "business": "设计制造显示面板，卖给电视、手机、电脑等终端厂商。",
+              "impact": "若采购回暖而材料成本稳定，工厂多出货才有望改善盈利。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "京东方·半年报产品线",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225526259.PDF"
+                }
+              ]
+            },
+            {
+              "name": "TCL科技",
+              "code": "000100.SZ",
+              "product": "TCL华星电视面板、手机屏",
+              "business": "旗下华星生产显示面板，集团也经营光伏和半导体材料。",
+              "impact": "用来对照全行业需求。京东方股东增持不会直接增加华星的订单。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "TCL科技·三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649475.PDF"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "算力租赁｜签了9.2亿美元，为什么合同总额反而减少？",
+          "summary": "补看北京时间30日20:00的披露。Sharon AI在出口管制变化后终止部分客户合同，又把同一批10.6兆瓦算力以更高单价租给新客户。全公司有效合同总额从11月16日的96亿美元降到89亿美元，缺口还没补完。",
+          "chain": "美国客户按约须预付2.3亿美元，公司计划用它偿还设备相关债务。9.2亿美元要分4.75年履约。另有27兆瓦只是公司举例测算，尚不能算订单，更不能据此推算国内设备采购。",
+          "valuation": "用美股30日收盘市值除以近12个月收入，Sharon AI约87倍，同行CoreWeave约3倍。前者收入基数很小，后者负债更重。融资每份38.14美元还带认股权证，不能当普通股的估值底线。",
+          "sentiment": "Sharon AI收28.39美元，跌6.95%，近5个交易日跌2.61%，成交量为此前5日均量的3.23倍。CoreWeave当日跌4.68%。同行也在下跌，无法单凭股价认定市场在否定这份合同。",
+          "trigger": "北京时间1月6日05:00看公司说明会，先核对预付款是否到账、空出的算力又签了多少，再查哪些设备已经交付并开始计费。",
+          "invalid": "若新增签约让合同总额回到此前水平，且客户已付款、项目按期计费，就应重新评估缺口。若只有预期报价，仍按未落实处理。",
+          "sources": [
+            {
+              "name": "美国证交会·合同与说明会",
+              "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058705/ex99-1.htm"
+            },
+            {
+              "name": "公司·融资单位构成",
+              "url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html"
+            },
+            {
+              "name": "公司·11月披露",
+              "url": "https://www.prnewswire.com/news-releases/sharon-ai-reports-third-quarter-2026-results-302940415.html"
+            },
+            {
+              "name": "Sharon AI·财务数据",
+              "url": "https://stockanalysis.com/stocks/shaz/statistics/"
+            },
+            {
+              "name": "CoreWeave·财务数据",
+              "url": "https://stockanalysis.com/stocks/crwv/statistics/"
+            },
+            {
+              "name": "Sharon AI·量价",
+              "url": "https://stockanalysis.com/stocks/shaz/history/"
+            },
+            {
+              "name": "CoreWeave·量价",
+              "url": "https://stockanalysis.com/stocks/crwv/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "Sharon AI",
+              "code": "NASDAQ: SHAZ",
+              "product": "澳洲GPU算力集群、Albury数据中心项目",
+              "business": "为客户部署和运营计算设备，按合约出租算力。",
+              "impact": "同一批设备重新租出有助减少闲置，实际利润还要扣掉电力、融资和设备折旧成本。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "公司·客户合同",
+                  "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058705/ex99-1.htm"
+                },
+                {
+                  "name": "公司·新园区建设条件",
+                  "url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2026-12-31 08:34",
+  "generatedAt": "2026-12-31 08:34"
+}
