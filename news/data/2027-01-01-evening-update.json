@@ -1,0 +1,409 @@
+{
+  "issue": "2027-01-01-evening",
+  "reviewer": "Codex",
+  "basis": "news",
+  "baseGeneratedAt": "2027-01-01 17:07 CST",
+  "label": "夜间增补 · 第二晚榜单与油轮通报",
+  "note": "《超自然行动组》通过两晚最低要求，但热度弱于首夜。伊方油轮通报尚缺独立货量核实。江波龙判断沿用晚报。另查了海外游戏、模型发布与科研原文，未核到今晚新的黄金基金净申购数据，也未核到口罩哥、奥特之父、MR Dang及史诗级韭菜当日相关公开原帖。时间除注明外均为北京时间。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "江波龙｜芯片出口创新高，内存合约价却跌了近一成",
+          "summary": "1月1日10:00，韩国公布12月半导体出口额744.5亿美元，同比增258.5%，其中有年末集中出货。但12月一款常用内存芯片（DDR5 16Gb）的合约价却从11月的51美元降至46美元。两组数字的产品范围和比较时间不同。",
+          "chain": "江波龙先买芯片，再制成内存条卖给电脑厂。新品能让轻薄电脑兼顾省电和可升级。若整机厂愿意批量采购，产品有机会靠设计赚钱；若旧库存进价高、成品先降价，利润反而会受挤压。",
+          "valuation": "12月31日，江波龙和佰维存储按近12个月盈利计算的市盈率分别为4.72倍、6.54倍。假设股价不变，江波龙盈利若回落三成，市盈率就升到6.74倍，折价消失。这是压力测试。",
+          "sentiment": "12月21日江波龙发布新品，次日跌5.43%。31日江波龙、佰维分别涨1.22%、1.75%，成交量仅为均量的0.86、0.91倍，近5日仍跌4.98%、7.42%。两家一起反弹，尚未见放量。",
+          "trigger": "1月4日先看两家能否放量回到12月29日收盘价上方（江波龙169.31元、佰维123.20元）。拉斯维加斯消费电子展当地1月6日开幕，1月7日早上重点找采用这款内存的电脑型号、客户和开售日。仅有展品，维持观察。",
+          "invalid": "若电脑厂继续压低内存配置，或成品价格下跌快于采购成本回落，低市盈率就可能只反映前期利润偏高。韩国出口额无法证明这两家拿到了订单。",
+          "sources": [
+            {
+              "name": "韩国产业通商部 · 12月出口及存储合约价",
+              "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3#page=9"
+            },
+            {
+              "name": "江波龙 · 新品规格与参展安排",
+              "url": "https://cn.longsys.com/about/news/21243.html"
+            },
+            {
+              "name": "江波龙 · 半年报的库存风险说明",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-11/1225467150.PDF#page=41"
+            },
+            {
+              "name": "TrendForce · 12月29日存储价格展望",
+              "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+            },
+            {
+              "name": "Stock Analysis · 江波龙日线",
+              "url": "https://stockanalysis.com/quote/she/301308/history/"
+            },
+            {
+              "name": "Stock Analysis · 江波龙估值",
+              "url": "https://stockanalysis.com/quote/she/301308/statistics/"
+            },
+            {
+              "name": "Stock Analysis · 佰维存储日线",
+              "url": "https://stockanalysis.com/quote/sha/688525/history/"
+            },
+            {
+              "name": "Stock Analysis · 佰维存储估值",
+              "url": "https://stockanalysis.com/quote/sha/688525/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "江波龙",
+              "code": "301308.SZ",
+              "product": "LPDIMM 可插拔低功耗内存条",
+              "business": "给笔记本、迷你电脑等设备做内存和存储产品。",
+              "impact": "公司称同容量新品综合成本可降逾两成，能留多少利润取决于量产和客户议价。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "江波龙 · 新品规格与参展安排",
+                  "url": "https://cn.longsys.com/about/news/21243.html"
+                },
+                {
+                  "name": "江波龙 · 半年报的库存风险说明",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-11/1225467150.PDF#page=41"
+                }
+              ]
+            },
+            {
+              "name": "佰维存储",
+              "code": "688525.SH",
+              "product": "AI眼镜和智能手表里的微型存储芯片 ePOP",
+              "business": "把内存和闪存装进很小的封装，节省眼镜和手表内部空间。",
+              "impact": "科创板同行对照。穿戴设备销量会影响需求，不能把江波龙参展算成佰维的新订单。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "佰维存储 · 半年报中的穿戴产品",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497235.PDF#page=11"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "title": "机会发现"
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "巨人网络｜第二晚守住第18，过了底线，没回前十",
+          "summary": "《超自然行动组》中国区苹果游戏畅销榜，活动前一晚第45，首晚20:29第10，今晚20:35第18。连续两晚好于活动前，但比首晚退了8位，维持观察。",
+          "chain": "跨年外观靠玩家充值变现，登录奖励则可以免费领。充值回馈还计入12月25日至30日的消费。免费榜靠前不能证明新玩家愿意付钱，畅销榜下滑也可能是其他游戏冲得更快。",
+          "valuation": "12月31日，巨人和恺英网络的近12个月市盈率分别为11.41倍和14.20倍。巨人第三季度扣除非经常性损益后利润同比增27%，低于前三季度累计的109%。维持折价判断，暂不因跨年活动上调盈利预期。",
+          "sentiment": "16:36至20:35，免费榜从第20升至第17，畅销榜停在第18。节前5日巨人涨0.36%、恺英涨0.82%，31日成交量分别为此前5日均量的1.23、1.08倍。元旦休市，第二晚表现尚无股价反馈。",
+          "trigger": "1月2日晚在同一时段再查，1月4日开盘前复核。能否从第18回到前十附近，比是否勉强守住第45更能说明活动的后劲。",
+          "invalid": "若假期末滑回第45或更后，持续改善的判断就要撤回。免费榜上升也补不了付费证据，尤其还缺安卓和抖音流水。",
+          "sources": [
+            {
+              "name": "苹果 · 中国区游戏畅销榜（动态）",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "苹果 · 中国区游戏免费榜（动态）",
+              "url": "https://itunes.apple.com/cn/rss/topfreeapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "12月31日晚间记录",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-31-evening-update.json"
+            },
+            {
+              "name": "巨人网络 · 三季度经营数据",
+              "url": "https://www.hngiant.com/news/006-1793-005bd-278196.html"
+            },
+            {
+              "name": "Stock Analysis · 巨人网络日线",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "Stock Analysis · 巨人网络估值",
+              "url": "https://stockanalysis.com/quote/she/002558/statistics/"
+            },
+            {
+              "name": "Stock Analysis · 恺英网络日线",
+              "url": "https://stockanalysis.com/quote/she/002517/history/"
+            },
+            {
+              "name": "Stock Analysis · 恺英网络估值",
+              "url": "https://stockanalysis.com/quote/she/002517/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》",
+              "business": "多人组队探险游戏，玩家可以给角色买新装扮。",
+              "impact": "「埃及女王」外观是本轮付费观察点，活动能否延长消费高峰还有待确认。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "游戏公告 · 跨年外观与免费奖励",
+                  "url": "https://www.chaoziran.com/news/963"
+                },
+                {
+                  "name": "游戏公告 · 充值累计规则",
+                  "url": "https://www.chaoziran.com/news/945"
+                }
+              ]
+            },
+            {
+              "name": "恺英网络",
+              "code": "002517.SZ",
+              "product": "《蓝月传奇》《全民奇迹》",
+              "business": "开发和运营网络游戏，靠持续更新吸引玩家付费。",
+              "impact": "用来判断同期游戏股是否一起走强，未见其参与这次活动。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "恺英网络 · 公司与产品",
+                  "url": "https://www.kingnet.com/about/company"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "title": "潜伏观察"
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "原油｜伊方称两艘油轮触雷，实际少运了多少油仍待核实",
+          "summary": "19:41，证券时报转引央视，伊朗方面称两艘超级油轮在船对船转运时触雷起火。船名、受损货量和持续停航时间尚未核实，不与此前通报简单相加。风险上升，暂不调高产油商盈利预期。",
+          "chain": "中国海油前三季度实际卖油均价为每桶86.32美元，同期布伦特均价88.86美元。油轮遇险可能抬升运费，未必等额增加产油商收入。中国石油还要看炼厂能否把原油涨价转给下游。",
+          "valuation": "按12月31日A股收盘价与三季度末每股净资产比较，中国海油市净率1.78倍，中国石油1.28倍。海油的油价敏感度更直接，但每元净资产的市场报价也高约39%。",
+          "sentiment": "布伦特3月合约12月31日已涨7.13%至每桶90.33美元，早于本次通报。节前5日中国海油涨4.44%，中国石油涨3.52%，31日成交量为此前5日均量的1.36、1.26倍。今天没有新收盘价。",
+          "trigger": "1月4日对照实际装运量、绕行和运费，看布伦特能否守住90美元。1月6日23:30按美国能源信息署常规日程核对美国进口和库存，作为交叉参考，不能单独证明海峡减运。",
+          "invalid": "若装运正常、油价回落至此前均价附近，持续短缺的推断就缺乏支持。反过来，若出口连续受阻且现货同步走强，才有理由重新评估产油商盈利。",
+          "sources": [
+            {
+              "name": "新华社 · 油价结算",
+              "url": "https://www.news.cn/20270101/854a5ec0699f48778a7efc80550ef536/c.html"
+            },
+            {
+              "name": "证券时报转央视 · 伊方通报",
+              "url": "https://www.stcn.com/article/detail/4404833.html"
+            },
+            {
+              "name": "美国能源信息署 · 库存周报时间",
+              "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+            },
+            {
+              "name": "中国海油 · 2026年三季报",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10002078&gather=1&id=12684727"
+            },
+            {
+              "name": "中财网 · 中国海油估值",
+              "url": "https://quote.cfi.cn/quote.aspx?actstockid=154420"
+            },
+            {
+              "name": "中财网 · 中国石油估值",
+              "url": "https://quote.cfi.cn/quote.aspx?client=pc&lm=outline&stockid=8741"
+            },
+            {
+              "name": "Stock Analysis · 中国海油日线",
+              "url": "https://stockanalysis.com/quote/sha/600938/history/"
+            },
+            {
+              "name": "Stock Analysis · 中国石油日线",
+              "url": "https://stockanalysis.com/quote/sha/601857/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "中国海油",
+              "code": "600938.SH",
+              "product": "渤海垦利10-2等油田",
+              "business": "在海上开采原油和天然气，向下游出售。",
+              "impact": "销售均价持续提高、产量稳定且成本可控，利润才可能持续增长。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中国海油 · 2026年三季报",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10002078&gather=1&id=12684727"
+                }
+              ]
+            },
+            {
+              "name": "中国石油",
+              "code": "601857.SH",
+              "product": "原油、汽油和柴油",
+              "business": "既开采油气，也把原油炼成汽柴油等产品销售。",
+              "impact": "应同时看上游卖油收入和炼厂每桶加工利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中国石油 · 2026年三季报",
+                  "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12673394&stockid=601857"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "title": "预期兑现"
+    },
+    {
+      "id": "horizon",
+      "title": "前沿跟进｜游戏团队怎么用AI，研究手稿如何验证",
+      "items": [
+        {
+          "title": "Steam第四季度每天上新约161款，过半披露使用AI",
+          "summary": "韩国GameMeca今晚20:06跟进了日本AUTOMATON中午引用的同一组SteamDB数据。第四季度14,847款新作中8,170款披露使用生成式AI，占55%，仅做翻译也可能计入。前三季度每天约78款。对游戏团队，最值得复盘的是平台上新提速时，试玩转付费是否变差。两篇报道共用底表，无法证明AI提高销量。",
+          "sources": [
+            {
+              "name": "GameMeca · 晚间统计",
+              "url": "https://www.gamemeca.com/view.php?gid=1786797"
+            },
+            {
+              "name": "AUTOMATON · 分季口径",
+              "url": "https://automaton-media.com/articles/newsjp/20270101-488077/"
+            },
+            {
+              "name": "SteamDB · 新作统计",
+              "url": "https://steamdb.info/stats/releases/"
+            },
+            {
+              "name": "Steamworks · 内容披露规则",
+              "url": "https://partner.steamgames.com/doc/gettingstarted/contentsurvey"
+            }
+          ]
+        },
+        {
+          "title": "补录｜工厂停工了，能叫自己的AI队友去查故障吗？",
+          "summary": "1月1日15:15，GameMeca报道《One-Bot Factory》。开发者在Steam写明，玩家可让同一台电脑上的Claude、Codex或Grok协助采矿、造传送带和排查停炉。游戏还未发售，队友功能仍在测试，第三方服务可能另收费。值得看的是玩家愿不愿意为节省排查时间额外付费，以及不用AI能否完成同样任务。",
+          "sources": [
+            {
+              "name": "Steam · 开发者说明",
+              "url": "https://store.steampowered.com/app/5702130/OneBot_Factory/"
+            },
+            {
+              "name": "GameMeca · 玩法介绍",
+              "url": "https://www.gamemeca.com/view.php?gid=1786777"
+            }
+          ]
+        },
+        {
+          "title": "补录｜OpenAI公开55篇研究手稿，流体难题进展到哪一步？",
+          "summary": "按OpenAI仓库12月31日的新增清单计，四组共55篇手稿，另有一份阅读指南。流体组第四篇声称在没有外力的三维流体中，原本光滑的流动可以在有限时间内出现奇点。仓库明确说核验程度不一。接下来要看独立同行能否复核前三篇到第四篇的关键推导，不能据此宣布千禧难题已解决。",
+          "sources": [
+            {
+              "name": "OpenAI · 12月31日清单",
+              "url": "https://github.com/openai/math/blob/main/history.md#december-31-2026"
+            },
+            {
+              "name": "OpenAI · 核验说明",
+              "url": "https://github.com/openai/math/blob/main/README.md"
+            },
+            {
+              "name": "克雷数学研究所 · 难题说明",
+              "url": "https://www.claymath.org/millennium/navier-stokes-equation/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "产业补充｜采购、灵巧手与消费设备",
+      "items": [
+        {
+          "title": "中国移动的1.1万张加速卡，先看资格预审",
+          "summary": "17:36的报道追溯到12月30日的资格预审，财新12月31日已报道。拟采购1,375台服务器，每台8张平头哥加速卡。按IT之家披露，申请1月11日09:00截止。尚未核到预审公告原件和中标结果，先看哪些整机厂通过资格审查，再看实际交付数量。不能把计划量当成任何一家公司的确认收入。",
+          "sources": [
+            {
+              "name": "财新 · 12月31日公开摘要",
+              "url": "https://www.caixin.com/2026-12-31/102521139.html"
+            },
+            {
+              "name": "IT之家 · 配置与预审日程",
+              "url": "https://www.ithome.com/1/050/796.htm"
+            }
+          ]
+        },
+        {
+          "title": "补录｜两种灵巧手，一种学人抓东西，一种已经进了测试工位",
+          "summary": "12月23日，投资方披露BionIT Labs融资670万欧元，计划用匿名汇总的人手抓握数据训练机器人，1月CES拟展示机械臂版本。12月31日，临界点称自己的灵巧手已在绍兴工厂做出厂测试，单只测试约3分半。前者要验证数据能否减少抓取失败，后者要看外部工厂是否愿意付费。两家没有已核实的供货关系。",
+          "sources": [
+            {
+              "name": "CDP Venture Capital · 融资与训练计划",
+              "url": "https://www.cdpventurecapital.it/en/news.page?contentId=COM53168"
+            },
+            {
+              "name": "意法半导体 · 展示记录",
+              "url": "https://blog.st.com/physical-ai-electronica-2026/"
+            },
+            {
+              "name": "证券时报 · 绍兴产线采访",
+              "url": "https://www.stcn.com/article/detail/4404502.html"
+            }
+          ]
+        },
+        {
+          "title": "科沃斯部分扫地机离线，已有用户反馈恢复",
+          "summary": "IT之家19:24报道部分用户遇到配网失败或按键无响应，20:27更新称已有用户陆续恢复。此前关注的是补贴能否带动销量，现在还要查故障持续多久、售后与退货有没有增加。暂缺受影响设备总数和官方原因说明，不能推断全系列故障或估算销售损失。",
+          "sources": [
+            {
+              "name": "IT之家 · 首报与更新",
+              "url": "https://www.ithome.com/1/050/811.htm"
+            },
+            {
+              "name": "IT之家 · 20:48跟进",
+              "url": "https://www.ithome.com/1/050/817.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区观点核对｜机器人零部件一起涨了吗？",
+      "items": [
+        {
+          "title": "六只零部件股最后一天全涨，拉长到一周却有一只下跌",
+          "summary": "淘股吧作者「特福芬股」17:06复盘称本轮热度集中在机器人零部件。按原帖列举的六只股票，12月31日全部收涨，但从12月25日收盘到31日，五涨一跌，福赛科技涨20.36%，安培龙跌8.46%。这是事后列出的样本，不能证明资金净流入或整个板块跑赢整机。1月4日看六只中还有几只能收在节前收盘价之上。",
+          "sources": [
+            {
+              "name": "淘股吧 · 特福芬股原帖",
+              "url": "https://tgb.cn/a/2y0iuU1kdWx"
+            },
+            {
+              "name": "光洋股份 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002708/history/"
+            },
+            {
+              "name": "安培龙 · 日线",
+              "url": "https://stockanalysis.com/quote/she/301413/history/"
+            },
+            {
+              "name": "北特科技 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/603009/history/"
+            },
+            {
+              "name": "宁波东力 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002164/history/"
+            },
+            {
+              "name": "斯菱智驱 · 日线",
+              "url": "https://stockanalysis.com/quote/she/301550/history/"
+            },
+            {
+              "name": "福赛科技 · 日线",
+              "url": "https://stockanalysis.com/quote/she/301529/history/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2027-01-01 21:42",
+  "generatedAt": "2027-01-01 21:42"
+}
