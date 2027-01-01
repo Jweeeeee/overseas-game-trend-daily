@@ -1,0 +1,252 @@
+{
+  "issue": "2027-01-01-evening",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "元旦休市，A股1月4日复市。江波龙下周看电脑厂会不会采用新内存，巨人网络今晚等第二晚付费排名，油价冲高还缺装运下降的证据。股价截至12月31日收盘，量能与此前五个交易日均量比较，时间除注明外均为北京时间。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "江波龙｜芯片出口创新高，内存合约价却跌了近一成",
+          "summary": "1月1日10:00，韩国公布12月半导体出口额744.5亿美元，同比增258.5%，其中有年末集中出货。但12月一款常用内存芯片（DDR5 16Gb）的合约价却从11月的51美元降至46美元。两组数字的产品范围和比较时间不同。",
+          "chain": "江波龙先买芯片，再制成内存条卖给电脑厂。新品能让轻薄电脑兼顾省电和可升级。若整机厂愿意批量采购，产品有机会靠设计赚钱；若旧库存进价高、成品先降价，利润反而会受挤压。",
+          "valuation": "12月31日，江波龙和佰维存储按近12个月盈利计算的市盈率分别为4.72倍、6.54倍。假设股价不变，江波龙盈利若回落三成，市盈率就升到6.74倍，折价消失。这是压力测试。",
+          "sentiment": "12月21日江波龙发布新品，次日跌5.43%。31日江波龙、佰维分别涨1.22%、1.75%，成交量仅为均量的0.86、0.91倍，近5日仍跌4.98%、7.42%。两家一起反弹，尚未见放量。",
+          "trigger": "1月4日先看两家能否放量回到12月29日收盘价上方（江波龙169.31元、佰维123.20元）。拉斯维加斯消费电子展当地1月6日开幕，1月7日早上重点找采用这款内存的电脑型号、客户和开售日。仅有展品，维持观察。",
+          "invalid": "若电脑厂继续压低内存配置，或成品价格下跌快于采购成本回落，低市盈率就可能只反映前期利润偏高。韩国出口额无法证明这两家拿到了订单。",
+          "sources": [
+            {
+              "name": "韩国产业通商部 · 12月出口及存储合约价",
+              "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3#page=9"
+            },
+            {
+              "name": "江波龙 · 新品规格与参展安排",
+              "url": "https://cn.longsys.com/about/news/21243.html"
+            },
+            {
+              "name": "江波龙 · 半年报的库存风险说明",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-11/1225467150.PDF#page=41"
+            },
+            {
+              "name": "TrendForce · 12月29日存储价格展望",
+              "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+            },
+            {
+              "name": "Stock Analysis · 江波龙日线",
+              "url": "https://stockanalysis.com/quote/she/301308/history/"
+            },
+            {
+              "name": "Stock Analysis · 江波龙估值",
+              "url": "https://stockanalysis.com/quote/she/301308/statistics/"
+            },
+            {
+              "name": "Stock Analysis · 佰维存储日线",
+              "url": "https://stockanalysis.com/quote/sha/688525/history/"
+            },
+            {
+              "name": "Stock Analysis · 佰维存储估值",
+              "url": "https://stockanalysis.com/quote/sha/688525/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "江波龙",
+              "code": "301308.SZ",
+              "product": "LPDIMM 可插拔低功耗内存条",
+              "business": "给笔记本、迷你电脑等设备做内存和存储产品。",
+              "impact": "公司称同容量新品综合成本可降逾两成，能留多少利润取决于量产和客户议价。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "江波龙 · 新品规格与参展安排",
+                  "url": "https://cn.longsys.com/about/news/21243.html"
+                },
+                {
+                  "name": "江波龙 · 半年报的库存风险说明",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-11/1225467150.PDF#page=41"
+                }
+              ]
+            },
+            {
+              "name": "佰维存储",
+              "code": "688525.SH",
+              "product": "AI眼镜和智能手表里的微型存储芯片 ePOP",
+              "business": "把内存和闪存装进很小的封装，节省眼镜和手表内部空间。",
+              "impact": "科创板同行对照。穿戴设备销量会影响需求，不能把江波龙参展算成佰维的新订单。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "佰维存储 · 半年报中的穿戴产品",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497235.PDF#page=11"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "巨人网络｜同是下午四点半，畅销榜从第11退到第18",
+          "summary": "《超自然行动组》中国区苹果游戏畅销榜昨天16:39和今早07:32均排第11，今天16:36降至第18，免费榜同期排第20。付费排名走弱，先从机会降到观察，等第二晚结果。",
+          "chain": "跨年外观靠玩家充值变现，登录奖励则可以免费领。充值回馈还计入12月25日至30日的消费。免费榜靠前不能证明新玩家愿意付钱，畅销榜下滑也可能是其他游戏冲得更快。",
+          "valuation": "12月31日，巨人和恺英网络的近12个月市盈率分别为11.41倍和14.20倍。巨人第三季度扣除非经常性损益后利润同比增27%，低于前三季度累计的109%。维持折价判断，暂不因跨年活动上调盈利预期。",
+          "sentiment": "活动前晚第45，首晚第10，今天下午第18，仍明显好于活动前。近5日巨人涨0.36%，恺英涨0.82%，节前最后一天成交量分别为均量的1.23、1.08倍，今天没有新的股价反馈。",
+          "trigger": "今晚20:30左右与昨晚20:29同榜比较。回到前十附近才支持首日热度延续；若仍在十几名，只能确认相对活动前有改善。1月4日开盘前再看假期末排名。",
+          "invalid": "若今晚退到第45名或更后，连续两晚优于活动前的条件落空。即使守住前十，仍缺安卓和抖音实际收入，不能据此估算全渠道流水。",
+          "sources": [
+            {
+              "name": "苹果 · 中国区游戏畅销榜（动态）",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "苹果 · 中国区游戏免费榜（动态）",
+              "url": "https://itunes.apple.com/cn/rss/topfreeapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "12月31日晚间记录",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-31-evening-update.json"
+            },
+            {
+              "name": "巨人网络 · 三季度经营数据",
+              "url": "https://www.hngiant.com/news/006-1793-005bd-278196.html"
+            },
+            {
+              "name": "Stock Analysis · 巨人网络日线",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "Stock Analysis · 巨人网络估值",
+              "url": "https://stockanalysis.com/quote/she/002558/statistics/"
+            },
+            {
+              "name": "Stock Analysis · 恺英网络日线",
+              "url": "https://stockanalysis.com/quote/she/002517/history/"
+            },
+            {
+              "name": "Stock Analysis · 恺英网络估值",
+              "url": "https://stockanalysis.com/quote/she/002517/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》",
+              "business": "多人组队探险游戏，玩家可以给角色买新装扮。",
+              "impact": "「埃及女王」外观是本轮付费观察点，活动能否延长消费高峰还有待确认。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "游戏公告 · 跨年外观与免费奖励",
+                  "url": "https://www.chaoziran.com/news/963"
+                },
+                {
+                  "name": "游戏公告 · 充值累计规则",
+                  "url": "https://www.chaoziran.com/news/945"
+                }
+              ]
+            },
+            {
+              "name": "恺英网络",
+              "code": "002517.SZ",
+              "product": "《蓝月传奇》《全民奇迹》",
+              "business": "开发和运营网络游戏，靠持续更新吸引玩家付费。",
+              "impact": "用来判断同期游戏股是否一起走强，未见其参与这次活动。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "恺英网络 · 公司与产品",
+                  "url": "https://www.kingnet.com/about/company"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "原油｜布伦特单日涨了7%，却只比海油前三季的油价基准高1.7%",
+          "summary": "布伦特3月合约12月31日结算涨7.13%，报每桶90.33美元。中国海油前三季度报告列出的布伦特均价是88.86美元，公司实际卖价还低于这一基准。单日跳涨不足以证明全年盈利会再上一个台阶。",
+          "chain": "炼厂向产油商买原油。中国海油主要看卖油的实际价格，前三季度平均卖到每桶86.32美元。中国石油还经营炼厂，若成品油售价跟不上原油成本，炼油利润可能抵消部分开采收益。",
+          "valuation": "按12月31日A股收盘价与三季度末每股净资产比较，中国海油市净率1.78倍，中国石油1.28倍。海油的油价敏感度更直接，但每元净资产的市场报价也高约39%。",
+          "sentiment": "节前5日中国海油涨4.44%，中国石油涨3.52%。31日两家成交量为均量的1.36、1.26倍，股价却一涨0.99%、一跌0.54%。海外结算在A股收盘后，不能算成A股已对当晚涨幅作出反应。",
+          "trigger": "1月1日据报道，特朗普称对伊朗暂无紧迫行动计划。1月4日先看布伦特能否守住90美元，再查油轮装运是否确实减少。1月6日23:30按美国能源信息署常规日程看库存与进口，区分供给减少和炼厂需求变化。",
+          "invalid": "若装运正常、油价回落至此前均价附近，持续短缺的推断就缺乏支持。反过来，若出口连续受阻且现货同步走强，才有理由重新评估产油商盈利。",
+          "sources": [
+            {
+              "name": "新华社 · 油价结算",
+              "url": "https://www.news.cn/20270101/854a5ec0699f48778a7efc80550ef536/c.html"
+            },
+            {
+              "name": "格隆汇 · 1月1日美方表态",
+              "url": "https://www.gelonghui.com/live/2838962"
+            },
+            {
+              "name": "美国能源信息署 · 库存周报时间",
+              "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+            },
+            {
+              "name": "中国海油 · 2026年三季报",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10002078&gather=1&id=12684727"
+            },
+            {
+              "name": "中财网 · 中国海油估值",
+              "url": "https://quote.cfi.cn/quote.aspx?actstockid=154420"
+            },
+            {
+              "name": "中财网 · 中国石油估值",
+              "url": "https://quote.cfi.cn/quote.aspx?client=pc&lm=outline&stockid=8741"
+            },
+            {
+              "name": "Stock Analysis · 中国海油日线",
+              "url": "https://stockanalysis.com/quote/sha/600938/history/"
+            },
+            {
+              "name": "Stock Analysis · 中国石油日线",
+              "url": "https://stockanalysis.com/quote/sha/601857/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "中国海油",
+              "code": "600938.SH",
+              "product": "渤海垦利10-2等油田",
+              "business": "在海上开采原油和天然气，向下游出售。",
+              "impact": "销售均价持续提高、产量稳定且成本可控，利润才可能持续增长。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中国海油 · 2026年三季报",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10002078&gather=1&id=12684727"
+                }
+              ]
+            },
+            {
+              "name": "中国石油",
+              "code": "601857.SH",
+              "product": "原油、汽油和柴油",
+              "business": "既开采油气，也把原油炼成汽柴油等产品销售。",
+              "impact": "应同时看上游卖油收入和炼厂每桶加工利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中国石油 · 2026年三季报",
+                  "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12673394&stockid=601857"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2027-01-01 17:42",
+  "generatedAt": "2027-01-01 17:42"
+}
