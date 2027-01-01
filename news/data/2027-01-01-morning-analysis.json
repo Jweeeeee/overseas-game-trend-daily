@@ -1,0 +1,240 @@
+{
+  "issue": "2027-01-01-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "note": "元旦休市，A股1月4日复市。假期最值得跟的是《超自然行动组》第二晚还能不能维持畅销排名。算力看交付，网安看订单。两家科创板公司仅作行业观察。下文成交量均与此前五个交易日均量比较，时间均为北京时间。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "巨人网络｜跨年夜冲到第10，元旦早上还在第11",
+          "summary": "《超自然行动组》中国区苹果游戏畅销榜今早07:32排第11，较昨天早上第16又进了5位。首夜热度延续到早晨，今晚才是第二关。",
+          "chain": "12月31日上线「埃及女王」外观，玩家为装扮和活动奖励充值，巨人从游戏运营中获得收入。活动计入此前部分充值，苹果榜也看不到安卓和抖音，不能把名次换算成新增利润。",
+          "valuation": "12月31日收盘，巨人过去12个月市盈率11.41倍，恺英网络14.20倍。若股价不变、巨人盈利减少两成，市盈率就会升至14.26倍，折价基本消失。这是压力测试，关键在游戏能否持续赚钱。",
+          "sentiment": "12月30日晚第45，31日16:39第11、20:29第10。巨人31日收19.34元，涨2.22%，成交量为1.23倍。近5日仅涨0.36%，落后恺英的0.82%，股价反应暂比榜单温和。",
+          "trigger": "今晚20:30左右再看同一榜单。若仍在前十附近，说明付费热度跨过了首日。1月4日09:15前复查假期末排名，看跨年活动的热度能否延续。",
+          "invalid": "退回第45名或更后，两晚都优于活动前的条件落空。即使排在第40至44名，也只能算微弱改善，不能据此上调盈利预期。",
+          "sources": [
+            {
+              "name": "苹果中国区游戏畅销榜 · 滚动更新",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "12月31日夜间榜单记录",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2026-12-31-evening-update.json"
+            },
+            {
+              "name": "深交所 · 休市安排",
+              "url": "https://www.szse.cn/disclosure/notice/t20261223_624535.html"
+            },
+            {
+              "name": "巨人网络 · 三季度经营情况",
+              "url": "https://www.hngiant.com/news/006-1793-005bd-278196.html"
+            },
+            {
+              "name": "Stock Analysis · 巨人网络日线",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "Stock Analysis · 巨人网络估值",
+              "url": "https://stockanalysis.com/quote/she/002558/statistics/"
+            },
+            {
+              "name": "Stock Analysis · 恺英网络日线",
+              "url": "https://stockanalysis.com/quote/she/002517/history/"
+            },
+            {
+              "name": "Stock Analysis · 恺英网络估值",
+              "url": "https://stockanalysis.com/quote/she/002517/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》",
+              "business": "多人组队探险游戏，玩家可付费购买角色外观等内容。",
+              "impact": "活动直接影响游戏流水，扣除渠道分成等成本后才可能贡献利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "游戏官网 · 活动说明",
+                  "url": "https://www.chaoziran.com/news/963"
+                },
+                {
+                  "name": "游戏官网 · 充值规则",
+                  "url": "https://www.chaoziran.com/news/945"
+                }
+              ]
+            },
+            {
+              "name": "恺英网络",
+              "code": "002517.SZ",
+              "product": "传奇类游戏",
+              "business": "研发和运营网络游戏，也依赖玩家持续付费。",
+              "impact": "用作游戏公司估值和股价的对照，不参与这次活动分成。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "恺英网络 · 三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225634330.PDF#page=6"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "开普云｜4.18亿元两份合同，买家只有一家",
+          "summary": "12月31日17:40已有报道。两份合同都来自同一家央企运营商，过去三个会计年度双方没有其他交易。要看软件占多少、整单能赚多少。",
+          "chain": "运营商向开普云北京子公司采购服务器和推理缓存软件，后者让模型重复使用已算过的上下文。合同含税约4.18亿元，最终按实际验收数量结算，软件占比未明。",
+          "valuation": "开普云前三季度营收约1.96亿元，归母亏损约2707万元。12月31日市值相当于过去12个月营收的11.16倍，服务器厂商浪潮信息为0.39倍。业务构成不同，若主要卖硬件，高估值就更难靠利润支撑。",
+          "sentiment": "12月31日收盘时，开普云涨8.03%至64.28元，成交量为2.42倍。浪潮信息也涨4.11%。行业当天已走强，不能用收盘前的上涨证明市场认可盘后合同。",
+          "trigger": "1月4日先看开普云相对服务器同行能否继续走强。后续查交付验收、软件收入占比和回款，若毛利和经营现金流一起改善，再上调判断。",
+          "invalid": "若销量主要来自低毛利设备，或迟迟未验收、应收款增加却没有现金回流，即便收入增长也难证明这笔生意赚钱。",
+          "sources": [
+            {
+              "name": "开普云 · 重大合同公告",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80595678&gather=1&id=12798264"
+            },
+            {
+              "name": "12月31日盘后报道",
+              "url": "https://finance.eastmoney.com/a/202612313969281380.html"
+            },
+            {
+              "name": "开普云 · 三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643710.PDF"
+            },
+            {
+              "name": "Stock Analysis · 开普云日线",
+              "url": "https://stockanalysis.com/quote/sha/688228/history/"
+            },
+            {
+              "name": "Stock Analysis · 开普云估值",
+              "url": "https://stockanalysis.com/quote/sha/688228/statistics/"
+            },
+            {
+              "name": "Stock Analysis · 浪潮信息日线",
+              "url": "https://stockanalysis.com/quote/she/000977/history/"
+            },
+            {
+              "name": "Stock Analysis · 浪潮信息估值",
+              "url": "https://stockanalysis.com/quote/she/000977/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "开普云",
+              "code": "688228.SH",
+              "product": "服务器、推理上下文缓存软件",
+              "business": "全资子公司北京开普云信息科技有限公司负责向运营商供货。",
+              "impact": "能拿到多少收入取决于验收，最终利润还受硬件采购成本影响。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "开普云 · 合同披露",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80595678&gather=1&id=12798264"
+                }
+              ]
+            },
+            {
+              "name": "浪潮信息",
+              "code": "000977.SZ",
+              "product": "元脑服务器",
+              "business": "为数据中心等客户提供服务器和计算设备。",
+              "impact": "用于比较硬件业务的估值，未见该合同披露其为供货商。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "浪潮信息 · 半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225530925.PDF#page=9"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "网络安全｜五天涨了近五至六成，厂商却在提示收入有限",
+          "summary": "天融信先披露AI安全业务尚未形成大规模收入。12月31日17:48，奇安信也被报道提示相关收入占比较小，新增订单仍不确定。两家公司给出了相似的风险提示。",
+          "chain": "企业有安全顾虑，先要批预算、选产品、签合同，再由厂商部署并验收。即使客户已安装防火墙或电脑防护软件，也可能只升级旧产品，不另付费。",
+          "valuation": "截至12月31日，两家过去12个月净利润均为负。奇安信市值相当于同期收入的8.48倍，天融信为6.03倍。奇安信溢价更高，现有披露还不能证明新业务能填平亏损。",
+          "sentiment": "奇安信收47.45元，近5日涨59.17%，当日成交量为1.57倍。天融信收11.47元，近5日涨48.96%，量为1.62倍。题材热度已经明显反映在股价里。",
+          "trigger": "1月4日对照两家节前收盘价。若一强一弱，先看作板块分化。更关键的是能否查到单独收费的AI安全合同、付费客户数和续费金额。",
+          "invalid": "若后续披露多家客户持续付费、回款和毛利同步增长，就要修正「情绪先行」的判断。单次产品发布或股价再涨都不够。",
+          "sources": [
+            {
+              "name": "奇安信 · 异动公告",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80569684&gather=1&id=12798898"
+            },
+            {
+              "name": "12月31日盘后报道",
+              "url": "https://finance.eastmoney.com/a/202612313969295332.html"
+            },
+            {
+              "name": "天融信 · 深交所异动公告",
+              "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-12-30/224e0459-d5bd-4217-b846-9af00db4fe9f.PDF#page=1"
+            },
+            {
+              "name": "Stock Analysis · 奇安信日线",
+              "url": "https://stockanalysis.com/quote/sha/688561/history/"
+            },
+            {
+              "name": "Stock Analysis · 奇安信估值",
+              "url": "https://stockanalysis.com/quote/sha/688561/statistics/"
+            },
+            {
+              "name": "Stock Analysis · 天融信日线",
+              "url": "https://stockanalysis.com/quote/she/002212/history/"
+            },
+            {
+              "name": "Stock Analysis · 天融信估值",
+              "url": "https://stockanalysis.com/quote/she/002212/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "奇安信",
+              "code": "688561.SH",
+              "product": "天擎终端安全管理系统",
+              "business": "帮助企业集中管理电脑安全，发现和处理威胁。",
+              "impact": "现有客户是潜在买家，尚需区分新付费与原有服务升级。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "奇安信 · 终端安全产品",
+                  "url": "https://www.qianxin.com/product/detail/pid/330"
+                }
+              ]
+            },
+            {
+              "name": "天融信",
+              "code": "002212.SZ",
+              "product": "下一代防火墙",
+              "business": "在企业网络入口识别并拦截异常访问。",
+              "impact": "已有设备可以升级，但新功能是否带来额外收入需看采购合同。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "天融信 · 半年报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225526245.PDF#page=10"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cutoff": "2027-01-01 08:38",
+  "generatedAt": "2027-01-01 08:38"
+}
