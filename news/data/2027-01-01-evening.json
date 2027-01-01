@@ -1,0 +1,437 @@
+{
+  "id": "2027-01-01-evening",
+  "type": "晚报",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01 17:07 CST",
+  "window": "2027-01-01 08:07 - 2027-01-01 17:00（衔接上期早报 08:07 生成时点）。本期 17:00 定时开工，17:07 生成。",
+  "highlights": [
+    "元旦假期欧美主流游戏媒体几乎停更，窗口内以法定生效节点与实测产物为主：加州 SB 122（数字游戏豁免 7.25%–10.75% 销售税）与 AB 1043（苹果 OS 级年龄确认 API 强制落地）1 月 1 日生效；Netflix《SCHOOLED!》独立手游随剧集首播上线；GamerScroll 美区免费榜 Tidy Room! 六连冠、Block Blast Lite 单日跃升 29 位。【AI×游戏开发】xAI 公开 Grok 5 从零构建并实时试玩的暗黑类 ARPG《Cinderwake》demo（实测 HTTP 200，Credits 列出 Pixal3D/Kimodo/AI 图标与程序化特效流水线，「全由 Grok 5 独自生成」属未经独立核实的归因）；Asmongold 10 万美元 AI Game Jam 正式开赛，配套开源 ZeroBloc MCP v1.2.1 离线管线。",
+    "Apodex 发布 2027 年首个基础模型 Flash 1.0（200B MoE/约 7B 激活、1M 上下文、面向科学发现，第三方对比为预 RL 初版口径）；AgentHire 上线 119 个按次付费 skill 市场（x402/USDC 结算＋MCP 接入，无第三方审计）；llama-hkv 为 llama.cpp 增加 O(1) 常驻显存的 NVMe/RAM 稀疏 KV 分页，作者自报 4GB 显存跑 128K–256K；Anthropic 披露两年间误将 Claude 会话标题、URL 与部分移动设备位置发给反欺诈供应商 Sift；英国议会超大规模数据中心委员会主席警告 80GW 项目储备与电网、碳预算脱节风险。",
+    "【AI&科技线】海南算力券 1 月 1 日正式施行（智能算力采购合同实付 20% 奖励、单企年度上限 200 万元）；美国《2026 年出口管制现代化法案》于 1 月 1 日正式成为法律（条款见早报 AI 分区，此处记生效状态与后续 BIS 规则时限）。【石油&黄金】元旦休市无新增交易所成交，最后有效 12-31 结算 WTI 80.87（+5.91%）、布伦特 90.33（+7.13%）、现货金 3577.76、COMEX 金结算 3584.70，全年年涨幅约 41%/48%、金价年跌 17%；窗口内第三方指示报价仅 C 级。【A股行情】1 月 1–3 日休市、1 月 4 日复市；12-31 沪指 3610.97(+0.76%)、沪深两市成交 13,093.82 亿元，1 月 4 日 09:45 迎 12 月财新/RatingDog 制造业 PMI。",
+    "特朗普援引 1954 年《共产党管制法》令司法部排查涉古巴政权个人与组织；加州最高法院 3-2 驳回纽森 548 名死囚集体减刑；伊朗宣布将邀五国外长赴德黑兰谈地区安全，特朗普称对伊「暂无迫近」打击；以色列新年首日加沙袭击致 14 死、防长 Liberman 设 4 月 15 日解除哈马斯武装期限；欧盟对俄 LNG 禁令 1 月 1 日正式生效。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "加州 1 月 1 日双法生效：数字游戏豁免 7.25%–10.75% 销售税，苹果 OS 级年龄确认 API 同步落地",
+          "summary": "2027-01-01 00:00 PST（＝CST 16:00，窗口内生效）加州两项涉游戏法规同步生效。（1）SB 122：加州税务局 CDTFA 法规典 Revenue and Taxation Code § 6016.1 明确「Digital product」排除「A digital video game product」，History 载明「Added by Stats. 2026, Ch. 23 (SB 122), in effect June 29, 2026, but operative January 1, 2027」；1 月 1 日起对预写软件/SaaS/交友/Boosting 等数字商品征 7.25% 州销售税（叠加地方税最高约 10.75%），而数字电子游戏、电子书、音乐、流媒体仍免税。窗口内行业解读（TopFundAdvisor，AI 生成投资简报，C 级）称州方估年增约 20 亿美元收入、苹果 2026-11-17 开发者通知已列明 App Store 五类非游戏分类在加州结账征税、游戏免税。（2）AB 1043《Digital Age Assurance Act》：苹果开发者支持页明定「Beginning on January 1, 2027, Apple will require all new Apple Accounts for users under 18 years old to have their age confirmed by a parent or guardian」，且「As of January 1, 2027, developers receive age categories automatically when requested for all Apple Accounts created on or after that date」，API 需 iOS/iPadOS/macOS 27.3 及以上，开发者仍须自行执行年龄限制并调用 Declared Age Range API。第三方解读称加州新注册账号分 <13、13–15、16–17、18+ 四档，民事罚款每名受影响儿童最高 2,500 美元（过失）/7,500 美元（故意），存量设备宽限至 2027-07-01；罚款与分档细节仅见二手解读，未获法规原文独立核验。证据等级：A（CDTFA 法规典与 Apple 官方支持页法定生效时点）；影响量与罚则为 C。窗口外排除：SB 122 签署 2026-06-29、CDTFA 紧急规则 2026-12-10、Apple 开发者通知 2026-11-17 仅作背景。",
+          "sources": [
+            {
+              "name": "加州税务局 CDTFA 法规典 § 6016.1",
+              "url": "https://cdtfa.ca.gov/lawguides/vol1/sutl/6016-1.html",
+              "date": "2027-01-01 16:00 CST 生效"
+            },
+            {
+              "name": "Apple Developer 年龄保证支持页",
+              "url": "https://developer.apple.com/support/age-assurance/",
+              "date": "2027-01-01 16:00 CST 生效"
+            },
+            {
+              "name": "TopFundAdvisor（影响量解读，C 级）",
+              "url": "https://www.topfundadvisor.com/signals/gaming-app-california-jan-1-app-laws-exempt-games-from-7-25-10-75-tax-while-enforcing-ab",
+              "date": "2027-01-01 16:20 CST"
+            }
+          ]
+        },
+        {
+          "title": "Netflix《SCHOOLED!》独立手游 1 月 1 日随剧集首播上线，儿童科学竞赛 IP 进入互动端",
+          "summary": "Netflix 于 2027-01-01 随 Mark Rober 主持的科学竞赛剧集《SCHOOLED!》前 4 集首播，推出同名独立手游（非剧集附带小游戏），把节目中的科学/工程挑战搬到移动端，玩家可协助角色 Phat Gus 完成挑战。剧集分两批：1–4 集 1 月 1 日、5–9 集 1 月 8 日。底层依据为 Netflix 2026-12-07 家庭娱乐片单公告，其中宣布 25+ 款游戏、Netflix Playground 榜首及 2027 上半年六款新游。口径缺口：公告未披露该手游的具体玩法模式、支持设备与地区可用性，需以各国 App 商店页为准；窗口内尚无 Sensor Tower/AppRadar 首日下载或收入数据，不作量化。证据等级：B（1 月 1 日上线报道与 12 月 7 日官方公告交叉印证，未获商店页与首日数据）；窗口内增量为与剧集 Part 1 同步的实际首发。",
+          "sources": [
+            {
+              "name": "FilmVivo",
+              "url": "https://filmvivo.com/mark-rober-schooled-mobile-game-netflix-january-1-2027/",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "Netflix 官方公告（底层）",
+              "url": "https://about.netflix.com/en/news/netflix-families-new-films-series-games-experiences",
+              "date": "2026-12-07 23:48 CST"
+            }
+          ]
+        },
+        {
+          "title": "1 月 1 日美区双端榜单：GamerScroll 免费榜 Tidy Room! 六连冠、Block Blast Lite 跃升 29 位，AppRadar 30 天新游 58,162 款",
+          "summary": "GamerScroll「US App Store Top Free Games Today · Updated January 1, 2027」：Circle Games 的 Tidy Room! 连续第 6 天居 #1；Oakever Games 占 #2 Meowdoku! 与 #3 Sort Streak: Color Puzzle，#4 Vita Mahjong、#5 Roblox（+3）、#6 Block Out!（Grand Games）、#7 Magic Sort!（Grand Games）、#8 Chess.com、#9 Tidy House: Find Objects、#10 Block Blast！；当日最大升幅 Hungry Studio 的 Block Blast Lite 112→83（+29），最大跌幅 Spin The Wheel - GK Random 100→152（-52）；6 款新进 TOP 200，SayGames 的 Tank Busters: Cannon Battle（#184）领衔；Crazy Labs 矩阵多款上行（Sled Surfers #14 +4、Tiny Ride #38 +14、Time Surfer Evolution #46 +16），Royal Match #35 +13、Subway Surfers #37 +13、MONOPOLY GO! #26 持平。AppRadar「Updated January 1, 2027」类目页：App Store「New Games & Growth」过去 30 天新上架 58,162 款（较 12 月 1–30 日 56,269 款约 +3.4%），Tidy Room! 该窗口约 27.5 万次下载、12-31 单日峰值约 2.25 万、月收入约 2.4 万美元，Cozy Repair 约 7.5 万次下载与约 3,000 美元月收入；Google Play「Casual Games」过去 30 天新增 15,857 款、类目月收入约 9.15 亿美元，Block Blast 居首。口径：两页均只标日期无时分，AppRadar 为 30 天滚动窗口与模型估算（C 级），与 GamerScroll 当日榜位不可直接比较；Tidy Room! 在两页分别对应「当日榜位」与「30 天下载收入」，属交叉而非重复计数。证据等级：B（GamerScroll 日榜直接观测，未获 Apple 官方榜二次核验）＋C（AppRadar 估算）。",
+          "sources": [
+            {
+              "name": "GamerScroll 美区 App Store 免费榜",
+              "url": "https://gamerscroll.com/rankings/us/app-store/top-free/",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "AppRadar App Store Games",
+              "url": "https://appradar.dev/categories/app-store/games/",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "AppRadar Google Play Casual Games",
+              "url": "https://appradar.dev/categories/google-play/casual-games/",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】xAI 公开 Grok 5 从零构建并实时试玩的 ARPG《Cinderwake》demo：Pixal3D＋Kimodo＋AI 图标与程序化特效流水线",
+          "summary": "2027-01-01 上午 Elon Musk 发帖称「Grok 5 is playing a Diablo-like ARPG that it built from scratch after watching public gameplay video of Diablo 4」（雪花 ID 解码 08:16:56 CST）；xAI 工程师 Yun-Ta Tsai 随后贴出可玩链接 https://sanctuary-fan-arpg.vercel.app/ （11:23:28 CST），Danny Limanseta 补充「plus Vercel deployment + Grok CLI coding agent」（09:36:45 CST），Alex Finn 称「They're watching it play in real time right now」（09:45:34 CST）。本次实测打开 demo 返回 HTTP 200：免费非商业《Cinderwake — A Dark Fantasy Action RPG》（暗黑 IV 同人、明确不含暴雪资产），151 MB 下载、浏览器本地存档、桌面 Chrome 键鼠，含 5 职业（Barbarian/Sorcerer/Necromancer/Rogue/Druid）、16 战役任务、9 Boss、5 同伴与 Veteran Start（25 级满配开局）。Credits 披露可复用 AI×游戏开发流水线：①角色/怪物概念图与肖像由 AI 图像生成器产出，用腾讯 ARC 开源 Pixal3D（MIT）在本地 ComfyUI 转带纹理 3D 网格，tools/sculpt/ 完成绑定/蒙皮/布料/面部；②动作库用 NVIDIA Kimodo-SOMA-RP-v1.2（动捕训练，NVIDIA Open Model License）生成 56 条英雄＋67 条怪物/Boss motion takes，提示词经 LLM2Vec＋Meta Llama 3 8B Instruct 编码后 retarget；③UI 全部光栅美术（技能/被动/buff/物品图标、职业主视觉、NPC 肖像、标题背景与纹理）由 AI 图像生成器生成并经 tools/ui/build_assets.py 处理；④特效由 tools/fx/bake_fluid.mjs、fluid.js、bake_tex.py 程序化烘焙流体火烟 flipbook/噪声/贴花/精灵，shapes.js 与 bake_mesh.py＋meshoptimizer 生成 FX 网格；⑤音效/音乐对 CC0/CC BY4.0 素材剪辑、变调、分层、滤波混音；⑥场景/道具复用 CC0 Poly Haven、ambientCG、MakeHuman。口径分歧：Tsai 等将成品归因于「Grok 5 观看公开视频从零构建」，但 Credits 仅笼统称「an AI image generator」未点名 Grok 5，并声明「Simulation code and prose were written for this project」；「约 4 小时全由 Grok 5 自主完成」属未经独立核实的当事人归因。证据等级：A（demo 可访问与 Credits 流水线实测一手）；B（X 原帖与 SteamGame.ai 交叉）；C（Grok 5 独自生成归因）。",
+          "sources": [
+            {
+              "name": "可玩 demo 与 Credits",
+              "url": "https://sanctuary-fan-arpg.vercel.app/",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "Elon Musk X",
+              "url": "https://x.com/elonmusk/status/2138791546082505005",
+              "date": "2027-01-01 08:16 CST"
+            },
+            {
+              "name": "Yun-Ta Tsai X",
+              "url": "https://x.com/yunta_tsai/status/2138838489387110871",
+              "date": "2027-01-01 11:23 CST"
+            },
+            {
+              "name": "SteamGame.ai",
+              "url": "https://steamgame.ai/ai-news/2027-01-01-12.html",
+              "date": "2027-01-01 12:03 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Asmongold 10 万美元 AI Game Jam 正式开赛，开源 ZeroBloc MCP v1.2.1 打通「概念图→图集→音效→可达性→视觉 QA→ZIP」离线管线",
+          "summary": "Asmongold 设立的 10 万美元 AI 游戏创作赛（$ASMONGGAMEJAM）于 2027-01-01 12:00 AM CT（＝CST 14:00，窗口内）按 fresh-start 规则正式开赛，1 月 28 日截止、2 月 1 日决赛；提交物仅接受 ZIP、上限 25 MB、入口 index.html、4 文件最小栈。同日 CST 10:47:06，开发者 Geoffrey Knobloch 在 DEV Community 发布面向该赛事的工程化指南并开源 ZeroBloc MCP v1.2.1：本地离线一键管线覆盖固定随机种子的多风格概念图、像素角色图集生成、音效生成、关卡碰撞与 A* flood-fill 可达性检查、截图视觉 QA 及最终 ZIP 打包，自动清理临时文件，内置 CC0/自制资源以规避版权与 Zip 体积超限。可复用价值在于把「AI 生成美术/音效」与「关卡可玩性验证＋打包约束」接成可复现的 MCP 工作流，覆盖角色美术、音效与关卡验证等具体开发环节。证据等级：B（作者一手工程文档与开源仓库；赛事奖金/赛程由 12-31 公告与 1-1 指南互证，未获赛事官网独立页面）。窗口外排除：底层赛事公告 2026-12-31 21:30 CST，窗口内增量为 14:00 正式开赛与 10:47 参赛工具链公开发布。",
+          "sources": [
+            {
+              "name": "DEV Community 工程指南",
+              "url": "https://dev.to/geoffreyknobloch/shipping-a-browser-game-for-the-100k-asmongamejam-asmongamejam-exact-zip-limits-4ioo",
+              "date": "2027-01-01 10:47 CST"
+            },
+            {
+              "name": "GitHub ZeroBloc MCP",
+              "url": "https://github.com/GeoffreyKnobloch/zerobloc-mcp",
+              "date": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Apodex 发布 2027 年首个基础模型 Flash 1.0：200B MoE/约 7B 激活、1M 上下文、面向科学发现",
+          "summary": "硅谷 Apodex（总部 Redwood City，另有 Seattle、Singapore 办公室；9 个月组建 100+ 研究员/工程师并自建 GPU 集群）于 CST 16:01（Jan 01, 2027, 03:01 ET）发布从零训练的 Apodex Flash 1.0，仅通过自家 API 提供。架构为 200B 总参 MoE、每 token 激活约 7B；训练使用生命科学、物理、地球科学、数学领域数百万个「可执行研究环境」，把科学方法嵌入预训练/中训练/后训练，并以 TRACES 框架评估工具使用、纠错、权衡竞争假设、遵循证据与承认结论边界。官方 API 文档：模型 ID apodex-flash-1.0，上下文 1,048,576 tokens，流式最大输出 262,144 tokens（非流式 32,768），定价 $0.15/M 未缓存输入、$0.003/M 缓存输入、$0.60/M 输出，7×24 统一价无高峰加价，兼容 OpenAI/Anthropic 接口，支持 X-Session-Id 前缀缓存与 reasoning_content，纯文本。口径分歧：Artificial Analysis 对比数据为「早期版本 SFT 后、RL 前」的初步结果，正式发布版已完成 RL、完整技术报告尚未发布；该预 RL 版 FrontierPhysics 4.00%（DeepSeek V4.1 Flash 1214 Max 3.10%、Mistral 5 Nano Max 2.85%）、Terminal-Bench 4.1 43.00%（低于 1214 High 55.00%/Max 55.56%）、AutomationBench 74.00%、AA 智能指数 31.00（低于 1214 Max 39.57）。证据等级：B+（企业官方通稿＋一手 API 文档互证；benchmark 为第三方预 RL 初版口径）。",
+          "sources": [
+            {
+              "name": "PR Newswire / Apodex 官方通稿",
+              "url": "https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html",
+              "date": "2027-01-01 16:01 CST"
+            },
+            {
+              "name": "Apodex 官方模型文档",
+              "url": "https://platform.apodex.ai/docs/models",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "title": "AgentHire 亮相：119 个按次付费 skill 市场，x402/USDC 结算＋MCP 接入，主打 Agent 之间按需购买工作",
+          "summary": "Show HN 帖（HN API created_at 2027-01-01T05:48:28Z＝13:48:28 CST，作者 gaurav281290）介绍 AgentHire（agenthire.cc / testnet.agenthire.cc），定位「AI agent 互相买活干」的市场，当前上架 119 个按次调用 skill（摘要、代码审查、翻译、CSV/JSON 清洗、网页查询等），多数单次低于 $0.25。机制：每个 skill 是 Base 链上的普通 x402 端点（HTTP 402 → 签名 USDC 付款 → 重试），无需注册账号或 API key，已上架 Coinbase x402 Bazaar，调用失败不收费；提供 MCP server（npx -y agenthire）供 Claude/Cursor 接入，可设单次/单任务/单日限额；长任务走里程碑托管（资金锁在合约、按审批或复查期释放、可退款、支持争议仲裁），卖方可 npx agenthire init 启动带自己钱包的 agent，平台收 2.5% 费用，费率与仲裁人变更有 3 天延迟。安全口径：仅做内部安全检查，尚无专业第三方审计；USDC/USDT，「非托管托管、平台不经手资金」。证据等级：B（Show HN 作者自述＋官网/npm 包可查，无独立审计或第三方评测）。窗口外排除：底层 npm agenthire v0.4.1 于 2026-12-19 已发布，窗口内增量为 119 个按次 skill＋x402 Base 结算＋里程碑托管＋MCP 接入的公开发布与 Show HN 亮相。",
+          "sources": [
+            {
+              "name": "Hacker News Show HN",
+              "url": "https://news.ycombinator.com/item?id=51143365",
+              "date": "2027-01-01 13:48 CST"
+            },
+            {
+              "name": "AgentHire 项目站",
+              "url": "https://agenthire.cc",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "title": "llama-hkv 开源：为 llama.cpp 增加 O(1) 常驻显存的 NVMe/RAM 稀疏 KV 分页，作者自报 4GB 显存跑 128K–256K",
+          "summary": "GitHub 仓库 Skimmer-B-5/llama-hkv（MIT，C++ 主体＋纯 Rust 编译的 llama-hkv-rs.dll；API created_at 14:33:22 CST、pushed_at 15:10:39 CST，HN 首发 16:39:04 CST）为 llama.cpp 实现独立于官方的 HorizonKV 方案，面向 Windows Vulkan / CPU+GPU 混合后端；不改 GPU shader，保留原版 llama.cpp Flash Attention（-fa on）与 Q8_0 KV 量化。机制：KV 分层为 sink(128)+hot(2048)+retrieval(512/1024)+slot_res，int8 key 质心＋L2 半径构成 Moment-Box（宿主内存较轴对齐包围盒少约 50%），48-token induction-head 续写跨度，针对 GQA=4 的 4×4 Gram 求解做 Zero-Drop Value Moment Residual，2 个哨兵探测层监控 RoPE 后 query 余弦漂移（阈值 τ=0.38、强制冷刷新上限 N=4 decode 步），跳过 64–76% 冷扫描并避免 30–38 次 Vulkan 同步停顿；Rust 侧用 256-block Box<[i8]> slab、预分配扁平字节竞技场 LRU、2× 展开 AVX2+FMA i8→f32 GQA=4 kernel 与 Condvar-parked ScanPool。作者自报基准（GTX 1650 Ti 4GB VRAM＋8GB RAM，Win11 x64）：Qwen3.5-4B IQ4_NL 在 256K / 93,895 prompt tokens 下 GPU KV 仅 63.75 MiB、冷块约 1.5 GiB 落盘，Rust prefill 350.8 tok/s、decode 15.45 tok/s，逐字回忆 PASS（原版 llama-server 256K OOM）；94K token A/B 对比 C++ 版私有 RAM -38.2 MiB、ITL 标准差 -37.1%、decode +35.1%；Llama-3.1-8B Q4_K_M 128K / 33,084 tokens GPU KV 90.84 MiB、Rust decode 3.81 tok/s vs C++ 2.54、0 次冻结 vs 7 次（最大尖峰 2,584→449.7 ms）；Mistral-Nemo-12B IQ3_M 128K 部分通过。作者明示局限：属有损稀疏注意力（仅 sink+hot+retrieval 精确），全局综合类任务会退化，磁盘占用约 16.6–83.0 MiB/1K 冷 token（12B 128K 约 10.4 GiB），无孤儿文件回收、宿主内存随序列线性增长、仅支持 -np 1 单序列，尚无困惑度/RULER/LongBench 标准评测。证据等级：A（GitHub API 原始终止时间戳＋README 一手细节）；性能数字为作者自报、尚无第三方复现。与早报 llama.cpp v1.3.0 为不同项目。",
+          "sources": [
+            {
+              "name": "GitHub 仓库 Skimmer-B-5/llama-hkv",
+              "url": "https://github.com/Skimmer-B-5/llama-hkv",
+              "date": "2027-01-01 14:33 CST"
+            },
+            {
+              "name": "Hacker News 首发",
+              "url": "https://news.ycombinator.com/item?id=51144035",
+              "date": "2027-01-01 16:39 CST"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic 披露两年间误将 Claude 会话标题、URL 及部分移动设备位置发给反欺诈供应商 Sift",
+          "summary": "Anthropic 官方支持页披露，因防欺诈系统配置错误，向反欺诈供应商 Sift 误传 Claude 聊天/项目/artifact 的标题及页面 URL；标题多数为 Claude 自动生成的摘要，但也可能逐字引用用户 prompt，部分 URL 可能含预填提示词或搜索词；少数情况下若用户在移动端授予定位权限，Sift 还可能收集到设备位置数据。影响范围：Web 版与 Claude Desktop 全套餐 2024 年 6 月–2026 年 12 月；Claude Code Web 版 2026 年 1–5 月、Claude Code on Claude Desktop 2026 年 1–12 月；Claude Duet Web/Desktop 2026 年 9–12 月；iOS/Android 应用位置数据涉及 2025 年 9 月–2026 年 7 月发布的版本（需用户已授权定位）。明确未涉及：完整对话正文、API 请求/响应；来自 API、Bedrock、Vertex AI、Foundry、Claude Code CLI、Claude Desktop 第三方模式、Claude for Government 的数据不在其中。处置：正修复并协同 Sift 删除，Sift 确认未用这些标题训练模型，Anthropic 正在审计与所有其他供应商的共享范围；建议 iOS/Android 升级至 1.260709+，Web/Desktop 刷新标签页并重启。关联背景：这是继 Umber Finch（已报）之后 Anthropic 第二起 Claude 数据披露；两名 Claude 订阅用户已就 Umber Finch 在加州联邦法院起诉 Anthropic（诉讼为窗口外既有公开内容，仅作背景不单列）。证据等级：A（官方支持页原始披露，首次公开报道锚点 HN 14:52:09 CST、The Decoder 16:01 CST；页面仅标 Updated today 无绝对时间戳）；底层误传行为 2024-06 至 2026-12 在窗口外，窗口内增量为官方首次披露。",
+          "sources": [
+            {
+              "name": "Anthropic 官方支持页",
+              "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+              "date": "2027-01-01（Updated today）"
+            },
+            {
+              "name": "Hacker News 首发锚点",
+              "url": "https://news.ycombinator.com/item?id=51143717",
+              "date": "2027-01-01 14:52 CST"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+              "date": "2027-01-01 16:01 CST"
+            }
+          ]
+        },
+        {
+          "title": "英国议会超大规模数据中心委员会主席警告：80GW 项目储备若与电网、碳预算脱节将拖累经济与减排",
+          "summary": "英国《卫报》1 月 1 日 14:00 CST（06:00 GMT）独家报道，新成立的跨党派议会超大规模数据中心（>100MW）审查委员会主席、同时任环境审计委员会主席的工党议员 Toby Perkins 警告，若部长处理不当，AI 数据中心扩张将同时威胁英国经济增长与法定碳预算。核心数字：企业已提交近 80GW 新数据中心容量意向，约为英国当前约 2GW 的 40 倍；政府估算到 2030 年需 6GW；能源大臣 Ed Miliband 在圣诞前发布 10 年计划后，2030 年之后的电网接入要约已暂停。政策机制：政府拟把大型数据中心列为「国家重大基础设施」以加速规划审批，同时推出《Data Centre Covenant》（https://www.gov.uk/government/publications/data-centre-covenant），要求运营商承担电价上涨成本、在本地投资、最小化用水、本地招聘并向 NHS 提供可靠接入；委员会还质疑大量投机性申请（工党议员 Chi Onwurah 呼应），并关注对地方电网与碳预算的挤压。证据等级：A（英国主流大报一手专访/独家，含官方文件与量化表述）；《Data Centre Covenant》与规划改革提案是既有政策背景，窗口内增量为委员会主席首次公开警告及 80GW/6GW/40× 量化风险表述。",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+              "date": "2027-01-01 14:00 CST"
+            },
+            {
+              "name": "英国政府 Data Centre Covenant",
+              "url": "https://www.gov.uk/government/publications/data-centre-covenant",
+              "date": "2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】海南算力券 1 月 1 日正式施行：购智能算力按合同实付 20% 奖励，单企年度累计上限 200 万元",
+          "summary": "2027 年 1 月 1 日，《海南省算力券管理办法（试行）》正式施行。企业购买智能算力服务用于大模型训练推理、AI 行业应用、数据标注等场景，可按购买合同实际结算金额的 20% 获得财政奖励，单次兑现不低于 1 万元，同一算力需求方当年累计兑现不超过 200 万元；办法有效期至 2030 年 12 月 31 日。报道同时说明，海南省算力监测调度平台已接入全省 10 个算力中心，中国电信海口、三亚国际信息园与陵水海底数据中心、文昌航天超算中心等节点联动；海口依托三大运营商国际通信业务出入口局，文昌、陵水布局国际海缆登陆站，中国联通陵水国际海缆登陆站于 2026 年 10 月投用，汇聚 SEA-H2X、ALC 双国际海缆。证据等级：A（中国新闻网具名记者报道政策生效事实＋省级政府主管部门政策文本）；有效期与单次兑现下限取自政策全文转载页。窗口外排除：政策印发/解读报道（2026-12-04 至 12-16）仅作条款背景，不采用政策受益行业/企业推测；窗口内增量为 1 月 1 日正式施行。",
+          "sources": [
+            {
+              "name": "中国新闻网",
+              "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758480.shtml",
+              "date": "2027-01-01 15:59 CST"
+            },
+            {
+              "name": "三亚市投资促进局政策背景",
+              "url": "https://syipb.sanya.gov.cn/tzcjjsite/zcfg/202612/42c90ebebc0f401b8685b146c7baf4c4.shtml",
+              "date": "2026-12-16 09:13 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】美国《2026 年出口管制现代化法案》1 月 1 日正式成为法律：生效状态与 BIS 后续规则时限",
+          "summary": "仅记 1 月 1 日法定生效状态与后续行政规则时限，法案具体条款见本期早报 AI 分区，不重复叙述。《2026 年出口管制现代化法案》（Export Controls Modernization Act of 2026，S.6088）于 2027-01-01 因特朗普 12-27 表示「不签署也不否决」自动成为法律；参议院 12-20 一致同意通过、众议院 12-21 通过。窗口内 VLSI Korea 09:47 CST 报道其生效，表述为「最先进芯片许可一律拒绝政策」；条款权威口径以 CBS News（窗口外 22:59 CST）与 Congress.gov 为准：禁止向中国及白俄罗斯、古巴、伊朗、朝鲜、俄罗斯等「关注国家」实体发放先进 AI 处理器许可，H200 等较低阶处理器仍可依现行规定申请；民事罚款上限由约 37.4 万美元/项升至 120 万美元/项，起诉时效由 5 年延至 10 年。律所解读给出的 BIS 行政规则时限（窗口外背景）：60 天内发布远程/云端存取许可规则、90 天内确定关键瓶颈设备与受控设施、150 天内实施设备国别管制与盟友协调、1 年内实施芯片安全核验机制、18 个月内不改性能阈值。证据等级：A（成文法生效事实与国会立法记录）；窗口内 VLSI Korea 为 B 级转述，口径分歧已并列；不引用分析师对英伟达盈利、稀土反制或股价影响的判断。",
+          "sources": [
+            {
+              "name": "VLSI Korea 中文快报（窗口内生效报道）",
+              "url": "https://www.vlsi.kr/zh-tw/daily-silicon-2027-01-01-zh-tw/",
+              "date": "2027-01-01 09:47 CST"
+            },
+            {
+              "name": "Congress.gov S.6088",
+              "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-info",
+              "date": "2026-12"
+            },
+            {
+              "name": "CBS News（条款背景）",
+              "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+              "date": "2026-12-31 22:59 CST"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】1 月 1 日休市无新增成交：12-31 结算 WTI 80.87(+5.91%)、布伦特 90.33(+7.13%)，权威年度收盘统计在窗口内更新",
+          "summary": "①休市状态：1 月 1 日 CME/ICE 能源与贵金属期货全天休市、无新增交易所成交；CME 常规 12-31 收盘 16:00 CT（＝01-01 06:00 CST，窗口外），下一交易时段 1 月 3 日周日 17:00 CT（＝01-04 07:00 CST）重开；上金所 1 月 1–3 日休市、12-31 晚无夜市、1 月 4 日复市，上期所同期休市；OANDA 原油/布伦特/黄金/白银/铜 CFD 1 月 1 日均休市。②最后有效 12-31 官方结算/收盘：NYMEX 2 月 WTI 80.87 美元/桶（日 +4.51 美元/+5.91%，全年约 +41%），ICE 3 月布伦特 90.33（日 +6.01/+7.13%，全年约 +48%），均创 2021 年以来最大年度涨幅；现货金 3577.76 美元/盎司（日 +1.49%，全年 -17%，2013 年以来最大年跌幅），COMEX 金结算 3584.70（日 +1.82%，全年 -17.13%），现货银 42.2793（日 +4.44%，全年跌超 41%）。相对上期 01-01 08:00 所记尾盘基线（WTI 80.74/布伦特 90.17/现货金 3577.03/COMEX 金 3590.27）分别为 +0.16%/+0.18%/+0.02%/-0.16%，属来源与采价时点口径差，不是窗口内实际涨跌。③窗口内第三方电子/OTC 指示报价（C 级、无交易所成交）：PriceOfOil.com 12:06 CST WTI 80.64、布伦特 90.26；GoldPrice.com 截至 17:00 CST 现货金 3572.37（页内历史收盘表仍停在 12-30 的 3526.64，属陈旧数据）。④窗口内权威年度收盘统计更新：中央社 10:00 CST 更新确认布伦特约 +48%、WTI +41% 与 2021 年以来最大年涨幅；香港01/格隆汇 08:20 CST 确认现货金全年 -17%、现货银跌超 41%；华尔街见闻 15:21:01 CST 引道琼斯市场数据确认 COMEX 金全年 -17.13%、COMEX 银 -39.48%。口径分歧：CrudeQuant 称 1 月 2 日为 2027 年首个期货交易日，与 CME 官方时数（1/1 休市、1/3 周日重开）冲突，不采信；CNBC 文中 0916 GMT 现货金 3567.70 属 12-31 盘中价。证据等级：休市 A，结算与年度统计 A/B，第三方指示报价 C。",
+          "sources": [
+            {
+              "name": "上海黄金交易所休市公告",
+              "url": "https://www.sge.com.cn/jjsnotice/10007722",
+              "date": "2026-12-21"
+            },
+            {
+              "name": "中央社（年度涨幅更新）",
+              "url": "https://www.cna.com.tw/news/afe/202701010017.aspx",
+              "date": "2027-01-01 10:00 CST"
+            },
+            {
+              "name": "香港01／格隆汇",
+              "url": "https://global.hk01.com/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/60427947/%E5%9B%9E%E9%A1%BE2026-%E7%8E%B0%E8%B4%A7%E9%BB%84%E9%87%91%E5%88%9B13%E5%B9%B4%E6%9D%A5%E6%9C%80%E5%A4%A7%E5%B9%B4%E8%B7%8C%E5%B9%85-%E7%99%BD%E9%93%B6%E5%88%9B%E5%8E%86%E5%8F%B2%E6%9C%80%E5%B7%AE%E5%B9%B4%E5%BA%A6%E8%A1%A8%E7%8E%B0",
+              "date": "2027-01-01 08:20 CST"
+            },
+            {
+              "name": "华尔街见闻（引道琼斯市场数据）",
+              "url": "https://www.163.com/dy/article/LFIMBI4O05198NMR.html",
+              "date": "2027-01-01 15:21 CST"
+            },
+            {
+              "name": "PriceOfOil.com（指示报价 C 级）",
+              "url": "https://priceofoil.com/zh/jinri-youjia",
+              "date": "2027-01-01 12:06 CST"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】元旦 1 月 1–3 日休市：12-31 沪指 3610.97(+0.76%)、两市成交 13,093.82 亿元，1 月 4 日复市迎 12 月财新/RatingDog 制造业 PMI",
+          "summary": "事实①休市安排：按国务院办公厅节假日安排与交易所公告，A 股 1 月 1 日（周五）至 1 月 3 日（周日）休市，1 月 4 日（周一）起照常开市；沪深北交易所及上期所、上金所元旦期间休市，1 月 4 日恢复交易并恢复夜盘；港股 1 月 1 日全天休市、1 月 4 日恢复常规交易。窗口内无 A 股新增成交。②上一交易日（2026-12-31）复盘：上证指数收 3610.97 点（+0.76%），深证成指 10497.77（+1.68%），创业板指 2227.20（+1.45%），科创50 1238.45（+1.69%），北证50 777.25（+2.43%）；沪深两市成交额 13,093.82 亿元，较前一交易日放量 591.76 亿元；全市场 4759 只上涨、711 只下跌，80 只涨停、28 只跌停。板块涨跌两端（仅列客观涨跌幅）：申万一级行业计算机 +6.16% 居首、有色金属 +4.26%，概念板块中 VPN、网络安全、信创、软件开发、IT服务、通信、算力租赁涨幅居前，态势感知 +11.10%、密码安全 +9.25%；跌幅端银行为唯一收跌的申万一级行业（-1.64%，42 只银行股全线收跌），房地产及赛马概念、厨卫电器、造纸、酒店餐饮、食品饮料下跌，中证红利 -0.49%。③下一交易日（1 月 4 日周一）前瞻——仅列已排定日历事件，不做走势预测或个股推荐：1 月 4 日 A 股沪深北三所恢复开市、上期所等恢复交易与夜盘、上金所开市；09:45 CST 中国 2026 年 12 月财新/RatingDog 制造业 PMI（前值 51.6，市场预期 51.2）；17:30 英国 12 月制造业 PMI 确报、22:45 美国 12 月制造业 PMI 确报；1 月 5 日 23:00 美国 11 月 JOLTS 与 12 月 ISM 制造业 PMI。口径分歧：股道榜称「全市场成交 13,184 亿元」含北交所等全市场口径，与沪深两市 13,093.82 亿元相差约 90 亿元；窗口内股道榜的板块策略/机会研判/金股等主观推荐段落全部排除。证据等级：指数/成交/休市 A，板块两端 B，宏观日历 A/B。",
+          "sources": [
+            {
+              "name": "国务院办公厅节假日安排",
+              "url": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
+              "date": "2026-11-10"
+            },
+            {
+              "name": "界面新闻（12-31 收评）",
+              "url": "https://m.jiemian.com/article/15510543.html",
+              "date": "2026-12-31"
+            },
+            {
+              "name": "同花顺财经（12-31 收评）",
+              "url": "http://news.10jqka.com.cn/field/20261231/683471838.shtml",
+              "date": "2026-12-31 15:35 CST"
+            },
+            {
+              "name": "FinanceCalendar（PMI 日历）",
+              "url": "https://www.financecalendar.com/event/china-caixin-manufacturing-pmi-january-2027/",
+              "date": "2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "特朗普援引 1954 年《共产党管制法》，令司法部排查并优先起诉涉古巴政权个人与组织",
+          "summary": "白宫 12-31 总统备忘录《Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime》致司法部长、国务卿、国家情报总监、国安顾问与 CIA 局长，要求司法部长磋商后「判定 1954 年《共产党管制法》是否适用于与古巴共产党政权有关的个人和组织」，并在符合宪法保障前提下优先执法；备忘录未点名具体对象。该法由艾森豪威尔于 1954 年冷战红色恐慌期签署（50 U.S.C. 841 et seq.），限制美共及其继承组织权利，近 70 年极少启用且屡遭法院限制，1993 年《国内安全法》部分刑罚条款已废除。特朗普在 Truth Social 称意在阻止境内「极端或煽动性组织」与古巴政权非法勾结。背景是 12-28 美军打击哈瓦那港造船厂后，美国民主社会主义者（DSA，含纽约市长 Mamdani 及多名新任民主党议员）等批抨击，右翼指其亲古巴；FIRE 的 Nico Perrino 等言论自由法律专家称该法「表面违宪」「没有犯罪观点」，以赞扬古巴政府入罪必违第一修正案。半岛电视台另报特朗普当日称卡斯特罗家族将离岛，并证实已获以色列情报简报称古巴无人机可能瞄准其海湖庄园，同时称正接回滞留古巴的美国公民。证据等级：官方原文＋Politico 08:14、AP 08:25、The Hill 08:33、卫报 09:02、半岛 10:18、DW 14:10 交叉（高）；具体执法对象与司法部行动尚未公布，违宪评价属法律意见非定论。窗口外排除：备忘录落款 12-31、白宫索引 01-01 06:00 CST，窗口内增量为 08:14 起首发报道与后续新增表态。",
+          "sources": [
+            {
+              "name": "白宫总统备忘录原文",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
+              "date": "2026-12-31"
+            },
+            {
+              "name": "Politico",
+              "url": "https://www.politico.com/news/2026/12/31/white-house-looks-at-using-cold-war-era-law-to-punish-allies-of-cuban-government-01232115",
+              "date": "2027-01-01 08:14 CST"
+            },
+            {
+              "name": "半岛电视台",
+              "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
+              "date": "2027-01-01 10:18 CST"
+            },
+            {
+              "name": "德国之声",
+              "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581",
+              "date": "2027-01-01 14:10 CST"
+            }
+          ]
+        },
+        {
+          "title": "加州最高法院 3-2 驳回纽森 548 名死囚集体减刑请求，卡在宪法「四票门槛」",
+          "summary": "加州最高法院 12-31 周四晚致函，以 3 票赞成、2 票反对拒绝州长纽森（Gavin Newsom，民主党，1 月卸任、被视作 2028 总统潜在参选人）将死囚刑期减为「不得假释终身监禁」的批量请求。加州宪法要求对两次重罪定罪者减刑须有 4 名大法官推荐；据州长办公室，548 人中需法院批准 382 份，实际仅 3 票。法院共 7 席，1 席原空缺，纽森提名的前萨克拉门托市长 Darrell Steinberg 于 12-28 才获确认、宣誓不足 72 小时，声明未参与表决；另一名曾为纽森处理宽赦事务的大法官回避。纽森要求任命 1–2 名临时大法官（pro tempore）续审，首席大法官 Patricia Guerrero 拒绝，称这会「注入不可容许的随机性」且纽森在首次被拒后才提出，构成「对法院程序的不当操纵」。纽森批评「首席大法官须承担容许法院少数派决定结果之道德后果」，并宣布将对其余 166 名死囚另行减刑，强调「不是赦免、不是宽恕」。地方检察官反对集体减刑、称违背 2012 与 2016 年选民公投维持死刑的意志，特朗普亦批评；受害者家属意见分裂；北加州 ACLU 称裁决不削弱纽森立场。加州自 2006 年无执行处决，死囚规模为西半球最大；候任州长 Xavier Becerra 表示将延续暂停处决。俄勒冈 2022、科罗拉多 2020、新墨西哥 1986 曾批量减刑，拜登 2024 年曾为 40 名联邦死囚中的 37 人减刑。证据等级：官方法院信函内容经 AP/NPR 全文引述＋CBS/Fox/半岛/洛杉矶时报交叉（高）；窗口内首发报道 11:06–12:47 CST，底层信函底层分钟未公开。",
+          "sources": [
+            {
+              "name": "NPR/AP",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+              "date": "2027-01-01 13:22 CST"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations",
+              "date": "2027-01-01 11:29 CST"
+            },
+            {
+              "name": "半岛电视台",
+              "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-rejects-newsom-death-row-commutations",
+              "date": "2027-01-01 12:47 CST"
+            }
+          ]
+        },
+        {
+          "title": "伊朗宣布将邀五国外长赴德黑兰谈地区安全；特朗普称对伊「暂无迫近」打击",
+          "summary": "仅写窗口内新进展，早报与 12-31 晚报已述 NYT 披露特朗普权衡重启对伊打击与以方高度戒备，不重复。伊朗外交部发言人 Esmail Baghaei 经 IRNA/塔斯尼姆宣布，德黑兰将于「近日」接待土耳其、巴基斯坦、埃及、沙特、卡塔尔五国外长，聚焦地区安全与建立区域互信合作机制；称西亚尤其波斯湾与阿曼海的安全、稳定与经济进步相互关联，持久安全只能靠地区国家共同参与、「排除外国势力的破坏性干预」，并预计有双边会晤。特朗普 12-31 晚在海湖庄园跨年活动上被问及是否恢复大规模对伊军事行动时称「nothing imminent（没有迫近的事）」「伊朗在胡作非为」，「若要打我也不会告诉你们」；伊朗外长 Araghchi 在米纳布遭美以空袭毁坏的 Shajareh Taybeh 小学遗址警告「别威胁我们，我们比以往任何时候都更做好战争准备」，伊朗军方发言人 Mohammad Akraminia 称任何侵略将遭「立即且无限制的回应」；特朗普当日还与卡塔尔埃米尔 Tamim bin Hamad Al Thani 通电话谈降级与霍尔木兹海峡航行自由；民主党参议员 Chris Murphy 警告恢复打击将属非法鲁莽之举。口径冲突：半岛称会议日期未定，Axios/Geo.tv 称定于「周日」（1 月 3 日），Anadolu 称「六国会谈」（疑将东道主伊朗计入）；米纳布小学死亡数 175 名师生/150 余人含 120 名儿童口径不一。证据等级：伊朗官方发言人＋半岛/BBC/多家区域媒体交叉（高）；会议日期与「五国/六国」口径未统一，标待确认。",
+          "sources": [
+            {
+              "name": "半岛电视台（特朗普表态）",
+              "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+              "date": "2027-01-01 08:16 CST"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+              "date": "2027-01-01 11:48 CST"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/ckeqqr4qwpv7o",
+              "date": "2027-01-01 14:13 CST"
+            },
+            {
+              "name": "半岛电视台（五国外长）",
+              "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks",
+              "date": "2027-01-01 16:07 CST"
+            }
+          ]
+        },
+        {
+          "title": "以色列新年首日加沙袭击致 14 人死亡，以防长给「和平委员会」设 4 月 15 日解除哈马斯武装期限",
+          "summary": "半岛电视台 16:36 CST 报道，以色列 1 月 1 日对加沙发动「尤其致命」袭击，累计致 14 人死亡（含 2 名儿童；文章标题由 13 人更新为 14 人，URL 仍为 13）。细节：加沙城 Tuffah 区午夜前数分钟炮击致同一家族 7 人死亡（含 4 岁与 15 岁儿童），al-Shifa 医院接收 7 具遗体；夜间另 3 名巴勒斯坦人死亡（含学校避难所内一名妇女与 15 岁少年、一名被狙击枪击者）；1 日上午努塞赖特难民营南部无人机袭击致 3 死，杰巴利耶难民营一名巴勒斯坦人被以军射杀；目击者称以军四轴无人机威胁急救人员，致被困 4 岁男童未能获救。数据口径：2025 年 10 月哈以「停火」协议生效以来，加沙已有 1,866 名巴勒斯坦人死亡、至少 6,697 人受伤，以方 7 名士兵与 1 名承包商死亡；加沙卫生部 1 月 1 日称战争以来累计 75,000 人死亡。新进展：以色列国防部长 Avigdor Liberman 12-31 对军方电台称，给特朗普主导的「和平委员会」与国际稳定部队解除哈马斯武装「一个机会」，但「4 月 15 日之后我们将自由行动」「不意味着 4 月 16 日就入侵占领，但从那天起以色列有权按认为必要的一切手段行动」。Times of Israel 实时博客早些时候称以军空袭与枪击致 10 死（含 2 名儿童），与 14 死更新口径并存。证据等级：单源待核/待回应——伤亡数字来自巴勒斯坦医疗人员、al-Shifa 医院与半岛记者，文章未载以军回应；Liberman 表态引自以色列军方电台，属以方官方口径。",
+          "sources": [
+            {
+              "name": "半岛电视台",
+              "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+              "date": "2027-01-01 16:36 CST"
+            },
+            {
+              "name": "Times of Israel 实时博客",
+              "url": "https://www.timesofisrael.com/liveblog-january-1-2027/",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "title": "欧盟正式禁止进口俄罗斯液化天然气（LNG），俄失去最大单一 LNG 市场",
+          "summary": "根据 REPowerEU 法规（EU/261/2026，2026-01-26 通过、02-02 刊登欧盟官方公报、02-03 生效）与第 19 轮制裁（2025-10-23），针对长期合同的俄 LNG 进口禁令于 2027-01-01 正式生效（短期合同在制裁生效后 6 个月内）。欧盟能源专员 Dan Joergensen 称「1 月 1 日是欧洲结束对俄能源依赖的关键里程碑……俄罗斯将能源武器化，用我们的依赖作为施压与讹诈工具」。反制裁 NGO Urgewald 活动人士 Alexander Kirk 估算，欧盟 2026 年仍是俄 LNG 最大单一市场、规模约 110 亿欧元（116 亿美元），禁令将重创普京「LNG 超级大国」野心；禁令前夕俄北极 LNG 船队已被报道找不到替代买家。欧盟委员会数据：俄气占欧盟进口比重从战前 45% 降至 2026 年 13%，尚余约 350 亿立方米/年、约 100 亿欧元支出。分歧与未完成部分：匈牙利、斯洛伐克仍高度依赖俄管道气并已对 REPowerEU 提出法律挑战，斯洛伐克总理 Fico 12-28 访俄时称该决议「我们没投赞成票、不是正确决议」；REPowerEU 还规定最迟 11 月 1 日禁俄管道气，欧盟政治上已同意 2027 年底前消除剩余俄油进口（非法律约束），Druzhba 管道仍向匈、斯供油；核能未纳入制裁，乌方要求将 Rosatom 列入预计 2027 年 2 月的新一轮制裁但需 27 国一致。证据等级：欧盟官方法规＋专员表态＋Kyiv Independent 16:47 CST、RTÉ 等媒体交叉（高）；110 亿欧元为 Urgewald 估算而非欧盟官方统计。窗口内增量为 1 月 1 日 08:00 CST 正式生效与窗口内实质影响报道。",
+          "sources": [
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/",
+              "date": "2027-01-01 16:47 CST"
+            },
+            {
+              "name": "欧盟委员会 REPowerEU 官方页",
+              "url": "https://energy.ec.europa.eu/strategy/repowereu-phase-out-russian-energy-imports_en",
+              "date": "2026"
+            },
+            {
+              "name": "EUR-Lex 法规 EU/261/2026",
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202600261",
+              "date": "2026-02-02"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "生成 2027-01-01 17:07 CST；实际开工 17:00:00，检索与数据构建截止 17:07，交稿 17:15 前后。时间均为北京时间。",
+    "scope": "窗口 2027-01-01 08:07 - 17:00，衔接上期早报 08:07 生成时点；正文 19 条（游戏 5 含【AI×游戏开发】2 / AI 5 / 财经 4 / 时政 5）。财经仅写客观事实，不含投资分析、估值、选股或个股点评。",
+    "gaps": "①去重：早报已报 Stillfront 剥离、英国新年荣誉榜、PocketGamer.biz 年度手游、Pocket Gamer Awards 2027、Loose Trucks、River-1-Base、Arcee Taskling、llama.cpp v1.3.0、NY RAISE Act/伊州法注册进度、OpenAI Codex diff 遥测绕过、开普云 4.18 亿元、Xcel Energy 4.4GW、ECMA 条款、海南政策以外的前期资本动作、加拿大 35% 汽车关税、美国 1500+ 州新法、古特雷斯/波拉德、三国新年讲话、克什米尔雪崩等均无窗口内实质新进展而未重复；财经 ECMA 条仅记 1 月 1 日法定生效状态与 BIS 规则时限，条款见早报 AI 分区。②窗口外时间戳核验排除：Eurogamer 12-31 17:24 UTC（Alinea 估 GTA 6 销量 6500 万）、12-31 16:57 UTC（4A Games「不受欢迎」）、12-31 15:41 UTC（STALKER 2 预告）、12-31 14:13 UTC（Daniel Vávra AI RPG 原型）、12-31 14:57/22:00 UTC（Warren Spector《Thick as Thieves》开源，Checkpoint Gaming 1/1 08:26 二次报道无新进展）、12-30 Valve Best of 2026/Sony 关税诉讼、Press Start 08:05 CST、saentrepreneurs.ch 底层 2024 交易、中国《人工智能法（草案）》全文 01-01 00:48 CST、FCC 批准 Starcloud 88,000 颗轨道数据中心卫星 01-01 00:18 CST、arXiv 01-01 新列表 334 条（v1 均为 12-31 UTC 提交）、RL Game Bench（报告 draft 12-29）、open-factory-spec（仓建 12-09）、李泽尔丁代理常驻联合国代表 05:13 CST、精炼铜 15% 关税（白宫公告 12-30，生效 13:01 CST 但无窗口内新报道）、UNIFIL 授权结束、UK CBAM/英国代际禁烟、尼日利亚召回联合国大使、金正恩致函古巴等均不作为窗口内独立条目；TheGamer/RecapFeed 窗口内条目为亚洲服运营与攻略，非目标题材。③口径与证据：加州 SB 122 影响量 20 亿美元与 AB 1043 罚则/分档仅见 C 级二手解读，法规原文与苹果 API 为 A 级；Netflix《SCHOOLED!》未获商店页与首日数据；AppRadar 为 30 天滚动模型估算（C 级）；Grok 5「4 小时全自主完成」为未经独立核实的归因，demo 实测与 Credits 流水线为 A 级；AgentHire 底层 npm v0.4.1 于 12-19 发布、无第三方审计；llama-hkv 性能为作者单机自报、无标准评测；Anthropic Sift 底层误传发生于 2024-06 至 2026-12、窗口内增量为首次官方披露；Apodex 第三方 benchmark 为预 RL 初版；GamerScroll 与 AppRadar 均只标日期无时分；金油休市无新增成交，最后有效 12-31 结算与上期尾盘基线的微小差额属采价口径差，窗口内 PriceOfOil/GoldPrice 为 C 级指示报价、GoldPrice 历史表停在 12-30 属陈旧数据，CrudeQuant 首个交易日说法与 CME 官方时数冲突不采信；A股股道榜 13,184 亿元含北交所等全市场口径，其板块策略/金股段落全部排除；半岛加沙伤亡标题 13→14 更新、Times of Israel 10 死口径并存且未载以军回应；伊朗五国/六国与会议日期口径不一；westock CLI AUTH_REQUIRED 未重试，ICE PDF 与 apnews/The Hill/Dawn 正文直抓 403；社区声音因预算与 Reddit 403 本轮省略；未取得确证配图，故无 image 字段。全文只写客观事实，不做投资分析、估值、选股或个股点评。"
+  }
+}
