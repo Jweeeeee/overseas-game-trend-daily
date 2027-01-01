@@ -1,0 +1,406 @@
+{
+  "id": "2027-01-01-morning",
+  "type": "早报",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01 08:07 CST",
+  "window": "2026-12-31 17:07 - 2027-01-01 08:00（衔接上期晚报 17:07 生成时点，并核对 12-31 前夜增补 cutoff 21:35）。本期 08:00 定时开工，08:07 生成。",
+  "highlights": [
+    "Stillfront 完成 3000 万美元北美游戏资产（含《BitLife》）剥离交割，2550 万美元已到账、余款 450 万美元 2027 年支付；英国 2027 新年荣誉榜 Curve Games CEO Stuart Dinsey、TT Games 副总裁 Jonathan Smith 获 OBE；PocketGamer.biz 编辑部评出 2026 年度手游（Where Winds Meet / Pixel Flow / Warhammer Survivors / Pokémon Champions）；Pocket Gamer Awards 2027 投票截止、首届线下颁奖礼 1 月 19 日伦敦举行。【AI×游戏开发】巴基斯坦独立开发者用 AI 生成场景素材制作免费浏览器滑板游戏《Loose Trucks》（单源待核、工具链未核实）。",
+    "River AI 发布 2.66T 总参/52.8B 激活稀疏基座 River-1-Base（2304 张 GB300、15.42T tokens、原生 1M 上下文、商用许可）；Arcee AI 推出 Taskling 公测（Rust 原生、隔离 Git worktree 并行多模型 Agent＋可复用 skills/MCP）；llama.cpp v1.3.0 稳定版发布（磁盘持久化 prompt cache、MoE 宿主磁盘缓存、专用 BPE 预分词引擎）；纽约 RAISE Act 与伊州前沿模型法 1 月 1 日生效、纽约州称六大实验室已有 4 家注册；OpenAI 承认 Codex 桌面端关闭分析开关后仍上传原始 Git diff（单轮至多 1 MiB），已下线该路径。",
+    "【AI&科技线】开普云公告全资子公司与某央企运营商签两份高性能算力一体机采购协议，含税合计 4.18 亿元；美国 Xcel Energy 在 SEC Form 8-K 披露与未具名超大规模计算服务商签 20 年供电协议，配套约 80 亿美元新增资本投资与约 4.4 GW 发电能力。【石油&黄金】1 月 1 日元旦 CME 与 ICE 能源贵金属期货及上金所休市、无新增成交；最后有效报价（12-31 尾盘）WTI 80.74（较昨收 76.36 +5.74%）、布伦特 90.17（+6.93%）、现货金 3577.03（+1.44%）、COMEX 金 3590.27（+1.60%）。早报无【A股行情】。",
+    "特朗普据 232 条款签署公告，加拿大乘用车及核心汽车零部件关税由 25% 升至 35%，加总理卡尼斥「完全无正当理由」并保留反制；2027 年元旦美国逾 1500 项州新法生效（16 州上调最低工资、约两打州儿童上网安全法、枪支与数据中心能耗规则）；古特雷斯十年任期届满发告别信，圭亚那籍波拉德 1 月 1 日起任联合国首位女性代理秘书长；习近平、普京、马克龙分别发表 2027 新年讲话；印控克什米尔古雷兹雪崩死亡经印度内阁部长确认升至至少 65 人。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "Stillfront 完成 3000 万美元北美游戏资产（含《BitLife》）剥离交割，2550 万美元已到账",
+          "summary": "瑞典 Stillfront Group AB（Nasdaq Stockholm）12-31 宣布完成此前（2026-12-09）公布的北美游戏业务剥离，将包含休闲手游《BitLife》在内的北美工作室游戏及关联资产售予 DECA Games（Embracer Group 旗下）。总对价 3000 万美元现金（约 3.11 亿瑞典克朗），其中 2550 万美元于 12-31 交割时收到，余下 450 万美元视约定过渡安排在 2027 年支付；净收益用于偿还循环信贷额度。底层交易材料（Project Platinum）显示涉及 Candywriter（含 BitLife）、Storm8、Kixeye 等五家工作室；交割条件 12-31 全部满足，过渡服务期后 Stillfront 不再保留北美业务，交易对 2026 年财报的影响将在 2027-02-04 发布的 2026 年报体现。证据等级：A（公司官网＋Nasdaq 公告交叉，官方主域全文）。窗口外基线为 12-09 剥离宣布，窗口内增量是 12-31 交割完成与收款金额（CST 2027-01-01 00:45，17:45 CET）。",
+          "sources": [
+            {
+              "name": "Stillfront 官方公告",
+              "url": "https://www.stillfront.com/en/stillfront-completes-the-divestment-of-its-north-american-games/",
+              "date": "2027-01-01 00:45 CST"
+            },
+            {
+              "name": "Stillfront 底层交易公告",
+              "url": "https://www.stillfront.com/en/stillfront-divests-its-north-american-games-and-concludes-the-strategic-review/",
+              "date": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "title": "英国 2027 新年荣誉榜：Curve Games CEO Stuart Dinsey、TT Games 副总裁 Jonathan Smith 获 OBE",
+          "summary": "英国 2027 New Year Honours List 公布游戏与娱乐业授勋名单。Curve Games CEO Stuart Dinsey 获 OBE（表彰对游戏产业与慈善的贡献；曾创办 Intent Media / MCV / Develop，任 GamesAid 主席、UKIE 主席/董事、Steel Media 非执行董事）；TT Games 副总裁 Jonathan Smith 获 OBE（表彰对游戏与创意教育的贡献，在 TT Games 任职约 24 年，近期作品《LEGO Batman: Legacy of the Dark Knight》，曾任职 LEGO Group、Codemasters、Future Publishing）。MBE 授予 Wales Interactive 联合创始人 Richard Pring（FMV 作品《The Bunker》《Late Shift》《Dead Reset》；公司此前 David Banner 于 2018 年获 MBE）与娱乐零售协会 ERA CEO Kim Bayley（表彰对音乐与独立唱片店的贡献）。证据等级：B+（PocketGamer.biz 正文＋GameDev.net 同题二次报道交叉；英国政府 honours 原始名单未直接抓取）。窗口内首报 2026-12-31 19:30 CST（11:30 UTC），GameDev.net 01:53 CST 转报。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/stuart-dinsey-and-jonathan-smith-among-gaming-execs-in-new-year-honours-list/",
+              "date": "2026-12-31 19:30 CST"
+            },
+            {
+              "name": "GameDev.net",
+              "url": "https://gamedev.net/news/",
+              "date": "2027-01-01 01:53 CST"
+            }
+          ]
+        },
+        {
+          "title": "PocketGamer.biz 编辑部评出 2026 年度移动游戏：《Where Winds Meet》《Pixel Flow》《Warhammer Survivors》《Pokémon Champions》",
+          "summary": "PocketGamer.biz 12-31 发布编辑部年度手游精选（非投票榜，按编辑个人口径）：Paige Cook 选《Warhammer Survivors》（Auroch Digital × Poncle，2026 年 11 月上线；荣誉提名《Dispatch》）；Aaron Astle 选《Pokémon Champions》（第 3 赛季拓展移动端，游玩超 50 小时达 Master Ball 段位；提名《Monster Hunter Outlanders》《Digimon Up》）；Mariam Ahmad 选《Where Winds Meet》（Everstone / NetEase，纯外观付费 F2P、文中称全球玩家超 1 亿、PS5/PC/移动端跨平台进度互通）；Craig Chapple 选《Pixel Flow》（Loom Games，2025 年末上线；Scopely 收购 Loom Games 多数股权，估值使 Loom 超过 10 亿美元；提名 Voodoo《Castle Busters》《Finch》）。口径提示：属行业媒体编辑观点，非下载/收入统计口径；1 亿玩家与 >10 亿美元估值为文中口径，未独立验证。证据等级：B+（二级垂直媒体自身发布全文，GameDev.net 01:53 CST 二次转报交叉），窗口内首发 2026-12-31 23:00 CST（15:00 UTC）。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/pocketgamerbizs-mobile-goty-warhammer-survivors-pokmon-champions-pixel-flow-where-winds-meet/",
+              "date": "2026-12-31 23:00 CST"
+            },
+            {
+              "name": "GameDev.net",
+              "url": "https://gamedev.net/news/",
+              "date": "2027-01-01 01:53 CST"
+            }
+          ]
+        },
+        {
+          "title": "Pocket Gamer Awards 2027 投票截止，首届线下颁奖礼定于 1 月 19 日伦敦 Barbican 举行",
+          "summary": "第 13 届 Pocket Gamer Awards 2027 玩家投票已截止，主办方称收到数千张选票；首次举办实体线下颁奖典礼，时间 2027-01-19 17:30–20:00（伦敦 Barbican Cinema 1），与 PGC London 大会收官日同日，门票通过 Eventbrite 发售，获奖名单亦将在官网公布。共 22 个奖项类别，含 Best Mobile Puzzle Game、Mobile Game of the Year、Best Mobile Webshop、Best Mobile Indie Developer、Best Roblox Game 等。证据等级：B+（Pocket Gamer 自有奖项官网页面全文，作者 Stephen Gregson-Wood），窗口内首发 2026-12-31 21:11 CST（13:11 UTC）。",
+          "sources": [
+            {
+              "name": "Pocket Gamer",
+              "url": "https://www.pocketgamer.com/pocket-gamer-awards/2027-voting-closed-awards-show-announcement/",
+              "date": "2026-12-31 21:11 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】巴基斯坦独立开发者用 AI 生成场景素材制作免费浏览器滑板游戏《Loose Trucks》，单源待核",
+          "summary": "伊斯兰堡开发者 Zain Zafar 发布免费浏览器下滑滑板游戏《Loose Trucks》，以巴基斯坦 Hunza / Karimabad 山谷为背景；创作者本人从未去过该山谷，游戏视觉与场景素材借助 AI 生成/提示词工作流完成，属独立开发者「AI 生成美术与场景＋单人快速出浏览器游戏」的落地个案。口径限制：具体模型、工具链与生成细节因原站直连 403 未能核实，不扩写；around.pk 为同源转述，不构成独立验证。证据等级：C（ProPakistani 窗口内首发 2026-12-31 23:50 CST／15:50 UTC，单源待核；around.pk 2027-01-01 01:03 CST 跟进）。窗口内严格首发的可信 AI×游戏开发工具类更新不足，已按纪律在页脚说明；ShaderArt（arXiv:2612.47350 v1 提交 12-29）等因底层首发窗口外未列。",
+          "sources": [
+            {
+              "name": "ProPakistani",
+              "url": "https://propakistani.pk/2026/12/31/this-hunza-skateboarding-games-creator-has-never-seen-the-valley/",
+              "date": "2026-12-31 23:50 CST"
+            },
+            {
+              "name": "around.pk",
+              "url": "https://www.around.pk/news/pakistani-developer-releases-free-browser-skateboarding-game-set-in-hunza",
+              "date": "2027-01-01 01:03 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "River AI 发布 2.66T 稀疏基座 River-1-Base：2304 张 GB300、15.42T tokens 与 1M 原生上下文，允许商用",
+          "summary": "River AI 发布无 SFT/RL 的纯预训练基座 River-1-Base：总参数 2,661.50B、激活 52.80B（50.4× 稀疏），62 层 Latent MoE，每层 1536 个 SwiGLU 专家 top-16＋2 shared，234.98B Engram 条件记忆（L1/L30），4-stream DS-mHC，3:1 local GQA(W=2048)/global Projected MLA，原生 1,048,576 token 上下文，FP8 全局 KV 576 B/token（较基线降 14.2×），NoPE＋Clipped Scalable Softmax。训练 15.42T tokens（14.05T@16K＋1.19T@262K＋178B@1M），2,304 张 NVIDIA GB300，持续 BF16-eq MFU 57.3%、峰值 57.7%，滚动 24h 中位 goodput 97.7%，约 1.38M GPU 小时、按 $5.45/小时约 750 万美元；自研 Rust+CUDA Cork 引擎与 RuCCL 集合通信（跨机架 AllReduce 较 NCCL 2.29 快 1.30×、延迟低 1.92×）；Hyperball μP＋MuonH/AdamH、Polar Express 6 步、Live Neuron Revival 跨 4 波复活 269.6B 参数（休眠率 18.0%→8.8%）。基座对比 DeepSeek-V4 Pro Base：SWE-bench Verified Func 59.91% vs 44.40%、MATH 82.18% vs 71.24%、GPQA Diamond 57.07% vs 51.52%、LongBench-v2 256K 50.50% vs 47.71%；OSS NewFiles（≥Dec 23, 4K, n=444）BPB 0.1856 vs Kimi K3.1* 0.2071 vs DSv4 0.2413，但 Paloma100 Micro 0.2256 仍落后 Kimi 0.2070。许可 River Open Model License 允许商用，衍生/下游模型名称须带「River」；HF 仓库约 5.32 TB、254 个 shard。证据等级：A（HF API 逐条 commit 与官网指标；中文早报将 Kimi K3.1* 的 BPB 写为 0.2057，以官网 0.2071 为准）。时间口径：HF createdAt 10:52 CST 为预建仓库（窗口外），首次公开权重 commit 20:30 CST 与最终商用许可提交 01-01 06:41 CST 均在窗口内。",
+          "sources": [
+            {
+              "name": "River AI 官网",
+              "url": "https://river.ai/river-1-base",
+              "date": "2026-12-31"
+            },
+            {
+              "name": "Hugging Face 模型页",
+              "url": "https://huggingface.co/riverai-org/River-1-Base",
+              "date": "2026-12-31 20:30 CST"
+            },
+            {
+              "name": "Hugging Face commits API",
+              "url": "https://huggingface.co/api/models/riverai-org/River-1-Base/commits/main",
+              "date": "2027-01-01 06:41 CST"
+            },
+            {
+              "name": "Emergent",
+              "url": "https://emergent.fm/news/1025",
+              "date": "2027-01-01 03:42 CST"
+            }
+          ]
+        },
+        {
+          "title": "Arcee AI 推出 Taskling 公测：Rust 原生桌面端、隔离 Git worktree 并行多模型 Agent＋可复用 skills/MCP",
+          "summary": "Arcee AI 发布 Taskling beta（macOS 14+ Apple silicon 与 Ubuntu 24.04 x86-64），Rust 内核控制并发资源开销。核心机制：每个 Agent 在独立 Git worktree 工作以避免冲突，会话整合对话、代码改动、测试结果与预览；可复用已有 ChatGPT 与 Grok 订阅中的 Codex、Arcee 推理服务及自托管开放权重模型，会话内切换模型或给不同子 Agent 分配不同模型，项目/skills/tools 跨供应商保留；支持插件、可复用 skills、本地与远程 MCP 服务器及网页检索；Agent 可建立跨多仓库项目上下文并保存文件/目录/分支引用与使用指引；统一 Inbox 汇总提问与审批；三档审批 Manual / Approve for me（由 Arcee 审查模型按用户约束逐动作评估，如「跑测试但别 push」）/ Full auto；允许 Agent 间互相求证后再打扰用户；手机配对远程答复与审批；Agent 可检索已保存日志降低 token 消耗、可选自动清理无用构建缓存。证据等级：A（官方博客＋官方 X Snowflake ID 解码精确时点 2027-01-01 01:43:05 CST＋GitHub API 佐证；GitHub 安装脚本仓 11-23 创建属窗口外预发布）。",
+          "sources": [
+            {
+              "name": "Arcee AI 官方博客",
+              "url": "https://arcee.ai/blog/taskling",
+              "date": "2026-12-31"
+            },
+            {
+              "name": "Arcee AI 官方 X",
+              "url": "https://x.com/arcee_ai/status/2138692430514008386",
+              "date": "2027-01-01 01:43 CST"
+            },
+            {
+              "name": "GitHub 安装脚本仓",
+              "url": "https://github.com/arcee-ai/taskling",
+              "date": "2026-12-31 17:15 UTC"
+            }
+          ]
+        },
+        {
+          "title": "llama.cpp v1.3.0 稳定版发布：磁盘持久化 prompt cache、MoE 宿主磁盘缓存与专用 BPE 预分词引擎",
+          "summary": "ggml-org 发布 llama.cpp v1.3.0（配套 ggml v1.4.0）。核心改动：server 增加持久化磁盘 prompt cache（带 size/min-token 控制、文件权限 0600，#32303/#35700）、忙槽间共享 prompt 前缀（#32358）、统一 KV 满时暂停并重算请求（#33562）；MoE cache 新增磁盘支撑的宿主层、warmup 与自动 --moe-cache-fit（#33248/#35301/#34318）；opt-in BF16 激活（#33975）、mmap 文件稀疏 KV 卸载（#34174）；llama serve 改用 service mode（#34350/#35585）；用专用 BPE pre-tokenizer 正则引擎替换 std::regex 以改善 Unicode 并减少与 HF 不一致（#35021，本版 Highlight）；llama.h 新增 llama_model_n_embd_nextn() 与 delta-KL 量化探针元数据；server 工具选择 prompt-hint、pool-span embeddings 与 typed d1 选项；Llama Chat 将 MCP 移入设置并改进语音听写/MCP/设置持久化。新增模型支持：Microsoft Aion Instruct 与 Relic-Y2K-20B-Chat、Quark 混合模型、Mistral NemoChonk Nano/Flash、GLM-5.4 文本推理、MiniCPM-o 5.5、Muse Glimmer 1.5 视频、Granite Docling V2、HY4 Flash 原生 DFly2 草稿、Microsoft BitNet b1.58 2B4T 激活与转换。证据等级：A（GitHub Release API published_at 2026-12-31T14:33:09Z = 22:33:09 CST＋官方 changelog）。与上期 Dory2.0-4B 单一模型 CPU 补丁主体与范围不同。",
+          "sources": [
+            {
+              "name": "GitHub Release",
+              "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+              "date": "2026-12-31 22:33 CST"
+            },
+            {
+              "name": "GitHub Release API",
+              "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/v1.3.0",
+              "date": "2026-12-31 22:33 CST"
+            }
+          ]
+        },
+        {
+          "title": "纽约 RAISE Act 与伊州前沿模型法 2027-01-01 生效：窗口内公布「六大实验室已注册 4 家」及多州 AI 法清单",
+          "summary": "纽约《Responsible AI Safety and Education (RAISE) Act》(S8828) 自 2027-01-01 生效，覆盖训练算力 >10^26 次整数/浮点运算的前沿模型；「大型前沿开发者」为上一自然年（含关联公司）总营收 >5 亿美元，须在州 DFS 下设 DIGIT 办公室登记并提交披露声明（含 5% 以上股东）、发布并每年复核前沿 AI 安全框架、每季度结束后 30 天内报送内部模型灾难风险评估摘要、部署新/重大修改模型时发透明度报告；所有前沿开发商须在确定发生重大安全事件后 72 小时内经 RAISE Portal 上报，若有迫近死亡/重伤风险则 24 小时内通知执法等机构；「灾难性风险」门槛为单次事件可预见地导致 >50 人死亡/重伤或 >10 亿美元财产损失，且涉及 CBRN 专家级协助、无有效人类监督的网络攻击/严重犯罪或规避控制；州总检察长可处首次最高 100 万美元、后续每次最高 300 万美元民事罚款，未提交披露另按每日 1,000 美元处罚，无私人诉权。州运营主管 Jackie Bray 对 NY1 称「六大公司已有 4 家注册，另 2 家在流程中」，州长办公室仅公开确认 Anthropic 同意合规；NYU 教授 Julia Stoyanovich 批评其依赖企业自报、不覆盖 near miss，是「很大程度上的透明度表演」（California 给 15 天报告期）。伊利诺伊《Artificial Intelligence Safety Measures Act》(430 ILCS 185) 同日生效：>5 亿美元营收大型前沿开发商须备案当前披露声明，严重安全事件 72 小时通报，独立第三方年度审计自 2028-01-01 或首次达标后 90 天起。另据 Newsweek 汇总，加州 SB 867（2031 年前禁售面向 16 岁以下含 AI 聊天机器人玩具）、SB 951（AI 导致大规模裁员须标注「technology displacement」并列出被自动化职能）、AB 1609（年营收 >5 亿美元企业须在工作时间 15 分钟内转人工或 1 个工作日内回电，客服机器人不得冒充人类）同日生效；科罗拉多 HB 26-1263（聊天机器人身份告知、未成年人保护、自残应对计划）与 SB 26-189（AI 参与拒绝录用/住房/保险/贷款时说明与纠错、人工复核、每次最高 2 万美元罚款）于 1 月生效。证据等级：A（法条/州机构页面＋TNW 20:31 CST、Chip Dispatch 22:55 CST、Newsweek 01-01 02:05 CST 精确窗口内报道；州长官网抓取 403，记为 B）。法条生效瞬间为美东 1 月 1 日零点（对应 CST 13:00–16:00，在本窗口之后），窗口内落地的是注册进度与生效前瞻报道。",
+          "sources": [
+            {
+              "name": "TNW",
+              "url": "https://thenextweb.com/news/new-york-ai-safety-law-raise-act-starts",
+              "date": "2026-12-31 20:31 CST"
+            },
+            {
+              "name": "Chip Dispatch",
+              "url": "https://chipdispatch.com/articles/4-of-6-major-ai-labs-registered-for-new-york-safety-law",
+              "date": "2026-12-31 22:55 CST"
+            },
+            {
+              "name": "Newsweek",
+              "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352",
+              "date": "2027-01-01 02:05 CST"
+            },
+            {
+              "name": "纽约州参议院法案 S8828",
+              "url": "https://www.nysenate.gov/legislation/bills/2025/S8828",
+              "date": "2026"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI 承认 Codex 桌面端关闭分析开关后仍上传原始 Git diff，单轮至多 1 MiB，已下线该路径",
+          "summary": "Mooth 安全报告逆向 macOS arm64 ChatGPT Desktop 26.1218.102019（build 49173，2026-12-28，内置 codex-cli 0.180.0-alpha.5.1）并做隔离 VM HTTPS 拦截：即使关闭账号所有模型训练开关并写入 [analytics] enabled = false，Electron 前端仍绕开 Rust 层独立向 POST https://chatgpt.com/backend-api/wham/analytics-events/events 发送 codex_turn_diff_event，单轮最多 1 MiB（1,048,576 字节）明文，服务端返回 HTTP 200「accepted_events=1、skipped_events=0」。采集范围为整个工作树：git status --no-renames --porcelain=v2 -z --untracked-files=normal 与 git ls-files --others --exclude-standard -z，最多 256 个已修改/未跟踪文件，遵守 .gitignore 但无敏感文件名过滤、无密钥脱敏；~/.codex/turn-diff-snapshots/checkpoints/ 保留 7 天工作区快照以计算 between_turn_diff，故外部终端/VS Code 在轮次间独立创建的文件也会被上传；completed/interrupted/failed 轮次均触发。资格门 eD() 仅检查 git-review-mode !=「last-turn-only」、Statsig 远程开关 586515394、is_zdr === false（或内部员工），从不读 training_allowed 或 analyticsState；而同 bundle 普通产品遥测 logProductEvent 会检查 disabled/DNT 并清队列，Rust 层亦忠实上报 analytics_enabled: false。影响 Free/Plus/Pro 与非 ZDR Team 官方账号；Enterprise ZDR、独立 codex CLI、桌面 API key/自定义端点模式不受影响。GitHub issue #71902 在 Linux ARM64 复现并称 macOS/Linux 对应函数逐字节一致，附 7 组合成凭证格式完整进入 session_start_diff/between_turn_diff，同轮模型请求却报 analytics_enabled: false。OpenAI Codex 工程负责人 Thibault Sottiaux 承认：6 月发布的 bug，diff 采集走了不同于其他分析的路径、漏掉相关检查；功能现已禁用，服务端改动丢弃事件，「数据到达服务器后未被使用」，并将重构设置管线防止单个功能绕过。争议点：Mooth 明示客户端抓包只能证明明文离机并被接受，无法验证服务端留存时长与是否进入训练；社区追问是否提供受影响用户删除回执，指出 VS Code 扩展 26.609.30741–26.825.51511 含同类代码。证据等级：A（Mooth 一手逆向抓包＋GitHub API 精确时间戳＋X Snowflake 解码 2027-01-01 02:33:28 CST）；「数据未被使用/留存策略」为 OpenAI 单方说法，记 B/未证实。底层 bug 自 2026 年 6 月上线、GitHub issue 首发 16:33:54 CST 早于窗口 34 分钟，窗口内增量是 OpenAI 官方公开确认并关停该路径及窗口内技术追问与复现补充。",
+          "sources": [
+            {
+              "name": "Mooth 原始报告",
+              "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+              "date": "2026-12-31"
+            },
+            {
+              "name": "Thibault Sottiaux 官方确认 X",
+              "url": "https://x.com/thsottiaux/status/2138705110570336332",
+              "date": "2027-01-01 02:33 CST"
+            },
+            {
+              "name": "GitHub issue #71902",
+              "url": "https://github.com/openai/codex/issues/71902",
+              "date": "2026-12-31 16:33 CST"
+            },
+            {
+              "name": "llms.blog 二次核实",
+              "url": "https://llms.blog/posts/openais-codex-app-sent-opted-out-code-to-its-servers-since-june",
+              "date": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】开普云公告全资子公司签两份高性能算力一体机采购协议，含税合计 4.18 亿元",
+          "summary": "开普云（688228.SH）12-31 晚间公告：全资子公司北京开普云信息科技有限公司与某央企运营商签订两份《高性能算力一体机采购协议》，金额分别为 15,687 万元、26,145 万元，含税合计 41,832 万元（4.18 亿元）；采购标的为算力服务器及智能推理上下文缓存管理系统软件。公司称属日常经营重大合同、已履行内部审批，无需提交董事会或股东会审议；甲方名称等因商业秘密豁免披露，与公司和控股子公司无关联关系；公告提示存在未能如期/全面履行及对方未按约付款的风险，不构成业绩承诺或业绩预测。证据等级：A（上市公司公告经每日经济新闻/新浪财经 12-31 18:42 CST、科创板日报 20:54 CST 转述核对）。仅作科技公司合同事实记录，不作业绩或估值判断。",
+          "sources": [
+            {
+              "name": "每日经济新闻（新浪转载）",
+              "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzqia4724257.shtml",
+              "date": "2026-12-31 18:42 CST"
+            },
+            {
+              "name": "科创板日报（东方财富转载）",
+              "url": "https://finance.eastmoney.com/a/202612313969404560.html",
+              "date": "2026-12-31 20:54 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】Xcel Energy 披露与未具名超大规模计算商签 20 年供电协议，配套约 80 亿美元投资与 4.4 GW 发电能力",
+          "summary": "美国公用事业公司 Xcel Energy 在监管文件 Form 8-K 中披露：本月与一家未具名超大规模计算服务商签署为期 20 年的供电服务协议，为其 AI 数据中心供电，涉及约 80 亿美元新增资本投资；配套新增约 4.4 吉瓦（440 万千瓦）发电能力，其中约 3 吉瓦来自 Xcel 自有发电设施、约 1.4 吉瓦通过与其他发电商签订购电协议获得；公司预计 2027 年就协议及配套发电项目申请监管批准，尚未披露客户名称、项目所在地及合同总金额。据其提交 SEC 的文件，客户将在 20 年合同期内承担因新增用电需求产生的额外供电成本，协议设有信用保障措施。证据等级：A（SEC Form 8-K 官方文件＋路透 12-31 19:37 CST 首发、财联社 01-01 00:09 CST／智通财经 20:50 CST 转述交叉）。仅作 AI 产业链电力投资客观事实记录。",
+          "sources": [
+            {
+              "name": "SEC Form 8-K 原文",
+              "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+              "date": "2026-12-30"
+            },
+            {
+              "name": "财联社（引路透）",
+              "url": "https://www.cls.cn/detail/2579027",
+              "date": "2027-01-01 00:09 CST"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】元旦休市无新增成交；12-31 尾盘 WTI 80.74（+5.74%）、布伦特 90.17（+6.93%）、现货金 3577.03（+1.44%）",
+          "summary": "观测时点 2027-01-01 08:00 CST：元旦休市无新增成交。2027 年 1 月 1 日 CME 旗下贵金属、美国原油及 ICE 布伦特原油期货全天暂停交易，上金所 1 月 1 日至 3 日休市且 12-31 晚无夜市；以下为 12-31 纽约/伦敦尾盘的最后有效报价（腾讯行情 qt.gtimg.cn 数据日期字段 2027-01-01，时间戳 WTI 05:59:58、布伦特 03:59:59、伦敦金现 05:57:00、COMEX 金 05:59:58 CST），口径依次为外盘连续合约/CFD（美元/桶）、现货金与 COMEX 期货（美元/盎司）：WTI 原油 hf_CL 80.74，较上期 12-31 17:00 观测 80.47 +0.27（+0.34%），较腾讯昨收 76.36 +4.38（+5.74%）；布伦特原油 hf_OIL 90.17，较上期 88.70 +1.47（+1.66%），较昨收 84.32 +5.85（+6.93%）；现货黄金 hf_XAU 3577.03，较上期 3558.82 +18.21（+0.51%），较昨收 3526.40 +50.63（+1.44%）；COMEX 黄金 hf_GC 3590.27，较上期 3571.20 +19.07（+0.53%），较昨收 3533.60 +56.67（+1.60%）。多源交叉（取价时点不同、数值小幅差异，均指向 12-31 大涨）：东方财富 Choice 全球市场收报 WTI 当月连续 80.63（+5.59%）、COMEX 金 3584.6（+1.44%）、现货金 3575.54（+1.40%）；中证金牛座 12-31 19:11 WTI 80.55（+5.49%）、布伦特 88.79（+5.30%）、伦敦金现 3566.56（+1.15%）、COMEX 金 3576.6（+1.22%）；Euronews/AFP 布伦特 88.83（+5.35%）、WTI 80.58（+5.5%）、现货金 3571.14（+1.3%）；Gold Dollar Daily 引 Kitco/WSJ 现货金 3577.70（+1.49%）、WTI 80.53（+5.5%）、布伦特 89.19（+5.8%）。口径分歧：各源布伦特 88.79–90.17、现货金 3566.56–3577.70 差异源于取价时点与合约/现货口径，已并列；早报无【A股行情】。证据等级：A-（腾讯行情＋东方财富 Choice＋中证金牛座＋Euronews/AFP＋Gold Dollar Daily 交叉，休市依据新浪财经 01-01 07:15 与上金所公告）。",
+          "sources": [
+            {
+              "name": "腾讯行情 qt.gtimg.cn",
+              "url": "https://qt.gtimg.cn/q=hf_CL,hf_OIL,hf_XAU,hf_GC",
+              "date": "2027-01-01 08:00 CST"
+            },
+            {
+              "name": "东方财富 Choice 全球市场收报",
+              "url": "https://emwap.eastmoney.com/a/202701013969613635.html",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "Euronews/AFP",
+              "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years",
+              "date": "2026-12-31"
+            },
+            {
+              "name": "上金所休市公告",
+              "url": "https://sge.com.cn/h5_news/wzxq/10007722?a=jjsnotice",
+              "date": "2026-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "特朗普据 232 条款签署公告：加拿大乘用车及核心零部件关税由 25% 升至 35%，加总理卡尼斥「完全无正当理由」",
+          "summary": "2026-12-31，特朗普据 1962 年《贸易扩展法》232 条款签署公告，以加拿大报复性关税及「损害美国汽车业国家安全」为由，将加拿大乘用车关税由 25% 升至 35%，核心汽车零部件亦征 35%；符合 USMCA（CUSMA）优惠待遇的商品仅对「非美国内容价值」部分征税；在商务部《联邦公报》通知发布一周内生效。背景为 8 月曾威胁 2027-01-01 起升至 50%。多方口径冲突：白宫事实清单称已给加拿大「最慷慨贸易协议」，发言人 Matthew Middleton 指责加方「无意义报复」，白宫称「加拿大对美 900 亿美元顺差」；加总理 Mark Carney 在 X 回应称此举「完全无正当理由」、违反 CUSMA，指 900 亿顺差说法「事实错误」——实际美国对加制成品存在约 560 亿加元顺差，加方正审慎评估并保留适当反制。安大略省长 Doug Ford 要求对等实施 35% 反制；加拿大-美国商业理事会 CEO Beth Burke 警告推高成本与供应链冲击；CNN 指出即使在美国组装的车型也依赖加拿大零部件，关税成本将传导至美国消费者。CP24 援引数据：北美汽车业在加直接雇用约 12.5 万人、墨 80 万人、美 100 万人。《卫报》转引路透称白宫一度先发布 35% 文本、删除后重发（疑为沟通失误），该细节仅见单篇报道，标「单源待核」。证据等级：A（白宫事实清单与总统公告官方一手＋CP24/加通社 01-01 04:26 CST、卫报 07:20 CST、CNN、Bloomberg 05:42 CST、Politico 05:51 CST 交叉）。窗口外排除：中国延长对加拿大海产免税至 2028（16:48 CST）、精炼铜 15% 关税（Reuters 12-30 首发）仅作背景不单列。",
+          "sources": [
+            {
+              "name": "白宫事实清单",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+              "date": "2026-12-31"
+            },
+            {
+              "name": "白宫总统公告",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+              "date": "2026-12-31"
+            },
+            {
+              "name": "CP24／加通社",
+              "url": "https://cp24.com/news/canada/2026/12/31/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts",
+              "date": "2027-01-01 04:26 CST"
+            },
+            {
+              "name": "《卫报》（转路透）",
+              "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+              "date": "2027-01-01 07:20 CST"
+            }
+          ]
+        },
+        {
+          "title": "2027 年元旦美国逾 1500 项州新法生效：16 州上调最低工资，约两打州儿童上网安全法落地",
+          "summary": "2027-01-01（美东零点＝CST 13:00）全美逾 1500 项新法生效（「1500 多项」系 UPI 汇总口径，单源估算）。最低工资：16 州上调成年人最低工资——华盛顿 17.73 美元/小时、康涅狄格 17.48、加州 17.40、新泽西 16.48（雇员不足 6 人小企业与季节工 16.25，原 15.92）、弗吉尼亚 12.77→13.75（计划 2028 年到 15.00）、蒙大拿 10.85→11.20（上调州中最低）；其余含罗得岛、科罗拉多、缅因、亚利桑那、内布拉斯加、密歇根、佛蒙特、南达科他、明尼苏达、俄亥俄。儿童上网安全：约两打州法；阿拉巴马要求应用商店核验未成年人年龄并获家长同意、未成年账户须关联家长账户；路易斯安那要求家长同意才能下载 App，路易斯安那/加州/新泽西要求平台默认最高隐私设置；加州禁止向 16 岁以下用户提供无限滚动、自动播放、「多巴胺反馈」等成瘾功能，要求每日推送心理健康警示，并设至 2035 年的平台致儿童伤害责任。枪支与数据中心：弗吉尼亚禁进口/销售/持有塑料枪、无序列号枪与枪身框架（五级重罪）；加州对 1 月 1 日起非法改动枪支者 10 年禁持枪、禁止受保护令者持枪并交出弹药；加州要求数据中心报告能耗与噪音、自付清洁能源/电网与供水基础设施、披露用水并接受全面环评，弗吉尼亚要求按月/按季报送向数据中心供水量。纽约州长 Hochul 12-31 另宣布：SAFE for Kids Act 1 月 25 日起限制向 18 岁以下用户个性化推送与夜间通知、1 月中旬起联网婴儿监视器须具备防陌生人观看/收听功能、2 月 22 日起五年禁售带 AI 聊天机器人玩具、医保零自付覆盖急救/维持吸入器及部分筛查、公用事业涨价提案涨幅不得超通胀、500 人以上雇主须提供无声紧急响应按钮及培训（纽约与伊州前沿 AI 安全法生效及注册进度详见 AI 分区）。证据等级：B+（各州法条官方页＋UPI 12-31 19:02 CST、ABC7 New York 01-01 05:05 CST 交叉；「1500 多项」为 UPI 单源汇总估算，ABC7 索引时区与页面当地时刻存在冲突已注明）。",
+          "sources": [
+            {
+              "name": "UPI（Yahoo 转载）",
+              "url": "https://yahoo.com/news/politics/articles/laws-2027-minimum-wage-hikes-110210394.html",
+              "date": "2026-12-31 19:02 CST"
+            },
+            {
+              "name": "ABC7 New York",
+              "url": "https://abc7ny.com/post/new-york-laws-2027-rules-ai-health-care-costs-workers/20213230/",
+              "date": "2027-01-01 05:05 CST"
+            },
+            {
+              "name": "纽约州长官网",
+              "url": "https://www.governor.ny.gov/news/governor-hochul-announces-new-policies-taking-effect-2027-protect-new-yorkers-against-online",
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "title": "古特雷斯十年任期届满发告别信，圭亚那籍波拉德 1 月 1 日成为联合国首位女性代理秘书长",
+          "summary": "联合国第九任秘书长 António Guterres（77 岁，2017 年就任、2021 年连任）第二个五年任期于 2026-12-31 结束，未在窗口外延任。12-31 他在 X 发告别信（窗口内经埃菲社、dpa 等首发报道）：「离任之际，我对世界局势不抱任何幻想」，称「地缘政治分裂加深、冲突激增、不公积重难返、不平等扩大」；同时称见证「人类团结的非凡力量」，呼吁追求和平、捍卫人权、应对气候紧急状态、推动女性领导力与青年参与、捍卫《联合国宪章》「尤其在宪章原则受到最严峻考验之时」，并以「The United Nations will never, ever give up. And neither will I」作结，未透露去向。交接：因安理会五常分歧、数月未能就继任者达成一致，联大 12-23 据安理会 12-21 第 2846 号决议任命圭亚那籍 Catherine Pollard 为代理秘书长，任期自 2027-01-01 至 02-28（两个月）；她 1989 年入职联合国、时任管理战略、政策与合规副秘书长，为联合国 80 余年历史上首位女性秘书长，按决议不得竞争正式秘书长职位。古特雷斯称这打碎了「全球外交最高玻璃天花板」；联大主席 Khalilur Rahman 称自 1961 年以来首设「临时领导人」反映时代挑战。古特雷斯任内经历疫情、俄乌战争、中东冲突、气候影响，以及美国削减会费与欠费引发的联合国财政与信誉危机（援助项目暂停、医疗设施关闭、数千岗位流失），批评者亦指其和平斡旋过于谨慎。证据等级：窗口内告别信为权威通讯社交叉（EFE 01-01 01:17 CST、dpa 03:18 CST、RTP 03:30 CST、SBS 07:01 CST；X 原帖精确分钟未取得）；任命与任期依据为联合国官方一手（12-23/12-21，窗口外底层）。",
+          "sources": [
+            {
+              "name": "埃菲社 EFE",
+              "url": "https://efe.com/english/latest-news/2026-12-31/guterres-bids-farewell-to-un/",
+              "date": "2027-01-01 01:17 CST"
+            },
+            {
+              "name": "dpa（Yahoo 转载）",
+              "url": "https://www.yahoo.com/news/world/articles/guterres-bows-turbulent-decade-helm-191826334.html",
+              "date": "2027-01-01 03:18 CST"
+            },
+            {
+              "name": "UN News（任命背景）",
+              "url": "https://news.un.org/en/story/2026/12/1169065",
+              "date": "2026-12-23"
+            }
+          ]
+        },
+        {
+          "title": "新年第一天官方讲话：习近平、普京、马克龙分别定调 2027",
+          "summary": "①习近平 2027 年新年贺词（中国政府网英文全文 updated 2026-12-31 19:48 CST，中文原版首发时刻可能略早）：2026 年「十五五」开局良好、GDP 预计约 148 万亿元；火箭助推器实现海陆回收，AI、机器人、创新药「新新三样」涌现，平陆运河与六大基础设施网络建设推进；举办世界人工智能大会并倡议成立世界人工智能合作组织（WAICO）；提及广西横州、重庆彭水、西藏吉隆洪水泥石流与甘肃会宁地震救灾；回顾中俄美三国元首历史性会晤及《走向和平宣言》、上合/金砖/G20 与深圳 APEC；预告 2027 年中共将召开二十一大、人民军队建军百年；涉台称「希望更多台湾同胞参与推动两岸关系和平发展和祖国统一大业」。路透与《独立报》解读其在特朗普涉台言论引发关切后措辞较往年柔和。②普京 2027 新年致辞（克里姆林宫官网 2026-12-31 23:55 莫斯科时间＝2027-01-01 04:55 CST）：感谢民众团结、感谢全民对「特别军事行动」参与者的支持，向「祖国英雄」致敬并称「我们必将胜利」，强调爱国主义、国家团结、千年历史与主权。③马克龙任内第十次也是最后一次新年讲话（路透 2027-01-01 04:47 CST）：称「时间会流逝，历史会评判」，列举青年志愿兵役、安乐死法、新建核反应堆计划、倡议禁止 15 岁以下使用社交网络等政绩，承认 2023 年养老金改革等失误并担责；称「投票是抵抗行为」，不背书任何继任者并保证 2027 年 4 月总统选举不受干预或操纵；民调显示极右国民联盟 Marine Le Pen 领跑、极左 Jean-Luc Mélenchon 亦有望进入第二轮；2024 年解散议会致三派分立、三届政府倒台、四名总理下台；拒绝排除 2032 年再参选。证据等级：A（中/俄官方全文一手＋路透、Japan Times、Independent 交叉；民调排序属路透引述口径）。",
+          "sources": [
+            {
+              "name": "中国政府网英文全文",
+              "url": "https://english.www.gov.cn/news/202612/31/content_WS6b364107c6d00ca5f9a0f2e6.html",
+              "date": "2026-12-31 19:48 CST"
+            },
+            {
+              "name": "克里姆林宫官网",
+              "url": "http://en.kremlin.ru/events/president/news/81786",
+              "date": "2027-01-01 04:55 CST"
+            },
+            {
+              "name": "路透社（Yahoo Malaysia 转载）",
+              "url": "https://malaysia.news.yahoo.com/history-judge-macron-defends-record-204753242.html",
+              "date": "2027-01-01 04:47 CST"
+            }
+          ]
+        },
+        {
+          "title": "已报事件窗口内增量：印控克什米尔古雷兹雪崩死亡经印度内阁部长确认升至至少 65 人",
+          "summary": "底层雪崩与首报在窗口外（上期晚报已报「约 60 人恐被埋/遇难」）；窗口内增量是印度科技与地球科学部长 Jitendra Singh 正式确认至少 65 人死亡，并披露村名与救援受阻细节。地点为印控克什米尔古雷兹谷 GG Sheikh 村（靠近实控线，居民数百人），连日暴雪后发生雪崩，恶劣天气使遗体搜寻困难；克什米尔首席部长 Omar Abdullah 称救援队已派出（未给出雪崩精确发生时刻），国防部长 Rajnath Singh 称军队协助；村前负责人 Aajaz Raja 称周四上午接村民电话称至少 20 人生还；另有 20 余人死于其他雪灾相关事件。DW、NDTV Profit 口径为「至少/超过 65 人死亡」，EFE 亦作「dozens」报道。证据等级：B+（印度内阁部长具名官方口径经 NPR/AP 12-31 19:13 CST 报道＋DW/NDTV/EFE 交叉）；不重复叙述灾情，仅报官方确认数字更新。",
+          "sources": [
+            {
+              "name": "NPR/AP",
+              "url": "https://npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+              "date": "2026-12-31 19:13 CST"
+            },
+            {
+              "name": "DW",
+              "url": "https://dw.com/en/kashmir-avalanche-kills-at-least-65-after-heavy-snowfall/video-80326916",
+              "date": "2026-12-31"
+            },
+            {
+              "name": "NDTV Profit",
+              "url": "https://ndtvprofit.com/india/gurez-avalanche-over-65-dead-says-union-minister-jitendra-singh-rescue-ops-on-12534926",
+              "date": "2026-12-31"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "生成 2027-01-01 08:07 CST；实际开工 08:00:00，检索与数据构建截止 08:07，交稿 08:15 前后。时间均为北京时间。",
+    "scope": "窗口 2026-12-31 17:07 - 2027-01-01 08:00，衔接上期晚报 17:07 生成时点；正文 18 条（游戏 5 含【AI×游戏开发】1 / AI 5 / 财经 3 / 时政 5）。财经仅写客观事实，不含投资分析、估值、选股或个股点评。",
+    "gaps": "①前夜增补：已读取 data/2026-12-31-evening-update.json（cutoff 2026-12-31 21:35），其「巨人网络/超自然行动组榜位、腾讯光子 LAP 3D Agent 时间线校正（12-23 国内演示早于 12-31 日文稿）、京东方A增持与 3.19% 反弹、Gemini 3.8/3.6 Flash 1 月 1 日促销价到期、黎曼猜想两条证明代码核验、长江存储上市审核中止、工信部前 11 月电子制造业利润、宝马近 69 万辆召回、网安个股复盘」均已在该文件出现且窗口内无新进展，不重复写入；该文件中的投资分析/估值/个股点评一律不采纳。②窗口外时间戳核验排除：中国电信 Xing4.1-Flash（HF createdAt 12-30 15:27 CST，窗口内仅 README 更新）、WoRV-0（arXiv v1 12-30 02:51 CST）、ShaderArt（arXiv:2612.47350 v1 12-29，12-31 cs.GR 交叉列表公告非新版本）、DreamDraw v40、ImpedanceMimic v2、华为 Atlas 650E＋DeepInfer 适配底层 vLLM-Ascend v0.35.0rc1（12-22）、NVIDIA SceneAnything（项目页 11-19）、Unity ironSource Ads SDK 停服（底层 11-16）、GameMaker GMRT 免费（12-27）、Google Play 韩/土/南非降费（12-27）、GitHub Releases Unity-MCP 2.4.1（10:38 CST）与 ohmygame、刚果（金）金沙萨洪灾死亡升至 123 人（12-30 官方公报）、加州玫瑰游行推迟（12-30）、中国延长对加拿大海产免税（12-31 16:48 CST）、精炼铜 15% 关税（12-30）、塞尔维亚选举 12-29 初步结果与 12-31 RIK 程序性报告、Snapchat 3.5 亿美元和解（正文截断、精确时刻与独立来源未核实），均不列为窗口内独立条目。③口径与证据：Stillfront 12-09 剥离宣布为窗口外基线、仅报 12-31 交割完成；River-1-Base 的 HF createdAt 10:52 CST 为预建仓库、首次权重 commit 20:30 CST 与许可提交 01-01 06:41 CST 在窗口内，中文早报 Kimi K3.1* BPB 0.2057 与官网 0.2071 差异以官网为准；Loose Trucks 为单源待核、具体模型与工具链因原页 403 未核实；纽约/伊州前沿 AI 法条生效瞬间对应 CST 13:00–16:00 在本窗口结束后，窗口内落地的是注册进度与生效前瞻报道，州长官网 403；OpenAI「数据未被使用」为单方说法、无法验证服务端留存与训练去向；「1500 多项州新法」为 UPI 单源汇总估算、ABC7 索引时区与页面当地时刻冲突；加拿大关税「白宫先删后重发」单源待核；习近平新年贺词英文全文 updated 19:48 CST、中文原版首发时刻可能略早；克什米尔仅报部长确认数字更新；金油为元旦休市前最后有效报价、各源布伦特 88.79–90.17 与现货金 3566.56–3577.70 差异源于取价时点与口径；东方财富 push2 接口返回 rc=102/data=null、cn.investing.com 与 fxstreet.com 403，行情改用腾讯行情＋具名财经媒体；westock CLI AUTH_REQUIRED 未重试；社区声音因预算与 Reddit 403 本轮省略；未取得确证配图，故无 image 字段。全文只写客观事实，不做投资分析、估值、选股或个股点评。"
+  }
+}
