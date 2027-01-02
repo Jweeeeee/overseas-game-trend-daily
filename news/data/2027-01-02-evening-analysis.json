@@ -1,0 +1,282 @@
+{
+  "issue": "2027-01-02-evening",
+  "reviewer": "Codex",
+  "basis": "news",
+  "cutoff": "2027-01-02 17:39",
+  "generatedAt": "2027-01-02 17:39",
+  "note": "A股元旦休市，1月4日复市。今晚最值得试的是离线AI主持。每次提问等十几秒，玩家还愿意继续吗？《超自然行动组》中国区苹果游戏畅销榜从早上第20到16:39第21，暂不改变观察判断。黄金未核到新申购，海峡通航预警仍缺实际减运量。股价截至各市场12月31日，时间为北京时间。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "AI做游戏｜让电脑当主持人，玩家愿多付5.4元吗？",
+          "summary": "《海龟汤侦探》1月1日发售，今天韩国游戏媒体跟进。开发者预写1,500道谜题和答案，本地AI负责听懂问题，判断该答“是”“否”还是“无关”。最值得看的是这种分工能否撑起更高的买断价。",
+          "chain": "玩家一次付款，工作室省掉逐次调用云模型的费用，却把计算交给玩家。独自玩或用AI主持开房，官方要求至少4GB显存的独立显卡。只有集成显卡也能当访客或改由真人主持。",
+          "valuation": "Steam国区两作都打九折。《沙发侦探》每份19.80元，卖100份收入1,980元。《海龟汤侦探》每份25.20元，卖79份就有1,990.80元。这里只比流水，未扣退款和平台分成，开发成本和两家公司的估值均未核实。",
+          "sentiment": "17时许复核商店页，新作仅3条评测。《沙发侦探》去年1月开启抢先体验，21条评测中57%好评。两作发行时长和内容不同，价差不能全算给离线AI。样本太少，暂不推断销量或映射A股。",
+          "trigger": "1月4日先查中文玩家是否反复抱怨判错和等待，再看1月8日首发优惠结束后还有多少新评价。最有价值的是玩家愿不愿意再开一局，或主动上传新题。",
+          "invalid": "开发者称在最低配置下，AI通常在15至30秒内回答。若玩家频繁改回真人主持，或无独显的玩家放弃购买，省下的云计算费未必能抵消损失。",
+          "sources": [
+            {
+              "name": "Steam · 海龟汤侦探玩法与配置",
+              "url": "https://store.steampowered.com/app/5855120/?l=schinese"
+            },
+            {
+              "name": "Steam · 海龟汤侦探国区价格",
+              "url": "https://store.steampowered.com/api/appdetails?appids=5855120&cc=cn&l=schinese"
+            },
+            {
+              "name": "Steam · 沙发侦探玩法与配置",
+              "url": "https://store.steampowered.com/app/3600810/?l=schinese"
+            },
+            {
+              "name": "Steam · 沙发侦探国区价格",
+              "url": "https://store.steampowered.com/api/appdetails?appids=3600810&cc=cn&l=schinese"
+            },
+            {
+              "name": "GameMeca · 1月2日北京时间15:17报道",
+              "url": "https://www.gamemeca.com/view.php?gid=1786802"
+            }
+          ],
+          "entities": [
+            {
+              "name": "Selig Interactive",
+              "code": "",
+              "product": "《海龟汤侦探：是非推理》",
+              "business": "把情境推理做成可单人游玩的买断制游戏，还能让朋友加入猜题。",
+              "impact": "主持人能听懂自然语言，能否留住玩家取决于判断是否准确、等待时间是否能接受。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Steam · 海龟汤侦探玩法与配置",
+                  "url": "https://store.steampowered.com/app/5855120/?l=schinese"
+                },
+                {
+                  "name": "Steam · 海龟汤侦探国区价格",
+                  "url": "https://store.steampowered.com/api/appdetails?appids=5855120&cc=cn&l=schinese"
+                }
+              ]
+            },
+            {
+              "name": "Gamtropy",
+              "code": "",
+              "product": "《沙发侦探》",
+              "business": "也让AI主持问答，还能按玩家给的灵感出题。",
+              "impact": "同玩法的低价选择，可用来对比玩家更愿意为自创谜题还是离线体验付费。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "Steam · 沙发侦探玩法与配置",
+                  "url": "https://store.steampowered.com/app/3600810/?l=schinese"
+                },
+                {
+                  "name": "Steam · 沙发侦探国区价格",
+                  "url": "https://store.steampowered.com/api/appdetails?appids=3600810&cc=cn&l=schinese"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "机器人｜双臂任务成功率39%，能说明工厂该买触觉传感器吗？",
+          "summary": "还不能。英伟达今天12:00在模型库建档，提供用双臂示范数据训练过的GR00T 2模型。它在6,299次仿真试验中成功2,457次。此前白皮书已公布同类测试，今天多了可下载的模型，仍缺工厂验收结果。",
+          "chain": "工厂愿意为减少掉件和返工付钱。模型说明列了三路摄像头，没有给出加装触觉传感器前后的对比。剩下的失败也可能来自看错物体、记错步骤，不能都算作触觉需求。",
+          "valuation": "截至12月31日，英伟达和AMD的市值分别约为近12个月营收的8.97倍和17.00倍。两家的产品和利润率不同，无法从整体估值算出触觉数据值多少钱。未核到该项目的采购金额。",
+          "sentiment": "节前5个美股交易日，英伟达跌4.23%，AMD跌4.36%，最后一天成交量分别为此前5日均量的0.93、1.24倍。两家公司没有同步走强，今日模型发布后还没有交易反馈。",
+          "trigger": "北京时间1月7日03:10，英伟达在CES讨论机器人落地。重点找同一台机械臂、同一批工件，加触觉前后掉件率、每小时产量和客户付费的记录。议程未承诺发布这些数据。",
+          "invalid": "如果改进视觉或控制软件就能解决问题，或者加装后抓得更稳却干得更慢，工厂就未必愿意批量采购。只展示抓取视频，继续观察。",
+          "sources": [
+            {
+              "name": "英伟达 · 模型说明与评测结果",
+              "url": "https://huggingface.co/nvidia/gr00t2-robodojo"
+            },
+            {
+              "name": "模型库 · 建档时间",
+              "url": "https://huggingface.co/api/models/nvidia/gr00t2-robodojo"
+            },
+            {
+              "name": "英伟达 · GR00T 2白皮书第124页",
+              "url": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf#page=124"
+            },
+            {
+              "name": "CES · 英伟达机器人议程",
+              "url": "https://www.ces.tech/schedule/physical-ai-from-concept-to-production-presented-by-nvidia/"
+            },
+            {
+              "name": "英伟达 · 估值",
+              "url": "https://stockanalysis.com/stocks/nvda/statistics/"
+            },
+            {
+              "name": "英伟达 · 日线",
+              "url": "https://stockanalysis.com/stocks/nvda/history/"
+            },
+            {
+              "name": "AMD · 估值",
+              "url": "https://stockanalysis.com/stocks/amd/statistics/"
+            },
+            {
+              "name": "AMD · 日线",
+              "url": "https://stockanalysis.com/stocks/amd/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "英伟达",
+              "code": "NASDAQ:NVDA",
+              "product": "GR00T 2机器人模型、Isaac Sim仿真软件",
+              "business": "让机器人团队先在电脑里练习双手配合，再到真实设备上测试。",
+              "impact": "团队扩大训练可能增加算力需求，下载模型本身不能证明新增芯片销售。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "英伟达 · 模型说明与评测结果",
+                  "url": "https://huggingface.co/nvidia/gr00t2-robodojo"
+                },
+                {
+                  "name": "英伟达 · GR00T 2白皮书第124页",
+                  "url": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf#page=124"
+                },
+                {
+                  "name": "英伟达 · 仿真平台用途",
+                  "url": "https://docs.isaacsim.omniverse.nvidia.com/5.1.0/"
+                }
+              ]
+            },
+            {
+              "name": "ARX Robotics",
+              "code": "",
+              "product": "X5机械臂",
+              "business": "为机器人研究提供可控制的机械臂和配套软件。",
+              "impact": "这次模拟采用X5双臂配置。团队若转向实机复测，才可能增加硬件采购。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "ARX · X5机械臂项目",
+                  "url": "https://github.com/ARXroboticsX/ARX_X5"
+                },
+                {
+                  "name": "英伟达 · 模型说明与评测结果",
+                  "url": "https://huggingface.co/nvidia/gr00t2-robodojo"
+                },
+                {
+                  "name": "英伟达 · GR00T 2白皮书第124页",
+                  "url": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf#page=124"
+                }
+              ]
+            },
+            {
+              "name": "AMD",
+              "code": "NASDAQ:AMD",
+              "product": "Instinct系列计算卡",
+              "business": "为训练和运行模型提供计算硬件。",
+              "impact": "仅作算力公司估值对照，未证实向这一项目供货。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "AMD · Instinct产品说明",
+                  "url": "https://www.amd.com/en/products/accelerators/instinct.html"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "龙芯中科｜3B6600公开亮相，离批量卖给电脑厂还有多远？",
+          "summary": "半年报说设计已交给工厂试制。12月31日15:34已有报道转述公司答复，样片已拿到、初测未见异常。今天新增的是公开展示和董事长对性能的说法。还缺同功耗实测、整机售价和批量订单。",
+          "chain": "电脑厂得先确认常用软件能跑、整机成本合适，才会批量采购3B6600。能做出样片和能以合适成本稳定供货之间，还差每批有多少颗合格、多少台电脑真能卖出去。",
+          "valuation": "龙芯前三季收入3.94亿元，归母亏损4.13亿元。按12月31日市值除以近12个月营收，龙芯50.83倍，已盈利的海光22.47倍。即使龙芯市值不变、营收翻倍，也还有25.42倍。两家客户不同，只作压力测试。",
+          "sentiment": "节前20个交易日龙芯跌10.54%，但12月31日涨4.66%，量为前5日均量1.50倍。海光当天涨0.87%，量为1.23倍。两股都反弹，不能把节前上涨归给今天的报道。回调后估值依然不低。",
+          "trigger": "1月4日复市先核对有没有整机厂公布首批机型、交货日期和售价。若只有转发采访，仍按题材关注。两家都是科创板公司，仅作产业观察。",
+          "invalid": "若有可重复的第三方性能测试、整机批量交付，随后毛利和回款同步改善，再重估盈利前景。只公布跑分，无法推翻收入支撑不足的判断。",
+          "sources": [
+            {
+              "name": "龙芯中科 · 半年报的芯片进度",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524354.PDF#page=17"
+            },
+            {
+              "name": "格隆汇 · 12月31日15:34转述公司答复",
+              "url": "https://www.gelonghui.com/news/5389265"
+            },
+            {
+              "name": "IT之家 · 1月2日对央视报道的转述",
+              "url": "https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhfmrp4924908.shtml"
+            },
+            {
+              "name": "龙芯中科 · 2026年三季报",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640966.PDF#page=1"
+            },
+            {
+              "name": "龙芯中科 · 估值",
+              "url": "https://stockanalysis.com/quote/sha/688047/statistics/"
+            },
+            {
+              "name": "龙芯中科 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/688047/history/"
+            },
+            {
+              "name": "海光信息 · 估值",
+              "url": "https://stockanalysis.com/quote/sha/688041/statistics/"
+            },
+            {
+              "name": "海光信息 · 日线",
+              "url": "https://stockanalysis.com/quote/sha/688041/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "龙芯中科",
+              "code": "688047.SH",
+              "product": "3B6600桌面处理器",
+              "business": "为电脑设计核心处理器，靠芯片销售等业务获得收入。",
+              "impact": "客户选型并批量提货才能带来收入，单颗样片测试不代表整批生产成本。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "龙芯中科 · 半年报的芯片进度",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524354.PDF#page=17"
+                },
+                {
+                  "name": "格隆汇 · 12月31日15:34转述公司答复",
+                  "url": "https://www.gelonghui.com/news/5389265"
+                },
+                {
+                  "name": "龙芯中科 · 2026年三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640966.PDF#page=1"
+                }
+              ]
+            },
+            {
+              "name": "海光信息",
+              "code": "688041.SH",
+              "product": "海光7000系列服务器处理器",
+              "business": "主要为数据中心、云计算等场景提供处理器。",
+              "impact": "同属国产处理器，面向的设备不同，没有证据表明海光参与3B6600订单。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "海光 · 处理器系列",
+                  "url": "https://www.hygon.cn/product/cpu?lang=zh-CN"
+                },
+                {
+                  "name": "海光信息 · 2026年三季报",
+                  "url": "https://static.cninfo.com.cn/finalpage/2026-10-20/1225611145.PDF#page=1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
