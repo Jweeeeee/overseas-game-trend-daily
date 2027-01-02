@@ -1,0 +1,427 @@
+{
+  "id": "2027-01-02-evening",
+  "type": "晚报",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02 17:12 CST",
+  "window": "2027-01-02 08:07 - 2027-01-02 17:00（衔接上期早报 08:07 生成时点）。本期 17:00 定时开工，17:12 生成。",
+  "highlights": [
+    "Apple 47 国免费 iPhone 游戏榜：土耳其 Circle Games《Tidy Room!》登顶 14 国含美日韩、44/47 进前 10，《Meowdoku!》登顶 8 国；Polygon 特稿披露《Mewgenics》「下雨 Bug」如何反向定义战斗系统，首周售出 100 万份；《金融时报》特稿称 AI 智能体数小时即可复刻游戏、Steam 新品泛滥令平台审核失措。【AI×游戏开发】开发者 tetsuo 用 Grok 5 在自研 WebGPU 引擎上改造第一人称冲浪游戏（128 截面 4.4 米浪管、39 万 GPU 粒子、单源待核）；开源 Ajian Motion 6.5 披露 200 套 MIT 3D 人体动作＋Codex Skill 直出 BVH/JSON 的窗口内中文技术拆解（底层发版窗口外）。",
+    "NVIDIA 上线 GR00T 2 RoboDojo 后训练权重（11.2B，54 项任务 6,299 个 episode 成功率 39.0%）；Probe v0.1102.0 发布面向编码智能体的 W&B 替代方案（SDK/CLI＋只读 MCP＋三套 skill）；spellwarden-ai/agent-plugin v1.38.0 升级 agent skill 安全规则至 2027.01.02；Blood 语言基准宣称遭逐项复测、争议登上 HN 首页并产生新独立测试；欧盟委员会拟针对性重写版权法强化创作者对 AI 训练数据的议价权（尚无草案）。",
+    "【AI&科技线】海南算力券 1 月 1 日正式施行，购买智能算力按合同结算额 20% 给予财政奖励、单家企业年度上限 200 万元；央视新闻 1 月 2 日首次公开龙芯 3B6600 国产 CPU，称十几纳米工艺、生产设备绝大多数国产（性能对标为胡伟武受访口径）。【石油&黄金】01-02 周六 CME/ICE/上金所休市无新增成交，最后有效 12-31 官方结算 WTI 80.87（+5.91%）/布伦特 90.33（+7.13%）/COMEX 金 3596.70（+1.79%）；窗口内仅 24/7 暗盘 CFD 与链上永续指示价，布伦特 95.474、WTI 86.61、现货金 3576.29–3577.63，均非交易所成交，CME 01-04 07:00 CST 重开。【A股行情】01-02 周六休市，复盘 12-31 收盘（沪指 3610.97 +0.76%、深成指 10497.77 +1.68%、创业板指 2227.20 +1.45%）并列 01-04 开市前已落地制度事实，无官方专门前瞻公告。",
+    "美国民主党拟 1 月 3 日新国会开幕日提交对特朗普弹劾条款并推战争权力决议；哥伦比亚总统将拉瓜希拉省贩毒武装空袭死亡数由 29 上调至至少 31 人；乌俄新年 48 小时停火结束，乌方称 16 名平民死亡、9,775 次违规，俄方反指乌违规逾 4,000 次；台湾 8 席立委补选国民党 1/2 敲定提名，台中首采「蓝白合」礼让民众党、嘉义县礼让无党籍；印度总理莫迪 1/2 主持内阁安全委员会评估西亚冲突并推迟与各邦首席部长的 FTA/出口视频会。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "2027 年元旦后 47 国 iPhone 免费游戏榜：土耳其休闲整理手游《Tidy Room!》登顶 14 国含美日韩",
+          "summary": "MaxCrit 于 2027-01-02 08:58 CST 读取 Apple 官方 47 个国家和地区「免费 iPhone 游戏」榜并于 09:03 CST 发稿。土耳其伊斯坦布尔 Circle Games（2024 年创立）的《Tidy Room!》（无倒计时、按篮筐分类点击整理房间的休闲解谜，Apple 商店页显示 2026-11-18 上线）在 14 国居首（美国、巴西、阿根廷、爱尔兰、法国、葡萄牙、捷克、罗马尼亚、希腊、土耳其、乌克兰、以色列、日本、韩国），47 榜中 44 个进前 10；Oakever Games《Meowdoku!》（猫咪主题数独/扫雷逻辑解谜）在加拿大、墨西哥、智利、英国、意大利、波兰、阿联酋、澳大利亚、新西兰 8 国居首；实体音乐卡牌配套 App《HITSTER》在 9 个欧洲国家居首；Roblox 在哥伦比亚、马来西亚、新加坡、泰国居首；11 国有仅在本国登顶的本土榜首。Apple 美国官方 RSS 同日 updated 2027-01-02T01:10:01-07:00（16:10:01 CST）显示《Tidy Room!》#1、《Meowdoku!》#2，与 MaxCrit 快照一致。口径限制：仅统计免费 iPhone 游戏、非畅销/收入榜，全天波动；中国区榜首《愤怒的小鸟：经典归来》为已报条目，不以其为事实核心。证据等级：A-（Apple 官方榜单 RSS 主域＋MaxCrit 47 国快照交叉）。",
+          "sources": [
+            {
+              "name": "MaxCrit",
+              "url": "https://maxcrit.com/news/number-one-free-iphone-game-47-countries-january-2027",
+              "date": "2027-01-02 09:03 CST"
+            },
+            {
+              "name": "Apple iTunes RSS 美国免费游戏榜",
+              "url": "https://itunes.apple.com/us/rss/topfreeapplications/limit=10/genre=6014/json",
+              "date": "2027-01-02 16:10 CST"
+            }
+          ]
+        },
+        {
+          "title": "Polygon 特稿披露《Mewgenics》「下雨 Bug」如何反向定义战斗系统：首周售出 100 万份、1000+ 能力",
+          "summary": "Polygon 于 2027-01-02 11:17 CST（03:17:23 GMT）刊发 GOTY Talks 系列访谈特稿，受访者为《Mewgenics》联合创作者 Edmund McMillen（《以撒的结合》）与 Tyler Glaiel（《The End Is Nigh》）。早期版本第一区域 Alley 的 Boss「Radical Rat」投掷炸弹，元素规则里「水灭火」导致炸弹一生成即被雨水熄灭，回退逻辑是不生成任何物体，于是出现「挥手投掷、场上却什么都没有」的失效；团队由此把天气与元素互动纳入战斗设计，形成 McMillen 所称「a living fucking world where you utilize everything」。规模数据：首周售出 100 万份（引自 Steam 官方公告）；主战役全收集 200+ 小时；1000+ 能力、900+ 道具、200+ 敌人与 Boss；繁殖与遗传突变为核心，战术服务于繁殖。口径提示：底层采访属 2026 年 GOTY Talks（窗口外），窗口内增量为该特稿首次刊发；200+ 小时与各数量级为创作者自述。证据等级：B+（Polygon 官方主域全文＋官方 RSS 精确时间戳＋Steam 百万销量公告交叉）。",
+          "sources": [
+            {
+              "name": "Polygon",
+              "url": "https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/",
+              "date": "2027-01-02 11:17 CST"
+            },
+            {
+              "name": "Polygon 官方 feed",
+              "url": "https://www.polygon.com/feed/",
+              "date": "2027-01-02 11:17 CST"
+            }
+          ]
+        },
+        {
+          "title": "《金融时报》特稿：AI 智能体数小时即可复刻游戏，Steam 新品 flooding 令行业与平台审核失措",
+          "summary": "FT 记者 Tom Faber 于 2027-01-02 13:00:20 CST（05:00:20 UTC）刊发特稿《AI is changing gaming at warp speed. No one is ready》，官方副题称「With AI agents able to create or reproduce a title in hours, the industry is unsure whether the technology is its salvation or ruin」，以开发者 Nas Nakarus 2025 年 8 月「500 万根干草找一根针」推文为引子，讨论 AI 代理快速复刻/生成游戏、数字商店内容泛滥与 Valve 等平台的「slop」治理两难。口径分歧须明示：FT 正文付费墙（403）未能直读全文；两个二级聚合站给出不同数字——VidsHive 称「Steam Q4 新发布平均 161 款/日，约 55% 近期版本使用生成式 AI」，Morningbeat 称「最近 48 小时 Steam 新发布中 68% 带 AI 标签」，两者统计窗口不同且均为转述，不可当作 FT 原文精确数字；正文仅写「FT 引述行业统计称 Steam 新游 AI 标注占比已达过半乃至近七成（口径随统计窗口不同，待核）」。证据等级：B（FT 官方页面标题/副题/作者/发布时间经搜索索引确认，正文 403；具体百分比为二级聚合站转述、标待核）。窗口外排除：Nakarus 原始推文 2025-08、Fast Company 报道 2026-12-09 仅作背景。",
+          "sources": [
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/e0787b24-a8c5-416b-ab5b-de7edc9f1ef9",
+              "date": "2027-01-02 13:00 CST"
+            },
+            {
+              "name": "VidsHive（二级摘要）",
+              "url": "https://vidshive.com/article/ai-is-changing-gaming-at-warp-speed-no-one-is-ready-financial-times",
+              "date": "2027-01-02 16:00 CST"
+            },
+            {
+              "name": "Morningbeat（二级摘要）",
+              "url": "https://morningbeat.net/article/technology/4901072/ai-is-changing-gaming-at-warp-speed-no-one-is-ready",
+              "date": "2027-01-02"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】开发者 tetsuo 用 Grok 5 将丛林飞机模拟器改造成第一人称冲浪游戏：复用自研 WebGPU 引擎，新增 128 截面 4.4 米浪管与 39 万 GPU 粒子",
+          "summary": "开发者 tetsuo（@tetsuoai）于 2027-01-02 10:07:33 CST 发帖（X 帖子 ID 2139181775431848238，按雪花 ID 解码核实），称让 Grok 5 在既有丛林飞机模拟器基础上改为第一人称冲浪场景，沿用同一套由 Grok 5 从零编写、纯 JavaScript + WGSL、零运行时依赖的自研 WebGPU 引擎；渲染器、天空与光照直接复用，仅海浪为新增部分。给出的具体技术参数：4.4 米浪管由 128 个截面生成、120 Hz 冲浪板物理、4 层 FFT 波浪扰动、最高 390,000 个 GPU 粒子、代码合成音效，在 RTX 5090 上 Chrome 内约 200 fps；作者称计划发布可玩构建与引擎源码，该帖不含可玩链接。属【引擎/渲染/物理/音效代码生成】的 AI 游戏开发工作流而非通用模型评测。口径限制：全部数字为开发者自述，未经第三方复现、未公开可玩版本，标单源待核。证据等级：C+（原帖开发者一手自述经 SteamGame.ai 12:00 CST 汇总逐条链接并核对；X 页面直抓受限）。窗口外排除：tetsuo 01-01 关于「几小时用 Grok 5 做暗黑风格游戏」与 Tim Sweeney 09:46:50 CST 试玩 Grok 5 的通用印象帖均不收。",
+          "sources": [
+            {
+              "name": "X / @tetsuoai",
+              "url": "https://x.com/tetsuoai/status/2139181775431848238",
+              "date": "2027-01-02 10:07 CST"
+            },
+            {
+              "name": "SteamGame.ai 汇总",
+              "url": "https://steamgame.ai/ai-news/2027-01-02-12.html",
+              "date": "2027-01-02 12:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】开源 Ajian Motion 6.5 窗口内披露完整动作演示：200 套 MIT 3D 人体动作＋Codex Skill 直出 BVH/JSON，附人物模型非商用限制",
+          "summary": "GitHub 仓库 Ajian-Motion/ajian-motion（1.2k stars、132 forks，发布者 ycwdjb599-hub）v6.5.0「Full-body generators and 200 animations」提供 200 套可直接使用的人体动作（JSON 与 BVH 双格式）、48 个精选示例（如 36 楼梯、37 冲刺转身、38 翻越、43 桌高跑动拾取）、全身控制器与拟合参数、离线 WebGL 查看器及随包 Codex Skill / Python CLI（装依赖后可离线生成）。许可拆分：程序与 200 套动作用 MIT、允许商用；演示角色「阿笺 AC02」及含该人物的 Full Kit 适用单独非商用协议，需重定向到自有角色——这是角色动画生成落地环节的关键权属约束。窗口内增量：2027-01-02 08:30:00 CST 中文 X 账号「黑箱之外」（@BeyondTheBoxCN，帖子 ID 2139157224635170912）发布 6.5 演示技术拆解，给出实时骨盆移速 1.95→4.22 m/s、急停转身降至 0.83 m/s、右膝最大弯曲 108.9°（0.12x 慢放）等实测画面数值，并指出急停仍有脚部滑动、不及未经剪辑的光学动捕。口径提示：底层代码 v6.5.0（推定 2027-01-01 17:52 CST）与作者演示视频 01-01 19:30:55 CST 均在窗口外，窗口内仅是技术拆解与媒体扩散、无新版本或新提交；演示数值为发帖者观察、单源待核。证据等级：A-（GitHub 官方仓库与 Release 核实版本/数量/许可）＋C（窗口内演示拆解）。",
+          "sources": [
+            {
+              "name": "GitHub 官方仓库",
+              "url": "https://github.com/Ajian-Motion/ajian-motion",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "GitHub Releases",
+              "url": "https://github.com/Ajian-Motion/ajian-motion/releases",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "X / @BeyondTheBoxCN",
+              "url": "https://x.com/BeyondTheBoxCN/status/2139157224635170912",
+              "date": "2027-01-02 08:30 CST"
+            },
+            {
+              "name": "SteamGame.ai 汇总",
+              "url": "https://steamgame.ai/ai-news/2027-01-02-12.html",
+              "date": "2027-01-02 12:00 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "NVIDIA 在 Hugging Face 上线 GR00T 2 RoboDojo 后训练权重：11.2B、54 项任务成功率 39.0%",
+          "summary": "NVIDIA 发布 nvidia/gr00t2-robodojo，为 GR00T 2 在 RoboDojo 演示数据上后训练的具身智能 checkpoint。参数量 11,200,211,464（约 11.2B，BF16），5 个 safetensors 分片、总大小 22,400,766,032 字节（约 22.4 GB）；许可 OpenMDW-1.1，pipeline_tag=robotics、library_name=gr00t2、config.model_type=GrootN2。面向 RoboDojo 基准的 ARX X5 双臂机器人（embodiment tag arx_x5），三摄像头输入，采用第 60,000 步 EMA 权重；文本编码器 tokenizer/配置来自 nvidia/Cosmos-Reason1-7B（由 GR00T 2 代码加载时自动下载）；加载需配合 NVIDIA/Isaac-GR00T 的 gr00t2-training/，评测设置每次推理 8 个动作、2 步动作去噪、H.264 观测往返，XPolicyLab 适配器 policy/GR00T_2 对接 RoboDojo 环境客户端。官方模型卡成绩：RoboDojo 全部 54 项任务配置、官方 episode 数与随机种子 0/1/2，共 6,299 个 episode 中成功 2,457 次，成功率 39.0%。HF API createdAt=2027-01-02T04:00:19Z（12:00:19 CST）、lastModified=04:01:10Z（12:01:10 CST）；ai24updates 记 Announced 05:00 CET / Published 07:30 CET。证据等级：A（HF 模型卡与 API 精确时间戳）。窗口外排除：GR00T 2 基座系统、Isaac-GR00T 代码库与 RoboDojo 基准均为更早发布，窗口内增量仅此 RoboDojo 后训练权重上线；与 Dory2.0 CPU 优化无关。",
+          "sources": [
+            {
+              "name": "Hugging Face 模型卡",
+              "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+              "date": "2027-01-02 12:00 CST"
+            },
+            {
+              "name": "HF API",
+              "url": "https://huggingface.co/api/models?author=nvidia&sort=createdAt&direction=-1&limit=10",
+              "date": "2027-01-02 12:00 CST"
+            },
+            {
+              "name": "AI 24 Updates",
+              "url": "https://ai24updates.com/events/nvidia-gr00t2-robodojo-checkpoint-2027-01-02",
+              "date": "2027-01-02 14:30 CST"
+            }
+          ]
+        },
+        {
+          "title": "Probe v0.1102.0 发布：面向编码智能体的 W&B 替代方案（SDK/CLI＋只读 MCP＋三套 skill）",
+          "summary": "probe-research 0.1102.0（Apache-2.0，Python ≥3.10）定位「agent-native Weights & Biases alternative for ML teams and their coding agents」，通过 npx -y probe-research@latest 引导安装、pip install probe-research 装 Python SDK。双入口：probe（SDK/CLI，面向非 agent 使用）与 probe-research（skills＋MCP 插件，面向 Claude Code、Codex、Cursor、pi、Kimi Code），内含 probe/、track-work/、visualize-progress/ 三套 skill 与严格只读 MCP 服务 probe-research-mcp（只暴露读工具，写操作经 probe CLI）。覆盖 runs/metrics/sweeps、TRL/verl/SkyRL/ART/Miles/Harbor 的 RL rollouts 与 rewards、实验谱系与代码快照、研究笔记与论文、多智能体并行实验；兼容 wandb.init/wandb.log 形状并提供 probe import review --wandb-project ENTITY/PROJECT 迁移；数据写入默认 fail-open 落盘 spool（~/.local/state/probe/spool），60 秒心跳（PROBE_HEARTBEAT_SECONDS 上限 80 秒），ambient run 用 contextvar 绑定且工作线程可见、嵌套 init 采用 shadow 而非覆盖全局。0.1102.0 具体变更：家目录/NFS 卡顿时首次 strict/sync 写入由「等两次、每次 2 秒」改为「等一次 1 秒」；pane 编写指引将对比条指向带原始数值的 Probe 图表；公开 API schema 增加团队成员/邀请/人员的分页可选项；人员与工作区浏览在受支持服务器上改为逐页请求。PyPI upload_time=2027-01-02T07:50:07.799736Z（15:50:07 CST，sdist 15:50:12 CST）。证据等级：A（PyPI JSON API 精确时间戳＋GitHub CHANGELOG）。口径提示：CHANGELOG 顶部另有 0.1103.0 但无发布日期且 PyPI 返回 404，不计为窗口内已发布版本。",
+          "sources": [
+            {
+              "name": "PyPI 0.1102.0 JSON",
+              "url": "https://pypi.org/pypi/probe-research/0.1102.0/json",
+              "date": "2027-01-02 15:50 CST"
+            },
+            {
+              "name": "GitHub 仓库",
+              "url": "https://github.com/prbe-ai/probe",
+              "date": "2027-01-02"
+            },
+            {
+              "name": "CHANGELOG",
+              "url": "https://raw.githubusercontent.com/prbe-ai/probe/main/CHANGELOG.md",
+              "date": "2027-01-02"
+            }
+          ]
+        },
+        {
+          "title": "spellwarden-ai/agent-plugin v1.38.0 升级 agent skill 安全规则至 2027.01.02，扩大检出范围",
+          "summary": "GitHub 官方 release v1.38.0（commit a220cd3，GPG 签名 F27379D0EBF406A0，发布者 mariusmitrofan）于 2027-01-02 11:24 CST（03:24 UTC）发布。扫描器由 spellwarden==2.2.0 升级至 2.3.0，规则版本 2027.01.02；SW-SKL-001、SW-SKL-006、SW-SKL-008、SW-SKL-019、SW-SKL-037 检出更多问题，并能把被注释、强调符或特殊标点拆开的词合并识别，因此此前通过的 skill 现在可能出现 finding；本版未新增规则。扫描输出会点名跳过的依赖目录（node_modules、.venv、venv）与非合法 UTF-8 文件；CI skill 将 GitHub Action 与 GitLab component 均固定到 2.3.0。证据等级：A（GitHub Release API 与 GPG 签名精确时间戳）。窗口外排除：插件及 2.2.0 规则为更早版本，窗口内增量是 1.38.0 与 2027.01.02 规则包。",
+          "sources": [
+            {
+              "name": "GitHub Release v1.38.0",
+              "url": "https://github.com/spellwarden-ai/agent-plugin/releases/tag/v1.38.0",
+              "date": "2027-01-02 11:24 CST"
+            }
+          ]
+        },
+        {
+          "title": "Blood 语言基准宣称遭逐项复测，争议于窗口内登上 HN 首页并产生多组新独立测试",
+          "summary": "底层时点：anomalyco/blood 发布视频与 GitHub 提交在 2026-12-30/31；fschutt 质疑 gist 创建于 12-30、最后修订 12-31（552 行新增），均属窗口外。窗口内增量：该争议以 HN 帖形式于 2027-01-02 13:49:21 CST（05:49:21Z）登上首页，至 16:59:19 CST 累计 115 赞、46 条评论，期间出现多组新的独立复测与反驳。宣称 vs 复测数字（重点口径分歧）：营销视频称比 libghostty 快 60%、比 libdeflate 快 40%、比 simdjson 快 20%、比 ripgrep 快 50%、FastOneBRC 0.79s 对 1.15s、OpenCode TUI 内存 100MB→5MB 且打开快 25 倍、1.5M 行编译器重检 150ms；独立复测给出：kvt 0.2.0 几何平均 blood-vt 0.106s vs libghostty-vt 0.133s = 1.25×（12–25%，但 unicode 场景 111ms vs 42ms 反慢 2.64×）；cocoa-xu/blood-test 中 libdeflate L1 1.63×、L6 1.23×、L9 1.16×、解压 1.18×（增益来自 Zstandard 最优解析器，非语言特性）；simdjson 修正后仅 gsoc-2018 快 1.08×、canada 快 1.40×，twitter/citm 落败并比 yyjson-pool 慢 1.33×；bgrep 去 --sort path 后对 ripgrep 快 34%/52% 但峰值内存 3.6–4.5×；1brc 的 1.15s 抄自 2024 年 Rust README、该仓库现为 0.26s；blood check 150ms 只是增量语法检查，自举 body_edit_build_dev 24.9s，合成 1M 行/50 包工作区 check 78ms vs Cargo 541ms 但 build --dev 9.5s vs 743ms（慢 13×）、冷启动 --release 62.5s vs 41.8s；「view T」即 Rust 生命周期重命名，能力 blood.Cap 约 18 个硬编码类型，所谓验证是手写 48 字节抽象模型、从未对真实实现运行。窗口内 HN 争论：simonw（16:15 CST）认为性能来自库重写而非语言，dEnigma（16:51 CST）反驳修正后仍有 34% ripgrep/23% libdeflate/12–25% libghostty/8% simdjson 优势，valvar（16:59 CST）贴出 M2 Pro/iPhone 17 Pro Max 编译与 Metal 帧时间对照并注明沙箱缓存条件不等。证据等级：B/C（HN 官方索引精确时间戳＋公开 gist 修订记录＋多组独立复测开源仓库；底层宣称与复测数字冲突已并列，不作单一结论）。",
+          "sources": [
+            {
+              "name": "Hacker News 讨论帖",
+              "url": "https://news.ycombinator.com/item?id=51156787",
+              "date": "2027-01-02 13:49 CST"
+            },
+            {
+              "name": "HN Algolia API",
+              "url": "https://hn.algolia.com/api/v1/items/51156787",
+              "date": "2027-01-02 13:49 CST"
+            },
+            {
+              "name": "fschutt 质疑 gist",
+              "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "title": "欧盟委员会拟针对性重写版权法以强化创作者对 AI 训练数据的议价权（尚无草案）",
+          "summary": "欧盟委员会负责技术主权、安全与民主的执行副主席 Henna Virkkunen 接受《金融时报》采访时表示，布鲁塞尔计划对欧盟版权规则做针对性修订并介入 AI 内容许可市场，以增强出版商、音乐人及独立权利人与 AI 开发商谈判的议价能力；原话「Most of the right holders are very willing to share the content, but of course they have to get fair compensation for that, so that nobody can do business with other people's work」，目标是让许可机制可运作，而非全面禁止抓取。目前尚无法律草案文本；据 Pinsent Masons 引述的委员会工作计划，涉及版权的数字一揽子包排在 2027 年 4–6 月。现行 2019 年《数字单一市场版权指令》第 4 条仍允许对合法获取作品进行文本与数据挖掘，除非权利人（在线材料需机器可读形式）保留权利；欧洲议会部分议员提出更激进方案（Calvez 主张举证责任倒置、由 AI 提供方证明未抓取特定作品，并赋权 EUIPO 检查主流模型训练数据集）。反对声音：CCIA Europe 的 Charlotte Dantin 称重开框架制造法律不确定性、危及数百亿欧元欧洲 AI 基础设施投资；IFPI 的 Kristina Janušauskaitė 坚持授权应为原则。背景节点：2026-09-29 委员会启动 AI 与版权定向征询（截止延至 11-10）；2026 年末 GEMA 在慕尼黑起诉 Suno。口径提示：属「媒体披露的政策意向/审查计划」，非已生效法规或官方草案；FT 原文 403 未核对精确上线时刻，窗口内可核首发报道为 AI Weekly 14:27:50 CST 与 Factlen 15:08:31 CST。证据等级：B（FT 采访经 AI Weekly/Factlen/Mubert 聚合交叉）。",
+          "sources": [
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
+              "date": "2027-01-02"
+            },
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/eus-virkkunen-tells-ft-brussels-will-overhaul-copyright-law-to-boost-creators",
+              "date": "2027-01-02 14:27 CST"
+            },
+            {
+              "name": "Factlen",
+              "url": "https://factlen.com/news/eu-prepares-copyright-overhaul-to-strengthen-creator-bargaining-power-against-ai-43086-17383503",
+              "date": "2027-01-02 15:08 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】海南算力券政策正式施行：购买智能算力按合同结算额 20% 给予财政奖励，单家企业年度上限 200 万元",
+          "summary": "据中国新闻网海南频道 2027-01-02 12:24 刊发（记者王晓斌，电头「中新网海口1月1日电」），《海南省算力券管理办法（试行）》于 2027-01-01 正式施行。企业购买智能算力服务用于大模型训练推理、AI 行业应用、数据标注等场景，可按合同实际结算金额的 20% 获得财政奖励；单家企业年度累计兑现不超过 200 万元，每次兑现最低不少于 1 万元。供给侧客观情况：海南省算力监测调度平台已接入全省 10 个算力中心，中国电信海口、三亚国际信息园与陵水海底数据中心、文昌航天超算中心等节点联动；中国电信、中国移动、中国联通三家运营商均在陵水布局国际海缆登陆站，中国联通陵水国际海缆登陆站于 2026 年 10 月投用，汇聚 SEA-H2X、ALC 双国际海缆。第一财经 2026-12-12 从海南省发改委官网核实《办法》有效期至 2030-12-31。口径提示：施行日为 01-01（窗口外），中新网海南电头 01-01、网页刊发 01-02 12:24 已并列，窗口内增量是实施情况报道；政策条款经省级发改委文件与两家具名媒体交叉核实，非交易所/部委官网原文直采。证据等级：B。",
+          "sources": [
+            {
+              "name": "中国新闻网海南",
+              "url": "http://www.hi.chinanews.com.cn/hnnew/2027-01-02/751288.html",
+              "date": "2027-01-02 12:24 CST"
+            },
+            {
+              "name": "中新网原始稿",
+              "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758480.shtml",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "第一财经/新浪财经（有效期佐证）",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwkwc2838707.shtml",
+              "date": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】央视新闻 1 月 2 日首次公开龙芯 3B6600 国产 CPU，称十几纳米工艺、生产设备绝大多数国产",
+          "summary": "IT之家经新浪科技转载 2027-01-02 12:05 报道，央视新闻 1 月 2 日首次公开龙芯 3B6600 处理器。报道称该芯片以十几纳米工艺实现英特尔、AMD 七纳米至三纳米芯片的性能，生产设备绝大多数为国产设备；龙芯中科董事长胡伟武表示，该芯片代表我国在集成电路设计到生产环节实现完全自主的最高水平。同日快科技/新浪科技另引胡伟武称其性能至少达到英特尔第 15 代酷睿水平。口径提示：「十几纳米对标七至三纳米」「至少达英特尔第 15 代酷睿」属胡伟武受访表述及媒体转述，非统一测试口径或独立第三方基准实测，不作性能结论外推；属国产 CPU 芯片与制造设备产业链事实，与通用 AI 模型产品区分。证据等级：B（央视新闻首发＋IT之家与快科技同日转述）。窗口外排除：博通获甲骨文 157 亿美元融资（12-29 The Information / 12-30 CNBC）、源杰科技三笔订单、集创北方 IPO 受理等旧闻换皮均不收。",
+          "sources": [
+            {
+              "name": "IT之家/新浪科技",
+              "url": "https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhfmrp4924908.shtml",
+              "date": "2027-01-02 12:05 CST"
+            },
+            {
+              "name": "快科技/新浪科技",
+              "url": "https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfrxp0698534.shtml",
+              "date": "2027-01-02"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】01-02 周六休市无新增成交：12-31 官方结算 WTI 80.87（+5.91%）/布伦特 90.33（+7.13%），窗口内暗盘 CFD 指示布伦特 95.474、WTI 86.61",
+          "summary": "按三层口径严格分列。A. 官方休市与最后有效结算：2027-01-02（周六）CME（NYMEX/COMEX）、ICE 及上海黄金交易所休市，无新增成交、无新结算价；CME 常规能源与贵金属期货于 2027-01-03 18:00 ET（= 2027-01-04 07:00 CST）重开。最后有效官方结算为 2026-12-31：WTI 2027 年 2 月 80.87 美元/桶（+4.51、+5.91%）、布伦特 2027 年 3 月 90.33 美元/桶（+6.01、+7.13%）、COMEX 2027 年 2 月黄金 3596.70 美元/盎司（+63.10、+1.79%，前结 3533.60；央视财经与 Goodman 一致），与上期基线所记 COMEX 3584.70、腾讯 hf_GC 尾盘 3590.27 属供应商口径分歧，全部并列。B. 01-01 第三方指示：腾讯行情 hf_CL 80.74（+5.74%）、hf_OIL 90.17（+6.93%）、hf_GC 3590.27（+1.60%）、hf_SI 42.62（+5.04%），行情日期 2027-01-01；GoldOilPrice 31 Dec 21:59 UTC（01-02 05:59 CST）WTI 80.64、布伦特 90.26，与 Hyperdash 01-01 19:52 一致。C. 01-02 窗口内 24/7 暗盘 CFD 与链上永续指示（非交易所成交）：证券时报网 08:08 引央视新闻称「布伦特原油期货暗盘涨超5%、报 94.5 美元/桶」；每日经济新闻 12:21:36 报布伦特暗盘 +5.89%、95.474 美元/桶、纽约原油暗盘涨超 7%、86.61 美元/桶，盘中布伦特一度涨超 6%、WTI 一度涨超 8%；新浪财经/21财经雷达 10:04 报布伦特 95.62、WTI 87.3。Moneycontrol 14:07 CST 引路透明确：周六近 8% 的 WTI 涨幅来自伦敦券商 IG 周末平台「Weekend Oil – US Crude」CFD 指示价，由波动率、客户交易活动与新闻独立生成，并非 NYMEX 期货成交，期货重开不保证以该价开盘。黄金 01-02 17:03–17:05 指示：GoldOilPrice 现货金 3577.63（-14.16/-0.39%，标注 Market closed）、金价网国际黄金 3576.29（买 3574.67/卖 3577.91）、WeekendMarkets 报 Hyperliquid xyz:GOLD 永续 3556.30（-17.20/-0.48%，基准为周五 17:00 ET 永续 3573.50）并同步给出周末油价指示 87.82（+5.93%）。相对基准核算：布伦特 95.474 vs 12-31 结算 90.33 = +5.69%（每经自报 +5.89% 对应腾讯尾盘 90.17 基准）；WTI 86.61 vs 80.87 = +7.10%（vs 80.74 = +7.27%）；现货金 3576.29–3577.63 vs 上期基线 3577.76 = -0.04% 至 -0.004%，永续代理 3556.30 vs 3577.76 = -0.60%。所有 01-02 涨跌幅均为第三方指示/永续口径，不得记作交易所成交涨跌。证据等级：A（休市与 12-31 官方结算多源交叉）＋B（暗盘/CFD/永续指示价）。",
+          "sources": [
+            {
+              "name": "证券时报网",
+              "url": "https://stcn.com/article/detail/4404888.html",
+              "date": "2027-01-02 08:08 CST"
+            },
+            {
+              "name": "每日经济新闻",
+              "url": "https://www.nbd.com.cn/articles/2027-01-02/4693649.html",
+              "date": "2027-01-02 12:21 CST"
+            },
+            {
+              "name": "Moneycontrol（引路透）",
+              "url": "https://www.moneycontrol.com/news/business/if-oil-markets-are-closed-how-did-us-crude-jump-nearly-8-on-saturday-after-iran-strikes-14115267.html",
+              "date": "2027-01-02 14:07 CST"
+            },
+            {
+              "name": "腾讯行情 qt.gtimg.cn",
+              "url": "https://qt.gtimg.cn/q=hf_CL,hf_OIL,hf_GC,hf_SI",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "GoldOilPrice",
+              "url": "https://goldoilprice.com/",
+              "date": "2027-01-02 17:03 CST"
+            },
+            {
+              "name": "WeekendMarkets",
+              "url": "https://weekendmarkets.site/weekend-gold-price/",
+              "date": "2027-01-02 17:05 CST"
+            }
+          ]
+        },
+        {
+          "title": "【A股行情】01-02 周六休市：复盘 12-31 三大指数收涨，并列 01-04 开市前已落地制度事实与前瞻缺口",
+          "summary": "A. 休市安排：沪深北交易所《2027 年部分节假日休市安排》明确 2027-01-01 至 01-03 休市，01-04（周一）起照常开市；港股通同期不提供服务、01-04 起开通，故 01-02 无 A 股成交。B. 上一交易日 2026-12-31 收盘复盘：上证指数 3610.97 点（+0.76%）、深证成指 10497.77 点（+1.68%）、创业板指 2227.20 点（+1.45%）；科创 50 1238.45（+1.69%）、科创综指 1428.46（+2.30%）、北证 50 777.25（+2.43%）。成交额口径并列：上期结构化加总沪深 1.3094 万亿元、广发基金 1.31 万亿放量 592 亿、第一财经 1.32 万亿放量 608 亿、中金在线引 Choice 沪深京三市 13186 亿放量 608 亿；全市场超 4700 只个股上涨（新浪列上涨 4759 家、下跌 711 家）。板块涨跌两端仅按各媒体原始分类列示：第一财经「数据安全、网络安全、云计算、量子科技涨幅居前，银行、餐饮下挫」；Choice「软件开发、计算机设备、通信服务、军工电子、工业金属涨幅居前，仅银行下跌」；广发基金「计算机、有色金属、汽车涨幅居前，仅银行下跌」。C. 01-04 开市前已落地制度事实（中国商报/新浪财经 01-02 09:44 汇总）：财政部、人社部《全国社会保障基金境内投资管理办法》01-01 施行，社保基金托管人范围由商业银行扩至其他金融机构；修订后《期货公司监督管理办法》01-01 施行，业务划分基础类与交易类、阶梯式准入、强化股东与实控人穿透监管；多部门延续优化财政金融协同促内需政策 01-01 施行；中央财政向国家融资担保基金增加注资 100 亿元；工信部等七部门印发《推动大中小企业协同融通发展三年行动计划（2027—2029年）》；国务院国资委就央企回购增持提出五方面工作，并披露 82 家央企控股 403 户境内上市公司、总市值 17.47 万亿元。前瞻信息缺口：窗口内未检索到沪深北交易所或证监会针对 01-04 开市发布的专门前瞻公告或官方开盘预测；券商中国 12:27 等多家公募/卖方 2027 年度行情、估值、配置与板块强弱判断按纪律全部排除。证据等级：A（休市安排、指数点位涨跌幅、制度施行日期）＋B（成交额与板块媒体分类口径）。全文仅写客观行情事实，不做涨跌归因炒作判断或个股推荐。",
+          "sources": [
+            {
+              "name": "上交所休市安排",
+              "url": "http://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml",
+              "date": "2026-12-23"
+            },
+            {
+              "name": "中国商报/新浪财经（01-04 开市前制度清单）",
+              "url": "http://finance.sina.com.cn/roll/2027-01-02/doc-inkhffip9926624.shtml",
+              "date": "2027-01-02 09:44 CST"
+            },
+            {
+              "name": "第一财经（12-31 收评）",
+              "url": "https://www.yicai.com/news/103515504.html",
+              "date": "2026-12-31 15:20 CST"
+            },
+            {
+              "name": "中金在线/Choice",
+              "url": "https://news.cnfol.com/zhengquanyaowen/20261231/32458970.shtml",
+              "date": "2026-12-31 21:33 CST"
+            },
+            {
+              "name": "中新经纬",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757931.shtml",
+              "date": "2026-12-31 15:12 CST"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "美国民主党拟 1 月 3 日新国会开幕日提交对特朗普弹劾条款，并推动具约束力的战争权力决议",
+          "summary": "加州民主党众议员 Ro Khanna 与候任众议员 Angela Gonzales-Torres 称将在 1 月 3 日（第 120 届国会宣誓就职首日）提交针对特朗普的弹劾条款，理由是其未经国会事先磋商即对古巴与伊朗动武；Khanna 在 X 写「Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice.」。他当日对 CNN 表示不会立即表决，须等党团达成共识才提付院会，同时主张「把发动新战争的经费清零」。候任众议院议长 Hakeem Jeffries 承诺下周推动具约束力的立法限制总统对伊朗动武；参议院民主党领袖 Chuck Schumer 称将「动用一切宪法工具」并已与国务卿 Rubio 通话；参议员 Chris Van Hollen 要求立即表决停止对伊朗与古巴军事行动；众议员 Debbie Dingell 称 1 月 3 日起推战争权力决议且「弹劾不能排除在选项外」；候任参议员 Abdul El-Sayed 批评战争推高生活成本。白宫及 Jeffries 发言人未即时回应；NBC 指弹劾在民主党党团内支持度尚不明朗。白宫另称新解密情报显示伊朗计划暗杀特朗普等美方高官以为打击辩护（该说法属伊战衍生口径、未独立核实）。口径与时点：Al Jazeera 与 NBC 均称「周日（1 月 3 日）提交」，但 Khanna 对 CNN 的「须党团共识后才提付表决」与「提交」有程序差别；底层议员表态发生于美国时间 01-01（窗口外），窗口内增量是 1/3 具体提交日期、战争权力决议与立法时间表被多家媒体确认。证据等级：B+（议员社媒/采访可查一手表态＋NBC/Al Jazeera/The Hill/Reuters 交叉；白宫未回应，弹劾落地仍有变数）。",
+          "sources": [
+            {
+              "name": "NBC News（Yahoo 转载）",
+              "url": "https://www.yahoo.com/news/politics/articles/rep-ro-khanna-says-trump-040043847.html",
+              "date": "2027-01-02 12:00 CST"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran",
+              "date": "2027-01-02"
+            }
+          ]
+        },
+        {
+          "title": "哥伦比亚总统将拉瓜希拉省贩毒武装空袭死亡数由 29 上调至至少 31 人，并增派安保",
+          "summary": "哥伦比亚总统 Abelardo De La Espriella（右翼，2026-08-07 就职，获特朗普支持）在 X 发文称，已授权军方对北部加勒比海拉瓜希拉省（La Guajira）贩毒组织「内华达山脉征服自卫队」实施黎明空袭，造成至少 31 人死亡（此前通报 29 人，上调 2 人），另逮捕 2 人、缴获枪械；他称「我们正与毒品恐怖主义作战，而且正在赢」。随后下令在拉瓜希拉及邻近马格达莱纳省增派安保，重点照顾加勒比干线公路、旅游路线与主要道路，以安抚居民和游客。哥伦比亚为全球最大可卡因生产国，2016 年与 FARC 签和平协议后分裂武装活跃，AFP 称暴力为 2016 年以来最严重。口径冲突：AFP 报道总统最初数字 29、后上调至 31，Euronews 沿用 31，SCMP 标题写 33 死（原文 403 未直读、不采信为定数）；同日另一起潘普洛纳军营外汽车炸弹致 2 名平民死亡、6 人受伤（军方归咎 ELN，属已报去重项），与本条空袭是两起独立事件。证据等级：B+（总统 X 帖经 AFP 08:37 CST 与 Euronews 15:02 CST 交叉）。窗口外排除：空袭发生于当地时间 01-01 黎明，窗口内实质增量为死亡数上调、逮捕人数与安保命令。",
+          "sources": [
+            {
+              "name": "AFP News（Yahoo Malaysia 转载）",
+              "url": "https://malaysia.news.yahoo.com/colombia-military-kills-29-strike-193710626.html",
+              "date": "2027-01-02 08:37 CST"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group",
+              "date": "2027-01-02 15:02 CST"
+            }
+          ]
+        },
+        {
+          "title": "乌俄新年 48 小时停火结束：乌方称 16 名平民死亡、9,775 次违规，俄方反指乌违规逾 4,000 次",
+          "summary": "美国斡旋的第三次「节日停火」48 小时于基辅时间 2026-12-30 23:01 至 2027-01-01 23:01 生效，于 1 月 1 日 21:01 GMT（= 01-02 05:01 CST，窗口外）结束。乌克兰武装部队总参谋部 1 月 2 日通报：期间共记录 9,775 次停火违规，含 8,068 次无人机袭击、1,615 次炮击、92 次突击行动，导致 16 名平民死亡、44 名平民受伤；俄方未使用导弹或航空炸弹，但密集使用无人机、炮击与突击；乌空军称隔夜击落 92 架俄攻击无人机、9 个地区遭打击。俄方 1 月 1 日指控乌方违规逾 4,000 次，包括一次「导弹打击」和数千架无人机。美军欧洲司令部（USEUCOM）称「双方均报告接触线有活动，但停火以来没有重大远程打击」，并称这是「迈向 1 月 6–7 日停火及最终结束战争的重要建立信任措施」；下一轮东正教圣诞停火预计 1 月 6–8 日。口径冲突：此前 01-01 窗口外报道为「6 名平民死亡」，窗口内乌总参谋部完整统计上调至 16 死；双方战场统计无法独立核验，美方「无重大远程打击」与乌方 9,775 次违规属分级口径不同。证据等级：B+（乌总参谋部、乌空军、俄国防部指控与 USEUCOM 声明经 Euronews 16:18 CST、Kyiv Independent、Ukrayinska Pravda 交叉）。",
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2027/01/02/ukraine-says-russian-attacks-killed-16-during-new-year-ceasefire",
+              "date": "2027-01-02 16:18 CST"
+            },
+            {
+              "name": "Kyiv Independent（Yahoo 转载）",
+              "url": "https://www.yahoo.com/news/world/articles/",
+              "date": "2027-01-02 13:08 CST"
+            }
+          ]
+        },
+        {
+          "title": "台湾 8 席立委补选：国民党 1/2 敲定提名，台中首采「蓝白合」礼让民众党、嘉义县礼让无党籍",
+          "summary": "九合一选举后有 8 席区域立委须补选，中选会定 3 月 13 日投票、1 月 4–8 日受理候选人登记（2026-12-29 发布选举公告）。国民党 1 月 2 日由文传会主委陈以信发布新闻稿完成 8 选区征召及合作：6 区征召党内人士——彰化县第 4 选区律师魏平政（依民调征召）、云林县第 2 选区颜婉儒、嘉义市前市长黄敏惠、台南市第 3 选区市议员蔡宗豪、高雄市第 8 选区前市议员蔡武宏、金门县前县长杨镇浯（去年 12-16 中常会已核定）；嘉义县第 1 选区不提名、礼让无党籍前朴子市长吴品叡；台中市第 7 选区不提名、采「蓝白合作」礼让支持民众党提名的吴皇昇（民众党 2026 年 12 月底征召）。民进党已征召王义川（台南）、刘方慈（台中）、吴音宁（彰化）等；民众党在彰化推出赖银柱，故彰化县第 4 选区形成蓝绿白三脚督。民众党团总召陈清龙回应称「台中合作是很好的示范」，其他选区尊重国民党决定；赖银柱质疑魏平政曾多次表态「县长选输后不再选立委」却改口。口径提示：蓝白合范围限于台中一区，其余 7 区自主征召或礼让无党籍；纯窗口内首发（国民党 01-02 上午正式公布）。证据等级：A（国民党新闻稿经中央社 09:55 CST、公视 12:47 CST、自由时报、联合报交叉）。",
+          "sources": [
+            {
+              "name": "中央社 CNA",
+              "url": "https://www.cna.com.tw/news/aipl/202701020036.aspx",
+              "date": "2027-01-02 09:55 CST"
+            },
+            {
+              "name": "公视新闻 PNN",
+              "url": "https://news.pts.org.tw/article/842794",
+              "date": "2027-01-02 12:47 CST"
+            }
+          ]
+        },
+        {
+          "title": "印度总理莫迪 1/2 主持内阁安全委员会评估西亚冲突，推迟与各邦首席部长的 FTA/出口视频会",
+          "summary": "印度总理 Narendra Modi 于 2027-01-02 在 X 发文称「对西亚局势最新发展深为关切」，指新一轮袭击再度使地区和平稳定面临风险，并对全球能源安全与贸易产生更广泛影响；强调在该地区（含海员）的印度公民安全是政府最高优先，呼吁各方克制、避免升级、保护平民，称持久解决只能靠对话与外交，印度愿为恢复和平出力。据政府消息人士，莫迪于 1 月 2 日下午主持内阁安全委员会（CCS）会议，评估西亚冲突及其对印度利益、印度公民、能源/粮食/化肥/燃料供应链与侨民的影响；内政部长 Amit Shah、国防部长 Rajnath Singh、外交部长等预期与会。原定当日与各邦首席部长讨论利用自贸协定（FTA）提升出口、加强中央与邦协调的视频会议因西亚局势及 CCS 会议而改期；同日印度还临时召集全国各邦邦长与中央直辖区副邦长会议（议程未公开）。截至 17:00 CST，CCS 会议结果尚未见公开通报（待回应）。口径提示：CCS 议程与参会名单来自政府消息人士（非官方公报），改期原因由 PTI 引述政府消息；「聚焦伊朗战争」与「同时讨论能源/贸易/侨民」在 NDTV、The Tribune、The Hindu 间互补而非矛盾。证据等级：A-/B+（莫迪 X 官方表态＋PTI/印度主流媒体交叉；CCS 结论待公布）。窗口外排除：01-01 西亚袭击背景不重复。",
+          "sources": [
+            {
+              "name": "The Hindu（PTI）",
+              "url": "https://www.thehindu.com/news/national/modi-review-meet-west-war-updates/article71882889.ece",
+              "date": "2027-01-02 15:29 CST"
+            },
+            {
+              "name": "The Hindu BusinessLine（PTI）",
+              "url": "https://www.thehindubusinessline.com/news/modis-meeting-with-cms-on-ftas-exports-rescheduled-amid-west-asia-situation/article71883007.ece",
+              "date": "2027-01-02 16:47 CST"
+            },
+            {
+              "name": "莫迪 X 原帖",
+              "url": "https://x.com/narendramodi/status/2139251773626081482",
+              "date": "2027-01-02"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "生成 2027-01-02 17:12 CST；实际开工 17:00:00，检索与数据构建截止 17:12，交稿 17:18 前后。时间均为北京时间。",
+    "scope": "窗口 2027-01-02 08:07 - 17:00，衔接上期早报 08:07 生成时点；正文 19 条（游戏 5 含【AI×游戏开发】2 / AI 5 / 财经 4 / 时政 5）。财经仅写客观事实，不含投资分析、估值、选股或个股点评。",
+    "gaps": "①去重：前几期已报且窗口内无实质新进展的条目均不重复，含美以 01-01 重启对伊朗打击与伊朗反击、ECMA 元旦自动成法与中方稀土评估、UNIFIL 撤离、马查多 1/23 号召、哥伦比亚潘普洛纳汽车炸弹、古特雷斯告别与波拉德代理秘书长、加拿大汽车关税 35%、美国 1500+ 州新法、克什米尔雪崩 65 死、土耳其旅游巴士 23 死、新年贺词、中国移动 PPU 1.5 集采、韩国 12 月半导体出口、开普云 4.18 亿、Xcel Energy 80 亿美元、海南以外已报政策，以及 Arcee Neo-Flash/Lite、Hermes Agent v1.1.3、OmniALE、Jeffries 暂停先进 AI、Plaud 泄露、River-1-Base、Taskling、llama.cpp v1.3.0、纽约 RAISE/伊州前沿模型法、Codex 桌面 diff 遥测、Grok 5 beta、Stillfront 剥离、新年荣誉榜、PocketGamer.biz 年度手游、Mobile Mavens Part 2、inZOI MOD、Agent Sprite Forge v1.2.2 独立复现测试、Loose Trucks 等。②窗口外时间戳核验排除：Microsoft MAI Cyber 2 Flash（官方博客 12-31）、FullStackArena（arXiv v1 12-31 06:07 CST）、Reflex-RUA（12-30）、vLLM 四项安全公告（12-24）、Blood 语言发布本身与 fschutt gist 初稿（12-30/31，仅报窗口内 HN 争议与新复测）、MatDuet 底层论文与仓库（12-29/30，窗口内仅日媒转述）、The Escapist 裁员二次拆解（底层 12-30）、Supercell/IShowSpeed 预热（底层 12-31/01-01，Brawl Talk 正片 01-03 00:00 CST）、Nintendo Life 离线版转述（首发 01-01 21:25 CST）、Riot TFT AI 作弊（01-01）、Netflix 关停与 Ubisoft 重组旧闻重发、Ajian Motion v6.5.0 底层代码发版（推定 01-01 17:52 CST，仅报窗口内中文技术拆解增量）、博通/甲骨文旧披露、源杰科技旧订单、集创北方 IPO（12-31）、SK 海力士新年致辞、Probe 0.1103.0（PyPI 404 未发布）、经济日报与优分析 ECMA 解读、券商中国/公募 2027 年度行情观点，均不列为窗口内独立条目。③口径与证据：FT 游戏特稿正文 403 付费墙，55%/68% AI 标注占比为二级聚合站转述、统计窗口不同已并列待核；tetsuo 冲浪游戏数字均为开发者自述、无公开可玩构建与第三方复现；Ajian Motion 演示数值为发帖者观察、单源待核，且人物模型非商用；Blood 宣称与独立复测数字冲突全部并列、不作单一结论；欧盟版权意向尚无草案且 FT 原文 403，以窗口内聚合首发计；海南算力券施行日 01-01 窗口外、窗口内为实施报道；龙芯性能对标为胡伟武受访口径、非第三方实测；COMEX 12-31 结算 3596.70 与上期基线 3584.70/腾讯尾盘 3590.27 口径分歧并列，GoldOilPrice 页内 WTI 80.64 与日区间自相矛盾仅取一致指示值，每经 +5.89% 与按结算价核算 +5.69% 双列；01-02 全部油金涨跌均来自周末暗盘 CFD/链上永续指示、非交易所成交，Moneycontrol 引路透已明示 IG Weekend Oil 机制；A股成交额 1.3094/1.31/1.32/1.3186 万亿元与板块分类口径逐源并列；民主党弹劾底层表态 01-01、窗口内为 1/3 提交日期与立法时间表；哥伦比亚 29→31/33 伤亡口径并列；乌俄停火伤亡 6→16 人上调及双方违规统计并列；CCS 结果、白宫与 Jeffries 发言人回应待回应；westock CLI AUTH_REQUIRED 未重试，行情改用腾讯行情＋具名财经媒体；Yahoo/Reuters 原文页 Header overflow、FT 与 SCMP 403；社区声音因预算与 Reddit 403 本轮省略；未取得确证配图故无 image 字段。全文只写客观事实，不做投资分析、估值、选股或个股点评。"
+  }
+}
