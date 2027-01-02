@@ -1,0 +1,296 @@
+{
+  "issue": "2027-01-02-morning",
+  "reviewer": "Codex",
+  "basis": "news",
+  "cutoff": "2027-01-02 08:33",
+  "generatedAt": "2027-01-02 08:33",
+  "note": "元旦休市，A股1月4日复市。今晨先看游戏付费热度回落、海峡运量仍待核实。下周另看本地AI能否给企业一个换电脑的理由。海外游戏原型投票暂缺付费数据，存储出口是旧消息，未核到新的黄金基金申购证据。股价截至各市场12月31日收盘，时间为北京时间。",
+  "sections": [
+    {
+      "id": "opportunities",
+      "items": [
+        {
+          "title": "AI电脑｜游戏团队愿为保密多花多少钱？下周看惠普实机",
+          "summary": "隔夜报道提到录音泄露，Plaud的原始公告日期是12月31日。对还没公布新作的游戏团队，值得测试的是能否断网整理一场策划会。下周有现成的测试机会，暂未找到企业为此换机的订单。",
+          "chain": "惠普的高配轻薄本在去年10月就已亮相，OmniBook Ultra 16当时起价约3,200美元。只有本地处理能省下持续的云端开销或解决保密难题，团队才有理由多付硬件钱。录音笔和电脑可以搭配使用。",
+          "valuation": "12月31日惠普和戴尔按近12个月盈利计的市盈率分别为12.15倍和15.10倍。惠普2026财年第四季度个人系统收入同比增14%，销量却降29%，营业利润率从上年同期5.8%降到3.0%。单价提高未必赚得更多，两家业务组合也不同。",
+          "sentiment": "截至12月31日的5个美股交易日，惠普跌0.59%，戴尔跌0.88%，12月31日成交量分别为此前5日均量的0.89和1.07倍。两家均未放量上涨，暂无隔夜报道后的收盘数据。",
+          "trigger": "北京时间1月7日02:45，CES安排用惠普笔记本运行本地AI助手。官方只承诺演示本地任务。另找实测看断网后能否把一小时中文会议转成准确的任务清单，耗时多久，文件是否离机。",
+          "invalid": "若关键步骤仍需上传，或现有电脑就能同样快地完成，靠保密需求拉动高价换机的判断就站不住。单次演示也不能证明批量销售。",
+          "sources": [
+            {
+              "name": "Plaud · 12月31日事件说明",
+              "url": "https://security.plaud.ai/notice"
+            },
+            {
+              "name": "CES · 本地助手实操时间和设备",
+              "url": "https://www.ces.tech/schedule/nvidia-hands-on-lab-build-your-own-local-ai-agent-on-rtx-spark-day-1/"
+            },
+            {
+              "name": "惠普 · 秋季机型与首发定价",
+              "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-leads-the-expansion-of-the-local-ai-era-from-gb300-ai-workstations-to-rtx-spark-windows-pcs.html"
+            },
+            {
+              "name": "惠普 · 2026财年第四季度业绩",
+              "url": "https://investor.hp.com/news-events/news/news-details/2026/HP-Inc--Reports-Fiscal-2026-Full-Year-and-Fourth-Quarter-Results-Announces-Dividend-Increase/default.aspx"
+            },
+            {
+              "name": "惠普 · 日线",
+              "url": "https://stockanalysis.com/stocks/hpq/history/"
+            },
+            {
+              "name": "惠普 · 估值",
+              "url": "https://stockanalysis.com/stocks/hpq/statistics/"
+            },
+            {
+              "name": "戴尔 · 日线",
+              "url": "https://stockanalysis.com/stocks/dell/history/"
+            },
+            {
+              "name": "戴尔 · 估值",
+              "url": "https://stockanalysis.com/stocks/dell/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "惠普",
+              "code": "NYSE:HPQ",
+              "product": "OmniBook Ultra RTX Spark 笔记本",
+              "business": "卖整机，靠用户为性能、便携性和本地处理能力付费。",
+              "impact": "已列入展会实操。要看加价能否覆盖芯片和内存成本。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "CES · 本地助手实操时间和设备",
+                  "url": "https://www.ces.tech/schedule/nvidia-hands-on-lab-build-your-own-local-ai-agent-on-rtx-spark-day-1/"
+                },
+                {
+                  "name": "惠普 · 秋季机型与首发定价",
+                  "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-leads-the-expansion-of-the-local-ai-era-from-gb300-ai-workstations-to-rtx-spark-windows-pcs.html"
+                },
+                {
+                  "name": "惠普 · 2026财年第四季度业绩",
+                  "url": "https://investor.hp.com/news-events/news/news-details/2026/HP-Inc--Reports-Fiscal-2026-Full-Year-and-Fourth-Quarter-Results-Announces-Dividend-Increase/default.aspx"
+                }
+              ]
+            },
+            {
+              "name": "英伟达",
+              "code": "NASDAQ:NVDA",
+              "product": "RTX Spark 芯片和 Nemotron 模型",
+              "business": "为轻薄电脑提供图形和本地AI计算能力。",
+              "impact": "不同品牌电脑都能采用这套平台，芯片需求取决于整机销量。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "CES · 本地助手实操时间和设备",
+                  "url": "https://www.ces.tech/schedule/nvidia-hands-on-lab-build-your-own-local-ai-agent-on-rtx-spark-day-1/"
+                },
+                {
+                  "name": "英伟达 · 平台与整机合作方",
+                  "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-RTX-Spark-PCs-Available-Today--A-New-Beginning-for-Windows-PCs/"
+                }
+              ]
+            },
+            {
+              "name": "Plaud",
+              "code": "",
+              "product": "Plaud Note Pro 录音笔",
+              "business": "帮用户记录、转写和整理谈话。",
+              "impact": "公司称部分云端文件曾被未授权访问，已修复。不能据此认定录音笔本身失守或客户转购电脑。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "Plaud · 12月31日事件说明",
+                  "url": "https://security.plaud.ai/notice"
+                },
+                {
+                  "name": "Plaud · 录音笔用途",
+                  "url": "https://www.plaud.ai/products/plaud-note-pro?variant=54646184673643"
+                }
+              ]
+            },
+            {
+              "name": "戴尔",
+              "code": "NYSE:DELL",
+              "product": "XPS 16 Creator Edition",
+              "business": "同样为创作者提供能在本机运行AI的笔记本。",
+              "impact": "同平台的竞品。若要降价才能卖动，整机利润改善会更难。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "戴尔 · 产品说明",
+                  "url": "https://www.dell.com/en-us/blog/dell-xps-16-creator-edition-where-nvidia-rtx-spark-meets-premium-design/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "items": [
+        {
+          "title": "巨人网络｜畅销榜从第11退到第20，唐刀能让玩家再回来吗？",
+          "summary": "《超自然行动组》在中国区苹果游戏畅销榜连续三天早晨排第16、第11、第20。元旦23:27，官网预告1月7日晚可体验新武器唐刀。多了一个回流节点，尚未确认收费方式。",
+          "chain": "跨年装扮能让玩家充值，唐刀则可能把老玩家带回游戏。两件事要分开看。充值回馈还计入12月25日至30日的消费，不能把全部活动参与者都算成新增付费。",
+          "valuation": "12月31日，巨人和恺英网络近12个月市盈率为11.41倍和14.20倍。若巨人利润减少两成、股价不变，市盈率就会到14.26倍。第三季度扣非利润仍同比增27%，这里仅测试折价能承受多大回落。",
+          "sentiment": "公司披露，去年8月新皮肤曾冲到第6，国庆最高第9。跨年首晚采到第10，今晨回落。节前5日巨人涨0.36%、恺英涨0.82%，12月31日成交量为前5日均量的1.23、1.08倍。股价未明显抢跑，活动热度已有回落。",
+          "trigger": "1月2日20:30左右与昨晚第18对比，1月4日开盘前再看。若能回到前十附近，再查是否有新的付费内容。1月7日晚更新后，用次晨同一榜单检验唐刀能否带动消费。",
+          "invalid": "若退回活动前的第45或更后，撤回跨年付费持续改善的判断。若唐刀上线后只见下载增加、畅销排名不升，就不把玩家回流算成利润增长。苹果榜也不含安卓和抖音收入。",
+          "sources": [
+            {
+              "name": "游戏官网 · 唐刀体验日期",
+              "url": "https://www.chaoziran.com/news/969"
+            },
+            {
+              "name": "苹果 · 中国区游戏畅销榜，今晨榜单时间07:32",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "元旦早报 · 前两次早晨读数",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2027-01-01-morning-analysis.json"
+            },
+            {
+              "name": "巨人网络 · 历次活动及三季度经营数据",
+              "url": "https://www.hngiant.com/news/006-1793-005bd-278196.html"
+            },
+            {
+              "name": "巨人网络 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002558/history/"
+            },
+            {
+              "name": "巨人网络 · 估值",
+              "url": "https://stockanalysis.com/quote/she/002558/statistics/"
+            },
+            {
+              "name": "恺英网络 · 日线",
+              "url": "https://stockanalysis.com/quote/she/002517/history/"
+            },
+            {
+              "name": "恺英网络 · 估值",
+              "url": "https://stockanalysis.com/quote/she/002517/statistics/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "巨人网络",
+              "code": "002558.SZ",
+              "product": "《超自然行动组》",
+              "business": "多人组队探险游戏，角色装扮是玩家消费的原因之一。",
+              "impact": "唐刀带来的活跃度只有转成新增付费，才会改善收入预期。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "游戏官网 · 唐刀体验日期",
+                  "url": "https://www.chaoziran.com/news/969"
+                },
+                {
+                  "name": "游戏官网 · 埃及女王与免费奖励",
+                  "url": "https://www.chaoziran.com/news/963"
+                },
+                {
+                  "name": "游戏官网 · 充值累计规则",
+                  "url": "https://www.chaoziran.com/news/945"
+                }
+              ]
+            },
+            {
+              "name": "恺英网络",
+              "code": "002517.SZ",
+              "product": "《原始传奇》《龙之谷世界》",
+              "business": "研发和运营网络游戏，靠持续更新维持玩家活跃。",
+              "impact": "用作游戏股估值和交易热度对照，不把巨人的活动算入其收入。",
+              "link": "间接",
+              "sources": [
+                {
+                  "name": "恺英网络 · 公司与产品",
+                  "url": "https://www.kingnet.com/about/company"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priced",
+      "items": [
+        {
+          "title": "原油｜涨了7%在先，空袭在后，海峡一周217次通行能说明什么？",
+          "summary": "新华社今晨07:36报道，以军确认联合打击，首轮所列目标为军事资产。英国海上贸易行动办公室1月1日周报只统计到12月30日，核实217次通行。这个数字可作事前基准，不能证明袭击后少运了油。",
+          "chain": "如果只是运费上涨，钱可能先到船东手里。产油商要看原油本身的售价。中国海油前三季度实际卖油均价每桶86.32美元，低于同期布伦特的88.86美元。中国石油还得看炼厂能否把上涨的原料成本转给下游。",
+          "valuation": "按12月31日A股收盘价和三季度末净资产，中国海油市净率1.78倍，中国石油1.28倍。买同样一元账面净资产，前者贵约39%。要支持这份溢价，需要更高且持久的盈利能力。",
+          "sentiment": "12月31日布伦特3月合约已涨7.13%，收90.33美元。节前5日海油涨4.44%、中石油涨3.52%，12月31日成交量为前5日均量的1.36、1.26倍。市场已交易供应风险，最新行动尚无节后收盘价可对照。",
+          "trigger": "1月4日看油价能否持续在90美元以上，再核对装船量和现货报价。下一份航运周报先看统计日期，再与此前7天出境125次、入境92次比较。要分清原油船和其他船。",
+          "invalid": "若装船量稳定、现货没有同步涨价，或期货回到此前均价附近，持续短缺的推断就减弱。通行数字只覆盖可核实航次，船只减少也可能源于信号缺失。",
+          "sources": [
+            {
+              "name": "新华社 · 以军对首轮目标的说明",
+              "url": "https://news.cn/20270102/0156d5a67a6547c7bd9dd47a03f9b35d/c.html"
+            },
+            {
+              "name": "英国海上贸易行动办公室 · 12月24日至30日核实航次",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20270101-ukmto_vra_overview_u.pdf?rev=829d657a38a448889eaf367be64ca2e0#page=2"
+            },
+            {
+              "name": "新华社 · 油价结算",
+              "url": "https://www.news.cn/20270101/854a5ec0699f48778a7efc80550ef536/c.html"
+            },
+            {
+              "name": "中国海油 · 2026年三季报",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10002078&gather=1&id=12684727"
+            },
+            {
+              "name": "中财网 · 中国海油估值",
+              "url": "https://quote.cfi.cn/quote.aspx?actstockid=154420"
+            },
+            {
+              "name": "中财网 · 中国石油估值",
+              "url": "https://quote.cfi.cn/quote.aspx?client=pc&lm=outline&stockid=8741"
+            },
+            {
+              "name": "Stock Analysis · 中国海油日线",
+              "url": "https://stockanalysis.com/quote/sha/600938/history/"
+            },
+            {
+              "name": "Stock Analysis · 中国石油日线",
+              "url": "https://stockanalysis.com/quote/sha/601857/history/"
+            }
+          ],
+          "entities": [
+            {
+              "name": "中国海油",
+              "code": "600938.SH",
+              "product": "渤海垦利10-2等油田",
+              "business": "开采油气，按实际销售价格收钱。",
+              "impact": "即使期货上涨，也要等销售均价上移、产量稳定，才能改善利润。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中国海油 · 2026年三季报",
+                  "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10002078&gather=1&id=12684727"
+                }
+              ]
+            },
+            {
+              "name": "中国石油",
+              "code": "601857.SH",
+              "product": "原油、汽柴油",
+              "business": "从开采到炼油、销售都有业务。",
+              "impact": "开采端可能增收，若成品油价格跟不上，炼厂利润会受压。",
+              "link": "直接",
+              "sources": [
+                {
+                  "name": "中国石油 · 2026年三季报",
+                  "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12673394&stockid=601857"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
