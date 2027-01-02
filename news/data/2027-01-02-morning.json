@@ -1,0 +1,427 @@
+{
+  "id": "2027-01-02-morning",
+  "type": "早报",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02 08:07 CST",
+  "window": "2027-01-01 17:07 - 2027-01-02 08:00（衔接上期晚报 17:07 生成时点，并核对 12-31 前夜增补 cutoff 21:42）。本期 08:00 定时开工，08:07 生成。",
+  "highlights": [
+    "PocketGamer.biz 新年心愿清单第二部分：Outfit7 宣布从「规模经济」转向「忠诚经济」，高管集体主张更早砍项目；Xbox CEO Asha Sharma 称 2026 年 12 月单月游戏产出或超过 2026 年前行业历史总和（无统计支撑、单源待核），2027 年「发现机制」更吃紧；inZOI 宣布 2 月 22 日经 CurseForge 上线付费 MOD、作者拿净收入 80% 而 KRAFTON 与工作室 0%；动视《Spyro: A Realm Beyond》与《辛普森一家：Hit & Run》重制版 ESRB 评级曝光。【AI×游戏开发】Top App Games 用 AI 生成玩法原型、经玩家投票通过后才配完整团队；Agent Sprite Forge v1.2.2 独立复现测试在无 GPU/无密钥 Linux 容器 24.2 秒跑通确定性后半段。",
+    "Arcee AI 发布 Neo-Flash-Base（426B/激活 7.04B，层循环扩至 96 层）与 Neo-Lite-Base（206B/65T tokens）；Nous Research 发布 Hermes Agent v1.1.3 并上线含 13 个现成智能体的 Agent Catalog；南京大学 NJU-LINK 首次开源 OmniALE v1.0 多模态长程视听 agent 基准代码（Claude Opus 5.6 均分仅 62.34/100）；候任众议院议长 Hakeem Jeffries 呼吁暂停先进 AI 模型开发；AI 录音笔厂商 Plaud 首次披露 12-15 数据泄露致部分用户录音、转写与摘要被未授权访问。",
+    "【AI&科技线】中国移动 2027–2028 年 AI 服务器集采点名平头哥 PPU 1.5（真武 M890），拟采购 1,375 台八卡服务器合计 1.1 万张加速卡；韩国 12 月半导体出口 744.5 亿美元、同比 +258.5% 创单月新高（计算机产品 106.7 亿美元 +421.9%）。【石油&黄金】1 月 1–2 日元旦休市无新增交易所成交，CME/ICE 1 月 4 日 07:00 CST 重开；最后有效 12-31 结算 WTI 80.87（+5.91%）、布伦特 90.33（+7.13%）、现货金 3577.76、COMEX 金 3584.70，窗口内第三方指示报价 WTI 80.64 / 布伦特 90.26 / 黄金 3589（C 级）。早报无【A股行情】。",
+    "美以于美东 1 月 1 日对伊朗发动联合大规模空袭与导弹、无人机打击，伊朗向以色列发射导弹反击，特朗普警告若袭击地区能源设施将「彻底摧毁」伊朗能源与经济；美国《2026 年出口管制现代化法案》按宪法 10 日规则元旦自动成法、中方评估包括稀土出口全面禁令在内反制选项；联合国驻黎巴嫩临时部队 1 月 1 日启动分阶段撤离；委内瑞拉反对派领袖马查多号召 1 月 23 日全国及海外示威要求年内大选；哥伦比亚潘普洛纳军营附近汽车炸弹致 2 死，总统府与市长伤者 4/6 人口径冲突。"
+  ],
+  "sections": [
+    {
+      "id": "games",
+      "icon": "🎮",
+      "title": "专业 · 游戏",
+      "items": [
+        {
+          "title": "PocketGamer.biz《Mobile Mavens 2027 新年心愿清单·第二部分》：休闲手游从「规模经济」转向「忠诚经济」，高管主张更早砍项目",
+          "summary": "13 位手游高管的 2027 决议汇总（作者 Paige Cook）：Outfit7 COO/GM Jernej Česen 宣布公司「从 economy of scale 转向 economy of loyalty」，在 KPI「Time to Fun」外新增「So Fun to Stay」，强调「我们不需要海量游戏」并以 PlayValley 为下一增长点；Values Value 创始人 Tanja Loktionova 引述其 Big Games Industry Employment Survey 称 56% 受访者把持续裁员归因于「无效管理或战略失误」；AviaGames CEO Vickie Chen 称技能型游戏仍属小份额且长期缺乏创新，2027 加码新玩法；Utmost Games 创始人 Vladimir Nikolsky 称 Top App Games、Mamboo、Digital Vortex 三家 2027 合计营收目标「接近 1 亿美元」，主张「更早砍项目、避免沉没成本养烂项目再裁掉整个工作室」；Zynga 移动 EVP Yaron Leyvand 提醒 AI 压缩编码/原型/测试时间但「更快不等于更好」；FunPlus BD 副总裁 Bob Slinn 主张用 AI 解锁新体验而非低质游戏淹没商店；GameMasters 顾问 Jakub Remiar 称西方须用 AI 对抗成本更低的亚洲公司、UA 决定设计漏斗，仅 4X、关卡解谜、coin looter 等少数 meta engine 能过 CPI 门槛；Ducky CEO Ivan Fedyanin 呼吁平台/发行/开发者关系透明。口径：属行业人物观点汇总，56% 与「近 1 亿美元」为受访者自述、单源待核。证据等级：官方主域全文＋RSS 精确时间戳（2027-01-01 18:00 CST）；Part 1 于 12-31 18:00 CST 发布属窗口外。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/the-mobile-mavens-new-years-resolutions-for-2027-part-2/",
+              "date": "2027-01-01 18:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "Xbox CEO Asha Sharma：2026 年 12 月单月游戏产出或超 2026 年前行业历史总和，2027 年「发现机制」更吃紧",
+          "summary": "Xbox CEO 兼微软 EVP Asha Sharma 发帖称「It's possible that more video games were created in December than in the entire history of our industry before 2026」，并称写作/摄影/视频/音乐早经历同类拐点，游戏因开发难度与成本滞后，2026 年壁垒开始下降、「2027 年会更快更低」，代价是「Discovery is already breaking, it's getting more expensive to find players, and there are still only 24 hours in a day」；但她判断游戏会「变得更大」，将出现面向从未触达人群及只给几个朋友玩的游戏，并回溯 1948 年图灵国际象棋程序、《Tennis for Two》与 1990 年代自研芯片，称游戏开发者「用更少算力做更多事」的经验才刚开始被 AI 借鉴。VGChartz 补充 SteamDB 数据称 2026 年 Steam 发行 36,223 款（2025 年 21,132、2024 年 18,391、2016 年 4,645），为媒体旁证而非 Sharma 主张。口径：Sharma 的「12 月超过此前历史总和」无任何统计支撑，属个人判断、标「单源待核」，不得作统计事实；X 上 Windows Central 编辑 Jez Corden 称其为「高层里极少数合理的游戏 AI 观点」，独立开发者 TopPilotGaming 反驳「Vibecoded slop is just as bad as shovelware」。证据等级：官方 X 原帖＋Inven Global（04:25 CST）、VGChartz（05:28 CST）交叉，原帖按 snowflake ID 折算 2027-01-02 03:06:54 CST。",
+          "sources": [
+            {
+              "name": "X / @asha_shar",
+              "url": "https://x.com/asha_shar/status/2139075911681179776",
+              "date": "2027-01-02 03:06 CST"
+            },
+            {
+              "name": "Inven Global",
+              "url": "https://www.invenglobal.com/articles/30698/i-think-gaming-will-get-much-bigger-xbox-chief-gives-2027-ai-outlook",
+              "date": "2027-01-02 04:25 CST"
+            },
+            {
+              "name": "VGChartz",
+              "url": "https://www.vgchartz.com/article/470075/xbox-ceo-says-record-number-of-games-released-in-2026-as-ai-lowers-costs-and-difficulty-to-develop/",
+              "date": "2027-01-02 05:28 CST"
+            }
+          ]
+        },
+        {
+          "title": "inZOI 宣布 2 月 22 日经 CurseForge 上线付费 MOD：净收入 80% 归作者，KRAFTON 与工作室 0% 分成",
+          "summary": "KRAFTON / inZOI Studio 在《Kjun's Letter》中公布 inZOI Premium Mods 机制，2027-01-01 随欧美平台 CurseForge（Overwolf）英文支持页落地披露：付费 MOD 于 2027-02-22 上线，每件上架后 24 小时内免费；CurseForge 对每件投稿做审核并维持「超过 95% 的 MOD 永久免费」政策。分成结构（官方原文）：先扣 5% Epic Games Unreal Engine 平台费、5% Tebex 支付平台费及浮动支付网关费，剩余净收入中 20% 为 CurseForge 运营/服务费、80% 归 MOD 作者，inZOI Studio 与 KRAFTON 主动放弃分成（0%）。内容范围含服装套装、家具、角色定制、建筑元素与脚本化玩法 MOD。价格档位媒体口径分歧：GamesBeat 称 2–5 美元，Gaming Enjoyer 称 1.99 与 4.99 美元，标单源待核。主体说明：KRAFTON 为韩国开发商，但分发/审核/分成平台 CurseForge 为欧美主体且英文首发与分成细节由该生态披露。证据等级：官方主域全文＋二级域官方支持页（Modified on Fri, 1 Jan, 2027 at 10:32 AM，时区未标）＋GamesBeat（14:00 UTC = 22:00 CST）。窗口外排除：12-31 Skyblivion Summit 视频与合作预告。",
+          "sources": [
+            {
+              "name": "inZOI 官方《Kjun's Letter》",
+              "url": "https://playinzoi.com/en/news/11556",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "CurseForge 官方支持页",
+              "url": "https://support.curseforge.com/support/solutions/articles/9000305781-inzoi-premium-mods",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "GamesBeat",
+              "url": "https://gamesbeat.com/krafton-and-overwolf-debut-premium-mods-in-inzoi-via-curseforge/",
+              "date": "2027-01-01 22:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "动视两款家庭向大作 ESRB 评级窗口内首次曝光：《Spyro: A Realm Beyond》E10+、《辛普森一家：Hit & Run》重制版 T",
+          "summary": "ESRB 评级库条目于窗口内由媒体首次披露：Toys for Bob 开发、Activision 发行的《Spyro: A Realm Beyond》获 E10+（Crude Humor、Fantasy Violence、In-Game Purchases），平台 Windows PC / PS5 / Switch 2 / Xbox Series。TwistedVoxel 称该作采用 UE5、开放世界为 Emestria、反派为 Scavs、Tom Kenny 配音，2027-04-02 发售并首发加入 Xbox Game Pass；数字豪华版含 10 款 Spyro 皮肤与提前 3 天游玩（Activision 支持页口径）。Beenox 开发、Activision 与 20th Century Games 发行的《The Simpsons: Hit & Run》重制版（2026-12-10 TGA 公布、计划 2027 年夏季发售）获 T（Teen，Crude Humor、Fantasy Violence、Mild Blood、Mild Language），PlayFront 与 Gaming Enjoyer 称「无交互式元素/内购」。口径：ESRB 页面未标录入时间，属评级数据库曝光而非官方发售公告；发售日、Game Pass 与豪华版内容为媒体转述、标单源待核。证据等级：官方主域评级页＋TwistedVoxel（2027-01-01 17:33:53 CST 窗口内首发）、PlayFront（18:00 / 01-02 01:30 CST）交叉。",
+          "sources": [
+            {
+              "name": "ESRB《Spyro: A Realm Beyond》",
+              "url": "https://www.esrb.org/ratings/41676/spyrotm-a-realm-beyond/",
+              "date": "未标注"
+            },
+            {
+              "name": "ESRB《The Simpsons: Hit & Run》",
+              "url": "https://www.esrb.org/ratings/41752/the-simpsonstm-hit-run/",
+              "date": "未标注"
+            },
+            {
+              "name": "TwistedVoxel",
+              "url": "https://twistedvoxel.com/spyro-a-realm-beyond-esrb-rating",
+              "date": "2027-01-01 17:33 CST"
+            },
+            {
+              "name": "PlayFront",
+              "url": "https://playfront.de/en/the-simpsons-hit-run-remaster-bekommt-teen-freigabe-und-bestaetigt-ps5-sowie-switch-2",
+              "date": "2027-01-02 01:30 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Top App Games 用 AI 生成玩法原型、经玩家投票通过后才配完整团队",
+          "summary": "Utmost Games 创始人兼 CEO Vladimir Nikolsky 在 PocketGamer.biz 2027 新年决议中给出可复用的休闲手游研发闸门：「At Top App Games, new ideas now start as AI prototypes and get a full team only after players have voted for them」，配合集团「test faster, kill faster, scale harder」原则；Top App Games、Mamboo、Digital Vortex 三家 2027 合计营收目标「接近 1 亿美元」。该流程把 AI 用于玩法原型快速验证、以玩家投票作为立项与资源配置门槛，而非泛泛 AI 展望。同文给出行业口径分歧：Zynga EVP Yaron Leyvand 指出 AI 显著压缩写代码/做原型/测想法时间但产出速度不等于质量；FunPlus Bob Slinn 主张用 AI 做此前不可能的新格式与新玩法而非灌满商店；GameMasters 顾问 Jakub Remiar 称西方在休闲手游市场必须用 AI 补足与亚洲团队的成本/规模差距。证据等级：官方主域全文，属高管单源自述、标「单源待核」，RSS 精确时间戳 2027-01-01 18:00 CST。",
+          "sources": [
+            {
+              "name": "PocketGamer.biz",
+              "url": "https://www.pocketgamer.biz/the-mobile-mavens-new-years-resolutions-for-2027-part-2/",
+              "date": "2027-01-01 18:00 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI×游戏开发】Agent Sprite Forge v1.2.2 获独立复现测试：无 GPU/无密钥 Linux 容器 24.2 秒跑通确定性后半段",
+          "summary": "底层代码更新 v1.2.2（commit e751e86）发布于 2026-12-31 19:33 UTC = 2027-01-01 03:33 CST（窗口外）；窗口内增量是 2027-01-01 首次公开的独立上手测试（Andrew，Substack 标 Jan 01, 2027；Exa 索引 2027-01-01 11:14:03 UTC = 19:14 CST）。测试在 GitHub 托管 runner 的全新 python:3.12-bookworm 容器（x86_64、2 CPU、8GB RAM、无 GPU）执行，无任何 API Key、无已登录 agent CLI、无 ffmpeg/Blender，针对 commit e751e86：6/6 步骤退出码 0、总耗时 24.2 秒，通过 513 项项目测试；路由在无可用绘制渠道时列出跳过原因、按退出码 3 拒绝并提示 codeart2d 兜底，不静默降级。机制：ASF 是 MIT 许可的 agent skill 包（约 16K star），自身不含模型，图像由已登录 Codex/Antigravity/Grok CLI 或可选 API Key 生成（Claude Code 单独无法绘制）；5 个互调 skill 中 generate2dsprite 负责角色/道具/特效/32 角度转身/八方向主图，video2dsprite 把定稿图生视频转 idle/walk/run/attack/jump/hurt 动作并逐帧清理；真正产品价值在 Python 侧抠像、像素网格恢复、调色板锁定、重定时与 Godot/LDtk 导出。v1.2.2 含 Codex 插件支持、Gemini Omni 1.2 Flash 视频路由 `--route gemini`、土耳其语 README、Godot/LDtk 对象层与 GIF 循环修复；CHANGELOG 记载 v1.2.1 与 v1.2.2 生成相同的 3,015 张图片「像素级一致」。评测仅覆盖确定性一半、未验证 AI 绘制质量，且仅一位独立测试者，标单源待核。证据等级：官方 GitHub Release/CHANGELOG＋窗口内独立复现评测。",
+          "sources": [
+            {
+              "name": "GitHub Release v1.2.2（底层窗口外）",
+              "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.2",
+              "date": "2027-01-01 03:33 CST"
+            },
+            {
+              "name": "独立测试（Substack）",
+              "url": "https://andrewdotooo.substack.com/p/agent-sprite-forge-review-ai-agents",
+              "date": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI",
+      "items": [
+        {
+          "title": "Arcee AI 发布 Neo-Flash-Base（426B）与 Neo-Lite-Base（206B）开放权重基础模型，引入层循环扩展有效深度",
+          "summary": "Arcee AI 推出两款仅发布 base 权重、面向后训练/agent 的稀疏 MoE 模型，OpenMDW-1.1 许可。`Neo-Flash-Base` 总参 426B、单次前向激活 7.04B，核心机制「层循环（layer looping）」：中间 24 层各循环 3 次，有效深度由 48 扩至 96，每 token 权重激活 13.19B；576 路由专家＋1 共享专家、top-4 路由，Aleph Alpha EQB 负载均衡、NoPE＋Scalable-Softmax、MXFP8/NVFP4 megakernels。预训练约 19 天、18T tokens（15T@64K＋3T 512K 中训练，40% 代码），2,016 张 NVIDIA GB300 / 28 个 NVL72 机架，估算 1.04×10^24 FLOPs。`Neo-Lite-Base` 206B 总参/4.07B 激活、65T tokens（官方称公开权重模型中已报告最大训练 token 预算）。官方工程案例称 Astromech 训练感知修复智能体把平均故障恢复时间从 15 分钟降至 2 分钟、252/274 事件自修复（92%）；Uncheatable Eval 代码损失与 Trinity Large 持平而训练算力少 156×（另有「少约 24% 算力提升 5.16 分」表述，两套口径并列）。BF16 权重约 852 GB、预打包 EP4 约 340 GB；HF 卡片称已在 4×GB300、32,768 上下文用 vLLM/SGLang 验证，权重尚未量化为 FP8 等轻量格式。证据等级：A（官方博客/模型卡/官宣 X 时间戳；评测数字为官方口径、无第三方复现）。时间：官方 X 01-01 12:19 PM ET = 01-02 01:19 CST；HF commit 01-01 16:48（页面未标时区，若按 UTC 为 01-02 00:48 CST）。与 12-31 已报的 Taskling 为不同产品。",
+          "sources": [
+            {
+              "name": "Arcee AI 官方博客",
+              "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "X / @arcee_ai",
+              "url": "https://x.com/arcee_ai/status/2139048862539010536",
+              "date": "2027-01-02 01:19 CST"
+            },
+            {
+              "name": "Hugging Face Neo-Flash-Base",
+              "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+              "date": "2027-01-02 00:48 CST"
+            }
+          ]
+        },
+        {
+          "title": "Nous Research 发布 Hermes Agent v1.1.3，Marketplace 上线含 13 个现成智能体的 Agent Catalog",
+          "summary": "NousResearch/hermes-agent v1.1.3（commit 2973aca，tag canary.20270101T192859Z-v1.1.3）汇总自 v1.1.2 以来 1,691 个合并 PR、6,212 次非合并提交、8,577 个变更文件（+579,095/−110,029 行）、1,715 个关闭 issue。核心新工作流：Marketplace 新增 Agents 标签页/Agent Catalog，首批 13 个现成智能体（9 官方＋4 社区），含 Competitor Watch、Design Critic、Game Development Studio（10 skills）、Email Inbox Manager（5 skills＋工作日 9:00/14:00 与 17:30 EOD 三个暂停 routine）、Meeting Recap、Repo & PR Supervisor、Product QA Walker、Research Desk、X Pulse，以及社区包 Daily Newspaper、Decision Coach、Refund Tracker、Study Coach；目录随附 3,486 个插件。打包与安全：每个智能体是「行为/指令＋skills＋routines」包，含 distribution.yaml＋SOUL.md；外部 URL 固定到 40 字符 Git commit SHA；限制单包 400 文件/单文件 1 MB/总 10 MB；禁止自更新；MCP server 与 routine 默认关闭/暂停；静态扫描器仅读文本不执行，需人工 PR 审核；下架（recall）会阻断添加/安装/更新并停用已发布 skills。另有本地默认 TinyASR（75 种语言、按需下载约 35 MB 模型）、自然语言创建 routine、Library 收藏。证据等级：A（GitHub Release published_at 2027-01-01T19:26:41Z = 2027-01-02 03:26:41 CST＋官方 X＋第三方报道交叉）。与 12-31 已报的 AgentHire 119 skill 市场主体不同。",
+          "sources": [
+            {
+              "name": "GitHub Release v1.1.3",
+              "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
+              "date": "2027-01-02 03:26 CST"
+            },
+            {
+              "name": "Tao Media",
+              "url": "https://www.tao.media/nous-research-adds-13-ready-made-agents-to-hermes-marketplace/",
+              "date": "2027-01-02"
+            },
+            {
+              "name": "Agent Catalog 提交指南",
+              "url": "https://hermesagent.com/docs/developer-guide/agent-catalog-submission",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "title": "南京大学 NJU-LINK 首次开源 OmniALE v1.0 基准代码：88 个长程专业视听 agent 任务，最强模型均分仅 62.34",
+          "summary": "论文《Omni Agents' Last Exam》(arXiv:2612.48994，v1 提交 2026-12-30 17:58:45 UTC = 12-31 01:58 CST，窗口外) 提出 OmniALE 基准：88 个长程专业音视频任务、覆盖 8 个领域，要求声音与视觉缺一不可并交付 production-ready 成品；agent 在统一 GPU 环境操作专业媒体软件与 24 个本地专家模型，宿主机侧验证器以完整性检查、工程重渲染、确定性指标与多模态评判打分。三轮共 17 种前沿「模型×harness」配置中，排名第一的 Claude Opus 5.6 平均仅 62.34/100，70.5% 的零分源于未交付成品或未通过验证闸门，感知与理解仍是首要错误来源。窗口内增量：2027-01-01 首次推送完整 v1.0 代码仓库（单根 commit 3ae3d26、3,351 文件、446,856 行新增，含 RELEASE.sha256、项目站点与中英 README），按「窗口外论文＋窗口内首次代码发布」上报。证据等级：A（GitHub Atom 精确时间戳 2027-01-01T18:13:20Z = 2027-01-02 02:13:20 CST＋arXiv 提交历史）。",
+          "sources": [
+            {
+              "name": "GitHub commit 3ae3d26",
+              "url": "https://github.com/NJU-LINK/OmniALE/commit/3ae3d26549f6fe6a0ccddae247fadd6ad98e25cd",
+              "date": "2027-01-02 02:13 CST"
+            },
+            {
+              "name": "底层论文 arXiv:2612.48994",
+              "url": "https://arxiv.org/abs/2612.48994",
+              "date": "2026-12-31 01:58 CST"
+            },
+            {
+              "name": "OmniALE 项目页",
+              "url": "https://nju-link.github.io/OmniALE/",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "title": "候任美国众议院议长 Hakeem Jeffries 呼吁「放慢并暂停先进 AI 模型开发」",
+          "summary": "纽约州民主党人、候任众议院议长 Hakeem Jeffries 接受《金融时报》专访称：「We need to slow down the development of these advanced models and pause them until we can centre the safety of the American people and humanity」（我们需要放慢这些先进模型的开发并暂停它们，直到能把美国民众与人类的安全置于首位）；他同时关注市场「AI 泡沫」担忧。此前一个月他已支持对先进模型实施强制性独立安全测试与禁止 AI 驱动监控；民主党在 11 月中期选举获胜后于 1 月 3 日控制国会，Sam Altman、Dario Amodei、Elon Musk、Sundar Pichai、Mark Zuckerberg 定于下月出席众议院能源与商业委员会作证。口径：属迄今美国最高级别官员公开要求收紧前沿模型开发的表态，但是表态而非法案或行政令。证据等级：A（FT 官方 Bluesky 精确时间戳 2027-01-01 15:53 UTC = 2027-01-01 23:53 CST＋Reuters 02:34 CST、Politico、Bloomberg 01:38 CST 交叉）。窗口外排除：纽约 RAISE Act、伊州法、加州 AB 853/SB 1000 已报，不重复。",
+          "sources": [
+            {
+              "name": "FT 官方 Bluesky",
+              "url": "https://bsky.app/profile/financialtimes.com/post/3n62klc4ii523",
+              "date": "2027-01-01 23:53 CST"
+            },
+            {
+              "name": "Reuters（Yahoo 转载）",
+              "url": "https://news.yahoo.com/incoming-us-house-speaker-jeffries-183424753.html",
+              "date": "2027-01-02 02:34 CST"
+            },
+            {
+              "name": "Politico",
+              "url": "https://politico.com/news/2027/01/01/hakeem-jeffries-ai-slowdown-01232368",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "title": "AI 录音笔厂商 Plaud 首次公开披露数据泄露：部分用户录音、转写与 AI 摘要被未授权访问",
+          "summary": "Plaud（AI 录音硬件/笔记公司，自称全球用户超 300 万、总销售额据报近 5.6 亿美元）公告称 2026-12-15 检测到「网络安全事件」，「部分客户的部分录音、转写与 AI 摘要」遭未授权访问；公司称已切断未授权访问、通知执法部门并聘请独立网络安全专家，确认其 AWS 云存储未授权访问已修复、服务未中断；受影响客户将收到直接通知并在应用内告知涉事文件，同时补偿 90 天免费服务。发言人 Stella Hall 拒绝回答受影响客户数与文件数；泄露持续时间、黑客是否利用数据均未披露。The Verge 强调被录音者无法选择退出，且公司公告未回答这些关键问题。证据等级：A（The Verge 精确时间戳 2027-01-01 21:08 UTC = 2027-01-02 05:08 CST＋官方支持页；受影响规模缺失属公司口径）。窗口外排除：入侵发生于 12-15，窗口内增量为 01-01 首次公开披露；与 12-31 已报 Anthropic 误传 Sift 事件无关。",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+              "date": "2027-01-02 05:08 CST"
+            },
+            {
+              "name": "Plaud 官方支持页",
+              "url": "https://web.plaud.ai/support-chat",
+              "date": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "icon": "💹",
+      "title": "财经大事件",
+      "items": [
+        {
+          "title": "【AI&科技线】中国移动 AI 服务器集采点名平头哥 PPU 1.5（真武 M890），拟购 1,375 台八卡服务器合计 1.1 万张加速卡",
+          "summary": "中国移动《2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购项目资格预审公告》拟采购 1,375 台搭载平头哥 PPU 1.5（商用名真武 M890）加速卡的八卡服务器，合计 1.1 万张加速卡；分两档：96GB 显存版 1,000 台（8,000 卡）、144GB 显存版 375 台（3,000 卡）；资金自筹且已落实，资格预审申请截止 2027-01-11 09:00。公告要求整机厂承担交付责任。口径分歧：芯片存在「PPU 1.5」与商用名「真武 M890」两种称谓；1,375 台为两档合计，与部分报道的「1,100 台」或「1.1 万张卡」属台数/卡数不同口径；四种风冷/液冷整机配置来自 2026-11-26 征求意见稿而非最终采购条件。证据等级：B（具名媒体转述中国移动公开招标/预审公告，多源数字一致；未直抓公告原件，中标结果尚未产生）。窗口外基线为 12-30 原公告与 11-26 征求意见稿，窗口内增量为 17:23–20:52 CST 首轮中文产业链媒体集中拆解配置与交付责任。仅作算力采购客观事实记录。",
+          "sources": [
+            {
+              "name": "华尔街见闻（长桥证券转载）",
+              "url": "https://longbridge.com/zh-CN/news/310246858",
+              "date": "2027-01-01 17:23 CST"
+            },
+            {
+              "name": "IT之家（新浪财经转载）",
+              "url": "https://finance.sina.cn/stock/jdts/2027-01-01/detail-inkhcthc9818173.d.html",
+              "date": "2027-01-01 17:40 CST"
+            },
+            {
+              "name": "新浪财经 7x24",
+              "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhecwc5275543.d.html",
+              "date": "2027-01-01 20:52 CST"
+            }
+          ]
+        },
+        {
+          "title": "【AI&科技线】韩国 2026 年 12 月半导体出口 744.5 亿美元、同比 +258.5% 创单月历史新高",
+          "summary": "韩国产业通商资源部 2027-01-01 公布的初步数据：2026 年 12 月半导体出口 744.5 亿美元、同比 +258.5%，创单月历史新高，占当月总出口 1,413 亿美元的 52.7%；受 AI 服务器需求带动，计算机产品出口 106.7 亿美元、同比 +421.9%，首次突破 100 亿美元；当月总出口 1,413 亿美元（+103.3%）、进口 797.2 亿美元（+39%）、贸易顺差 615.8 亿美元。2026 年全年半导体出口 5,342 亿美元（约 +208%），其中存储芯片 4,698.8 亿美元（+294.9%）、系统半导体 576.4 亿美元（+19.2%）；全年总出口 1.19 万亿美元（+68%）、进口 7,883 亿美元（+25%）、顺差 4,048 亿美元。口径分歧：单月 +258.5% 与全年约 +208%、存储全年 +294.9% 分属不同周期与品类；采用美元口径，计算机产品与半导体为海关不同税目不可相加；12 月含年末集中出货因素。证据等级：B（具名财经媒体转述韩国官方初值，财联社 14:59、券商中国 18:36、新浪财经 20:00 数字一致；未直抓政府原始统计表）。媒体所附机构对 KOSPI 预测与景气研判均属分析，未采纳。",
+          "sources": [
+            {
+              "name": "券商中国（证券时报·e公司）",
+              "url": "https://egs.stcn.com/news/detail/2379801.html",
+              "date": "2027-01-01 18:36 CST"
+            },
+            {
+              "name": "新浪财经",
+              "url": "https://cj.sina.cn/articles/view/7857201856/1d45362c001908yc31?froms=ggmp",
+              "date": "2027-01-01 20:00 CST"
+            },
+            {
+              "name": "财联社（窗口外同口径交叉）",
+              "url": "https://www.cls.cn/detail/2579210",
+              "date": "2027-01-01 14:59 CST"
+            }
+          ]
+        },
+        {
+          "title": "【石油&黄金】元旦休市无新增交易所成交：最后有效 12-31 结算 WTI 80.87（+5.91%）、布伦特 90.33（+7.13%）、现货金 3577.76",
+          "summary": "交易状态与重开：2027-01-01 周五（元旦）CME（NYMEX/COMEX 贵金属、原油、外汇、美债、股指期货）、ICE 布伦特、上金所、上期所及欧美主要股市全天休市；2027-01-02 周六继续休市，非额外补充休市日。CME 于纽约时间 01-03 周日 18:00 重开＝北京时间 01-04 07:00，自 12-31 纽约 17:00 收盘起共 73 小时无交易所成交；ICE 布伦特周日 23:00 UTC 重开＝周一 07:00 CST；上金所 01-04 起照常开市、12-31 晚无夜市。最后有效 12-31 结算（上期已报、仅作基准）：WTI 2 月 80.87 美元/桶（较 12-30 结算 +5.91%）、布伦特 3 月 90.33（+7.13%）、现货金 3577.76 美元/盎司、COMEX 2 月金 3584.70。腾讯行情最后成交快照（采样 01-01 05:59:58 CST＝12-31 16:59:58 纽约）：WTI 80.74（+5.74%，昨结 76.36）、布伦特 90.17（+6.93%，昨结 84.32）、COMEX 金 3590.27（+1.60%，昨结 3533.60）、现货金 3577.03（+1.44%，昨收 3526.40）、现货银 42.24（+4.32%）。窗口内第三方指示报价（C 级、非交易所成交）：Hyperdash 01-01 19:52 CST 报黄金 3,589（+1.56%）、WTI 80.64（+5.61%）、布伦特 90.26（+7.04%）、标普500期货 7,306（-1.16%）、美 10 年期国债收益率 5.200%；其涨跌幅基准为 12-30 结算，属 12-31 涨幅结转、不得记为 1 月 1 日新增涨跌。相对上期结算的算术价差：WTI -0.23 美元、布伦特 -0.07 美元、黄金 +11.24 美元。窗口内相关客观地缘事实（不作价格方向判断）：美东 1 月 1 日晚特朗普证实美军对伊朗发动新一轮大规模打击、以军称联合行动（详见时政分区）。口径分歧：结算价/最后成交价/第三方 CFD 三套口径并存，各源涨跌幅分母不同已并列，不合并为单一「日内涨跌」。证据等级：休市与重开 A/B 级、12-31 结算 B 级、窗口内报价 C 级。",
+          "sources": [
+            {
+              "name": "腾讯行情 qt.gtimg.cn",
+              "url": "https://qt.gtimg.cn/q=hf_CL,hf_OIL,hf_GC,hf_XAU,hf_XAG",
+              "date": "2027-01-01 05:59 CST"
+            },
+            {
+              "name": "Hyperdash",
+              "url": "https://hyperdash.com/news/oil-and-gold-jump-us-futures-slip-as-iran-risk-opens-the-new-year",
+              "date": "2027-01-01 19:52 CST"
+            },
+            {
+              "name": "新浪财经休市安排",
+              "url": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhawan4341297.shtml",
+              "date": "2027-01-01 07:14 CST"
+            },
+            {
+              "name": "ICE Trading Schedule",
+              "url": "https://ice.com/publicdocs/Trading_Schedule.pdf",
+              "date": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "icon": "🌍",
+      "title": "时政与全球大事",
+      "items": [
+        {
+          "title": "美以时隔数月重启对伊朗大规模联合打击，伊朗向以色列发射导弹反击，特朗普警告将「彻底摧毁」伊朗能源与经济",
+          "summary": "底层决策时点（窗口外/临界）：新华社引 Axios 称特朗普于美东 2026-12-31 晚决定恢复对伊朗军事打击，当日与以色列总理加迪·艾森科特通话，2027-01-01 与国安团队开会敲定；此前 01-01 早段「伊朗邀五国外长赴德黑兰＋特朗普称暂无迫近打击」已在上期晚报出现，数小时后局势急转。窗口内开打：2027-01-01（美东/以色列时间）美军与以军对伊朗发动联合空袭与导弹、无人机打击，伊朗国家媒体证实德黑兰、马什哈德、伊斯法罕等地爆炸；以军发言人办公室 01-02 凌晨证实联合打击，称首轮目标为伊朗军事指挥官、导弹发射阵地及中部/西部防空系统，发言人 Ephraim Defrin 称旨在削弱/打断伊朗核计划与非常规武器能力；以军一度全境拉响防空警报（IDF 称「主动预警」），伊朗国家媒体与以军均证实伊朗向以色列发射导弹，特拉维夫、耶路撒冷听到爆炸声。特朗普声明（美东 01-01 晚＝CST 01-02 早，Truth Social）：称美军实施「modern military era」罕见的导弹、空中与无人机打击，理由含伊朗暗杀美政军高层、加速化学武器（AP 指其称「aerosolized fentanyl」但未提供证据）、在霍尔木兹海峡布雷封锁、重启核计划；敦促国会审阅「最近解密的」情报；警告若伊朗袭击地区能源设施，伊朗能源设施、基础设施与经济将同时遭「彻底摧毁」，并称「IRAN WILL NEVER HAVE A NUCLEAR WEAPON」。反应：民主党参议员 Chris Murphy 批评「靠杀戮逼出会谈判的领导人」，候任众议院民主党领袖 Hakeem Jeffries 称下周推动有约束力立法终结这场伊朗战争；英国首相 Andy Burnham 与特朗普通话呼吁克制，英外交部撤离驻伊使馆全部人员改远程办公，美驻以大使 Huckabee 令使馆人员就地避险。背景：2026 年 2 月美以开战致时任最高领袖阿里·哈梅内伊死亡、冲突约 10 个月，4 月后强度下降。口径冲突：以媒称空袭马什哈德意在刺杀现任最高领袖 Mojtaba Khamenei，以军与美方未确认（单源待核）；截至 08:00 CST 无可靠伤亡总数；新华社强调「恢复/重启打击」，美方强调「先发制人自卫」。证据等级：官方声明（白宫/以军/伊朗国家媒体）＋新华社、AP、Guardian、USA TODAY、DW、央视交叉＝高，刺杀意图与伤亡待核。",
+          "sources": [
+            {
+              "name": "新华社华盛顿电",
+              "url": "https://news.cn/20270102/d90b993d477c4c469614356068a6ec4e/c.html",
+              "date": "2027-01-02 07:24 CST"
+            },
+            {
+              "name": "新华社耶路撒冷电",
+              "url": "https://news.cn/20270102/0156d5a67a6547c7bd9dd47a03f9b35d/c.html",
+              "date": "2027-01-02 07:36 CST"
+            },
+            {
+              "name": "AP（Yahoo News 转载）",
+              "url": "https://yahoo.com/news/us/articles/latest-us-israel-launched-joint-234031523.html",
+              "date": "2027-01-02 07:40 CST"
+            },
+            {
+              "name": "The Guardian 直播",
+              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+              "date": "2027-01-02 07:31 CST"
+            }
+          ]
+        },
+        {
+          "title": "美国《2026 年出口管制现代化法案》元旦按宪法 10 日期限自动成法，中方评估包括稀土出口全面禁令在内反制选项",
+          "summary": "仅写窗口内增量，12-31 早报已述法条与晚报已记「1 月 1 日正式成为法律」的条款不重复。底层立法时点（窗口外）：参议院 2026-12-20 一致通过、众议院 12-21 以 331:0 通过，特朗普 12-27 在 Truth Social 称不签署也不否决；依美国宪法，国会会期内送交总统 10 日（不含周日）不签不退即自动成法，期限于 2027-01-01 届满。窗口内增量：路透社 01-01 22:31 CST 发布分析《US chip curbs on China set to become law, risking renewed trade tensions》，指特朗普不签不否决令法案落地、可能重燃中美贸易紧张；Chip Dispatch 等确认按 10 日规则正式生效。核心管制仍为 BIS 对中国等「关注国家」拒发先进 AI 处理器出口许可、管制远程算力访问、出口数据中心芯片/服务器须加装位置验证、民事罚款上限升至 120 万美元/次且追诉时效延至 10 年，盟国 ASML 设备与日韩供应商亦受波及。中方口径：称违反双方共识、将坚决反制，正评估包括稀土出口全面禁令在内的选项；2026-12-23 双方刚将贸易休战延长 6 个月，但国家安全出口管制不在休战范围。口径冲突：路透稿措辞仍保留「likely to become law if Trump sticks to his pledge not to veto」（国会记录显示 presidential action pending），其余来源称已正式成法/生效，已并列；BIS 落地细则与中方反制措施均待回应。证据等级：官方立法文本＋宪法期限＋路透/Chip Dispatch 交叉＝高。",
+          "sources": [
+            {
+              "name": "Reuters（Yahoo Finance 转载）",
+              "url": "https://finance.yahoo.com/news/articles/us-chip-curbs-china-set-to-become-law-143115436.html",
+              "date": "2027-01-01 22:31 CST"
+            },
+            {
+              "name": "Chip Dispatch",
+              "url": "https://chipdispatch.com/articles/congress-passes-china-chip-export-bill-law-set-to-take-effect-friday",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "title": "联合国驻黎巴嫩临时部队（UNIFIL）元旦启动分阶段撤离，近 50 年维和部署进入收尾",
+          "summary": "底层时点（窗口外）：安理会第 2790 号决议将 UNIFIL 任务授权最后一次延至 2026-12-31，第 2844 号决议已规定自 2026 年底起缩编、2027 年底完全撤出；以美推动撤离，法国曾主张保留部分运作。窗口内增量：2027-01-01 UNIFIL 正式宣布启动「安全、有序、分阶段」撤离，撤出人员、装备与设施，目标 2027 年底前完成，现有约 7,500 名维和人员；声明称撤离期间将在能力递减范围内继续履行安理会授权任务（保护平民、协助人道援助、排雷、向安理会报告及维持黎以军方间沟通渠道），重申第 1701 号决议仍是黎以根本框架。背景与争议：UNIFIL 1978 年设立、2006 年黎以战争后依第 1701 号决议扩权；近年以军在黎南持续军事行动并多次要求维和部队后撤，12-30 以军称打击黎北部真主党武器运输线，黎总统 Joseph Aoun 称以方行动为「危险升级」。目前无直接继任特派团；欧盟已批准培训黎巴嫩安全部队的独立任务。口径：以美视撤离为恢复主权与安全、法与部分联合国官员强调阶段性风险，未见官方公布完整撤离时间表细目（待补）。证据等级：官方（UNIFIL 声明＋安理会决议）＋新华社英文 07:16 CST、DW、Al Jazeera 交叉＝高。",
+          "sources": [
+            {
+              "name": "新华社英文",
+              "url": "https://english.news.cn/20270101/8905dc35ca29400abd2ca305ab236370/c.html",
+              "date": "2027-01-02 07:16 CST"
+            },
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "title": "委内瑞拉反对派领袖马查多发「解放之年」号召，定于 1 月 23 日全国及海外示威要求年内总统选举",
+          "summary": "2025 年诺贝尔和平奖得主 María Corina Machado 的 X 帖（ID 2139037925664858530，snowflake 折算 2027-01-01 16:35:57 UTC＝2027-01-02 00:35:57 CST，窗口内）与配套新年视频称 2027 是「解放之年」、这是「今年第一声号召」，号召支持者于 2027-01-23（委反对派传统纪念日起义日）在委全国及海外同时上街，要求临时政府公布 2027 年总统选举日期并举行自由公正选举。权力格局与口径：临时总统 Delcy Rodríguez 至今未公布选举时间表；约一年前美军抓走马杜罗夫妇押至纽约面对毒品指控，特朗普与罗德里格斯均称最终会举行选举，但华盛顿曾暗示条件尚不具备；2026 年 12 月由美方推动的第五轮谈判马查多未获参与；2026 年 10 月曾爆发全国反对派示威，马查多 10/25 结束近一年流亡返国；国民议会主席 Jorge Rodríguez 2026 年 11 月宣布废除禁止部分反对派人士担任公职的法律。反对派要求年内大选与临时政府「条件成熟后再选」对立，1 月 23 日示威规模及政府是否放行尚无可靠预估（待回应）。证据等级：当事人官方原帖＋Al Jazeera、EFE、CNN Español 交叉＝高。",
+          "sources": [
+            {
+              "name": "X / @MariaCorinaYA",
+              "url": "https://twitter.com/MariaCorinaYA/status/2139037925664858530",
+              "date": "2027-01-02 00:35 CST"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/amp/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "CNN Español",
+              "url": "https://cnnespanol.cnn.com/2027/01/01/venezuela/maria-corina-machado-marcha-23-enero-elecciones-orix",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "title": "哥伦比亚潘普洛纳军营附近汽车炸弹袭击致 2 死，总统府与市长伤者 4/6 人口径冲突",
+          "summary": "袭击发生于当地时间 2027-01-01 约凌晨 5 时（哥伦比亚 UTC-5，约 18:00 CST，窗口开启后约 1 小时），约 10 次爆炸、一辆卡车与一辆汽车起火，军营入口约 200 米内两栋民房被毁。官方口径：总统 Abelardo de la Espriella 1 月 1 日经社交媒体证实北桑坦德省潘普洛纳市（约 5 万人口）一处军营遭袭、造成 2 死 4 伤，归责「哥伦比亚民族解放武装」(ELN)，承诺追责并加强部署；哥伦比亚陆军第二师称系「装有爆炸装置的车辆」所为、初步归因 ELN，称仅「1 名军人轻伤及平民受影响」，正排查周边是否另有爆炸物。地方/媒体冲突口径：市长 Klaus Faber Mogollón 向 Blu Radio 表示两名死者均为平民——约 80 岁老妇（当地开店、人称 Doña Flor）和一名 10–12 岁女童（身份未确认、无人认领遗体，疑仍有被埋人员），至少 6 人受伤（含 1 名轻伤士兵）；El País 与 EFE 据此报 2 死 6 伤，总统府/新华社报 2 死 4 伤。政治语境：de la Espriella 2026 年 8 月上任后中断与武装团体和谈、转向强硬路线；前总统 Gustavo Petro 批评现政府「嗜血」与「总体战争」，参议员 Rafael Nieto 将安全恶化归咎上届「全面和平」政策（武装人员由约 1.5 万增至 2.9 万）；ELN 成立于 1964 年、被美欧列为恐怖组织。证据等级：官方（总统府/陆军）＋新华社 01:26 CST、El País 01:16 CST、EFE 交叉＝主体高；伤者 4 vs 6 与死者身份须并列。窗口外排除：无。",
+          "sources": [
+            {
+              "name": "新华社波哥大电",
+              "url": "https://news.cn/world/20270102/3a5b1b4e986747eabc3a0571d145ea9a/c.html",
+              "date": "2027-01-02 01:26 CST"
+            },
+            {
+              "name": "El País",
+              "url": "https://elpais.com/america-colombia/2027-01-01/una-nina-y-una-anciana-mueren-en-el-primer-atentado-de-2027-en-colombia.html",
+              "date": "2027-01-02 01:16 CST"
+            },
+            {
+              "name": "民视新闻（引 EFE）",
+              "url": "https://today.line.me/tw/v3/article/3NX7ZVE",
+              "date": "2027-01-01 23:39 CST"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "time": "生成 2027-01-02 08:07 CST；实际开工 08:00:00，检索与数据构建截止 08:07，交稿 08:15 前后。时间均为北京时间。",
+    "scope": "窗口 2027-01-01 17:07 - 2027-01-02 08:00，衔接上期晚报 17:07 生成时点；正文 20 条（游戏 6 含【AI×游戏开发】2 / AI 5 / 财经 3 / 时政 5）。财经仅写客观事实，不含投资分析、估值、选股或个股点评。",
+    "gaps": "①前夜增补：已读取 data/2027-01-01-evening-update.json（cutoff 2027-01-01 21:42），其中江波龙/佰维存储估值与压力测试、巨人网络《超自然行动组》第 18 位与估值、中国海油/中国石油估值、机器人零部件股社区复盘等投资分析/估值/选股内容一律不采纳；伊方称两艘油轮触雷（19:41、缺独立货量核实）、Steam Q4 14,847 款新作中 8,170 款（55%）披露生成式 AI（《One-Bot Factory》15:15 玩家可用 Claude/Codex/Grok 协助、OpenAI 55 篇数学手稿、中国移动 1.1 万张加速卡预审、灵巧手 BionIT/临界点、科沃斯部分扫地机离线）已在该文件出现且窗口内无新进展，不重复写入；仅中国移动集采在窗口内新增 17:23–20:52 CST 对 PPU 1.5/真武 M890 两档显存配置与交付责任的产业链媒体拆解，按增量上报。②窗口外时间戳核验排除：PocketGamer.biz Part 1（12-31 18:00）、VibeAsset MCP（V2EX 11:47 CST/npm 12-30）、Skyblivion 定档（01-01 06:59 CST）、Meshy T3（12-30）、Microsoft Xbox Requirements（12-11）、Mashable 2019 Apple v. Pepper 旧闻再刊、Agent Sprite Forge v1.2.2 底层发布（01-01 03:33 CST，仅报窗口内独立复现测试）、中国《人工智能法（草案）》81 条（中国人大网 12-31 公布全文）、微软 TRELLIS.3（arXiv 12-30）、DreamOne（arXiv 01-01 02:58 CST）、HF ARD 1.0（01-01 08:02 CST）、Postiz CVE-2027-1972（12-16/17）、The Decoder 假期 AI 攻击综述（无精确小时）、意大利 A2A 数据被盗（细节不足）、ECMA 12-20/21 表决与特朗普 12-27 表态、UNIFIL 授权到期 12-31、马杜罗被抓/第五轮谈判等均不作窗口内首发。③口径与证据：Sharma「12 月单月产出超 2026 年前历史总和」无统计支撑、标单源待核；Mobile Mavens 56% 与「近 1 亿美元」为受访者自述；inZOI 付费 MOD 价格档位媒体分歧、CurseForge 支持页时区未标；ESRB 录入时刻未标、衍生细节单源待核；Agent Sprite Forge 独立评测仅一位测试者且未验证 AI 绘制质量；Arcee Neo 评测数字为官方口径、两套算力对比表述并列；中国移动集采未直抓公告原件、中标未产生；韩国半导体出口为官方初值转述；金油休市无新增成交，结算价/最后成交价/第三方指示价三套口径与不同涨跌幅分母并列，Hyperdash 报价 C 级；ECMA 路透保留「likely to become law」措辞与其余「已生效」口径并列，BIS 细则与中方反制待回应；伊朗空袭「刺杀最高领袖」单源待核、截至 08:00 无可靠伤亡总数、新华社「恢复打击」与美方「先发制人自卫」定性分歧；UNIFIL 撤离时间表细目待补；哥伦比亚伤者总统府 4 人 vs 市长 6 人、两名死者身份并列；Yahoo/Investing.com/EFE/CNN Español 与 FT 正文直抓受 403 限制；westock CLI AUTH_REQUIRED 未重试；社区声音因预算与 Reddit 403 本轮省略；未取得确证配图，故无 image 字段。全文只写客观事实，不做投资分析、估值、选股或个股点评。"
+  }
+}
