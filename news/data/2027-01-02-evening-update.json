@@ -1,0 +1,132 @@
+{
+  "issue": "2027-01-02-evening",
+  "baseGeneratedAt": "2027-01-02 17:12 CST",
+  "cutoff": "2027-01-02 21:36",
+  "generatedAt": "2027-01-02 21:36",
+  "label": "夜间增补 · 游戏畅销榜与海湾油运",
+  "note": "补看三地游戏付费差异、海湾靠泊警告和两项技术跟进。《海龟汤侦探》仍只有3条评测，机器人和龙芯未核到新增批量订单，沿用17:39三项研判。未核到黄金基金新增净申购数据，也未核到口罩哥、奥特之父、MR Dang及史诗级韭菜当日相关公开原帖。时间为北京时间。",
+  "sections": [
+    {
+      "id": "extra",
+      "title": "晚间追踪｜游戏榜单与海湾油运",
+      "items": [
+        {
+          "title": "《Tidy Room!》美日韩免费榜都第一，只有美国进了畅销前百",
+          "summary": "20:34按同一应用编号核对苹果游戏榜，这款整理房间的解谜游戏在三地仍居免费榜首。美国畅销榜排第20，日本、韩国均未进前100。想判断这套玩法出海能否赚钱，下一步要分别看各地玩家留存、内购和广告收入。畅销榜看不到广告收入，单次排名也算不出利润。",
+          "sources": [
+            {
+              "name": "苹果美区游戏免费榜（滚动）",
+              "url": "https://itunes.apple.com/us/rss/topfreeapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "苹果美区游戏畅销榜（滚动）",
+              "url": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "苹果日区游戏免费榜（滚动）",
+              "url": "https://itunes.apple.com/jp/rss/topfreeapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "苹果日区游戏畅销榜（滚动）",
+              "url": "https://itunes.apple.com/jp/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "苹果韩区游戏免费榜（滚动）",
+              "url": "https://itunes.apple.com/kr/rss/topfreeapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "苹果韩区游戏畅销榜（滚动）",
+              "url": "https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/genre=6014/json"
+            }
+          ]
+        },
+        {
+          "title": "《超自然行动组》第三晚排第21，活动热度还剩多少？",
+          "summary": "中国区苹果游戏畅销榜，活动前一晚第45，随后三晚约20:30依次排第10、第18、第21。今晚20:30和下午16:39名次相同。活动后仍好于活动前，连续两晚回落也说明首夜的排名没能守住。节后再看能否稳定在活动前水平之上，排名变化不能直接换算成流水增减。",
+          "sources": [
+            {
+              "name": "苹果中国区游戏畅销榜（滚动）",
+              "url": "https://itunes.apple.com/cn/rss/topgrossingapplications/limit=100/genre=6014/json"
+            },
+            {
+              "name": "前两晚记录",
+              "url": "https://jweeeeee.github.io/overseas-game-trend-daily/news/data/2027-01-01-evening-update.json"
+            }
+          ]
+        },
+        {
+          "title": "海湾油轮靠泊警告已到生效时点，实际装船量变了吗？",
+          "summary": "新华社13:07报道，伊朗革命卫队称从北京时间21:30起，禁止油轮停靠海湾和阿曼湾港口。英国海事贸易行动办公室当天提醒船舶谨慎航行。截稿时尚未核实各港执行情况。确认出口是否减少，要看码头装船量和满载离港记录，不能把警告直接当成海峡全面封航。",
+          "sources": [
+            {
+              "name": "新华社 · 伊方声明",
+              "url": "https://www.news.cn/20270102/6b9901b7c049418cb455e87c2db63246/c.html"
+            },
+            {
+              "name": "路透社 · 起始时间",
+              "url": "https://www.omanobserver.om/article/1201947/world/region/abiran-warns-tankers-prohibited-from-gulf-oil-terminals-ba"
+            },
+            {
+              "name": "英国海事贸易行动办公室 · 003-27",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20270102-ukmto_advisory_1-003_27.pdf?rev=71b4e0d574a64f0b9e7d06acbb3c5759#page=1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "horizon",
+      "title": "前沿跟进｜游戏团队可以怎么验证？",
+      "items": [
+        {
+          "title": "Ajax 9B｜给同一个模型换工具，能多做对多少题？",
+          "summary": "19:30海外媒体跟进PewDiePie的本地模型。项目方自测，同一款未经微调的千问模型，换一套搜索、读文件和调用工具的程序后，GAIA任务得分从26.2%升到39.7%，再训练模型后达到54.7%。游戏团队可以先固定一批查表、核对道具配置的任务，只换工具流程，比较答对率和耗时。通用测试的提升还需在真实项目中复验。",
+          "sources": [
+            {
+              "name": "Ajax · 对照实验",
+              "url": "https://data.pewdiepie.com/"
+            },
+            {
+              "name": "Tom’s Hardware · 今晚跟进",
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times"
+            }
+          ]
+        },
+        {
+          "title": "玩家迷路，是没认出路标，还是不会选路线？",
+          "summary": "伯克利团队去年12月29日介绍研究，今晚20:40海外媒体跟进。志愿者在脑部扫描时玩虚拟城市驾驶游戏，每人累计6至7小时。团队识别出参与导航的11个大脑皮层区域，涉及处理画面、规划路线等不同环节。关卡测试也能把问题拆开，先让玩家认地标，再让他选岔路。这个设计建议还要靠玩家实测验证。",
+          "sources": [
+            {
+              "name": "加州大学伯克利分校 · 研究说明",
+              "url": "https://news.berkeley.edu/2026/12/29/with-the-aid-of-a-video-game-neuroscientists-map-every-brain-area-we-use-to-navigate-the-world/"
+            },
+            {
+              "name": "Tom’s Hardware · 今晚跟进",
+              "url": "https://www.tomshardware.com/software/maps/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brains-navigation-functions-volunteers-drove-through-a-virtual-city-for-up-to-seven-hours-gpu-accelerated-math-crunched-50gb-of-brain-data-every-10-minutes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "社区观点｜油价与运价可能分头走",
+      "items": [
+        {
+          "title": "淘股吧·特福芬股｜油价涨了，油轮就更赚钱吗？",
+          "summary": "补录14:02原帖。作者认为，上游采油企业看原油售价，油轮船东则要看航程是否变长、船只周转是否变慢。反过来，若货主取消装船，又没有改从更远的产地采购，船东可能少接订单。接下来对照实际装船量、替代航线距离和大型油轮成交运价。这是社区观点，不能据此判断资金流入。",
+          "sources": [
+            {
+              "name": "特福芬股 · 当日原帖",
+              "url": "https://tgb.cn/a/2y1Khdy9z5o"
+            },
+            {
+              "name": "新华社 · 转述美媒护航消息",
+              "url": "https://www.news.cn/20270102/d230d27b52404efa9cd20ef60ae4d7bf/c.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
